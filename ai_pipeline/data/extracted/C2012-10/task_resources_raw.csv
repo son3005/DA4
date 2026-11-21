@@ -1,0 +1,22 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Standard operator[3.00 #3],Standard operator,3.0,3,Labour
+5,2,Bricklayers[3.00 #3],Bricklayers,3.0,3,Labour
+6,3,Standard operator[2.00 #3],Standard operator,2.0,3,Labour
+7,4,Standard operator[3.00 #3],Standard operator,3.0,3,Labour
+8,5,Concrete finisher[3.00 #3],Concrete finisher,3.0,3,Equipment
+9,6,Standard operator[2.00 #3],Standard operator,2.0,3,Labour
+10,7,Tilers[2.00 #2],Tilers,2.0,2,Labour
+11,8,Plumber[3.00 #3],Plumber,3.0,3,Labour
+12,9,Plumber[2.00 #3],Plumber,2.0,3,Labour
+13,10,Standard operator[2.00 #3],Standard operator,2.0,3,Labour
+14,11,Standard operator,Standard operator,1.0,,Labour
+15,12,Heating and cooling specialist[2.00 #2],Heating and cooling specialist,2.0,2,Labour
+17,14,Standard operator[2.00 #3],Standard operator,2.0,3,Labour
+17,14,Heating and cooling specialist,Heating and cooling specialist,1.0,,Labour
+17,14,Electrician,Electrician,1.0,,Labour
+18,15,Standard operator[2.00 #3],Standard operator,2.0,3,Labour
+19,16,Designer,Designer,1.0,,Labour
+19,16,Standard operator[2.00 #3],Standard operator,2.0,3,Labour
+19,16,Electrician,Electrician,1.0,,Labour
+20,17,Standard operator,Standard operator,1.0,,Labour
+21,18,Chemical cleaning specialist,Chemical cleaning specialist,1.0,,Labour

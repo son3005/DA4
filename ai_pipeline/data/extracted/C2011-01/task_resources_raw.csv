@@ -1,0 +1,201 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+6,2,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+7,3,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+8,4,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+9,5,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+10,6,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+13,9,Grondwerker[2.00 #3],Grondwerker,2.0,3,Labour
+14,10,Bronbemaling,Bronbemaling,1.0,,Equipment
+15,11,Grondwerker[2.00 #3],Grondwerker,2.0,3,Labour
+18,14,Bekister,Bekister,1.0,,Labour
+19,15,Ijzervlechter,Ijzervlechter,1.0,,Labour
+20,16,Betoneerder,Betoneerder,1.0,,Labour
+22,18,Monteerder,Monteerder,1.0,,Labour
+22,18,Betoneerder[0.20 #4],Betoneerder,0.2,4,Labour
+26,23,Bekister,Bekister,1.0,,Labour
+27,24,Ijzervlechter[0.88 #10],Ijzervlechter,0.88,10,Labour
+28,25,Betoneerder,Betoneerder,1.0,,Labour
+30,27,Monteerder[0.95 #4],Monteerder,0.95,4,Labour
+30,27,Betoneerder[0.19 #4],Betoneerder,0.19,4,Labour
+32,30,Grondwerker,Grondwerker,1.0,,Labour
+34,31,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+34,31,Hydraulische Graafkraan[0.70 #2],Hydraulische Graafkraan,0.7,2,Equipment
+35,32,Betoneerder[2.00 #4],Betoneerder,2.0,4,Labour
+35,32,Torenkraan[0.99 #2],Torenkraan,0.99,2,Equipment
+36,33,Metser[4.00 #10],Metser,4.0,10,Labour
+37,34,Betoneerder,Betoneerder,1.0,,Labour
+37,34,Torenkraan[0.50 #2],Torenkraan,0.5,2,Equipment
+40,37,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+40,37,Hydraulische Graafkraan,Hydraulische Graafkraan,1.0,,Equipment
+41,38,Metser[2.00 #10],Metser,2.0,10,Labour
+42,39,Betoneerder,Betoneerder,1.0,,Labour
+45,42,Grondwerker,Grondwerker,1.0,,Labour
+45,42,Hydraulische Graafkraan[0.50 #2],Hydraulische Graafkraan,0.5,2,Equipment
+46,43,Grondwerker,Grondwerker,1.0,,Labour
+46,43,Hydraulische Graafkraan[0.50 #2],Hydraulische Graafkraan,0.5,2,Equipment
+46,43,Wals[0.50 #2],Wals,0.5,2,Equipment
+48,45,Grondwerker[2.00 #3],Grondwerker,2.0,3,Labour
+48,45,Hydraulische Graafkraan[0.67 #2],Hydraulische Graafkraan,0.67,2,Equipment
+49,46,Grondwerker[3.00 #3],Grondwerker,3.0,3,Labour
+49,46,Hydraulische Graafkraan,Hydraulische Graafkraan,1.0,,Equipment
+49,46,Wals,Wals,1.0,,Equipment
+50,47,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+50,47,Hydraulische Graafkraan[0.67 #2],Hydraulische Graafkraan,0.67,2,Equipment
+51,48,Monteerder,Monteerder,1.0,,Labour
+53,50,Handlanger[4.00 #20],Handlanger,4.0,20,Labour
+53,50,Betoneerder[0.50 #4],Betoneerder,0.5,4,Labour
+56,53,Monteerder[4.00 #4],Monteerder,4.0,4,Labour
+57,54,Betoneerder[0.97 #4],Betoneerder,0.97,4,Labour
+59,56,Monteerder,Monteerder,1.0,,Labour
+60,58,Handlanger[3.00 #20],Handlanger,3.0,20,Labour
+60,58,Hydraulische Graafkraan[0.95 #2],Hydraulische Graafkraan,0.95,2,Equipment
+60,58,Wals[0.95 #2],Wals,0.95,2,Equipment
+62,59,Monteerder,Monteerder,1.0,,Labour
+63,60,Betoneerder,Betoneerder,1.0,,Labour
+65,62,Monteerder,Monteerder,1.0,,Labour
+67,64,Hydraulische Graafkraan[0.57 #2],Hydraulische Graafkraan,0.57,2,Equipment
+68,65,Ijzervlechter,Ijzervlechter,1.0,,Labour
+69,66,Betoneerder,Betoneerder,1.0,,Labour
+69,66,Betonpomp[0.36 #2],Betonpomp,0.36,2,Equipment
+72,68,Hydraulische Graafkraan[0.37 #2],Hydraulische Graafkraan,0.37,2,Equipment
+73,69,Ijzervlechter,Ijzervlechter,1.0,,Labour
+74,70,Betoneerder,Betoneerder,1.0,,Labour
+74,70,Betonpomp[0.23 #2],Betonpomp,0.23,2,Equipment
+77,72,Bekister,Bekister,1.0,,Labour
+78,73,Ijzervlechter,Ijzervlechter,1.0,,Labour
+78,73,Handlanger[0.10 #20],Handlanger,0.1,20,Labour
+78,73,Torenkraan[0.03 #2],Torenkraan,0.03,2,Equipment
+79,74,Betoneerder,Betoneerder,1.0,,Labour
+79,74,Torenkraan[0.24 #2],Torenkraan,0.24,2,Equipment
+81,76,Grondwerker[2.00 #3],Grondwerker,2.0,3,Labour
+81,76,Hydraulische Graafkraan,Hydraulische Graafkraan,1.0,,Equipment
+81,76,Wals,Wals,1.0,,Equipment
+83,77,Betoneerder[2.00 #4],Betoneerder,2.0,4,Labour
+83,77,Handlanger,Handlanger,1.0,,Labour
+83,77,Torenkraan[0.80 #2],Torenkraan,0.8,2,Equipment
+86,79,Bekister[4.00 #10],Bekister,4.0,10,Labour
+87,80,Ijzervlechter[2.00 #10],Ijzervlechter,2.0,10,Labour
+87,80,Handlanger[0.10 #20],Handlanger,0.1,20,Labour
+87,80,Torenkraan[0.06 #2],Torenkraan,0.06,2,Equipment
+88,81,Betoneerder,Betoneerder,1.0,,Labour
+88,81,Torenkraan[0.60 #2],Torenkraan,0.6,2,Equipment
+90,83,Handlanger[2.00 #20],Handlanger,2.0,20,Labour
+92,84,Bekister[2.00 #10],Bekister,2.0,10,Labour
+93,85,Ijzervlechter[10.00 #10],Ijzervlechter,10.0,10,Labour
+93,85,Handlanger[0.50 #20],Handlanger,0.5,20,Labour
+93,85,Torenkraan[0.29 #2],Torenkraan,0.29,2,Equipment
+94,86,Betoneerder[4.00 #4],Betoneerder,4.0,4,Labour
+94,86,Betonpomp[0.53 #2],Betonpomp,0.53,2,Equipment
+97,94,Bekister[4.00 #10],Bekister,4.0,10,Labour
+98,95,Ijzervlechter[10.00 #10],Ijzervlechter,10.0,10,Labour
+98,95,Handlanger[0.50 #20],Handlanger,0.5,20,Labour
+98,95,Torenkraan[0.28 #2],Torenkraan,0.28,2,Equipment
+99,96,Betoneerder[4.00 #4],Betoneerder,4.0,4,Labour
+99,96,Betonpomp,Betonpomp,1.0,,Equipment
+100,97,Torenkraan[0.32 #2],Torenkraan,0.32,2,Equipment
+102,98,Bekister[2.00 #10],Bekister,2.0,10,Labour
+103,99,Ijzervlechter[4.00 #10],Ijzervlechter,4.0,10,Labour
+103,99,Handlanger[0.25 #20],Handlanger,0.25,20,Labour
+103,99,Torenkraan[0.11 #2],Torenkraan,0.11,2,Equipment
+104,100,Betoneerder,Betoneerder,1.0,,Labour
+104,100,Torenkraan[0.68 #2],Torenkraan,0.68,2,Equipment
+107,102,Bekister,Bekister,1.0,,Labour
+108,103,Ijzervlechter,Ijzervlechter,1.0,,Labour
+108,103,Handlanger[0.05 #20],Handlanger,0.05,20,Labour
+108,103,Torenkraan[0.03 #2],Torenkraan,0.03,2,Equipment
+109,104,Betoneerder,Betoneerder,1.0,,Labour
+109,104,Torenkraan[0.57 #2],Torenkraan,0.57,2,Equipment
+112,109,Bekister[4.00 #10],Bekister,4.0,10,Labour
+113,110,Ijzervlechter[2.00 #10],Ijzervlechter,2.0,10,Labour
+113,110,Handlanger[0.11 #20],Handlanger,0.11,20,Labour
+113,110,Torenkraan[0.06 #2],Torenkraan,0.06,2,Equipment
+114,111,Betoneerder,Betoneerder,1.0,,Labour
+114,111,Torenkraan[0.77 #2],Torenkraan,0.77,2,Equipment
+117,113,Bekister[10.00 #10],Bekister,10.0,10,Labour
+118,114,Ijzervlechter[10.00 #10],Ijzervlechter,10.0,10,Labour
+118,114,Handlanger[0.50 #20],Handlanger,0.5,20,Labour
+118,114,Torenkraan[0.29 #2],Torenkraan,0.29,2,Equipment
+119,115,Betoneerder,Betoneerder,1.0,,Labour
+119,115,Torenkraan[0.76 #2],Torenkraan,0.76,2,Equipment
+122,117,Monteerder[3.00 #4],Monteerder,3.0,4,Labour
+122,117,Torenkraan,Torenkraan,1.0,,Equipment
+123,118,Ijzervlechter[5.00 #10],Ijzervlechter,5.0,10,Labour
+123,118,Handlanger[0.50 #20],Handlanger,0.5,20,Labour
+123,118,Torenkraan[0.15 #2],Torenkraan,0.15,2,Equipment
+124,119,Betoneerder[2.00 #4],Betoneerder,2.0,4,Labour
+124,119,Torenkraan[0.76 #2],Torenkraan,0.76,2,Equipment
+127,121,Bekister[2.00 #10],Bekister,2.0,10,Labour
+128,122,Ijzervlechter[2.00 #10],Ijzervlechter,2.0,10,Labour
+128,122,Handlanger[0.10 #20],Handlanger,0.1,20,Labour
+128,122,Torenkraan[0.06 #2],Torenkraan,0.06,2,Equipment
+129,123,Betoneerder,Betoneerder,1.0,,Labour
+129,123,Torenkraan,Torenkraan,1.0,,Equipment
+131,125,Monteerder[4.00 #4],Monteerder,4.0,4,Labour
+132,126,Monteerder[4.00 #4],Monteerder,4.0,4,Labour
+133,127,Metser[10.00 #10],Metser,10.0,10,Labour
+133,127,Torenkraan[0.19 #2],Torenkraan,0.19,2,Equipment
+134,128,Metser[2.00 #10],Metser,2.0,10,Labour
+135,129,Bekister[2.00 #10],Bekister,2.0,10,Labour
+137,130,Monteerder,Monteerder,1.0,,Labour
+137,130,Torenkraan[0.33 #2],Torenkraan,0.33,2,Equipment
+138,131,Ijzervlechter[4.00 #10],Ijzervlechter,4.0,10,Labour
+138,131,Torenkraan[0.11 #2],Torenkraan,0.11,2,Equipment
+138,131,Handlanger[0.17 #20],Handlanger,0.17,20,Labour
+139,132,Betoneerder,Betoneerder,1.0,,Labour
+139,132,Torenkraan[0.36 #2],Torenkraan,0.36,2,Equipment
+141,139,Bekister[4.00 #10],Bekister,4.0,10,Labour
+141,139,Torenkraan,Torenkraan,1.0,,Equipment
+143,140,Bekister,Bekister,1.0,,Labour
+143,140,Torenkraan[0.50 #2],Torenkraan,0.5,2,Equipment
+144,141,Ijzervlechter,Ijzervlechter,1.0,,Labour
+145,142,Betoneerder,Betoneerder,1.0,,Labour
+147,144,Bekister[4.00 #10],Bekister,4.0,10,Labour
+147,144,Torenkraan[0.97 #2],Torenkraan,0.97,2,Equipment
+149,145,Bekister[2.00 #10],Bekister,2.0,10,Labour
+150,146,Ijzervlechter[10.00 #10],Ijzervlechter,10.0,10,Labour
+150,146,Handlanger[0.50 #20],Handlanger,0.5,20,Labour
+150,146,Torenkraan[0.29 #2],Torenkraan,0.29,2,Equipment
+151,147,Betoneerder[2.00 #4],Betoneerder,2.0,4,Labour
+151,147,Betonpomp[0.96 #2],Betonpomp,0.96,2,Equipment
+153,149,Bekister[4.00 #10],Bekister,4.0,10,Labour
+153,149,Torenkraan[0.97 #2],Torenkraan,0.97,2,Equipment
+154,150,Monteerder[2.00 #4],Monteerder,2.0,4,Labour
+154,150,Torenkraan[0.87 #2],Torenkraan,0.87,2,Equipment
+156,151,Bekister[4.00 #10],Bekister,4.0,10,Labour
+157,152,Ijzervlechter[2.00 #10],Ijzervlechter,2.0,10,Labour
+157,152,Handlanger[0.10 #20],Handlanger,0.1,20,Labour
+157,152,Torenkraan[0.06 #2],Torenkraan,0.06,2,Equipment
+158,153,Betoneerder,Betoneerder,1.0,,Labour
+158,153,Torenkraan[0.88 #2],Torenkraan,0.88,2,Equipment
+160,155,Monteerder[3.00 #4],Monteerder,3.0,4,Labour
+160,155,Torenkraan[0.76 #2],Torenkraan,0.76,2,Equipment
+162,156,Bekister[4.00 #10],Bekister,4.0,10,Labour
+163,157,Ijzervlechter[2.00 #10],Ijzervlechter,2.0,10,Labour
+163,157,Handlanger[0.10 #20],Handlanger,0.1,20,Labour
+163,157,Torenkraan[0.06 #2],Torenkraan,0.06,2,Equipment
+164,158,Betoneerder,Betoneerder,1.0,,Labour
+164,158,Torenkraan[0.76 #2],Torenkraan,0.76,2,Equipment
+167,160,Metser[10.00 #10],Metser,10.0,10,Labour
+167,160,Torenkraan[0.36 #2],Torenkraan,0.36,2,Equipment
+168,174,Metser[4.00 #10],Metser,4.0,10,Labour
+168,174,Torenkraan[0.07 #2],Torenkraan,0.07,2,Equipment
+169,161,Metser[4.00 #10],Metser,4.0,10,Labour
+169,161,Torenkraan,Torenkraan,1.0,,Equipment
+171,162,Bekister,Bekister,1.0,,Labour
+172,163,Ijzervlechter,Ijzervlechter,1.0,,Labour
+172,163,Handlanger,Handlanger,1.0,,Labour
+172,163,Torenkraan[0.02 #2],Torenkraan,0.02,2,Equipment
+173,164,Betoneerder[0.96 #4],Betoneerder,0.96,4,Labour
+173,164,Torenkraan[0.96 #2],Torenkraan,0.96,2,Equipment
+175,166,Monteerder[2.00 #4],Monteerder,2.0,4,Labour
+175,166,Torenkraan[0.33 #2],Torenkraan,0.33,2,Equipment
+176,167,Metser[10.00 #10],Metser,10.0,10,Labour
+176,167,Torenkraan[0.17 #2],Torenkraan,0.17,2,Equipment
+177,168,Metser[2.00 #10],Metser,2.0,10,Labour
+178,169,Monteerder,Monteerder,1.0,,Labour
+180,177,Metser[2.00 #10],Metser,2.0,10,Labour
+181,178,Metser[4.00 #10],Metser,4.0,10,Labour
+182,179,Metser[4.00 #10],Metser,4.0,10,Labour
+183,180,Monteerder[2.00 #4],Monteerder,2.0,4,Labour
+183,180,Torenkraan[0.73 #2],Torenkraan,0.73,2,Equipment

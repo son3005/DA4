@@ -1,0 +1,48 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2012-02_1.1.1,Herassen + vergaderkeet,1.1.1,,2010-03-23 16:00:00,1d,1.0,Vergaderkeet;Herassen[50.00 #100],0.0,2500.0,0.0,80,100,120
+C2012-02_1.1.2.1,Uitgraven + concassé  + dichten gracht,1.1.2.1,,2010-03-09 09:00:00,3d,3.0,Graafkraan + bestuurder;Vrachtwagen;Arbeider,8160.0,1840.0,0.0,80,100,120
+C2012-02_1.1.2.2,Palen,1.1.2.2,8FS,2010-03-12 09:00:00,2d,2.0,Paalboorinstallatie + bestuurder;Arbeider[2.00 #20],6880.0,5120.0,0.0,80,100,120
+C2012-02_1.1.2.3,Delven paalkoppen + sleuven + riolering + zuivering,1.1.2.3,9FS,2010-03-16 09:00:00,2d,2.0,Graafkraan + bestuurder;Arbeider[3.00 #20],4320.0,3700.0,0.0,80,100,120
+C2012-02_1.1.2.4,Staking,1.1.2.4,10FS,2010-03-18 09:00:00,1d,1.0,,0.0,0.0,0.0,80,100,120
+C2012-02_1.1.2.5,Paalkoppen ALHB,1.1.2.5,11FS,2010-03-19 09:00:00,5d,5.0,Pneumatische drilhamer;Arbeider[4.00 #20],7000.0,6000.0,0.0,80,100,120
+C2012-02_1.1.2.6,aansluiten in bestaande put,1.1.2.6,,2010-03-23 08:00:00,2d,2.0,Arbeider[2.00 #20],1280.0,700.0,0.0,80,100,120
+C2012-02_1.1.3.1,Montage (kraan binnen bij as 4),1.1.3.1,,2010-02-25 08:00:00,3d,3.0,Montagekraan + bestuurder;Arbeider[3.00 #20];Hoogtewerker[2.00 #12],10800.0,21200.0,0.0,80,100,120
+C2012-02_1.1.3.2,Montage (kraan binnen bij as 1),1.1.3.2,15FS,2010-03-02 08:00:00,4d,4.0,Montagekraan + bestuurder;Arbeider[3.00 #20];Hoogtewerker[2.00 #12],14400.0,25600.0,0.0,80,100,120
+C2012-02_1.1.3.3,Montage (kraan buiten),1.1.3.3,16FS,2010-03-22 15:00:00,3d,3.0,Montagekraan + bestuurder;Arbeider[3.00 #20];Hoogtewerker[2.00 #12],10800.0,17200.0,0.0,80,100,120
+C2012-02_1.1.4.1,Druklaag (klaarleggen + gieten),1.1.4.1,36FS,2010-03-15 09:00:00,2d,2.0,Arbeider[2.00 #20];Betonpomp + bediener;Vlindertoestel,2640.0,2360.0,0.0,80,100,120
+C2012-02_1.1.4.2,Ondervloer goot gieten,1.1.4.2,19FS,2010-03-23 14:00:00,1d,1.0,Arbeider[2.00 #20],640.0,860.0,0.0,80,100,120
+C2012-02_1.1.4.3,Borduren zetten,1.1.4.3,20FS,2010-03-24 14:00:00,1d,1.0,Verreiker + bestuurder;Arbeider,1520.0,2030.0,0.0,80,100,120
+C2012-02_1.1.4.4,Nivelleren binnen,1.1.4.4,16FS,2010-03-08 08:00:00,1d,1.0,Graafkraan + bestuurder;Arbeider,1520.0,480.0,0.0,80,100,120
+C2012-02_1.1.4.5,Wapening,1.1.4.5,22FS,2010-03-09 08:00:00,1d,1.0,Arbeider[4.00 #20],1280.0,13720.0,0.0,80,100,120
+C2012-02_1.1.4.6,Vloeren binnen en buiten,1.1.4.6,23FS,2010-03-10 08:00:00,1d,1.0,Betonpomp + bediener;Arbeider[4.00 #20];Vlindertoestel[2.00 #2],2040.0,16480.0,0.0,80,100,120
+C2012-02_1.1.4.7,Plintjes boven,1.1.4.7,19FS+1w 1d,2010-03-25 09:00:00,1d,1.0,Arbeider[2.00 #20],640.0,350.0,0.0,80,100,120
+C2012-02_1.1.4.8,Metsen muur,1.1.4.8,24FS+2d,2010-03-23 10:00:00,3d,3.0,Arbeider;Metser,1920.0,1060.0,0.0,80,100,120
+C2012-02_1.1.4.9,Plaatsen rijplaten,1.1.4.9,24FS+4d,2010-03-17 08:00:00,1d,1.0,Verreiker + bestuurder;Arbeider[2.00 #20],1840.0,150.0,0.0,80,100,120
+C2012-02_1.1.4.10,Plintjes zetten beneden,1.1.4.10,24FS+1w 1d,2010-03-24 14:00:00,2d,2.0,Arbeider[2.00 #20],1280.0,350.0,0.0,80,100,120
+C2012-02_1.1.4.11,Verwijderen rijplaten,1.1.4.11,,2010-03-23 08:00:00,1d,1.0,Verreiker + bestuurder;Arbeider[2.00 #20],1840.0,0.0,0.0,80,100,120
+C2012-02_1.1.5.1,Plaatsen opstanden voor koepels,1.1.5.1,,2010-03-15 14:00:00,2d,2.0,Arbeider[2.00 #20],1280.0,1220.0,0.0,80,100,120
+C2012-02_1.1.5.2,Dakwerken (onderlaag),1.1.5.2,31FS,2010-03-17 14:00:00,2d,2.0,Dakwerkers[3.00 #3],1920.0,8080.0,0.0,80,100,120
+C2012-02_1.1.5.3,Dakwerken (afwerking),1.1.5.3,32FS,2010-03-19 14:00:00,3d,3.0,Dakwerkers[3.00 #3],2880.0,5620.0,0.0,80,100,120
+C2012-02_1.1.5.4,Levenslijn,1.1.5.4,33FS,2010-03-24 14:00:00,1d,1.0,Veiligheidsinstallateur,480.0,2520.0,0.0,80,100,120
+C2012-02_1.1.6.1,Plaatsen railing rond verdiep,1.1.6.1,15FS,2010-03-12 09:00:00,1d,1.0,Staalmonteur[2.00 #4],640.0,4360.0,0.0,80,100,120
+C2012-02_1.1.6.2,Plaatsen RACK,1.1.6.2,36FS,2010-03-18 15:00:00,2d,2.0,Staalmonteur[4.00 #4];Hoogtewerker[2.00 #12];Montagekraan + bestuurder,7840.0,17160.0,0.0,80,100,120
+C2012-02_1.1.6.3,Plaatsen kolommen en liggers,1.1.6.3,37FS,2010-03-22 15:00:00,2d,2.0,Verreiker + bestuurder;Staalmonteur[2.00 #4];Hoogtewerker[2.00 #12],4960.0,15040.0,0.0,80,100,120
+C2012-02_1.1.6.4,Plaatsen zwenkarm,1.1.6.4,38FS,2010-03-24 15:00:00,1d,1.0,Verreiker + bestuurder;Hoogtewerker;Staalmonteur[2.00 #4],2160.0,12840.0,0.0,80,100,120
+C2012-02_1.1.6.5,"Montage wandelbrug, poort, trap",1.1.6.5,27FS,2010-03-24 13:00:00,2d,2.0,Verreiker + bestuurder;Hoogtewerker;Staalmonteur[2.00 #4],4320.0,25680.0,0.0,80,100,120
+C2012-02_1.1.7.1,Elektriciteit + verlichting,1.1.7.1,27FS,2010-03-18 16:00:00,5d,5.0,Elektricien[3.00 #3];Hoogtewerker,6400.0,29600.0,0.0,80,100,120
+C2012-02_1.1.7.2,Leidingen,1.1.7.2,27FS,2010-03-24 13:00:00,2d,2.0,Hoogtewerker;Loodgieter[3.00 #5],2560.0,65718.0,0.0,80,100,120
+C2012-02_1.1.7.3,Perslucht,1.1.7.3,27FS,2010-03-24 13:00:00,2d,2.0,Loodgieter[2.00 #5];Hoogtewerker,1920.0,34636.0,0.0,80,100,120
+C2012-02_1.1.8.1,Plaatsen isolatiepanelen,1.1.8.1,29FS,2010-03-24 08:00:00,1d,1.0,Verreiker + bestuurder;Hoogtewerker;Arbeider[2.00 #20],2160.0,25340.0,0.0,80,100,120
+C2012-02_1.1.9.1,Inrichting verstiaire,1.1.9.1,,2010-03-17 11:00:00,3d,3.0,Stukadoor;Schilder;Arbeider[2.00 #20],3840.0,2510.0,0.0,80,100,120
+C2012-02_1.1.9.2,Epoxy deklaag,1.1.9.2,48FS,2010-03-22 11:00:00,3d,3.0,Arbeider[4.00 #20],3840.0,23910.0,0.0,80,100,120
+C2012-02_1.2.1,Plaatsen tanks,1.2.1,27FS,2010-03-18 08:00:00,1d,1.0,Arbeider[3.00 #20];Verreiker + bestuurder;Paalboorinstallatie + bestuurder,4960.0,192520.0,0.0,80,100,120
+C2012-02_1.2.2,Plaatsen leidingen,1.2.2,51FS,2010-03-19 08:00:00,3d,3.0,Verreiker + bestuurder;Techniekers Nut Mixing Station[3.00 #9];Hoogtewerker[2.00 #12],8400.0,91600.0,0.0,80,100,120
+C2012-02_1.2.3,Weegsysteem,1.2.3,51FS,2010-03-25 13:00:00,1d,1.0,Verreiker + bestuurder;Techniekers Nut Mixing Station[3.00 #9],2160.0,13840.0,0.0,80,100,120
+C2012-02_1.2.4,Plaatsten filter,1.2.4,51FS,2010-03-25 13:00:00,1d,1.0,Hoogtewerker;Techniekers Nut Mixing Station[2.00 #9],960.0,16040.0,0.0,80,100,120
+C2012-02_1.2.5,Plaatsen pompen,1.2.5,51FS,2010-03-24 14:00:00,2d,2.0,Verreiker + bestuurder;Techniekers Nut Mixing Station[2.00 #9],3680.0,35320.0,0.0,80,100,120
+C2012-02_1.2.6,Pigged pipe,1.2.6,52FS,2010-03-24 16:00:00,2d,2.0,Techniekers Nut Mixing Station[2.00 #9];Hoogtewerker,1920.0,28080.0,0.0,80,100,120
+C2012-02_1.2.7,Verwarming,1.2.7,52FS,2010-03-24 08:00:00,3d,3.0,Chauffagist[2.00 #2];Hoogtewerker,2880.0,52120.0,0.0,80,100,120
+C2012-02_1.2.8,Pièce magnétique,1.2.8,52FS,2010-03-24 16:00:00,2d,2.0,Techniekers Nut Mixing Station[2.00 #9];Hoogtewerker,1920.0,9580.0,0.0,80,100,120
+C2012-02_1.2.9,Boren van openingen,1.2.9,37SS,2010-03-24 10:00:00,1d,1.0,Hoogtewerker;Arbeider[2.00 #20],960.0,3040.0,0.0,80,100,120
+C2012-02_1.2.10,Automatisering,1.2.10,42FF+1d,2010-03-19 16:00:00,5d,5.0,Technieker Automatisering;Hoogtewerker,3200.0,45200.0,0.0,80,100,120
+C2012-02_1.2.11,Brandbeveiliging en sensoren,1.2.11,42SS,2010-03-23 14:00:00,3d,3.0,Hoogtewerker;Brandtechnicus[2.00 #2],2880.0,11307.0,0.0,80,100,120

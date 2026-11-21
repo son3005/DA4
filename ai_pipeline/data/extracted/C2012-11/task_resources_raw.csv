@@ -1,0 +1,23 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+7,2,Labourer[2.00 #7],Labourer,2.0,7,Labour
+8,3,Labourer[0.88 #7],Labourer,0.88,7,Labour
+9,4,Labourer[3.00 #7],Labourer,3.0,7,Labour
+10,5,Labourer[1.60 #7],Labourer,1.6,7,Labour
+11,6,Labourer[4.09 #7],Labourer,4.09,7,Labour
+12,7,Labourer[0.88 #7],Labourer,0.88,7,Labour
+13,8,Labourer[3.00 #7],Labourer,3.0,7,Labour
+15,10,Labourer[7.00 #7],Labourer,7.0,7,Labour
+16,11,Labourer[4.00 #7],Labourer,4.0,7,Labour
+18,13,informatician[0.83 #1],informatician,0.83,1,Labour
+19,14,informatician,informatician,1.0,,Labour
+21,16,Labourer[1.50 #7],Labourer,1.5,7,Labour
+22,17,Labourer,Labourer,1.0,,Labour
+23,18,Labourer[3.00 #7],Labourer,3.0,7,Labour
+24,19,Labourer[0.50 #7],Labourer,0.5,7,Labour
+25,20,Labourer[4.00 #7],Labourer,4.0,7,Labour
+27,23,informatician,informatician,1.0,,Labour
+28,24,informatician,informatician,1.0,,Labour
+29,25,informatician,informatician,1.0,,Labour
+31,27,informatician[0.62 #1],informatician,0.62,1,Labour
+32,28,informatician[0.80 #1],informatician,0.8,1,Labour
+33,29,informatician,informatician,1.0,,Labour

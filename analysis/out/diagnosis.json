@@ -1,0 +1,120 @@
+{
+  "n_projects": 88,
+  "n_tasks": 4732,
+  "target_distributions": {
+    "duration_factor": {
+      "mean": 1.0187676458157227,
+      "std": 0.19690138957768427,
+      "min": 0.4277,
+      "p25": 0.9977,
+      "median": 1.0003,
+      "p75": 1.0038,
+      "p95": 1.0409,
+      "p99": 1.6836959999999928,
+      "max": 5.9562,
+      "skew": 14.70436215120304
+    },
+    "expected_delay": {
+      "mean": 11.810228888419273,
+      "std": 36.282226195420634,
+      "min": 0.0,
+      "p25": 0.9526,
+      "median": 3.0288000000000004,
+      "p75": 8.433025,
+      "p95": 38.24409499999999,
+      "p99": 253.76805,
+      "max": 355.6973,
+      "skew": 6.775466865339305
+    },
+    "uncertainty_sigma": {
+      "mean": 10.785227789518174,
+      "std": 17.6015707222816,
+      "min": 0.0001,
+      "p25": 1.374925,
+      "median": 4.072649999999999,
+      "p75": 12.510425,
+      "p95": 41.338524999999954,
+      "p99": 95.07078399999997,
+      "max": 145.9717,
+      "skew": 3.369355380040121
+    }
+  },
+  "duration_factor_pinned_to_one": {
+    "frac_exact_1e-9": 0.8504120008451299,
+    "max_abs_analytic_deviation": 5.0,
+    "residual_std": 0.19688083976202517,
+    "theoretical_mc_noise_median": 0.017888543819998316
+  },
+  "variance_decomposition": [
+    {
+      "target": "duration_factor",
+      "ss_total": 183.4216137965744,
+      "between_%": 26.18226799232911,
+      "within_%": 73.81773200767088,
+      "between_var_of_project_means": 0.005915473103902201,
+      "within_var_pooled": 0.029155399508290353
+    },
+    {
+      "target": "expected_delay",
+      "ss_total": 6227888.105238201,
+      "between_%": 57.645032746975055,
+      "within_%": 42.354967253024945,
+      "between_var_of_project_means": 946.3490697843894,
+      "within_var_pooled": 568.0060222929965
+    },
+    {
+      "target": "uncertainty_sigma",
+      "ss_total": 1465736.1459385953,
+      "between_%": 62.7632352257784,
+      "within_%": 37.236764774221605,
+      "between_var_of_project_means": 253.52919275379324,
+      "within_var_pooled": 117.52642568344017
+    }
+  ],
+  "constant_predictor_comparison": [
+    {
+      "predictor": "Constant dfac=1.0, delay=0h",
+      "acc_10_dfac_%": 96.59650460268035,
+      "mae_dfac": 0.0358396235973287,
+      "mape_dfac_%": 2.0975600114532504,
+      "r2_dfac": -0.054116325051026634,
+      "mae_delay_h": 13.469650844414536,
+      "mae_delay_std": 15.695564581198408,
+      "acc_5h_delay_%": 60.938147219167455,
+      "r2_delay": -0.5956747271333329
+    },
+    {
+      "predictor": "Train-fold mean (log-space delay)",
+      "acc_10_dfac_%": 96.59196054218518,
+      "mae_dfac": 0.038605528208576344,
+      "mape_dfac_%": 2.3825838563346675,
+      "r2_dfac": -0.107201859920613,
+      "mae_delay_h": 12.483130218678793,
+      "mae_delay_std": 15.549760615046207,
+      "acc_5h_delay_%": 75.8972018587729,
+      "r2_delay": -0.14505095521150468
+    },
+    {
+      "predictor": "Train-fold mean (delay mean in hours)",
+      "acc_10_dfac_%": 96.59196054218518,
+      "mae_dfac": 0.038605528208576344,
+      "mape_dfac_%": 2.3825838563346675,
+      "r2_dfac": -0.107201859920613,
+      "mae_delay_h": 15.505515179104645,
+      "mae_delay_std": 14.629870020669138,
+      "acc_5h_delay_%": 18.998507483639486,
+      "r2_delay": -0.9263423582111109
+    },
+    {
+      "predictor": "ORACLE per-project delay mean (leaky upper bound)",
+      "acc_10_dfac_%": 96.59650460268035,
+      "mae_dfac": 0.0358396235973287,
+      "mape_dfac_%": 2.0975600114532504,
+      "r2_dfac": -0.054116325051026634,
+      "mae_delay_h": 8.45147419076488,
+      "mae_delay_std": 12.199047673031224,
+      "acc_5h_delay_%": 75.72784157169176,
+      "r2_delay": 0.47735015342156223
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "projects": 88,
+  "errors": [],
+  "total_csv_tasks": 4732,
+  "total_start_mismatch": 0,
+  "total_duration_mismatch": 0,
+  "total_fixed_mismatch": 16,
+  "total_missing_in_excel": 0,
+  "projects_with_start_mismatch": [],
+  "projects_with_duration_mismatch": [],
+  "task_count_gap": [
+    {
+      "project": "C2023-01",
+      "csv_tasks": 29,
+      "excel_leaf_colored": 30,
+      "gap": 1
+    }
+  ]
+}

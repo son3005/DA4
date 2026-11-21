@@ -1,0 +1,251 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,Labourers[2.00 #10],Labourers,2.0,10,Labour
+5,1,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+5,1,Materials[10000.00F #-1],Materials,10000.0,-1,Materials
+6,2,Labourers[4.00 #10],Labourers,4.0,10,Labour
+6,2,Truck IVECO Trakker[3.00 #6],Truck IVECO Trakker,3.0,6,Equipment
+6,2,Wheel Loader,Wheel Loader,1.0,,Equipment
+7,3,Labourers[3.00 #10],Labourers,3.0,10,Labour
+7,3,Bulldozer D8T,Bulldozer D8T,1.0,,Equipment
+7,3,Wheel Loader,Wheel Loader,1.0,,Equipment
+7,3,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+8,4,Labourers[2.00 #10],Labourers,2.0,10,Labour
+8,4,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+8,4,Crane,Crane,1.0,,Equipment
+9,5,Labourers[3.00 #10],Labourers,3.0,10,Labour
+9,5,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+10,6,Labourers[2.00 #10],Labourers,2.0,10,Labour
+10,6,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+10,6,Materials[30000.00F #-1],Materials,30000.0,-1,Materials
+11,7,Labourers[7.00 #10],Labourers,7.0,10,Labour
+11,7,Truck IVECO Trakker[5.00 #6],Truck IVECO Trakker,5.0,6,Equipment
+11,7,Wheel Loader[2.00 #2],Wheel Loader,2.0,2,Equipment
+11,7,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+11,7,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+11,7,Materials[50000.00F #-1],Materials,50000.0,-1,Materials
+13,8,Labourers[4.00 #10],Labourers,4.0,10,Labour
+13,8,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+13,8,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+13,8,Paler,Paler,1.0,,Equipment
+14,9,Labourers[3.00 #10],Labourers,3.0,10,Labour
+14,9,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+14,9,Bulldozer D8T,Bulldozer D8T,1.0,,Equipment
+14,9,Wheel Loader,Wheel Loader,1.0,,Equipment
+16,14,Labourers[3.00 #10],Labourers,3.0,10,Labour
+16,14,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+16,14,Crane,Crane,1.0,,Equipment
+16,14,Materials[3000.00F #-1],Materials,3000.0,-1,Materials
+18,11,Labourers[4.00 #10],Labourers,4.0,10,Labour
+18,11,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+18,11,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+18,11,Crane,Crane,1.0,,Equipment
+18,11,Materials[3000.00F #-1],Materials,3000.0,-1,Materials
+21,19,Labourers[10.00 #10],Labourers,10.0,10,Labour
+21,19,Truck IVECO Trakker[6.00 #6],Truck IVECO Trakker,6.0,6,Equipment
+21,19,Wheel Loader[2.00 #2],Wheel Loader,2.0,2,Equipment
+21,19,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+21,19,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+21,19,Materials[55000.00F #-1],Materials,55000.0,-1,Materials
+22,20,Labourers[4.00 #10],Labourers,4.0,10,Labour
+22,20,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+22,20,Crane,Crane,1.0,,Equipment
+22,20,Materials[23000.00F #-1],Materials,23000.0,-1,Materials
+24,17,Labourers[9.00 #10],Labourers,9.0,10,Labour
+24,17,Crawler Excavator[2.00 #2],Crawler Excavator,2.0,2,Equipment
+24,17,Truck IVECO Trakker[6.00 #6],Truck IVECO Trakker,6.0,6,Equipment
+24,17,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+26,22,Labourers[4.00 #10],Labourers,4.0,10,Labour
+26,22,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+26,22,Crane,Crane,1.0,,Equipment
+26,22,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+26,22,Materials[1500.00F #-1],Materials,1500.0,-1,Materials
+28,24,Labourers[4.00 #10],Labourers,4.0,10,Labour
+28,24,Truck IVECO Trakker[3.00 #6],Truck IVECO Trakker,3.0,6,Equipment
+28,24,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+28,24,Materials[0.00F #-1],Materials,0.0,-1,Materials
+29,25,Labourers[6.00 #10],Labourers,6.0,10,Labour
+29,25,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+29,25,Drilling Rid,Drilling Rid,1.0,,Equipment
+29,25,Crane,Crane,1.0,,Equipment
+29,25,Wheel Loader,Wheel Loader,1.0,,Equipment
+29,25,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+29,25,Materials[190000.00F #-1],Materials,190000.0,-1,Materials
+31,27,Labourers[4.00 #10],Labourers,4.0,10,Labour
+31,27,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+31,27,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+31,27,Crane,Crane,1.0,,Equipment
+31,27,Materials[100000.00F #-1],Materials,100000.0,-1,Materials
+33,29,Labourers[4.00 #10],Labourers,4.0,10,Labour
+33,29,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+33,29,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+33,29,Crane,Crane,1.0,,Equipment
+33,29,Materials[11000.00F #-1],Materials,11000.0,-1,Materials
+35,31,Labourers[4.00 #10],Labourers,4.0,10,Labour
+35,31,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+35,31,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+35,31,Crane,Crane,1.0,,Equipment
+35,31,Materials[81000.00F #-1],Materials,81000.0,-1,Materials
+37,33,Labourers[4.00 #10],Labourers,4.0,10,Labour
+37,33,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+37,33,Crane,Crane,1.0,,Equipment
+37,33,Materials[52000.00F #-1],Materials,52000.0,-1,Materials
+38,34,Labourers[5.00 #10],Labourers,5.0,10,Labour
+38,34,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+38,34,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+38,34,Crane,Crane,1.0,,Equipment
+38,34,Materials[23500.00F #-1],Materials,23500.0,-1,Materials
+40,36,Labourers[5.00 #10],Labourers,5.0,10,Labour
+40,36,Truck IVECO Trakker[3.00 #6],Truck IVECO Trakker,3.0,6,Equipment
+40,36,Wheel Loader,Wheel Loader,1.0,,Equipment
+40,36,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+40,36,Materials[18000.00F #-1],Materials,18000.0,-1,Materials
+42,41,Labourers[3.00 #10],Labourers,3.0,10,Labour
+42,41,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+42,41,Cold Milling Machine,Cold Milling Machine,1.0,,Equipment
+43,42,Labourers[3.00 #10],Labourers,3.0,10,Labour
+43,42,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+43,42,Wheel Loader,Wheel Loader,1.0,,Equipment
+43,42,Bulldozer D8T,Bulldozer D8T,1.0,,Equipment
+45,38,Labourers[10.00 #10],Labourers,10.0,10,Labour
+45,38,Truck IVECO Trakker[6.00 #6],Truck IVECO Trakker,6.0,6,Equipment
+45,38,Wheel Loader[2.00 #2],Wheel Loader,2.0,2,Equipment
+45,38,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+45,38,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+45,38,Materials[68600.00F #-1],Materials,68600.0,-1,Materials
+46,39,Labourers[4.00 #10],Labourers,4.0,10,Labour
+46,39,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+46,39,Crane,Crane,1.0,,Equipment
+46,39,Materials[12600.00F #-1],Materials,12600.0,-1,Materials
+48,63,Labourers[2.00 #10],Labourers,2.0,10,Labour
+48,63,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+48,63,Crane,Crane,1.0,,Equipment
+48,63,Materials[6000.00F #-1],Materials,6000.0,-1,Materials
+50,62,Labourers[4.00 #10],Labourers,4.0,10,Labour
+50,62,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+50,62,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+50,62,Crane,Crane,1.0,,Equipment
+50,62,Materials[15000.00F #-1],Materials,15000.0,-1,Materials
+52,66,Labourers[5.00 #10],Labourers,5.0,10,Labour
+52,66,Crane,Crane,1.0,,Equipment
+52,66,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+52,66,Concrete Mixer Truck,Concrete Mixer Truck,1.0,,Equipment
+52,66,Materials[88000.00F #-1],Materials,88000.0,-1,Materials
+54,68,Labourers[4.00 #10],Labourers,4.0,10,Labour
+54,68,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+54,68,Crane,Crane,1.0,,Equipment
+54,68,Materials[50000.00F #-1],Materials,50000.0,-1,Materials
+55,69,Labourers[5.00 #10],Labourers,5.0,10,Labour
+55,69,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+55,69,Crane,Crane,1.0,,Equipment
+55,69,Materials[8000.00F #-1],Materials,8000.0,-1,Materials
+58,82,Labourers[3.00 #10],Labourers,3.0,10,Labour
+58,82,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+58,82,Cold Milling Machine,Cold Milling Machine,1.0,,Equipment
+59,83,Labourers[4.00 #10],Labourers,4.0,10,Labour
+59,83,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+59,83,Bulldozer D8T,Bulldozer D8T,1.0,,Equipment
+59,83,Wheel Loader,Wheel Loader,1.0,,Equipment
+61,75,Labourers[10.00 #10],Labourers,10.0,10,Labour
+61,75,Truck IVECO Trakker[6.00 #6],Truck IVECO Trakker,6.0,6,Equipment
+61,75,Wheel Loader[2.00 #2],Wheel Loader,2.0,2,Equipment
+61,75,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+61,75,Tank Truck,Tank Truck,1.0,,Equipment
+61,75,Materials[140000.00F #-1],Materials,140000.0,-1,Materials
+63,73,Labourers[3.00 #10],Labourers,3.0,10,Labour
+63,73,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+63,73,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+63,73,Tank Truck,Tank Truck,1.0,,Equipment
+63,73,Materials[1800.00F #-1],Materials,1800.0,-1,Materials
+64,72,Labourers[10.00 #10],Labourers,10.0,10,Labour
+64,72,Truck IVECO Trakker[6.00 #6],Truck IVECO Trakker,6.0,6,Equipment
+64,72,Wheel Loader[2.00 #2],Wheel Loader,2.0,2,Equipment
+64,72,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+64,72,Tank Truck,Tank Truck,1.0,,Equipment
+66,80,Labourers[3.00 #10],Labourers,3.0,10,Labour
+66,80,Crane,Crane,1.0,,Equipment
+66,80,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+66,80,Materials[7000.00F #-1],Materials,7000.0,-1,Materials
+68,78,Labourers[4.00 #10],Labourers,4.0,10,Labour
+68,78,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+68,78,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+68,78,Crane,Crane,1.0,,Equipment
+68,78,Materials[20000.00F #-1],Materials,20000.0,-1,Materials
+69,77,Labourers[3.00 #10],Labourers,3.0,10,Labour
+69,77,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+69,77,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+69,77,Crane,Crane,1.0,,Equipment
+69,77,Materials[3600.00F #-1],Materials,3600.0,-1,Materials
+71,48,Labourers[3.00 #10],Labourers,3.0,10,Labour
+71,48,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+71,48,Cold Milling Machine,Cold Milling Machine,1.0,,Equipment
+72,49,Labourers[3.00 #10],Labourers,3.0,10,Labour
+72,49,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+72,49,Wheel Loader,Wheel Loader,1.0,,Equipment
+72,49,Bulldozer D8T,Bulldozer D8T,1.0,,Equipment
+74,46,Labourers[10.00 #10],Labourers,10.0,10,Labour
+74,46,Truck IVECO Trakker[6.00 #6],Truck IVECO Trakker,6.0,6,Equipment
+74,46,Wheel Loader[2.00 #2],Wheel Loader,2.0,2,Equipment
+74,46,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+74,46,Tank Truck,Tank Truck,1.0,,Equipment
+74,46,Materials[32000.00F #-1],Materials,32000.0,-1,Materials
+76,44,Labourers[4.00 #10],Labourers,4.0,10,Labour
+76,44,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+76,44,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+76,44,Crane,Crane,1.0,,Equipment
+76,44,Materials[10000.00F #-1],Materials,10000.0,-1,Materials
+78,58,Labourers[3.00 #10],Labourers,3.0,10,Labour
+78,58,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+78,58,Cold Milling Machine,Cold Milling Machine,1.0,,Equipment
+79,59,Labourers[4.00 #10],Labourers,4.0,10,Labour
+79,59,Bulldozer D8T,Bulldozer D8T,1.0,,Equipment
+79,59,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+79,59,Wheel Loader,Wheel Loader,1.0,,Equipment
+82,52,Labourers[3.00 #10],Labourers,3.0,10,Labour
+82,52,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+82,52,Sheepfoot rolles,Sheepfoot rolles,1.0,,Equipment
+82,52,Tank Truck,Tank Truck,1.0,,Equipment
+82,52,Materials[15000.00F #-1],Materials,15000.0,-1,Materials
+83,51,Labourers[8.00 #10],Labourers,8.0,10,Labour
+83,51,Truck IVECO Trakker[6.00 #6],Truck IVECO Trakker,6.0,6,Equipment
+83,51,Crawler Excavator[2.00 #2],Crawler Excavator,2.0,2,Equipment
+85,55,Labourers[3.00 #10],Labourers,3.0,10,Labour
+85,55,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+85,55,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+85,55,Crane,Crane,1.0,,Equipment
+85,55,Materials[26000.00F #-1],Materials,26000.0,-1,Materials
+86,56,Labourers[4.00 #10],Labourers,4.0,10,Labour
+86,56,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+86,56,Crawler Excavator,Crawler Excavator,1.0,,Equipment
+86,56,Crane,Crane,1.0,,Equipment
+86,56,Materials[10000.00F #-1],Materials,10000.0,-1,Materials
+87,85,Labourers[7.00 #10],Labourers,7.0,10,Labour
+87,85,Truck IVECO Trakker[5.00 #6],Truck IVECO Trakker,5.0,6,Equipment
+87,85,Paler,Paler,1.0,,Equipment
+87,85,Smooth Roller,Smooth Roller,1.0,,Equipment
+87,85,Paving Material[2500000.00F #-1],Paving Material,2500000.0,-1,Materials
+89,86,Labourers[4.00 #10],Labourers,4.0,10,Labour
+89,86,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+89,86,Pile Driver,Pile Driver,1.0,,Equipment
+89,86,Materials[300000.00F #-1],Materials,300000.0,-1,Materials
+90,87,Labourers[5.00 #10],Labourers,5.0,10,Labour
+90,87,Truck IVECO Trakker[2.00 #6],Truck IVECO Trakker,2.0,6,Equipment
+90,87,Wheel Loader[2.00 #2],Wheel Loader,2.0,2,Equipment
+90,87,Pruning Machine,Pruning Machine,1.0,,Equipment
+90,87,Materials[15000.00F #-1],Materials,15000.0,-1,Materials
+91,88,Labourers[3.00 #10],Labourers,3.0,10,Labour
+91,88,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+91,88,Materials[16500.00F #-1],Materials,16500.0,-1,Materials
+92,89,Labourers[2.00 #10],Labourers,2.0,10,Labour
+92,89,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+92,89,Line Striper Machine,Line Striper Machine,1.0,,Equipment
+92,89,Materials[80000.00F #-1],Materials,80000.0,-1,Materials
+94,91,Labourers[2.00 #10],Labourers,2.0,10,Labour
+94,91,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+95,92,Labourers[2.00 #10],Labourers,2.0,10,Labour
+95,92,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+95,92,Crane,Crane,1.0,,Equipment
+96,93,Labourers[2.00 #10],Labourers,2.0,10,Labour
+96,93,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment
+96,93,Wheel Loader,Wheel Loader,1.0,,Equipment
+97,94,Labourers[2.00 #10],Labourers,2.0,10,Labour
+97,94,Truck IVECO Trakker,Truck IVECO Trakker,1.0,,Equipment

@@ -1,0 +1,5 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2015-25_R1,Account Manager,Renewable,1,0.0,25.0
+C2015-25_R2,Project Manager,Renewable,1,0.0,30.0
+C2015-25_R3,Animator,Renewable,1,0.0,15.0
+C2015-25_R4,HR,Renewable,1,0.0,25.0

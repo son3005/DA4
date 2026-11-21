@@ -1,0 +1,19 @@
+{
+  "project_id": "C2016-41",
+  "n_tasks": 100,
+  "n_resources": 1,
+  "n_logic": 121,
+  "n_task_resources": 82,
+  "total_cost": 0.0,
+  "s_p": 1.0,
+  "median_duration": 48.0,
+  "bucket": "L",
+  "hours_per_day": 8.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 1,
+  "removed_orphan_edges": 0,
+  "removed_cycle_edges": 0,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

@@ -1,0 +1,368 @@
+﻿resource_name,is_human,category,occurrences,sample_projects
+#People,1.0,Human,1,C2011-08
+1 Manitu 6t,0.0,Machine/Equipment,1,C2012-16
+2 Hand lift truck,0.0,Machine/Equipment,1,C2012-16
+3 Fork lift 6t,0.0,Machine/Equipment,1,C2012-16
+4 Telescope lifting platform,0.0,Machine/Equipment,1,C2012-16
+5 Scherenhubbuhne,0.0,Machine/Equipment,1,C2012-16
+6 Mobil crane for special weight,0.0,Machine/Equipment,1,C2012-16
+Aankoop,1.0,Human,1,C2016-42
+ABAP,1.0,Human,1,C2015-26
+Account Manager,1.0,Human,1,C2015-25
+Admin,1.0,Human,1,C2016-42
+Admin & Contract  (Partner),1.0,Human,1,C2023-03
+Admin & Contract (Customer),1.0,Human,1,C2023-03
+Admin & Contract (Myriade),1.0,Human,1,C2023-03
+Administrator,1.0,Human,1,C2018-09
+Alarm List Mgr,1.0,Human,1,C2023-03
+Analyst programmer,1.0,Human,1,C2011-09
+Animator,1.0,Human,1,C2015-25
+Ann-Sophie,1.0,Human,1,C2012-15
+Arb,1.0,Human,1,C2016-42
+Arbeider,1.0,Human,2,"C2012-02, C2012-06"
+Arbeider 1 los,1.0,Human,1,C2019-19
+Arbeider 1 vaste ploeg,1.0,Human,1,C2019-19
+Arbeider 2 los,1.0,Human,1,C2019-19
+Arbeider 2 vaste ploeg,1.0,Human,1,C2019-19
+Arbeider 3 vaste ploeg,1.0,Human,1,C2019-19
+Arbeiders,1.0,Human,1,C2011-02
+Architect,1.0,Human,1,C2023-03
+Assembly crane,0.0,Machine/Equipment,1,C2018-03
+BA Myriade,1.0,Human,1,C2023-03
+BA Partner,1.0,Human,1,C2023-03
+Bar Supervisor,1.0,Human,1,C2011-06
+Barge Mounted 100 ton Crane,0.0,Machine/Equipment,1,C2012-05
+Barge Mounted 500 ton Crane,0.0,Machine/Equipment,1,C2012-05
+Bathroom/kitchen installer,1.0,Human,1,C2016-38
+BD,1.0,Human,1,C2018-07
+Beers,0.0,Machine/Equipment,1,C2019-13
+Bekister,1.0,Human,1,C2011-01
+Betoneerder,1.0,Human,1,C2011-01
+Betonpomp,0.0,Machine/Equipment,1,C2011-01
+Betonpomp + bediener,1.0,Human,1,C2012-02
+Board of directors,1.0,Human,1,C2011-07
+Brandtechnicus,1.0,Human,1,C2012-02
+Bricklayers,1.0,Human,1,C2012-10
+Bronbemaling,0.0,Machine/Equipment,1,C2011-01
+Bulldozer D8T,0.0,Machine/Equipment,1,C2012-04
+Burak Simsek,1.0,Human,1,C2017-05
+Business engineer,1.0,Human,1,C2018-08
+Calculator,1.0,Human,1,C2019-19
+Camera Engineer,1.0,Human,1,C2023-03
+Camera Mgr,1.0,Human,1,C2023-03
+Carpenter,1.0,Human,1,C2012-17
+carpenter,1.0,Human,29,"C2024-01, C2025-01, C2025-02"
+Catalogue Supervisor,1.0,Human,1,C2011-06
+Catering Supervisor,1.0,Human,1,C2011-06
+Cement Mason,1.0,Human,1,C2012-17
+chapen,1.0,Human,1,C2011-12
+Chauffagist,1.0,Human,2,"C2012-02, C2012-06"
+Chemical cleaning specialist,1.0,Human,1,C2012-10
+Chief Engineering Officer after,1.0,Human,1,C2023-05
+Chief Engineering Officer before,1.0,Human,1,C2023-05
+Cold Milling Machine,0.0,Machine/Equipment,1,C2012-04
+Commissioning team,1.0,Human,1,C2012-08
+Compressors,0.0,Machine/Equipment,1,C2012-05
+Concrete Delivery Barges,0.0,Machine/Equipment,1,C2012-05
+Concrete finisher,0.0,Machine/Equipment,1,C2012-10
+Concrete Mixer,0.0,Machine/Equipment,1,C2012-17
+Concrete Mixer Truck,0.0,Machine/Equipment,1,C2012-04
+Concrete pump and mixer,0.0,Machine/Equipment,1,C2018-03
+Concrete Pumping Barges,0.0,Machine/Equipment,1,C2012-05
+Concrete Worker,1.0,Human,1,C2016-42
+Conference Supervisor,1.0,Human,1,C2011-06
+Construction,1.0,Human,1,C2012-16
+Construction Engineer,1.0,Human,1,C2012-14
+Construction Labor,1.0,Human,1,C2016-42
+Consultant,1.0,Human,2,"C2017-06, C2018-02"
+Core Staff,1.0,Human,1,C2011-06
+Cosu,1.0,Human,1,C2018-07
+Crane,0.0,Machine/Equipment,4,"C2012-04, C2012-08, C2012-14"
+Cranes,0.0,Machine/Equipment,1,C2019-18
+Crawler Excavator,0.0,Machine/Equipment,1,C2012-04
+Credential Admin,1.0,Human,1,C2023-03
+Dakwerkers,1.0,Human,1,C2012-02
+Data Privacy Officer,1.0,Human,1,C2023-03
+Database administrator,1.0,Human,1,C2011-09
+Designer,1.0,Human,1,C2012-10
+developer,1.0,Human,1,C2015-28
+Developer,1.0,Human,1,C2023-03
+Digger,0.0,Machine/Equipment,1,C2012-17
+Dirk Pilu,1.0,Human,1,C2012-01
+Disconnecting team,1.0,Human,1,C2012-08
+Diving team,1.0,Human,1,C2012-08
+Domain Admin,1.0,Human,1,C2023-03
+Dredges,0.0,Machine/Equipment,1,C2012-05
+Drilling machine,0.0,Machine/Equipment,1,C2012-08
+Drilling Rid,0.0,Machine/Equipment,1,C2012-04
+Dump Scows,0.0,Machine/Equipment,1,C2012-05
+EAI,1.0,Human,1,C2015-26
+Electr,1.0,Human,1,C2016-42
+Electric engineer designer,1.0,Human,1,C2012-14
+electrician,1.0,Human,23,"C2011-12, C2024-01, C2025-03"
+Electrician,1.0,Human,4,"C2012-10, C2012-14, C2012-17"
+Electricien,1.0,Human,1,C2012-06
+Elektricien,1.0,Human,1,C2012-02
+Eline,1.0,Human,1,C2012-15
+Employee,1.0,Human,1,C2012-09
+Employee A,1.0,Human,17,"C2015-10, C2015-11, C2015-12"
+Employee B,1.0,Human,17,"C2015-10, C2015-11, C2015-12"
+Employee C,1.0,Human,17,"C2015-10, C2015-11, C2015-12"
+Employee D,1.0,Human,17,"C2015-10, C2015-11, C2015-12"
+Employee E,1.0,Human,17,"C2015-10, C2015-11, C2015-12"
+Employee F,1.0,Human,16,"C2015-10, C2015-12, C2015-13"
+Employee G,1.0,Human,14,"C2015-10, C2015-12, C2015-13"
+Employee H,1.0,Human,13,"C2015-10, C2015-12, C2015-14"
+Employee I,1.0,Human,12,"C2015-10, C2015-12, C2015-14"
+Employee J,1.0,Human,11,"C2015-10, C2015-12, C2015-14"
+Employee K,1.0,Human,10,"C2015-12, C2015-14, C2015-15"
+Employee L,1.0,Human,9,"C2015-12, C2015-14, C2015-15"
+Employee M,1.0,Human,6,"C2015-12, C2015-14, C2015-16"
+Employee N,1.0,Human,4,"C2015-12, C2015-17, C2015-23"
+Employee O,1.0,Human,4,"C2015-12, C2015-17, C2015-23"
+Employee P,1.0,Human,4,"C2015-12, C2015-17, C2015-23"
+Employee Q,1.0,Human,2,"C2015-12, C2015-17"
+Employee R,1.0,Human,1,C2015-17
+Employee S,1.0,Human,1,C2015-17
+Employee T,1.0,Human,1,C2015-17
+Employee U,1.0,Human,1,C2015-17
+Employee V,1.0,Human,1,C2015-17
+Employee W,1.0,Human,1,C2015-17
+Employee X,1.0,Human,1,C2015-17
+Employees,1.0,Human,2,"C2011-03, C2019-16"
+Engineer,1.0,Human,5,"C2012-08, C2016-42, C2016-42"
+engineer,1.0,Human,1,C2023-02
+Engineers,1.0,Human,2,"C2017-06, C2019-21"
+Excavation/fundation crew,1.0,Human,1,C2016-38
+Excavator,0.0,Machine/Equipment,1,C2019-18
+Exchange Admin,1.0,Human,1,C2023-03
+Exhibition Company,1.0,Human,1,C2011-06
+Ext. personnel,1.0,Human,1,C2019-18
+extra developer,1.0,Human,1,C2015-28
+Finance,1.0,Human,1,C2018-07
+Finance Manager,1.0,Human,1,C2011-06
+Firewall Engineer,1.0,Human,1,C2023-03
+Flat Deck Barges,0.0,Machine/Equipment,1,C2012-05
+Floor/Sills worker,1.0,Human,1,C2016-38
+flooring,0.0,Machine/Equipment,1,C2011-12
+foreman,1.0,Human,2,"C2025-13, C2025-26"
+Founder,1.0,Human,1,C2018-02
+Francisco Agostinho,1.0,Human,1,C2017-05
+Full-Time,1.0,Human,1,C2011-03
+furniture,0.0,Machine/Equipment,1,C2011-12
+Geert Engelrest,1.0,Human,1,C2012-01
+Generators,0.0,Machine/Equipment,1,C2012-05
+GM Customer,1.0,Human,1,C2023-03
+GM Myriade,1.0,Human,1,C2023-03
+GM Partner,1.0,Human,1,C2023-03
+Graafkraan + bestuurder,1.0,Human,1,C2012-02
+Grondwerker,1.0,Human,1,C2011-01
+Handlanger,1.0,Human,1,C2011-01
+Headnurses,1.0,Human,1,C2011-07
+heating,0.0,Machine/Equipment,1,C2011-12
+Heating and cooling specialist,1.0,Human,1,C2012-10
+Herassen,0.0,Machine/Equipment,1,C2012-02
+Hoogtewerker,0.0,Machine/Equipment,1,C2012-02
+Hopper Scows,0.0,Machine/Equipment,1,C2012-05
+HR,1.0,Human,1,C2015-25
+Hubert Lutters,1.0,Human,1,C2012-01
+Hydraulische Graafkraan,0.0,Machine/Equipment,1,C2011-01
+ICT committee,1.0,Human,1,C2011-07
+Ijzervlechter,1.0,Human,1,C2011-01
+informatician,1.0,Human,1,C2012-11
+Infrastructure Mgr,1.0,Human,1,C2023-03
+IT,1.0,Human,1,C2018-07
+IT Manager,1.0,Human,1,C2011-09
+Jacking T Cranes (pylons),0.0,Machine/Equipment,1,C2012-05
+Java,1.0,Human,1,C2015-26
+Joiner (jointing/doors/windows),1.0,Human,1,C2016-38
+Kevin Vendelman,1.0,Human,1,C2017-05
+Key User,1.0,Human,1,C2023-03
+KRAAN,0.0,Machine/Equipment,1,C2011-02
+kraan,0.0,Machine/Equipment,1,C2011-04
+Kristof Himpens,1.0,Human,1,C2012-01
+L1 Support,1.0,Human,1,C2023-03
+L2 Support,1.0,Human,1,C2023-03
+L3 Support,1.0,Human,1,C2023-03
+Laborer,1.0,Human,1,C2012-08
+Labour,1.0,Human,1,C2018-03
+Labourer,1.0,Human,2,"C2012-11, C2012-17"
+Labourers,1.0,Human,1,C2012-04
+Laura & Domien,1.0,Human,1,C2017-04
+Layouter,1.0,Human,1,C2011-06
+Legal Counselor,1.0,Human,1,C2018-02
+Legal Officer,1.0,Human,1,C2023-03
+Line Striper Machine,0.0,Machine/Equipment,1,C2012-04
+Loodgieter,1.0,Human,1,C2012-02
+Madalena Malcata,1.0,Human,1,C2017-05
+Main Officer,1.0,Human,1,C2011-06
+Manpower,1.0,Human,1,C2012-14
+Maria Cunha Patricija Oreski,1.0,Human,1,C2017-05
+Marketeer,1.0,Human,1,C2018-09
+Marketing,1.0,Human,1,C2018-07
+Marketing Expert,1.0,Human,1,C2018-08
+Marketing manager,1.0,Human,1,C2011-09
+Marketing resource,1.0,Human,1,C2019-15
+mason,1.0,Human,30,"C2011-12, C2024-01, C2025-01"
+Masonry,1.0,Human,1,C2016-38
+Materials,0.0,Machine/Equipment,1,C2012-04
+Metser,1.0,Human,2,"C2011-01, C2012-02"
+Montagekraan + bestuurder,1.0,Human,1,C2012-02
+Monteerder,1.0,Human,1,C2011-01
+Music Speakers,0.0,Machine/Equipment,1,C2019-13
+Network Admin,1.0,Human,1,C2023-03
+Network Engineer,1.0,Human,1,C2023-03
+Operator,1.0,Human,1,C2018-12
+Organizer,1.0,Human,2,"C2019-13, C2019-14"
+Other labour,1.0,Human,1,C2018-03
+Paalboorinstallatie + bestuurder,1.0,Human,1,C2012-02
+painter,1.0,Human,30,"C2011-12, C2024-01, C2025-01"
+Painter,1.0,Human,1,C2012-17
+Paler,0.0,Machine/Equipment,1,C2012-04
+Paving Material,0.0,Machine/Equipment,1,C2012-04
+people,1.0,Human,1,C2018-10
+Personeel,1.0,Human,1,C2014-03
+Personnel,1.0,Human,1,C2019-18
+Pieter Claeys,1.0,Human,1,C2017-05
+Pile Delivery Barges,0.0,Machine/Equipment,1,C2012-05
+Pile Driver,0.0,Machine/Equipment,1,C2012-04
+Pile machine,0.0,Machine/Equipment,1,C2019-18
+Pile Vibratory Hammer,0.0,Machine/Equipment,1,C2012-05
+plasterer,1.0,Human,12,"C2024-01, C2025-11, C2025-12"
+Plastering,1.0,Human,1,C2016-38
+ploeg 1&2,1.0,Human,1,C2012-13
+plumber,1.0,Human,24,"C2011-12, C2025-02, C2025-03"
+Plumber,1.0,Human,3,"C2012-10, C2012-17, C2016-38"
+PM Customer,1.0,Human,1,C2023-03
+PM Myriade,1.0,Human,1,C2023-03
+PM Partner,1.0,Human,1,C2023-03
+Pneumatische drilhamer,0.0,Machine/Equipment,1,C2012-02
+Pole machine,0.0,Machine/Equipment,1,C2018-03
+Pre-piling template,0.0,Machine/Equipment,1,C2012-08
+Previous Exposition Commission,1.0,Human,1,C2011-06
+Printing Company,1.0,Human,1,C2011-06
+procurement manager,1.0,Human,1,C2011-05
+Program Manager,1.0,Human,1,C2023-03
+programmer,1.0,Human,1,C2011-05
+Programmers,1.0,Human,1,C2011-09
+Project Coordinator,1.0,Human,1,C2011-07
+project leader,1.0,Human,1,C2011-05
+Project Leader,1.0,Human,1,C2018-09
+Project Manager,1.0,Human,2,"C2015-25, C2023-02"
+project manager,1.0,Human,1,C2015-28
+Pruning Machine,0.0,Machine/Equipment,1,C2012-04
+Public Relations,1.0,Human,1,C2011-06
+Pulling machine,0.0,Machine/Equipment,1,C2012-08
+Purchasepeople,1.0,Human,1,C2019-21
+Quality Control,1.0,Human,1,C2023-03
+Resource 2,1.0,Human,1,C2018-06
+Resource1,1.0,Human,1,C2018-06
+Road workers,1.0,Human,1,C2012-14
+Rock Socket Drilling Rig,0.0,Machine/Equipment,1,C2012-05
+Roof worker,1.0,Human,1,C2016-38
+Roofer,1.0,Human,1,C2012-17
+roofing,1.0,Human,1,C2011-12
+S&M,1.0,Human,1,C2018-07
+Sales representatives,1.0,Human,1,C2011-09
+Sanne,1.0,Human,1,C2012-15
+Schilder,1.0,Human,1,C2012-02
+Schrijnwerker,1.0,Human,1,C2012-06
+Scissor lift,0.0,Machine/Equipment,1,C2018-03
+Scissor Lift,0.0,Machine/Equipment,1,C2019-18
+Secretary,1.0,Human,1,C2011-09
+Security Mgr,1.0,Human,1,C2023-03
+senior consultant,1.0,Human,1,C2015-28
+senior developer,1.0,Human,1,C2015-28
+Shanks,1.0,Human,1,C2012-16
+Sheepfoot rolles,0.0,Machine/Equipment,1,C2012-04
+Sheetpile Vibratory Hammer,0.0,Machine/Equipment,1,C2012-05
+Skipper,1.0,Human,1,C2012-08
+Smooth Roller,0.0,Machine/Equipment,1,C2012-04
+Software developers,1.0,Human,1,C2023-05
+Software Engineer,1.0,Human,1,C2018-02
+Software engineer,1.0,Human,1,C2018-08
+Special team,1.0,Human,1,C2012-08
+SQL Admin,1.0,Human,1,C2023-03
+Staalmonteur,1.0,Human,1,C2012-02
+Standard operator,1.0,Human,1,C2012-10
+steel worker,1.0,Human,23,"C2025-01, C2025-02, C2025-03"
+steeplejack,1.0,Human,1,C2011-05
+Storage Engineer,1.0,Human,1,C2023-03
+Stretcher-bearer/logisticians,1.0,Human,1,C2011-07
+stucco,1.0,Human,1,C2011-12
+Stukadoor,1.0,Human,2,"C2012-02, C2012-06"
+Subconsructor - air preasure,1.0,Human,1,C2012-16
+Subconstructor - Transformer + NSHV,1.0,Human,1,C2012-16
+subcontracted technicians,1.0,Human,1,C2011-05
+Support Manager,1.0,Human,1,C2023-03
+Tank Truck,0.0,Machine/Equipment,1,C2012-04
+Team,1.0,Human,2,"C2011-11, C2018-13"
+team subcontractor,1.0,Human,29,"C2024-01, C2025-01, C2025-02"
+team VDW,1.0,Human,1,C2011-12
+Technical resource,1.0,Human,1,C2019-15
+technician,1.0,Human,1,C2011-05
+Technician,1.0,Human,1,C2018-02
+Technicians,1.0,Human,1,C2011-09
+technicien,1.0,Human,1,C2023-02
+Technieker Automatisering,1.0,Human,1,C2012-02
+Techniekers Nut Mixing Station,1.0,Human,1,C2012-02
+Telehandler,0.0,Machine/Equipment,1,C2018-03
+Temporary Cable Stayed Pylon,0.0,Machine/Equipment,1,C2012-05
+Test Manager,1.0,Human,1,C2023-03
+Tester User,1.0,Human,1,C2023-03
+Testing team,1.0,Human,1,C2012-08
+The Graduates,1.0,Human,1,C2017-06
+Tilers,1.0,Human,1,C2012-10
+Torenkraan,0.0,Machine/Equipment,1,C2011-01
+Towning tugs,0.0,Machine/Equipment,1,C2012-08
+Trainer (Customer),1.0,Human,1,C2023-03
+Trainer (Myriade),1.0,Human,1,C2023-03
+Trainer (Partner),1.0,Human,1,C2023-03
+Training Manager,1.0,Human,1,C2023-03
+Translator,1.0,Human,1,C2011-06
+Translator (Partner),1.0,Human,1,C2023-03
+Transport barges,0.0,Machine/Equipment,1,C2012-08
+Treasurer,1.0,Human,1,C2011-06
+Truck driver,1.0,Human,1,C2012-14
+Truck IVECO Trakker,0.0,Machine/Equipment,1,C2012-04
+Truss Delivery Barges,0.0,Machine/Equipment,1,C2012-05
+Truss Lifting Winches,0.0,Machine/Equipment,1,C2012-05
+Tug Boats,0.0,Machine/Equipment,1,C2012-05
+Tunnel drill,0.0,Machine/Equipment,1,C2012-14
+User,1.0,Human,1,C2023-03
+vandezande,1.0,Human,1,C2012-13
+Veiligheidsinstallateur,1.0,Human,1,C2012-02
+Vergaderkeet,0.0,Machine/Equipment,1,C2012-02
+Verreiker + bestuurder,1.0,Human,1,C2012-02
+Vessel Breughel,0.0,Machine/Equipment,1,C2012-08
+Vessel Breydel,0.0,Machine/Equipment,1,C2012-08
+Vessel Buzzard,0.0,Machine/Equipment,1,C2012-08
+Vessel Innovator,0.0,Machine/Equipment,1,C2012-08
+Vessel Maersk,0.0,Machine/Equipment,1,C2012-08
+Vessel Neptune,0.0,Machine/Equipment,1,C2012-08
+Vessel Pearl River,0.0,Machine/Equipment,1,C2012-08
+Vessel Pompei,0.0,Machine/Equipment,1,C2012-08
+Vessel Rambiz,0.0,Machine/Equipment,1,C2012-08
+Vessel Souverreign,0.0,Machine/Equipment,1,C2012-08
+Vessel Sternat Spirit,0.0,Machine/Equipment,1,C2012-08
+Vessel Vagant,0.0,Machine/Equipment,1,C2012-08
+Vlindertoestel,0.0,Machine/Equipment,1,C2012-02
+volunteers,1.0,Human,1,C2011-11
+Volunteers,1.0,Human,2,"C2018-13, C2019-11"
+Vrachtwagen,0.0,Machine/Equipment,1,C2012-02
+Wals,0.0,Machine/Equipment,1,C2011-01
+Water Pumps,0.0,Machine/Equipment,1,C2012-05
+Webmaster,1.0,Human,1,C2011-06
+Welder,1.0,Human,1,C2012-08
+welder,1.0,Human,10,"C2025-09, C2025-12, C2025-13"
+werkkracht,1.0,Human,1,C2011-04
+Wheel Loader,0.0,Machine/Equipment,1,C2012-04
+windows,0.0,Machine/Equipment,1,C2011-12
+work hours/day,1.0,Human,2,"C2016-40, C2016-41"
+Worker,1.0,Human,1,C2018-09
+worker,1.0,Human,1,C2023-01
+Workers,1.0,Human,2,"C2017-06, C2019-21"
+Workers on site,1.0,Human,1,C2019-12
+Workforce,1.0,Human,1,C2011-10
+X-crane,0.0,Machine/Equipment,1,C2018-03
+Youri Deweerdt,1.0,Human,1,C2012-01

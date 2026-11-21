@@ -1,0 +1,6 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2018-09_R1,Project Leader,30.0,0.0,1.0,1.0,1.5,4.0
+C2018-09_R2,Engineer,50.0,0.0,3.0,1.0,1.5,4.0
+C2018-09_R3,Worker,24.0,0.0,2.0,1.0,1.5,4.0
+C2018-09_R4,Marketeer,28.0,0.0,1.0,1.0,1.5,4.0
+C2018-09_R5,Administrator,30.0,0.0,1.0,1.0,1.5,4.0

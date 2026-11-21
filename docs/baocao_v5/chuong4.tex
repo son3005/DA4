@@ -1,0 +1,88 @@
+\chapter{KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN}
+\label{ch:chuong4}
+
+Chương này tổng kết các kết quả về lý luận khoa học và thực tiễn kỹ thuật đã đạt được trong phạm vi đề tài, đồng thời đánh giá khách quan những ưu điểm và hạn chế của hệ thống. Trên cơ sở đó, phần cuối trình bày ba hướng phát triển khả thi làm nền tảng cho giai đoạn Đồ án tốt nghiệp.
+
+% ==========================================
+% 1. KẾT LUẬN CHUNG VỀ ĐỀ TÀI
+% ==========================================
+\section{Kết luận chung về đề tài}
+\label{sec:4.1_ket_luan}
+
+\subsection{Đóng góp về mặt lý luận khoa học}
+\label{sec:4.1.1_dong_gop_ly_luan}
+
+% Câu dẫn -> Nội dung -> Câu kết (Quy nạp từ Chương 3)
+Trong bài toán dự báo rủi ro tiến độ, các mô hình học sâu đồ thị thường suy giảm độ chính xác khi suy luận sang dự án mới có quy mô và cấu trúc liên kết khác với tập huấn luyện. Để làm rõ và cải thiện vấn đề này, đồ án đã xây dựng quy trình đánh giá khả năng khái quát hóa xuyên dự án gắn liền với bốn trụ cột đóng góp chính (xem Hình~\ref{fig:ch4_1_contributions}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.70\textwidth]{fig_ch4_1_contributions.pdf}
+    \caption{Tổng hợp bốn trụ cột đóng góp chính của đề tài}
+    \label{fig:ch4_1_contributions}
+\end{figure}
+
+Từ các kết quả thực nghiệm thu được ở Chương 3, nghiên cứu tổng hợp theo hướng quy nạp ba kết luận khoa học sau:
+\begin{itemize}
+    \item \textbf{Biểu diễn đồ thị dị thể gắn bối cảnh quy mô:} Việc chuyển đổi dự án thành đồ thị dị thể ba loại nút (Công việc, Tài nguyên, Ca làm việc) với năm loại cạnh hai chiều và bộ 21 đặc trưng (bổ sung ba đặc trưng phản ánh quy mô chung của dự án) cho phép mô hình phân biệt được tác động từ quan hệ thứ tự công việc với giới hạn nguồn lực.
+    \item \textbf{Cải thiện độ ổn định khái quát hóa xuyên dự án:} Nhờ kết hợp tiền huấn luyện tự giám sát che giấu (GraphMAE), chuẩn hóa đặc trưng theo thống kê tập huấn luyện và trọng số cân bằng $1/\sqrt{n_p}$ (với $n_p$ là số công việc của dự án $p$), mô hình HGT kiểm định qua 10 nhóm LOPO CV đạt sai số tuyệt đối trung bình gộp 8,77 giờ (trung vị theo dự án 2,24 giờ), sai số \textbf{Pinball p90} là 6,62 giờ và hệ số tương quan xếp hạng Spearman $\rho = 0{,}7009$, thấp hơn các mốc đối chứng thống kê; riêng trên nhóm dự án rất lớn (XL) đạt 4,84 giờ ($\rho = 0{,}7592$).
+    \item \textbf{Liên kết nhân quả từ dự báo bất định sang tối ưu hóa:} Ba đầu ra dự báo của mô hình học đồ thị được truyền tiếp sang mô phỏng Monte Carlo để xác định chỉ số găng $CI_i$, qua đó định hướng bộ giải CP-SAT phối hợp giữa dịch lịch không thêm chi phí và các chế độ tăng tốc nhằm tạo tập phương án đánh đổi thời gian -- chi phí.
+\end{itemize}
+Những kết luận này cho thấy việc kết hợp học tự giám sát trên đồ thị dị thể với tối ưu hóa ràng buộc giúp nâng cao độ tin cậy khi áp dụng cho các dự án chưa từng xuất hiện trong tập huấn luyện.
+
+\subsection{Đóng góp về mặt thực tiễn kỹ thuật}
+\label{sec:4.1.2_dong_gop_thuc_tien}
+
+% Câu dẫn -> Nội dung -> Câu kết
+Bên cạnh các kết quả về phương pháp, việc đưa mô hình vào thực tế đòi hỏi dữ liệu đầu vào sạch và một giao diện hỗ trợ người dùng quan sát đa chiều. Xuất phát từ 232 tệp bảng tính thô thuộc kho dữ liệu thực nghiệm đa lĩnh vực, quy trình lọc và kiểm toán tự động đã chuẩn hóa thành bộ dữ liệu gồm \textbf{87 dự án với 4.612 công việc} (chia thành bốn phân khúc S, M, L, XL), đồng bộ lịch ca làm việc thực tế và bảo đảm tính tái lập của bộ nhãn mô phỏng. Trên nền dữ liệu này, toàn bộ đường ống xử lý đã được đóng gói thành ứng dụng web bốn tầng tách biệt với cơ chế cập nhật tiến độ thời gian thực, tích hợp bảng điều khiển danh mục hai thang đo, đường cong chi phí tích lũy, phân phối rủi ro Monte Carlo, biểu đồ Gantt phân màu và bảng lựa chọn phương án Pareto. Nhờ vậy, hệ thống cung cấp một công cụ thử nghiệm trực quan, phục vụ trực tiếp cho việc khảo sát và đối chiếu phương án tiến độ trên dữ liệu thực địa.
+
+% ==========================================
+% 2. ĐÁNH GIÁ ƯU ĐIỂM VÀ HẠN CHẾ CỦA HỆ THỐNG
+% ==========================================
+\section{Đánh giá ưu điểm và hạn chế của hệ thống}
+\label{sec:4.2_uu_nhuoc_diem}
+
+\subsection{Ưu điểm nổi bật của giải pháp}
+\label{sec:4.2.1_uu_diem}
+
+% Câu dẫn -> Nội dung -> Câu kết
+Khi đánh giá tổng thể qua các phép thử trên dữ liệu thực địa, kiến trúc đề xuất thể hiện tính đồng bộ cao giữa khâu dự báo học máy và khâu lập lịch ràng buộc. Trước hết, toàn bộ luồng xử lý từ dựng đồ thị dị thể, dự báo bất định, mô phỏng đường găng đến tìm biên Pareto đều vận hành khép kín trên cùng một trục thời gian chuẩn hóa, hạn chế sai lệch chuyển đổi giữa các công đoạn. Tiếp theo, mô hình học đồ thị duy trì được trung vị sai số thấp (2,24 giờ) và khả năng xếp hạng đúng thứ tự công việc rủi ro ($\rho \approx 0{,}70\text{--}0{,}76$) trên nhiều phân khúc quy mô khác nhau. Ở khâu tối ưu hóa, bộ giải luôn ưu tiên khai thác khoảng dự trữ rảnh để dịch lịch không phát sinh chi phí trước khi kích hoạt tăng ca hoặc bổ sung nhân lực, giúp nhận diện vùng khuỷu kinh tế từ 10\% đến 25\% mức rút ngắn tiến độ. Những đặc tính này tạo thành cơ sở kỹ thuật thuận lợi để tiếp tục mở rộng hệ thống trong các nghiên cứu tiếp theo.
+
+\subsection{Các hạn chế khách quan}
+\label{sec:4.2.2_han_che}
+
+% Câu dẫn -> Nội dung -> Câu kết
+Song song với các kết quả đạt được, quá trình thực nghiệm cũng chỉ ra bốn hạn chế khách quan cần được khắc phục để hoàn thiện hệ thống. Thứ nhất, bộ đối chứng hiện tại trên 87 dự án mới so sánh HGT với các mốc thống kê cơ bản, chưa có bảng thực nghiệm đo lường riêng lẻ mức đóng góp của từng thành phần (như có hoặc không tiền huấn luyện GraphMAE, bộ 18 so với 21 đặc trưng) hay đối chiếu trực tiếp với mô hình đồ thị đồng nhất trên cùng phân hoạch dữ liệu mới. Thứ hai, dù trung vị sai số thấp, sai số trung bình gộp vẫn chịu tác động mạnh từ 10\% dự án ngoại lệ (chiếm 74,7\% tổng sai số), trong khi mục tiêu dự báo trực tiếp hệ số co giãn thời lượng chưa vượt qua mốc hằng số cơ sở. Thứ ba, phân hệ mô phỏng Monte Carlo chưa xét đồng thời giới hạn công suất tài nguyên, dẫn đến chênh lệch thang đo với thời gian cơ sở của bộ giải CP-SAT. Thứ tư, bài toán lập lịch hiện giải theo chế độ tĩnh một lần tại thời điểm khởi công, chưa đáp ứng tình huống phát sinh sự cố giữa quá trình thi công. Việc nhận diện rõ bốn điểm tồn tại này là căn cứ trực tiếp để đề xuất lộ trình nâng cấp tiếp theo.
+
+% ==========================================
+% 3. ĐỀ XUẤT HƯỚNG PHÁT TRIỂN TRONG TƯƠNG LAI
+% ==========================================
+\section{Đề xuất hướng phát triển trong tương lai}
+\label{sec:4.3_huong_phat_trien}
+
+Trên nền tảng kiến trúc đã xây dựng và không cần mở rộng thêm kích thước tập dữ liệu huấn luyện, giai đoạn Đồ án tốt nghiệp tập trung giải quyết các hạn chế nêu trên theo ba hướng nâng cấp có tính khả thi cao (xem Hình~\ref{fig:ch4_2_roadmap}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.74\textwidth]{fig_ch4_2_roadmap.pdf}
+    \caption{Lộ trình phát triển ba hướng nâng cấp từ Đồ án 4 lên Đồ án tốt nghiệp}
+    \label{fig:ch4_2_roadmap}
+\end{figure}
+
+\subsection{Tái lập lịch cuốn chiếu kết hợp khởi tạo ấm CP-SAT}
+\label{sec:4.3.1_rolling_horizon}
+
+% Câu dẫn -> Nội dung -> Câu kết (Diễn dịch)
+Để khắc phục nhược điểm lập lịch tĩnh một lần khi công trường phát sinh biến động, hệ thống cần một cơ chế điều chỉnh cục bộ mà không phá vỡ toàn bộ kế hoạch ban đầu. Hướng phát triển thứ nhất đề xuất tích hợp phương pháp tái lập lịch cuốn chiếu (\textbf{Rolling-Horizon}) kết hợp khởi tạo ấm từ nghiệm trước (\textbf{Warm-Start}) ngay trên bộ giải CP-SAT hiện có: tại mốc thời gian $t_{\text{now}}$, các công việc đã hoàn thành hoặc đang thi công được giữ cố định, còn phần công việc còn lại kế thừa nghiệm Pareto gần nhất làm điểm xuất phát kèm ràng buộc hạn chế độ lệch lịch. Nhờ tận dụng trực tiếp hạ tầng bộ giải sẵn có, hướng tiếp cận này giúp rút ngắn đáng kể thời gian tính toán lại lịch trình khi có sự cố thực địa.
+
+\subsection{Mô phỏng Monte Carlo có ràng buộc tài nguyên và tối ưu hóa kháng nhiễu}
+\label{sec:4.3.2_rc_mc_robust}
+
+% Câu dẫn -> Nội dung -> Câu kết (Diễn dịch)
+Do phân hệ Monte Carlo hiện tại chưa tính đến giới hạn nguồn lực đồng thời, các mốc phân vị rủi ro chưa phản ánh sát thời gian thực thi thực tế của bộ giải CP-SAT. Hướng phát triển thứ hai đề xuất nâng cấp đồng bộ hai bước: đưa thuật toán lập lịch theo ràng buộc tài nguyên vào từng kịch bản mô phỏng Monte Carlo (\textbf{RC-MC-CPM}) để đồng nhất thang đo thời gian, sau đó tích hợp thước đo rủi ro đuôi $\text{CVaR}_{80}$ (\textit{Conditional Value-at-Risk} tại ngưỡng 80\%) trực tiếp vào hàm mục tiêu tối ưu. Sự bổ sung này giúp các phương án Pareto không chỉ cân bằng chi phí kỳ vọng mà còn tăng khả năng chống chịu trước các tình huống trễ hạn bất lợi.
+
+\subsection{Mở rộng quy mô lớn và đa dự án với khung lai LNS + CP-SAT}
+\label{sec:4.3.3_lns_cpsat}
+
+% Câu dẫn -> Nội dung -> Câu kết (Diễn dịch)
+Khi quy mô bài toán vượt quá 500 công việc hoặc cần điều phối đồng thời nhiều dự án dùng chung kho tài nguyên, thời gian giải chính xác trên toàn đồ thị của CP-SAT tăng lên nhanh chóng. Để giải quyết rào cản tính toán này, hướng phát triển thứ ba đề xuất khung lai \textbf{Large Neighborhood Search (LNS) + CP-SAT} theo chu trình phá hủy và sửa chữa lặp lại: tại mỗi vòng, hệ thống dùng chỉ số găng $CI_i$ và điểm tương đồng Công việc -- Tài nguyên từ HGT để chỉ mở khóa tối ưu cục bộ cho khoảng 10\%--30\% công việc nút thắt, giữ cố định phần lịch còn lại. Song song với ba hướng nâng cấp trên, việc bổ sung đầy đủ thí nghiệm cắt bỏ từng thành phần (\textit{Ablation Study}) và đối chứng với các kiến trúc mạng đồ thị khác trên cùng phân hoạch dữ liệu chuẩn sẽ giúp hoàn thiện cơ sở đánh giá khoa học cho giai đoạn Đồ án tốt nghiệp.

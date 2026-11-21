@@ -1,0 +1,11 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Concrete Mixer,Renewable,1 CM,0,15,4[0.67 Concrete Mixer];6;7;10[0.80 Concrete Mixer];18[0.67 Concrete Mixer];,3240
+4,2,Cement Mason,Renewable,2,0,45,3;4[0.67 Cement Mason];5;6[2.00 Cement Mason];7[2.00 Cement Mason];8[1.33 Cement Mason];9[2.00 Cement Mason];10[1.60 Cement Mason];18[0.67 Cement Mason];,18000
+5,3,Carpenter,Renewable,2,0,40,22[1.60 Carpenter];24[2.00 Carpenter];,3200
+6,4,Labourer,Renewable,3,0,30,3[3.00 Labourer];4[2.00 Labourer];5[3.00 Labourer];6[3.00 Labourer];7[3.00 Labourer];10[0.80 Labourer];11[1.60 Labourer];12[0.67 Labourer];13;16[2.40 Labourer];17[0.57 Labourer];18[2.00 Labourer];20[2.00 Labourer];21[2.00 Labourer];24[2.00 Labourer];27[1.71 Labourer];,40080
+7,5,Crane,Renewable,1 CR,0,125,5;6;7;13;,30000
+8,6,Painter,Renewable,2,0,60,23[2.00 Painter];,9600
+9,7,Digger,Renewable,1 DI,0,70,3;4[0.67 Digger];5;,4480
+10,8,Roofer,Renewable,2,0,45,12[1.33 Roofer];13[2.00 Roofer];,14400
+11,9,Plumber,Renewable,2,0,50,15[2.00 Plumber];17[0.57 Plumber];19[0.67 Plumber];24[2.00 Plumber];,5800
+12,10,Electrician,Renewable,2,0,50,14[1.60 Electrician];24[2.00 Electrician];,4000

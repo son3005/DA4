@@ -1,0 +1,6 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Arbeider,Renewable,4 workers,0,0,1;2[2.00 Arbeider];3;4[3.00 Arbeider];5[2.00 Arbeider];6;7[4.00 Arbeider];8[4.00 Arbeider];9[3.00 Arbeider];10[4.00 Arbeider];11[2.00 Arbeider];12[2.00 Arbeider];13[3.00 Arbeider];14[3.00 Arbeider];15[2.00 Arbeider];16[2.00 Arbeider];17[2.00 Arbeider];18[3.00 Arbeider];19[3.00 Arbeider];20[3.00 Arbeider];21[2.00 Arbeider];22[3.00 Arbeider];23;24[2.00 Arbeider];25[3.00 Arbeider];26[2.00 Arbeider];27[4.00 Arbeider];28[4.00 Arbeider];29[4.00 Arbeider];30[3.00 Arbeider];31[4.00 Arbeider];32[4.00 Arbeider];33[4.00 Arbeider];34[4.00 Arbeider];35[4.00 Arbeider];36[2.00 Arbeider];37;40;42[3.00 Arbeider];43[3.00 Arbeider];46[2.00 Arbeider];,0
+4,2,Schrijnwerker,Renewable,1 cabinetmakers,0,0,36;40;45;,0
+5,3,Stukadoor,Renewable,2 stucco-workers,0,0,44[2.00 Stukadoor];,0
+6,4,Chauffagist,Renewable,1 chauffagist,0,0,38;39;46;,0
+7,5,Electricien,Renewable,1 electrician,0,0,41;,0

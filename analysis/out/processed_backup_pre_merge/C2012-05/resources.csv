@@ -1,0 +1,21 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2012-05_R1,Sheetpile Vibratory Hammer,2000.0,0.0,3.0,0.0,1.0,16.0
+C2012-05_R2,Barge Mounted 500 ton Crane,3500.0,0.0,1.0,0.0,1.0,16.0
+C2012-05_R3,Barge Mounted 100 ton Crane,1500.0,0.0,8.0,0.0,1.0,16.0
+C2012-05_R4,Pile Vibratory Hammer,2695.0,0.0,4.0,0.0,1.0,16.0
+C2012-05_R5,Compressors,1560.0,0.0,20.0,0.0,1.0,16.0
+C2012-05_R6,Generators,1000.0,0.0,25.0,0.0,1.0,16.0
+C2012-05_R7,Water Pumps,1500.0,0.0,25.0,0.0,1.0,16.0
+C2012-05_R8,Rock Socket Drilling Rig,3080.0,0.0,4.0,0.0,1.0,16.0
+C2012-05_R9,Tug Boats,1540.0,0.0,18.0,0.0,1.0,16.0
+C2012-05_R10,Dredges,5775.0,0.0,2.0,0.0,1.0,16.0
+C2012-05_R11,Hopper Scows,3080.0,0.0,40.0,0.0,1.0,16.0
+C2012-05_R12,Dump Scows,2310.0,0.0,6.0,0.0,1.0,16.0
+C2012-05_R13,Flat Deck Barges,0.0,0.0,20.0,0.0,1.0,16.0
+C2012-05_R14,Concrete Delivery Barges,3080.0,0.0,20.0,0.0,1.0,16.0
+C2012-05_R15,Concrete Pumping Barges,3850.0,0.0,6.0,0.0,1.0,16.0
+C2012-05_R16,Pile Delivery Barges,3080.0,0.0,8.0,0.0,1.0,16.0
+C2012-05_R17,Truss Delivery Barges,4620.0,0.0,2.0,0.0,1.0,16.0
+C2012-05_R18,Truss Lifting Winches,2695.0,0.0,3.0,0.0,1.0,16.0
+C2012-05_R19,Jacking T Cranes (pylons),4620.0,0.0,10.0,0.0,1.0,16.0
+C2012-05_R20,Temporary Cable Stayed Pylon,1925.0,0.0,8.0,0.0,1.0,16.0

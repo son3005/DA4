@@ -1,0 +1,10 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2012-10_R1,Standard operator,15.0,0.0,3.0,1.0,1.5,4.0
+C2012-10_R2,Bricklayers,20.0,0.0,3.0,1.0,1.5,4.0
+C2012-10_R3,Concrete finisher,23.0,0.0,3.0,0.0,1.0,16.0
+C2012-10_R4,Tilers,20.0,0.0,2.0,1.0,1.5,4.0
+C2012-10_R5,Plumber,28.0,0.0,3.0,1.0,1.5,4.0
+C2012-10_R6,Heating and cooling specialist,27.0,0.0,2.0,1.0,1.5,4.0
+C2012-10_R7,Designer,50.0,0.0,1.0,1.0,1.5,4.0
+C2012-10_R8,Chemical cleaning specialist,30.0,0.0,1.0,1.0,1.5,4.0
+C2012-10_R9,Electrician,40.0,0.0,1.0,1.0,1.5,4.0

@@ -1,0 +1,20 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+5,1,project management,1.1.1,,FS2,2014-02-21 08:00:00,2014-02-21 08:00:00,dd/mm/yyyy H:MM,value,1d 2h,Employee A,0,0,80,100,120,FF9BBB59,FF9BBB59,1,900,0,900
+7,2,analysis - conceptual design,1.2.1,1FS,FS3,2014-02-28 08:00:00,2014-02-28 08:00:00,dd/mm/yyyy H:MM,value,1h,Employee D,0,0,80,100,120,FF9BBB59,FF9BBB59,1,75,0,75
+8,3,analysis validated,1.2.2,2FS,FS18,2014-02-28 17:00:00,2014-02-28 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+10,4,design - technical design,1.3.1,,FS5,2014-03-03 08:00:00,2014-03-03 08:00:00,dd/mm/yyyy H:MM,value,4h,Employee E,0,0,80,100,120,FF9BBB59,FF9BBB59,1,300,0,300
+11,5,design validated,1.3.2,4FS,FS18,2014-03-07 17:00:00,2014-03-07 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+13,6,development - coding,1.4.1,,FS10,2014-03-03 08:00:00,2014-03-03 08:00:00,dd/mm/yyyy H:MM,value,4h,Employee F,0,0,80,100,120,FF9BBB59,FF9BBB59,1,300,0,300
+14,7,development - coding,1.4.2,,FS10,2014-03-03 08:00:00,2014-03-03 08:00:00,dd/mm/yyyy H:MM,value,1d 6h,Employee G,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1050,0,1050
+15,8,development - coding,1.4.3,,FS10,2014-03-03 08:00:00,2014-03-03 08:00:00,dd/mm/yyyy H:MM,value,1d 4h,Employee H,0,0,80,100,120,FF9BBB59,FF9BBB59,1,900,0,900
+16,10,development completed,1.4.4,6FS;7FS;8FS,FS18,2014-03-24 17:00:00,2014-03-24 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+18,11,test ict - test preparation,1.5.1,,FS13,2014-02-28 08:00:00,2014-02-28 08:00:00,dd/mm/yyyy H:MM,value,4d 2h,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2550,0,2550
+19,12,test ict - test coordination,1.5.2,,FS13,2014-03-03 08:00:00,2014-03-03 08:00:00,dd/mm/yyyy H:MM,value,1d 3h,Employee B,0,0,80,100,120,FF9BBB59,FF9BBB59,1,825,0,825
+20,13,test ict - test execution,1.5.3,11FS;12FS,FS14,2014-03-24 08:00:00,2014-03-24 08:00:00,dd/mm/yyyy H:MM,value,2h,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,150,0,150
+21,14,ict test completed,1.5.4,13FS,FS18,2014-03-24 17:00:00,2014-03-24 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+23,15,uat - test support,1.6.1,,FS16,2014-03-31 08:00:00,2014-03-31 08:00:00,dd/mm/yyyy H:MM,value,4d 6h,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2850,0,2850
+24,16,uat completed,1.6.2,15FS,FS18,2014-04-25 17:00:00,2014-04-25 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+25,17,implementation - put in production,1.6.3,,FS18,2014-03-31 08:00:00,2014-03-31 08:00:00,dd/mm/yyyy H:MM,value,1d,Employee L,0,0,80,100,120,FF9BBB59,FF9BBB59,1,600,0,600
+26,18,go live,1.6.4,17FS;3FS;5FS;10FS;14FS;16FS,FS19;FS20,2014-05-09 17:00:00,2014-05-09 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+28,19,post implementation - post go live support,1.7.1,18FS,,2014-05-12 08:00:00,2014-05-12 08:00:00,dd/mm/yyyy H:MM,value,1d,Employee B,0,0,80,100,120,FF9BBB59,FF9BBB59,1,600,0,600
+29,20,post implementation - post go live support,1.7.2,18FS,,2014-05-12 08:00:00,2014-05-12 08:00:00,dd/mm/yyyy H:MM,value,1d,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,600,0,600

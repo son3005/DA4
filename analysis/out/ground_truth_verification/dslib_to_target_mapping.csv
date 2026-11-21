@@ -1,0 +1,4 @@
+Target Name,Symbol,Formula,Unit,Source Field,Type
+duration_factor,alpha_i,mean(d_sim) / d_base,Ratio,optimistic/most_probable/pessimistic_duration,Derived Synthetic
+expected_delay,delta_i,"mean(max(0, EF_sim - EF_base))",Hours,tasks.duration_hours + logic.predecessor_id,Derived Synthetic
+uncertainty_sigma,sigma_i,std(delay_sim) + 1e-4,Hours,Monte Carlo delay standard deviation,Derived Synthetic

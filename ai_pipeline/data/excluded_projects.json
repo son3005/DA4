@@ -1,0 +1,1 @@
+{"excluded": [{"project_id": "C2025-14", "reason": "39/121 tasks không có baseline_start (null), không thể resolve theo Agenda", "excluded_at": "2026-11-14"}]}

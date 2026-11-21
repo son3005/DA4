@@ -1,0 +1,17 @@
+{
+  "n_instances": 15,
+  "both_arms_timed_out": 3,
+  "full_arm_timed_out": 6,
+  "infeasible_both": 1,
+  "reported_naive_mean_speedup": 79.38733333333333,
+  "defensible_both_optimal_mean_speedup": 46.87375,
+  "defensible_both_optimal_median_speedup": 7.135,
+  "n_both_optimal": 8,
+  "mean_objective_regret_pct": 8.959512578163848,
+  "median_objective_regret_pct": 1.0708779029353683,
+  "max_objective_regret_pct": 36.21390483025768,
+  "n_regret_gt_1pct": 4,
+  "n_regret_gt_5pct": 3,
+  "mean_pruning_pct": 71.14000000000001,
+  "corr_pruning_vs_speedup": 0.384621462033708
+}

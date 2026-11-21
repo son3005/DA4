@@ -1,0 +1,37 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+5,2,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+6,3,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+7,4,Marketing resource,Marketing resource,1.0,,Labour
+7,4,Technical resource,Technical resource,1.0,,Labour
+8,5,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+8,5,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+9,6,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+10,7,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+12,9,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+13,10,Marketing resource,Marketing resource,1.0,,Labour
+13,10,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+14,11,Technical resource[3.00 #4],Technical resource,3.0,4,Labour
+15,12,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+16,13,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+16,13,Technical resource,Technical resource,1.0,,Labour
+17,14,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+17,14,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+18,15,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+19,16,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+23,20,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+24,21,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+25,22,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+25,22,Technical resource,Technical resource,1.0,,Labour
+26,23,Marketing resource,Marketing resource,1.0,,Labour
+27,24,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+28,25,Marketing resource,Marketing resource,1.0,,Labour
+28,25,Technical resource,Technical resource,1.0,,Labour
+29,26,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+29,26,Technical resource,Technical resource,1.0,,Labour
+30,27,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+31,28,Marketing resource,Marketing resource,1.0,,Labour
+31,28,Technical resource[2.00 #4],Technical resource,2.0,4,Labour
+32,29,Technical resource[3.00 #4],Technical resource,3.0,4,Labour
+33,30,Marketing resource[2.00 #2],Marketing resource,2.0,2,Labour
+33,30,Technical resource[4.00 #4],Technical resource,4.0,4,Labour

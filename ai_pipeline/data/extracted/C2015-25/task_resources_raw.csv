@@ -1,0 +1,21 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,HR,HR,1.0,,Labour
+5,1,Project Manager,Project Manager,1.0,,Labour
+6,2,HR,HR,1.0,,Labour
+6,2,Project Manager,Project Manager,1.0,,Labour
+8,3,Project Manager,Project Manager,1.0,,Labour
+9,4,Project Manager,Project Manager,1.0,,Labour
+13,5,Animator,Animator,1.0,,Labour
+14,19,Animator,Animator,1.0,,Labour
+15,6,Animator,Animator,1.0,,Labour
+17,20,Animator,Animator,1.0,,Labour
+18,9,Animator,Animator,1.0,,Labour
+19,10,Animator,Animator,1.0,,Labour
+24,13,Project Manager,Project Manager,1.0,,Labour
+25,14,Project Manager,Project Manager,1.0,,Labour
+29,17,Animator,Animator,1.0,,Labour
+30,18,Animator,Animator,1.0,,Labour
+31,22,Animator,Animator,1.0,,Labour
+33,23,Animator,Animator,1.0,,Labour
+34,24,Animator,Animator,1.0,,Labour
+35,25,Animator,Animator,1.0,,Labour

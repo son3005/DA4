@@ -1,0 +1,62 @@
+\appendix
+\chapter{PHỤ LỤC HỖ TRỢ THỰC NGHIỆM}
+\label{app:phu_luc}
+
+Phụ lục này tổng hợp bảng thông số cấu hình chuẩn của mô hình học đồ thị dị thể (HGT), bộ giải lập trình ràng buộc (CP-SAT) và bảng thống kê chi tiết phân nhóm bộ dữ liệu 87 dự án thực địa dùng xuyên suốt trong quá trình thực nghiệm.
+
+\section{Cấu hình siêu tham số mô hình HGT và bộ giải CP-SAT}
+\label{app:hyperparams}
+
+Để bảo đảm tính tái lập của các kết quả đánh giá trên 10 nhóm LOPO CV và thực nghiệm tối ưu hóa đa mục tiêu, toàn bộ siêu tham số kiến trúc, tiền huấn luyện tự giám sát, tinh chỉnh và bộ giải được cố định như trình bày trong Bảng~\ref{tab:app_hyperparams}.
+
+\begin{table}[H]
+    \centering
+    \caption{Tổng hợp siêu tham số chính của mô hình HGT và bộ giải CP-SAT}
+    \label{tab:app_hyperparams}
+    \begin{tabular}{lll}
+        \toprule
+        \textbf{Phân hệ} & \textbf{Tham số cấu hình} & \textbf{Giá trị} \\
+        \midrule
+        \multirow{3}{*}{Kiến trúc HGT} & Số lớp biến đổi dị thể & 3 \\
+         & Chiều biểu diễn ẩn ($d_h$) / số attention heads & 128 / 8 \\
+         & Tỷ lệ dropout (chiếu / hòa trộn / đầu ra trễ) & 0,20 / 0,25 / 0,30 \\
+        \midrule
+        \multirow{3}{*}{Tiền huấn luyện GraphMAE} & Số epochs tối đa / dừng sớm & 80 / 20 \\
+         & Tỷ lệ che đặc trưng nút / bỏ cạnh ngẫu nhiên & 0,25 / 0,15 \\
+         & Tốc độ học / phạm vi chuẩn hóa & 0,001 / theo từng fold \\
+        \midrule
+        \multirow{4}{*}{Tinh chỉnh và đánh giá} & Số epochs tối đa / dừng sớm (patience) & 120 / 30 \\
+         & Tốc độ học / suy giảm trọng số (weight decay) & 0,0003 / 0,005 \\
+         & Trọng số cân bằng theo dự án & $1/\sqrt{n_p}$ \\
+         & Số nhóm LOPO CV / hạt giống ngẫu nhiên & 10 / 42 \\
+        \midrule
+        \multirow{4}{*}{Mô phỏng và CP-SAT} & Số kịch bản tạo nhãn / chạy demo S--XL & 500 / 200 \\
+         & Hệ số ngại rủi ro ($\kappa$) / hiệu quả thêm nhân lực ($\eta$) & 0,20 / 0,70 \\
+         & Bậc thang tăng ca ($\le 2$h / 2--4h / $>4$h) & 1,25 / 1,50 / 2,00 \\
+         & Giới hạn thời gian giải / số luồng xử lý & 15--20 giây / 8 luồng \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Danh mục tóm tắt bộ dữ liệu 87 dự án thực địa}
+\label{app:dataset_87}
+
+Bảng~\ref{tab:app_dataset_87} thống kê chi tiết quy mô số công việc (tối thiểu, tối đa, tổng số), tổng thời lượng kế hoạch (giờ) và các mã dự án tiêu biểu trong từng phân khúc S, M, L và XL của tập dữ liệu 87 dự án chuẩn hóa.
+
+\begin{table}[H]
+    \centering
+    \caption{Thống kê chi tiết bộ dữ liệu 87 dự án thực địa theo bốn nhóm quy mô}
+    \label{tab:app_dataset_87}
+    \begin{tabular}{lrrrrl}
+        \toprule
+        \textbf{Nhóm} & \textbf{Số dự án} & \textbf{Tổng công việc} & \textbf{Nhỏ/Lớn nhất} & \textbf{Tổng giờ} & \textbf{Dự án đại diện} \\
+        \midrule
+        Nhỏ (S) & 42 & 1.001 & 2 / 37 & 54.720,2 & \texttt{C2018-06}, \texttt{C2011-05} \\
+        Trung bình (M) & 30 & 1.629 & 20 / 91 & 86.189,1 & \texttt{C2011-07}, \texttt{C2012-04} \\
+        Lớn (L) & 10 & 978 & 21 / 153 & 65.393,4 & \texttt{C2025-10}, \texttt{C2011-01} \\
+        Rất lớn (XL) & 5 & 1.004 & 19 / 437 & 97.520,1 & \texttt{C2012-14}, \texttt{C2012-08} \\
+        \midrule
+        \textbf{Toàn bộ} & \textbf{87} & \textbf{4.612} & \textbf{2 / 437} & \textbf{303.822,8} & \textbf{4 phân khúc S--XL} \\
+        \bottomrule
+    \end{tabular}
+\end{table}

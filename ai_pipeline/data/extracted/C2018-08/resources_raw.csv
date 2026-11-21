@@ -1,0 +1,4 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Marketing Expert,Renewable,2 #people,0,11.93,1[2.00 Marketing Expert];2;3;36[2.00 Marketing Expert];35;13[2.00 Marketing Expert];19[2.00 Marketing Expert];32[2.00 Marketing Expert];,59745.44140625
+4,2,Business engineer,Renewable,3 #people,0,14.2,2;3;4[3.00 Business engineer];5[3.00 Business engineer];6;7;9[2.00 Business engineer];11;12;16;17;18;32[3.00 Business engineer];,87358.3984375
+5,3,Software engineer,Renewable,1 #people,0,15.34,7;8;14;18;32;,13867.361328125

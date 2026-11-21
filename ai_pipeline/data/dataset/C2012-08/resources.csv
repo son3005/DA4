@@ -1,0 +1,28 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2012-08_R1,Skipper,Renewable,4 s,0.0,60.0
+C2012-08_R2,Welder,Renewable,8 w,0.0,60.0
+C2012-08_R3,Engineer,Renewable,18 e,0.0,160.0
+C2012-08_R4,Special team,Renewable,2 st,0.0,800.0
+C2012-08_R5,Disconnecting team,Renewable,1 dct,0.0,800.0
+C2012-08_R6,Commissioning team,Renewable,1 ct,0.0,800.0
+C2012-08_R7,Testing team,Renewable,1 tt,0.0,800.0
+C2012-08_R8,Diving team,Renewable,1 dvt,0.0,900.0
+C2012-08_R9,Crane,Renewable,3 c,0.0,200.0
+C2012-08_R10,Vessel Pompei,Renewable,1 vp,0.0,3320.0
+C2012-08_R11,Vessel Neptune,Renewable,1 vn,0.0,3750.0
+C2012-08_R12,Vessel Vagant,Renewable,1 vv,0.0,3180.0
+C2012-08_R13,Vessel Sternat Spirit,Renewable,1 vss,0.0,3250.0
+C2012-08_R14,Vessel Souverreign,Renewable,1 vs,0.0,3250.0
+C2012-08_R15,Vessel Rambiz,Renewable,1 vr,0.0,3620.0
+C2012-08_R16,Vessel Buzzard,Renewable,1 vbz,0.0,3200.0
+C2012-08_R17,Vessel Breydel,Renewable,2 vbd,0.0,3200.0
+C2012-08_R18,Vessel Breughel,Renewable,1 vbg,0.0,3200.0
+C2012-08_R19,Vessel Pearl River,Renewable,1 vpr,0.0,3250.0
+C2012-08_R20,Vessel Maersk,Renewable,1 vm,0.0,800.0
+C2012-08_R21,Vessel Innovator,Renewable,1 vi,0.0,3250.0
+C2012-08_R22,Pre-piling template,Renewable,1 pt,0.0,200.0
+C2012-08_R23,Towning tugs,Renewable,2 twt,0.0,450.0
+C2012-08_R24,Transport barges,Renewable,2 tb,0.0,400.0
+C2012-08_R25,Drilling machine,Renewable,2 dm,0.0,1200.0
+C2012-08_R26,Pulling machine,Renewable,1 pm,0.0,1300.0
+C2012-08_R27,Laborer,Renewable,60 l,0.0,40.0

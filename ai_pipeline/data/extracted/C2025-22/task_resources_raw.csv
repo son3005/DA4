@@ -1,0 +1,3 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,3,"plumber [1,00 #8]",plumber,1.0,8,Labour
+20,18,"carpenter [1,00 #8]",carpenter,1.0,8,Labour

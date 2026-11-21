@@ -1,0 +1,10 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2016-38_R1,Excavation/fundation crew,45.0,0.0,4.0,1.0,1.5,4.0
+C2016-38_R2,Masonry,40.6,0.0,4.0,1.0,1.5,4.0
+C2016-38_R3,Roof worker,40.2,0.0,3.0,1.0,1.5,4.0
+C2016-38_R4,Electrician,43.2,0.0,1.0,1.0,1.5,4.0
+C2016-38_R5,Plumber,43.0,0.0,1.0,1.0,1.5,4.0
+C2016-38_R6,Joiner (jointing/doors/windows),41.5,0.0,2.0,1.0,1.5,4.0
+C2016-38_R7,Floor/Sills worker,42.0,0.0,2.0,1.0,1.5,4.0
+C2016-38_R8,Plastering,39.5,0.0,2.0,1.0,1.5,4.0
+C2016-38_R9,Bathroom/kitchen installer,40.0,0.0,2.0,1.0,1.5,4.0

@@ -1,0 +1,46 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,2,"carpenter [1,00 #8]",carpenter,1.0,8,Labour
+6,3,"mason [2,00 #8]",mason,2.0,8,Labour
+9,6,"team subcontractor[2,00 #8]",team subcontractor,2.0,8,Labour
+11,8,"mason [2,00 #8]",mason,2.0,8,Labour
+12,9,"mason [3,00 #8]",mason,3.0,8,Labour
+13,10,"mason [1,00 #8]",mason,1.0,8,Labour
+14,11,"team subcontractor[3,00 #8]",team subcontractor,3.0,8,Labour
+16,13,"carpenter [1,00 #8]",carpenter,1.0,8,Labour
+17,14,"team subcontractor[2,00 #8]",team subcontractor,2.0,8,Labour
+18,15,"mason [4,00 #8]",mason,4.0,8,Labour
+19,16,"mason [2,00 #8]",mason,2.0,8,Labour
+20,17,"steel worker [2,00 #8]",steel worker,2.0,8,Labour
+22,19,mason,mason,1.0,,Labour
+24,21,mason,mason,1.0,,Labour
+26,23,mason,mason,1.0,,Labour
+28,25,"steel worker [1,00 #8]",steel worker,1.0,8,Labour
+29,26,"steel worker [2,00 #8]",steel worker,2.0,8,Labour
+32,29,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+34,31,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+35,32,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+36,33,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+38,35,"carpenter [2,00 #8]",carpenter,2.0,8,Labour
+39,36,"mason [2,00 #8]",mason,2.0,8,Labour
+40,37,"mason [3,00 #8]",mason,3.0,8,Labour
+41,38,"steel worker [2,00 #8]",steel worker,2.0,8,Labour
+43,40,mason,mason,1.0,,Labour
+45,42,painter,painter,1.0,,Labour
+47,44,painter,painter,1.0,,Labour
+49,46,"steel worker [2,00 #8]",steel worker,2.0,8,Labour
+52,49,"mason [1,00 #8]",mason,1.0,8,Labour
+53,50,"mason [1,00 #8]",mason,1.0,8,Labour
+55,52,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+56,53,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+57,54,mason,mason,1.0,,Labour
+59,56,"carpenter [1,00 #8]",carpenter,1.0,8,Labour
+60,57,"mason [2,00 #8]",mason,2.0,8,Labour
+62,59,"mason [2,00 #8]",mason,2.0,8,Labour
+64,61,painter,painter,1.0,,Labour
+66,63,"steel worker [2,00 #8]",steel worker,2.0,8,Labour
+68,65,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+69,66,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+71,68,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+72,69,"team subcontractor[1,00 #8]",team subcontractor,1.0,8,Labour
+74,71,"team subcontractor[2,00 #8]",team subcontractor,2.0,8,Labour
+75,72,"team subcontractor[2,00 #8]",team subcontractor,2.0,8,Labour

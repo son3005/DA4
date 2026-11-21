@@ -1,0 +1,23 @@
+task_id,resource_name,quantity
+C2012-11_1.2.1.1,Labourer,2.00 #7
+C2012-11_1.2.1.2,Labourer,0.88 #7
+C2012-11_1.2.1.3,Labourer,3.00 #7
+C2012-11_1.2.1.4,Labourer,1.60 #7
+C2012-11_1.2.1.5,Labourer,4.09 #7
+C2012-11_1.2.1.6,Labourer,0.88 #7
+C2012-11_1.2.1.7,Labourer,3.00 #7
+C2012-11_1.2.2.1,Labourer,7.00 #7
+C2012-11_1.2.2.2,Labourer,4.00 #7
+C2012-11_1.2.3.1,informatician,0.83 #1
+C2012-11_1.2.3.2,informatician,
+C2012-11_1.2.4.1,Labourer,1.50 #7
+C2012-11_1.2.4.2,Labourer,
+C2012-11_1.2.4.3,Labourer,3.00 #7
+C2012-11_1.2.4.4,Labourer,0.50 #7
+C2012-11_1.2.4.5,Labourer,4.00 #7
+C2012-11_1.3.1,informatician,
+C2012-11_1.3.2,informatician,
+C2012-11_1.3.3,informatician,
+C2012-11_1.4.1,informatician,0.62 #1
+C2012-11_1.4.2,informatician,0.80 #1
+C2012-11_1.4.3,informatician,

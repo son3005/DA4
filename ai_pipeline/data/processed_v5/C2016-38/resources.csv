@@ -1,0 +1,10 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2016-38_R1,Excavation/fundation crew,Renewable,4 100%,0.0,45.0,4.0
+C2016-38_R2,Masonry,Renewable,4 100%,0.0,40.6,4.0
+C2016-38_R3,Roof worker,Renewable,3 100%,0.0,40.2,3.0
+C2016-38_R4,Electrician,Renewable,1 100%,0.0,43.2,1.0
+C2016-38_R5,Plumber,Renewable,1 100%,0.0,43.0,1.0
+C2016-38_R6,Joiner (jointing/doors/windows),Renewable,2 100%,0.0,41.5,2.0
+C2016-38_R7,Floor/Sills worker,Renewable,2 100%,0.0,42.0,2.0
+C2016-38_R8,Plastering,Renewable,2 100%,0.0,39.5,2.0
+C2016-38_R9,Bathroom/kitchen installer,Renewable,2 100%,0.0,40.0,2.0

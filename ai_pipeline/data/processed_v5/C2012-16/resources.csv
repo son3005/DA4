@@ -1,0 +1,11 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2012-16_R1,Construction,Renewable,8,0.0,0.0,8.0
+C2012-16_R2,1 Manitu 6t,Renewable,2,0.0,0.0,2.0
+C2012-16_R3,2 Hand lift truck,Renewable,2,0.0,0.0,2.0
+C2012-16_R4,3 Fork lift 6t,Renewable,1,0.0,0.0,1.0
+C2012-16_R5,4 Telescope lifting platform,Renewable,1,0.0,0.0,1.0
+C2012-16_R6,5 Scherenhubbuhne,Renewable,1,0.0,0.0,1.0
+C2012-16_R7,6 Mobil crane for special weight,Renewable,2,0.0,0.0,2.0
+C2012-16_R8,Shanks,Renewable,2,0.0,0.0,2.0
+C2012-16_R9,Subconstructor - Transformer + NSHV,Renewable,1,0.0,0.0,1.0
+C2012-16_R10,Subconsructor - air preasure,Renewable,1,0.0,0.0,1.0

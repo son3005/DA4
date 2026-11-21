@@ -1,0 +1,31 @@
+{
+  "project_id": "C2015-11",
+  "working_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "daily_shifts": [
+    {
+      "shift": 1,
+      "start_time": "08:00",
+      "end_time": "12:00",
+      "start_h": 8.0,
+      "end_h": 12.0,
+      "hours": 4.0
+    },
+    {
+      "shift": 2,
+      "start_time": "13:00",
+      "end_time": "17:00",
+      "start_h": 13.0,
+      "end_h": 17.0,
+      "hours": 4.0
+    }
+  ],
+  "holidays": [],
+  "hours_per_day": 8.0,
+  "hours_per_week": 40.0
+}

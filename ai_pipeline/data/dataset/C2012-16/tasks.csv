@@ -1,0 +1,87 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2012-16_1.1,Foundation UG,1.1,33FS,2008-04-23 08:00:00,5d,5.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.2,Additional part foundation for aspiration filters,1.2,85FS,2008-03-17 08:00:00,4d,4.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.3,Drying foundation UG,1.3,1FS,2008-04-30 08:00:00,4d,4.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.4,Drying foundation for aspiration filters,1.4,2FS,2008-03-21 08:00:00,4d,4.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.5,Wall whole for conveyor 1.060,1.5,85FS,2008-03-27 08:00:00,1d,1.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.6,Wall wholes for explosion-flapps filters,1.6,4FS,2008-03-27 08:00:00,1d,1.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.7,Closing wall wholes,1.7,80FS,2008-04-02 08:00:00,1d,1.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.8,Roof whole for Aspiration 1,1.8,78FS,2008-04-01 08:00:00,1d,1.0,4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.9,Roof whole for Aspiration 2,1.9,79FS,2008-04-01 08:00:00,1d,1.0,4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.10,Closing roof  wholes,1.10,81FS,2008-04-11 08:00:00,1d,1.0,4 Telescope lifting platform,0.0,0.0,0.0,80,100,120
+C2012-16_1.11,Electric cable for central cabinet,1.11,85FS,2008-02-29 08:00:00,2d,2.0,Construction[2.00 #8],0.0,0.0,0.0,80,100,120
+C2012-16_1.12,Electric cable for aspiration,1.12,79FS;80FS,2008-04-02 08:00:00,2d,2.0,Construction[2.00 #8],0.0,0.0,0.0,80,100,120
+C2012-16_1.13,Electric cable for windsifter,1.13,49FS;50FS,2008-03-19 08:00:00,2d,2.0,Construction[2.00 #8],0.0,0.0,0.0,80,100,120
+C2012-16_1.14,Electric cable for UC,1.14,22FS;72FS,2008-04-09 08:00:00,2d,2.0,Construction[2.00 #8],0.0,0.0,0.0,80,100,120
+C2012-16_1.15,Electric cable for UG's,1.15,75FS;76FS;77FS,2008-05-27 08:00:00,2d,2.0,Construction[2.00 #8],0.0,0.0,0.0,80,100,120
+C2012-16_1.16,Air pressure for service works,1.16,13FS,2008-03-21 08:00:00,3d,3.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.17,Air pressure for filter cleaning,1.17,12FS,2008-04-04 08:00:00,2d,2.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.18,Boxes for particular product,1.18,82FS,2008-06-12 08:00:00,1d,1.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.19,Drying boxes for particular product,1.19,18FS,2008-06-13 08:00:00,4d,4.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.20,Tranformer,1.20,86FS,2008-03-06 08:00:00,3d,3.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.21,Low-Voltage Distribution System (NSHV),1.21,20FS,2008-03-11 08:00:00,3d,3.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.22,"UC 150, M-875",1.22,71FS,2008-04-04 08:00:00,3d,3.0,Construction[4.00 #8];1 Manitu 6t;3 Fork lift 6t[0.50 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.23,"UG 208 MSL, M-766",1.23,52FS;55FS,2008-05-09 08:00:00,2d,2.0,Construction[4.00 #8];1 Manitu 6t;4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.24,"UG 208 MSL, M-832",1.24,23FS,2008-05-13 08:00:00,4d,4.0,Construction[4.00 #8];1 Manitu 6t;4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.25,"UG 208 MSL, M-872",1.25,24FS,2008-05-19 08:00:00,3d,3.0,Construction[4.00 #8];1 Manitu 6t;4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.26,Steel constructions for ascending conveyor UC,1.26,85FS,2008-03-27 08:00:00,2d,2.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];2 Hand lift truck;3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.27,Steel constructions for lifting electric overband magnet,1.27,85FS,2008-02-29 08:00:00,2d,2.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];2 Hand lift truck;3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.28,Steel constructions for lifting overband magnet,1.28,,2008-03-06 08:00:00,2d,2.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];2 Hand lift truck;3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.29,Steel constructions for fine screen,1.29,85FS,2008-03-26 08:00:00,3d,3.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];2 Hand lift truck;3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.30,Steel constructions for windsifter,1.30,85FS,2008-02-29 08:00:00,3d,3.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];2 Hand lift truck;3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.31,Steel constructions for lifting overband magnet,1.31,85FS,2008-03-20 08:00:00,2d,2.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];2 Hand lift truck;3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.32,Steel constructions for eddy current separator,1.32,85FS,2008-03-25 08:00:00,3d,3.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];2 Hand lift truck;3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.33,Railings around Ugs,1.33,85FS,2008-03-17 16:00:00,3d,3.0,Construction[2.00 #8];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.34,Steel construction for output conveyors from Ugs,1.34,85FS,2008-03-17 08:00:00,4d,4.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];2 Hand lift truck;3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.35,Ascending conveyor (UC),1.35,26FS,2008-03-31 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.36,Ascending conveyor for electric overband magnet,1.36,5FS;62FS,2008-03-28 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.37,Depletion conveyor for electric overband magnet,1.37,36FS;38FS,2008-04-01 08:00:00,1d,1.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.38,Ascending conveyor for drum screen,1.38,5FS;62FS,2008-03-28 08:00:00,2d,2.0,Construction[3.00 #8];1 Manitu 6t;3 Fork lift 6t[0.50 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.39,Drum screen,1.39,40FS,2008-03-04 08:00:00,3d,3.0,Construction[3.00 #8];1 Manitu 6t;3 Fork lift 6t[0.50 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.40,Steel construction for drum screen,1.40,85FS,2008-02-29 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t;2 Hand lift truck;3 Fork lift 6t[0.50 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.41,Depletion conveyor under drum screen,1.41,39FS,2008-03-07 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.42,Depletion conveyor under drum screen,1.42,39FS,2008-03-07 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.43,Ascending conveyor from drum screen to magnet-fine screen,1.43,39FS;28FS,2008-03-10 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.44,Depletion conveyor for overband magnet,1.44,28FS,2008-03-10 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.45,Ascending conveyor to fine screen,1.45,28FS;64FS,2008-04-10 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.46,Depletion conveyor fraction 10-30 mm,1.46,48FS,2008-04-03 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.47,Depletion conveyor fraction 0-10 mm,1.47,29FS,2008-03-31 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.48,Depletion conveyor under fine screen towards 10-30 mm,1.48,47FS,2008-04-02 08:00:00,1d,1.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.49,Ascending conveyor towards windsifeter,1.49,41FS;42FS;68FS,2008-03-11 08:00:00,3d,3.0,Construction[3.00 #8];1 Manitu 6t;3 Fork lift 6t[0.50 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.50,Depletion conveyor under windsifter - heavy fraction,1.50,51FS,2008-03-17 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.51,Ascending conveyor with light fraction under windsifter,1.51,69FS,2008-03-12 08:00:00,3d,3.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.52,Ascending conveyor onto changing (direction) conveyor 1.170,1.52,53FS,2008-05-08 08:00:00,1d,1.0,Construction[3.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.53,Changing direction conveyor over UG M-872,1.53,54FS,2008-05-07 08:00:00,1d,1.0,Construction[2.00 #8];1 Manitu 6t;3 Fork lift 6t[0.50 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.54,Changing direction conveyor over UG M-766/M-832,1.54,3FS,2008-05-06 08:00:00,1d,1.0,Construction[3.00 #8];1 Manitu 6t;3 Fork lift 6t[0.50 #1];4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.55,Giving through conveyor with cleaner onto conveyor 1.230,1.55,34FS,2008-04-23 08:00:00,3d,3.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.56,Ascending conveyor towards magnets 1.240,1.56,65FS,2008-03-27 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.57,Depletion conveyor iron,1.57,65FS,2008-03-27 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.58,Ascending conveyor towards eddy current separator,1.58,31FS;32FS,2008-03-28 08:00:00,3d,3.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.59,Depletion conveyor non-iron,1.59,66FS;67FS,2008-04-02 08:00:00,2d,2.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.60,Depletion conveyor SRF,1.60,59FS,2008-04-04 08:00:00,1d,1.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.61,Depletion conveyor SRF,1.61,59FS,2008-04-04 08:00:00,1d,1.0,Construction[2.00 #8];1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.62,Electric overband magnet,1.62,27FS,2008-03-04 08:00:00,3d,3.0,Construction[3.00 #8];1 Manitu 6t;4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.63,Overband magnet,1.63,43FS;45FS,2008-04-14 08:00:00,3d,3.0,Construction[3.00 #8];1 Manitu 6t;4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.64,Trisomat-fine screen,1.64,46FS,2008-04-07 08:00:00,3d,3.0,Construction[3.00 #8];1 Manitu 6t;3 Fork lift 6t[0.50 #1];4 Telescope lifting platform[0.50 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.65,Overband magnet,1.65,31FS,2008-03-24 08:00:00,3d,3.0,Construction[2.00 #8];1 Manitu 6t;4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.66,Eddy current separator,1.66,32FS,2008-03-28 08:00:00,3d,3.0,Construction;1 Manitu 6t;4 Telescope lifting platform[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.67,Loading viration channel for eddy current,1.67,32FS,2008-03-28 08:00:00,1d,1.0,1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.68,Windsifter,1.68,30FS,2008-03-05 08:00:00,3d,3.0,1 Manitu 6t;3 Fork lift 6t[0.50 #1];4 Telescope lifting platform[0.50 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.69,Ascending conveyor - windsifter,1.69,68FS,2008-03-10 08:00:00,2d,2.0,1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.70,Connection windsifter part,1.70,16FS,2008-03-26 08:00:00,2d,2.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.71,Steel construction for UC,1.71,35FS,2008-04-02 08:00:00,2d,2.0,1 Manitu 6t;2 Hand lift truck;3 Fork lift 6t[0.50 #1];4 Telescope lifting platform[0.25 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.72,Hopper for UC,1.72,35FS,2008-04-02 08:00:00,1d,1.0,1 Manitu 6t[0.50 #2],0.0,0.0,0.0,80,100,120
+C2012-16_1.73,FE-chutes,1.73,60FS;61FS,2008-04-07 08:00:00,1d,1.0,1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.74,NE-chutes,1.74,60FS;61FS,2008-04-07 08:00:00,1d,1.0,1 Manitu 6t[0.50 #2];3 Fork lift 6t[0.25 #1];4 Telescope lifting platform[0.25 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.75,Connection UG 2008 MSL M= 872,1.75,25FS,2008-05-22 08:00:00,3d,3.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.76,a,1.76,25FS,2008-05-22 08:00:00,3d,3.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.77,Connection UG 2008 MSL M= 766,1.77,25FS,2008-05-22 08:00:00,3d,3.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.78,Aspiration UG,1.78,4FS,2008-03-27 08:00:00,3d,3.0,4 Telescope lifting platform[0.50 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.79,Aspiration rest,1.79,4FS,2008-03-27 08:00:00,3d,3.0,4 Telescope lifting platform[0.50 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.80,Filter ECO-VAR,1.80,6FS,2008-03-28 08:00:00,3d,3.0,4 Telescope lifting platform[0.50 #1];5 Scherenhubbuhne[0.50 #1],0.0,0.0,0.0,80,100,120
+C2012-16_1.81,Connection aspiration system,1.81,17FS;8FS;9FS;7FS,2008-04-08 08:00:00,3d,3.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.82,Electrical installation,1.82,14FS;15FS;37FS;44FS;56FS;57FS;58FS;63FS;70FS;73FS;74FS;11FS;21FS,2008-05-29 08:00:00,5d,5.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.83,Test installation cold,1.83,82FS;10FS,2008-06-12 08:00:00,5d,5.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.84,Test installation with material,1.84,83FS;19FS,2008-06-19 08:00:00,5d,5.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.85,Installation of central cabinet,1.85,,2008-02-25 08:00:00,4d,4.0,,0.0,0.0,0.0,80,100,120
+C2012-16_1.86,Electrical cables for Trafo and NSHV from power grid,1.86,85FS,2008-02-29 08:00:00,4d,4.0,,0.0,0.0,0.0,80,100,120

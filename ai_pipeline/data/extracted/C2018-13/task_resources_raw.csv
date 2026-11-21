@@ -1,0 +1,32 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,2,Team[5.00 #5],Team,5.0,5,Labour
+7,4,Team[0.00 #5],Team,0.0,5,Labour
+8,5,Team[2.00 #5],Team,2.0,5,Labour
+9,6,Team,Team,1.0,,Labour
+10,7,Team,Team,1.0,,Labour
+11,8,Team,Team,1.0,,Labour
+13,10,Team[3.00 #5],Team,3.0,5,Labour
+14,11,Team,Team,1.0,,Labour
+15,12,Team,Team,1.0,,Labour
+17,14,Volunteers[5.00 #10],Volunteers,5.0,10,Labour
+18,15,Team,Team,1.0,,Labour
+18,15,Volunteers[10.00 #10],Volunteers,10.0,10,Labour
+20,17,Volunteers[4.00 #10],Volunteers,4.0,10,Labour
+21,18,Volunteers[5.00 #10],Volunteers,5.0,10,Labour
+23,20,Volunteers[6.00 #10],Volunteers,6.0,10,Labour
+24,21,Team[5.00 #5],Team,5.0,5,Labour
+25,22,Team[2.00 #5],Team,2.0,5,Labour
+25,22,Volunteers[6.00 #10],Volunteers,6.0,10,Labour
+26,23,Volunteers[5.00 #10],Volunteers,5.0,10,Labour
+27,24,Team,Team,1.0,,Labour
+29,26,Team[2.00 #5],Team,2.0,5,Labour
+29,26,Volunteers[4.00 #10],Volunteers,4.0,10,Labour
+30,27,Team[5.00 #5],Team,5.0,5,Labour
+30,27,Volunteers[10.00 #10],Volunteers,10.0,10,Labour
+31,28,Team,Team,1.0,,Labour
+31,28,Volunteers[10.00 #10],Volunteers,10.0,10,Labour
+32,29,Volunteers[5.00 #10],Volunteers,5.0,10,Labour
+33,30,Team[5.00 #5],Team,5.0,5,Labour
+33,30,Volunteers[10.00 #10],Volunteers,10.0,10,Labour
+34,31,Volunteers[4.00 #10],Volunteers,4.0,10,Labour
+35,32,Volunteers[5.00 #10],Volunteers,5.0,10,Labour

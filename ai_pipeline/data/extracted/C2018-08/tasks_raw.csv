@@ -1,0 +1,24 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+6,1,Survey target audience,1.1.1.1,,FS2;FS3,2019-01-07 08:00:00,2019-01-07 08:00:00,dd/mm/yyyy\ h:mm,value,20d,Marketing Expert[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,3817.6,0,3817.6
+7,2,Payment method,1.1.1.2,1FS,FS7,2019-02-04 08:00:00,2019-02-04 08:00:00,dd/mm/yyyy\ h:mm,value,10d,Marketing Expert;Business engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2090.4,0,2090.4
+8,3,Price setting,1.1.1.3,1FS;9FS;11FS,FS16,2019-10-14 08:00:00,2019-10-14 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Marketing Expert;Business engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1045.2,0,1045.2
+10,4,Grid research,1.1.2.1,,FS5;FS36,2019-01-07 08:00:00,2019-01-07 08:00:00,dd/mm/yyyy\ h:mm,value,80d,Business engineer[3.00 #3],0,0,80,100,120,FF9BBB59,FF9BBB59,1,27264.0,0,27264.0
+11,5,Research docks/bikes,1.1.2.2,4FS,FS9,2019-04-29 08:00:00,2019-04-29 08:00:00,dd/mm/yyyy\ h:mm,value,20d,Business engineer[3.00 #3],0,0,80,100,120,FF9BBB59,FF9BBB59,1,6816.0,0,6816.0
+12,36,Sponsoring,1.1.2.3,4FS,FS9,2019-04-29 08:00:00,2019-04-29 08:00:00,dd/mm/yyyy\ h:mm,value,60d,Marketing Expert[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,11452.8,0,11452.8
+13,6,Research cars,1.1.2.4,,FS11,2019-01-07 08:00:00,2019-01-07 08:00:00,dd/mm/yyyy\ h:mm,value,20d,Business engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2272.0,0,2272.0
+16,7,Payment system development,1.2.1.1,2FS,FS8,2019-02-18 08:00:00,2019-02-18 08:00:00,dd/mm/yyyy\ h:mm,value,30d,Business engineer;Software engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,7089.6,0,7089.6
+17,8,App development,1.2.1.2,7FS,FS14,2019-04-01 08:00:00,2019-04-01 08:00:00,dd/mm/yyyy\ h:mm,value,40d,Software engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,4908.8,0,4908.8
+19,9,Tendering docks/bikes,1.2.2.1,5FS;36FS,FS10;FS3,2019-07-22 08:00:00,2019-07-22 08:00:00,dd/mm/yyyy\ h:mm,value,60d,Business engineer[2.00 #3],0,0,80,100,120,FF9BBB59,FF9BBB59,1,13632.0,0,13632.0
+20,10,Manufacturing docks/bikes,1.2.2.2,9FS,FS15,2019-10-14 08:00:00,2019-10-14 08:00:00,dd/mm/yyyy\ h:mm,value,120d,,5000000,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,5000000.0
+21,11,Tendering cars,1.2.2.3,6FS,FS27;FS3,2019-02-04 08:00:00,2019-02-04 08:00:00,dd/mm/yyyy\ h:mm,value,60d,Business engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,6816.0,0,6816.0
+22,27,Manufacturing cars,1.2.2.4,11FS,FS16,2019-04-29 08:00:00,2019-04-29 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,40000,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,40000.0
+24,12,Mainenance shop and office,1.2.3.1,,FS35,2019-01-07 08:00:00,2019-01-07 08:00:00,dd/mm/yyyy\ h:mm,value,120d,Business engineer,250000,0,80,100,120,FF9BBB59,FF9BBB59,1,13632.0,0,263632.0
+25,35,Helpdesk,1.2.3.2,12FS,FS16,2019-06-24 08:00:00,2019-06-24 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Marketing Expert,0,0,80,100,120,FF9BBB59,FF9BBB59,1,477.2,0,477.2
+27,13,Marketing campaign 1,1.2.4.1,16SF-2w,,2019-09-02 08:00:00,2019-09-02 08:00:00,dd/mm/yyyy\ h:mm,value,150d,Marketing Expert[2.00 #2],20000,0,80,100,120,FF9BBB59,FF9BBB59,1,28632.0,0,48632.0
+30,14,Software testing,1.3.1.1,8FS,FS16,2019-05-27 08:00:00,2019-05-27 08:00:00,dd/mm/yyyy\ h:mm,value,20d,Software engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2454.4,0,2454.4
+31,15,Installation docks,1.3.1.2,10FS,FS16,2020-03-30 08:00:00,2020-03-30 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,4800,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,4800.0
+33,16,Soft launch,1.3.2.1,14FS;3FS;15FS;27FS;35FS,FS32;SS17+4w;SS18+4w;SF13-2w,2020-04-13 08:00:00,2020-04-13 08:00:00,dd/mm/yyyy\ h:mm,value,60d,Business engineer,100800,0,80,100,120,FF9BBB59,FF9BBB59,1,6816.0,0,107616.0
+34,17,Hardware adjustments,1.3.2.2,16SS+4w,FS32,2020-05-11 08:00:00,2020-05-11 08:00:00,dd/mm/yyyy\ h:mm,value,15d,Business engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1704.0,0,1704.0
+35,18,Software adjustments,1.3.2.3,16SS+4w,FS32,2020-05-11 08:00:00,2020-05-11 08:00:00,dd/mm/yyyy\ h:mm,value,20d,Business engineer;Software engineer,0,0,80,100,120,FF9BBB59,FF9BBB59,1,4726.4,0,4726.4
+37,19,Marketing campaign 2,1.3.3.1,32SS-14w,,2020-03-30 08:00:00,2020-03-30 08:00:00,dd/mm/yyyy\ h:mm,value,70d,Marketing Expert[2.00 #2],15000,0,80,100,120,FF9BBB59,FF9BBB59,1,13361.6,0,28361.6
+39,32,Launching event,1.3.4.1,16FS;17FS;18FS,SS19-14w,2020-07-06 08:00:00,2020-07-06 08:00:00,dd/mm/yyyy\ h:mm,value,3d,Marketing Expert[2.00 #2];Business engineer[3.00 #3];Software engineer,20000,0,80,100,120,FF9BBB59,FF9BBB59,1,1963.2,0,21963.2

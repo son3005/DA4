@@ -1,0 +1,25 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2011-11_1.1.1,Determine the location (A),1.1.1,,2011-08-27 08:00:00,1d,1.0,Team[5.00 #5],400.0,0.0,0.0,80,100,120
+C2011-11_1.1.2,Hand in document for using Grand Place (W),1.1.2,1FS,2011-08-28 08:00:00,1d,1.0,Team,80.0,0.0,0.0,80,100,120
+C2011-11_1.1.3,Look for a big enough car park (M),1.1.3,23FS+25w 5d,2012-04-04 11:00:00,1d,1.0,Team,80.0,0.0,0.0,80,100,120
+C2011-11_1.1.4,Make a map of the Grand Place (B),1.1.4,23FS+25w 5d,2012-04-02 11:00:00,2d,2.0,Team,160.0,0.0,0.0,80,100,120
+C2011-11_1.2.1,Look for potential exhibitors (C),1.2.1,23FS+25w 5d,2012-02-25 08:00:00,7d,7.0,Team[5.00 #5],2800.0,0.0,0.0,80,100,120
+C2011-11_1.2.2,Contacting chefs (D),1.2.2,3FS,2012-03-03 08:00:00,50d,50.0,Team[4.00 #5],16000.0,0.0,0.0,80,100,120
+C2011-11_1.3.1,Look for some safety guards (V),1.3.1,2FS,2012-04-25 15:00:00,7d,7.0,Team,560.0,0.0,0.0,80,100,120
+C2011-11_1.3.2,Make a blueprint of the safety plan (E),1.3.2,2FS,2012-04-22 15:00:00,1d,1.0,Team,80.0,0.0,0.0,80,100,120
+C2011-11_1.3.3,"Make appointment with city council, police and fire brigade (F)",1.3.3,5FS,2012-04-23 15:00:00,1d,1.0,Team,80.0,0.0,0.0,80,100,120
+C2011-11_1.3.4,"Draft a safety plan, get it approved from city (G)",1.3.4,6FS,2012-04-24 15:00:00,1d,1.0,Team[2.00 #5],160.0,0.0,0.0,80,100,120
+C2011-11_1.4.1,Get licenses of SABAM and ‘Billijke vergoeding' (H),1.4.1,23FS+25w 5d,2012-04-25 15:00:00,1d,1.0,Team,80.0,0.0,0.0,80,100,120
+C2011-11_1.5.1,Look for food and drink stands (N),1.5.1,4FS;7FS,2012-05-31 08:00:00,7d,7.0,Team,560.0,0.0,0.0,80,100,120
+C2011-11_1.5.2,Contact a brewer for drinks and refrigerators (O),1.5.2,7FS,2012-05-31 08:00:00,5d,5.0,Team,400.0,0.0,0.0,80,100,120
+C2011-11_1.5.3,Reserve two generators (P),1.5.3,7FS,2012-05-06 08:00:00,3d,3.0,Team,240.0,0.0,0.0,80,100,120
+C2011-11_1.5.4,Looking for the tableware (Q),1.5.4,7FS,2012-05-06 08:00:00,6d,6.0,Team,480.0,0.0,0.0,80,100,120
+C2011-11_1.5.5,The search for the restrooms (R),1.5.5,7FS,2012-05-06 08:00:00,3d,3.0,Team,240.0,0.0,0.0,80,100,120
+C2011-11_1.5.6,Look for appropriate decoration (U),1.5.6,7FS,2012-05-06 08:00:00,25d,25.0,Team,2000.0,0.0,0.0,80,100,120
+C2011-11_1.6.1,Think about sponsor deals (J),1.6.1,,2012-02-23 15:00:00,1d,1.0,Team[5.00 #5],400.0,0.0,0.0,80,100,120
+C2011-11_1.6.2,Recruitment of sponsors (I),1.6.2,10FS;23FS+25w 5d,2012-03-03 08:00:00,28d,28.0,Team,2240.0,0.0,0.0,80,100,120
+C2011-11_1.7.1,"Design a flyer, a poster, an event guide and website (K)",1.7.1,2FS;13FS;9FS;4FS,2012-04-22 08:00:00,14d,14.0,Team[2.00 #5],2240.0,0.0,0.0,80,100,120
+C2011-11_1.7.2,Send our designs to the printing house (L),1.7.2,11FS,2012-05-06 08:00:00,21d,21.0,Team,1680.0,0.0,0.0,80,100,120
+C2011-11_1.7.3,Distribute posters and flyers (S),1.7.3,20FS;12FS,2012-05-27 08:00:00,25d,25.0,volunteers[20.00 #20];Team[3.00 #5],6000.0,0.0,0.0,80,100,120
+C2011-11_1.8,Search volunteers (T),1.8,,2012-02-21 15:00:00,2d,2.0,Team[5.00 #5],800.0,0.0,0.0,80,100,120
+C2011-11_1.9,End,1.9,15FS;16FS;17FS;18FS;21FS;14FS;8FS;19FS;22FS,2012-06-21 08:00:00,2h,0.25,,0.0,0.0,0.0,80,100,120

@@ -1,0 +1,18 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2015-21_1.1.1,project management,1.1.1,,2014-03-17 08:00:00,1d,1.0,Employee A,720.0,0.0,0.0,80,100,120
+C2015-21_1.1.2,validation and support,1.1.2,1FS,2014-03-31 08:00:00,2h,0.25,Employee B,150.0,0.0,0.0,80,100,120
+C2015-21_1.1.3,validation and support,1.1.3,1FS,2014-03-31 08:00:00,1h,0.125,Employee C,75.0,0.0,0.0,80,100,120
+C2015-21_1.1.4,validation and support,1.1.4,1FS,2014-03-31 08:00:00,1h,0.125,Employee D,75.0,0.0,0.0,80,100,120
+C2015-21_1.2.1,analysis - business analysis,1.2.1,,2014-03-17 08:00:00,4h,0.5,Employee C,300.0,0.0,0.0,80,100,120
+C2015-21_1.2.2,analysis validated,1.2.2,5FS,2014-03-18 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-21_1.3.1,design - integration (mapping),1.3.1,,2014-03-17 08:00:00,4h,0.5,Employee E,300.0,0.0,0.0,80,100,120
+C2015-21_1.3.2,design - user interface design,1.3.2,,2014-03-17 08:00:00,1d,1.0,Employee D,600.0,0.0,0.0,80,100,120
+C2015-21_1.3.3,design validated,1.3.3,7FS;8FS;6FS,2014-03-24 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-21_1.4.1,development - coding,1.4.1,9FS,2014-03-24 08:00:00,1d,1.0,Employee F,600.0,0.0,0.0,80,100,120
+C2015-21_1.4.2,development - technical assembly,1.4.2,9FS,2014-03-24 08:00:00,4h,0.5,Employee D,300.0,0.0,0.0,80,100,120
+C2015-21_1.5.1,test ICT - test coordination,1.5.1,16FS,2014-03-31 08:00:00,4h,0.5,Employee B,300.0,0.0,0.0,80,100,120
+C2015-21_1.5.2,test ICT - test preparation,1.5.2,,2014-03-24 08:00:00,4h,0.5,Employee H,300.0,0.0,0.0,80,100,120
+C2015-21_1.5.3,test ICT - test execution,1.5.3,16FS,2014-03-31 08:00:00,4h,0.5,Employee H,300.0,0.0,0.0,80,100,120
+C2015-21_1.5.4,ICT test completed,1.5.4,19FS,2014-04-08 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-21_1.6.1,full handover,1.6.1,,2014-04-08 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-21_1.6.2,go live,1.6.2,20FS;21FS;9FS;6FS,2014-05-07 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120

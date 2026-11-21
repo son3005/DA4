@@ -1,0 +1,13 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Employee A,Renewable,1,0,75,4;6;25;,9150
+4,2,Employee B,Renewable,1,0,75,2;,900
+5,3,Employee C,Renewable,1,0,75,3;,600
+6,4,Employee D,Renewable,1,0,75,,0
+7,5,Employee E,Renewable,1,0,75,7;10;15;,1800
+8,6,Employee F,Renewable,1,0,75,12;13;14;16;26;,7950
+9,7,Employee G,Renewable,1,0,75,5;,2325
+10,8,Employee H,Renewable,1,0,75,8;,300
+11,9,Employee I,Renewable,1,0,90,1;,17730
+12,10,Employee J,Renewable,1,0,75,27;,675
+13,11,Employee K,Renewable,1,0,75,18;37;20;,2325
+14,12,Employee L,Renewable,1,0,75,38;,375

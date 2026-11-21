@@ -1,0 +1,14 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2015-14_R1,Employee A,Renewable,1,0.0,75.0,1.0
+C2015-14_R2,Employee B,Renewable,1,0.0,75.0,1.0
+C2015-14_R3,Employee C,Renewable,1,0.0,75.0,1.0
+C2015-14_R4,Employee D,Renewable,1,0.0,75.0,1.0
+C2015-14_R5,Employee E,Renewable,1,0.0,75.0,1.0
+C2015-14_R6,Employee F,Renewable,1,0.0,90.0,1.0
+C2015-14_R7,Employee G,Renewable,1,0.0,75.0,1.0
+C2015-14_R8,Employee H,Renewable,1,0.0,75.0,1.0
+C2015-14_R9,Employee I,Renewable,1,0.0,75.0,1.0
+C2015-14_R10,Employee J,Renewable,1,0.0,75.0,1.0
+C2015-14_R11,Employee K,Renewable,1,0.0,75.0,1.0
+C2015-14_R12,Employee L,Renewable,1,0.0,75.0,1.0
+C2015-14_R13,Employee M,Renewable,1,0.0,75.0,1.0

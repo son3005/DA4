@@ -1,0 +1,28 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2015-28_1.1.1,start implementatie project,1.1.1,,2013-06-11 08:00:00,1d 4h,1.5,developer,1050.0,0.0,0.0,80,100,120
+C2015-28_1.1.2,project management plan inclusief acceptatiecriteria,1.1.2,,2013-05-24 13:00:00,34d 4h,34.5,project manager,31050.0,0.0,0.0,80,100,120
+C2015-28_1.2.1,start functionele analyse/wireframes,1.2.1,,2013-05-24 08:00:00,14d,14.0,senior consultant,11200.0,0.0,0.0,80,100,120
+C2015-28_1.2.2,deliverable wireframes Amplexor,1.2.2,,2013-07-16 08:00:00,25d,25.0,senior consultant,20000.0,0.0,0.0,80,100,120
+C2015-28_1.2.3,functioneel & technisch ontwerp,1.2.3,8SF;3FS,2013-08-12 13:00:00,14d 4h,14.5,senior consultant,11600.0,0.0,0.0,80,100,120
+C2015-28_1.2.4,volledige oplevering HIG,1.2.4,,2013-09-18 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-28_1.3.1,installatie en algemene opzet,1.3.1,,2013-08-07 08:00:00,13d,13.0,senior developer,9750.0,0.0,0.0,80,100,120
+C2015-28_1.3.2.1,"WCM-luik: search, inloggen, infotheek, basisrechten, ...",1.3.2.1,4FS,2013-08-29 08:00:00,45d,45.0,developer;extra developer,63000.0,0.0,0.0,80,100,120
+C2015-28_1.3.3.1,deploy 1 naar ACC-omgeving,1.3.3.1,8FS,2013-10-31 08:00:00,1d,1.0,developer,700.0,0.0,0.0,80,100,120
+C2015-28_1.3.3.2,deploy 2 naar ACC-omgeving,1.3.3.2,9FS,2013-11-25 08:00:00,1d,1.0,developer,700.0,0.0,0.0,80,100,120
+C2015-28_1.3.3.3,rework,1.3.3.3,10FS,2013-12-06 08:00:00,4d 4h,4.5,developer,3150.0,0.0,0.0,80,100,120
+C2015-28_1.3.3.4,deploy 3 naar ACC-omgeving,1.3.3.4,,2013-12-17 08:00:00,1d,1.0,developer,700.0,0.0,0.0,80,100,120
+C2015-28_1.3.3.5,acceptatie release 1 - einde testfase,1.3.3.5,,2014-01-17 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-28_1.3.3.6,deploy 4 naar ACC-omgeving,1.3.3.6,12FS,2014-01-13 08:00:00,4d 4h,4.5,senior developer,3375.0,0.0,0.0,80,100,120
+C2015-28_1.3.3.7,installatie PROD-server,1.3.3.7,,2014-01-17 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-28_1.3.3.8,start authoring door klant (alleen site),1.3.3.8,,2014-01-20 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-28_1.3.4.1,"productie installed, deploy 4 ook naar PROD-omgeving",1.3.4.1,,2014-01-17 08:00:00,1d,1.0,senior developer,750.0,0.0,0.0,80,100,120
+C2015-28_1.3.4.2,bugfixing + 'profielbeheer aanmaken',1.3.4.2,17FS,2014-01-31 08:00:00,1d,1.0,developer,700.0,0.0,0.0,80,100,120
+C2015-28_1.3.4.3,deploy 5 naar ACC,1.3.4.3,14FS,2014-01-31 08:00:00,1d,1.0,developer,700.0,0.0,0.0,80,100,120
+C2015-28_1.3.4.4,release januari,1.3.4.4,13FS,2014-01-31 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-28_1.3.5.1,ontwikkeling release 2,1.3.5.1,,2014-01-22 08:00:00,27d,27.0,developer,18900.0,0.0,0.0,80,100,120
+C2015-28_1.3.5.2,extra deploy (CR1),1.3.5.2,19FS,2014-02-27 08:00:00,1d,1.0,senior developer,750.0,0.0,0.0,80,100,120
+C2015-28_1.3.5.3,release februari,1.3.5.3,21FS,2014-02-28 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-28_1.3.5.4,testfase,1.3.5.4,,2013-12-16 08:00:00,25d,25.0,senior developer,18750.0,0.0,0.0,80,100,120
+C2015-28_1.3.5.5,rework,1.3.5.5,,2013-12-17 08:00:00,29d,29.0,senior developer,21750.0,0.0,0.0,80,100,120
+C2015-28_1.3.5.6,deploy 6 naar PROD-omgeving,1.3.5.6,22FS,2014-02-28 08:00:00,1d,1.0,developer,700.0,0.0,0.0,80,100,120
+C2015-28_1.4.1,uiterste deadline - officiële voorstelling,1.4.1,,2014-03-03 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120

@@ -1,0 +1,50 @@
+task_id,task_name,wbs,baseline_start,duration_hours,resource_cost,fixed_cost,variable_cost,is_crashable,total_direct_cost
+C2011-07_1.1.1,Compose survey for the staff,1.1.1,2010-01-01T08:00:00,4.0,125.12,0.0,0.0,True,125.12
+C2011-07_1.1.2,Brainstorming and filling in the survey,1.1.2,2010-01-11T13:00:00,2.0,5137.28,0.0,0.0,True,5137.28
+C2011-07_1.1.3,Collecting and analyzing the surveys,1.1.3,2010-03-02T08:00:00,8.0,250.24,0.0,0.0,True,250.24
+C2011-07_1.2.1,"Get-together PC, ICT committee & board",1.2.1,2010-03-03T08:00:00,4.0,2416.32,0.0,0.0,True,2416.32
+C2011-07_1.2.2,Enrollment of the meeting,1.2.2,2010-03-03T15:00:00,2.0,62.56,0.0,0.0,True,62.56
+C2011-07_1.3.1,Registering the technical requirements,1.3.1,2010-03-04T08:00:00,16.0,942.4,0.0,0.0,True,942.4
+C2011-07_1.3.2,Set-up a detailed budget study,1.3.2,2010-03-22T08:00:00,16.0,500.48,0.0,0.0,True,500.48
+C2011-07_1.3.3,Putting together the formal document,1.3.3,2010-04-14T08:00:00,24.0,750.72,0.0,0.0,True,750.72
+C2011-07_1.4.1,Research suppliers transport systems,1.4.1,2010-04-19T08:00:00,24.0,750.72,0.0,0.0,True,750.72
+C2011-07_1.4.2,Meeting with board for final proposal,1.4.2,2010-04-30T13:00:00,4.0,1974.4,0.0,0.0,True,1974.4
+C2011-07_1.4.3,Contacting suppliers and sending proposal,1.4.3,2010-05-17T08:00:00,16.0,500.48,0.0,0.0,True,500.48
+C2011-07_1.5.1,Analyzing the received offers,1.5.1,2010-06-09T08:00:00,24.0,750.72,0.0,0.0,True,750.72
+C2011-07_1.5.2,Presentation to board & ICT staff,1.5.2,2010-07-12T08:00:00,8.0,4832.64,0.0,0.0,True,4832.64
+C2011-07_1.5.3,Collecting and registering comments on offers,1.5.3,2010-08-03T08:00:00,8.0,250.24,0.0,0.0,True,250.24
+C2011-07_1.5.4,Taking final decision and contacting supplier,1.5.4,2010-09-15T08:00:00,16.0,500.48,0.0,0.0,True,500.48
+C2011-07_1.6.1,Discussing project development with supplier,1.6.1,2010-09-17T08:00:00,24.0,750.72,0.0,0.0,True,750.72
+C2011-07_1.6.2,Discussing project development with board,1.6.2,2010-11-15T13:00:00,4.0,1863.92,0.0,0.0,True,1863.92
+C2011-07_1.6.3,Final agreement with supplier,1.6.3,2010-12-28T08:00:00,16.0,500.48,0.0,0.0,True,500.48
+C2011-07_1.7.1,Signing contract,1.7.1,2010-12-30T08:00:00,4.0,373.52,55000.0,0.0,True,55373.52
+C2011-07_1.8.1,Meeting with ICT committee,1.8.1,2010-04-26T08:00:00,16.0,2710.08,0.0,0.0,True,2710.08
+C2011-07_1.8.2,Contacting Siemens and sending proposal,1.8.2,2010-05-07T08:00:00,24.0,750.72,0.0,0.0,True,750.72
+C2011-07_1.9.1,Discussing project development with supplier,1.9.1,2010-05-26T08:00:00,16.0,500.48,0.0,0.0,True,500.48
+C2011-07_1.9.2,Discussing progress with board,1.9.2,2010-06-04T08:00:00,2.0,931.96,0.0,0.0,True,931.96
+C2011-07_1.9.3,Discussing progress with ICT committee,1.9.3,2010-06-08T10:00:00,4.0,677.52,0.0,0.0,True,677.52
+C2011-07_1.9.4,Final agreement with supplier,1.9.4,2010-06-14T08:00:00,4.0,125.12,0.0,0.0,True,125.12
+C2011-07_1.10.1,Signing contract,1.10.1,2010-06-14T13:00:00,4.0,373.52,18120.0,0.0,True,18493.52
+C2011-07_1.11.1,Information session,1.11.1,2011-01-06T08:00:00,2.0,1208.16,0.0,0.0,True,1208.16
+C2011-07_1.11.2,Explanation project implementation to staff,1.11.2,2011-01-06T15:00:00,2.0,5199.84,0.0,0.0,True,5199.84
+C2011-07_1.12.1,Installation transport system,1.12.1,2011-01-07T08:00:00,48.0,2651.52,0.0,0.0,True,2651.52
+C2011-07_1.12.2,Installation DACS,1.12.2,2011-01-07T08:00:00,48.0,2651.52,0.0,0.0,True,2651.52
+C2011-07_1.13.1,Training coordinator,1.13.1,2011-01-10T08:00:00,8.0,250.24,1000.0,0.0,True,1250.24
+C2011-07_1.13.2,Train de trainer,1.13.2,2011-01-11T08:00:00,8.0,250.24,1000.0,0.0,True,1250.24
+C2011-07_1.13.3,Training rapportage,1.13.3,2011-06-21T08:00:00,8.0,250.24,500.0,0.0,True,750.24
+C2011-07_1.14.1,Surveying the required functionalities,1.14.1,2011-01-07T08:00:00,8.0,4533.76,0.0,0.0,True,4533.76
+C2011-07_1.14.2,Creating codes,1.14.2,2011-02-11T08:00:00,16.0,942.4,0.0,0.0,True,942.4
+C2011-07_1.15.1,Registration data about employees,1.15.1,2011-01-17T08:00:00,32.0,1000.96,0.0,0.0,True,1000.96
+C2011-07_1.15.2,Registration hospital data,1.15.2,2011-02-15T08:00:00,48.0,1501.44,0.0,0.0,True,1501.44
+C2011-07_1.16.1,Training team 1,1.16.1,2011-02-24T08:00:00,16.0,4784.0,0.0,0.0,True,4784.0
+C2011-07_1.16.2,Training team 2,1.16.2,2011-02-28T08:00:00,16.0,4784.0,0.0,0.0,True,4784.0
+C2011-07_1.16.3,Training team 3,1.16.3,2011-03-02T08:00:00,16.0,9008.64,0.0,0.0,True,9008.64
+C2011-07_1.16.4,Training team 4,1.16.4,2011-03-04T08:00:00,16.0,8508.16,0.0,0.0,True,8508.16
+C2011-07_1.16.5,Training team 5,1.16.5,2011-03-08T08:00:00,16.0,8508.16,0.0,0.0,True,8508.16
+C2011-07_1.16.6,Training team 6,1.16.6,2011-03-10T08:00:00,16.0,8508.16,0.0,0.0,True,8508.16
+C2011-07_1.17.1,Check-up by PC,1.17.1,2011-02-23T08:00:00,8.0,250.24,0.0,0.0,True,250.24
+C2011-07_1.17.2,Check-up by ICT committee,1.17.2,2011-03-10T08:00:00,8.0,1104.8,0.0,0.0,True,1104.8
+C2011-07_1.18.1,Live pilot period,1.18.1,2011-03-14T08:00:00,568.0,0.0,500.0,0.0,True,500.0
+C2011-07_1.19.1,Discussing project with board,1.19.1,2011-06-22T08:00:00,2.0,931.96,0.0,0.0,True,931.96
+C2011-07_1.19.2,Discussing project with head nurses,1.19.2,2011-06-28T13:00:00,4.0,8257.92,0.0,0.0,True,8257.92
+C2011-07_1.19.3,Enrollment of the entire project,1.19.3,2011-06-29T08:00:00,8.0,250.24,0.0,0.0,True,250.24

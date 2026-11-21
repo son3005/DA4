@@ -1,0 +1,11 @@
+﻿task_id,duration_factor,expected_delay,uncertainty_sigma,label_source
+C2018-07_1.1.1,0.9573,0.0,3.6254,simulated_draw
+C2018-07_1.1.2,1.0431,7.2434,6.8955,simulated_draw
+C2018-07_1.1.3,1.0456,11.2522,7.9939,simulated_draw
+C2018-07_1.1.4,1.0584,3.2714,2.4511,simulated_draw
+C2018-07_1.1.5,0.9899,2.7866,3.2874,simulated_draw
+C2018-07_1.2.1,0.9591,7.6554,9.1402,simulated_draw
+C2018-07_1.2.2,0.8836,0.0,5.3287,simulated_draw
+C2018-07_1.2.3,0.962,0.0,1.9343,simulated_draw
+C2018-07_1.3.1,0.9248,0.0,6.4289,simulated_draw
+C2018-07_1.3.2,1.0563,5.975,2.8722,simulated_draw

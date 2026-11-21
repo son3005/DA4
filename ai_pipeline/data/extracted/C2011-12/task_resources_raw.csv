@@ -1,0 +1,35 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+10,6,team VDW[4.00 #8],team VDW,4.0,8,Labour
+12,17,team VDW,team VDW,1.0,,Labour
+13,69,team VDW,team VDW,1.0,,Labour
+14,18,team VDW[3.00 #8],team VDW,3.0,8,Labour
+15,21,team VDW[3.00 #8],team VDW,3.0,8,Labour
+16,23,team VDW[5.00 #8],team VDW,5.0,8,Labour
+18,19,team VDW[4.00 #8],team VDW,4.0,8,Labour
+19,20,team VDW[4.00 #8],team VDW,4.0,8,Labour
+20,22,team VDW[3.00 #8],team VDW,3.0,8,Labour
+21,24,team VDW[4.00 #8],team VDW,4.0,8,Labour
+23,25,team VDW[2.00 #8],team VDW,2.0,8,Labour
+24,26,windows[3.00 #3],windows,3.0,3,Equipment
+25,49,roofing[4.00 #4],roofing,4.0,4,Labour
+27,28,team VDW[5.00 #8],team VDW,5.0,8,Labour
+28,30,plumber,plumber,1.0,,Labour
+29,27,mason,mason,1.0,,Labour
+30,59,heating,heating,1.0,,Equipment
+31,29,electrician,electrician,1.0,,Labour
+32,35,flooring,flooring,1.0,,Equipment
+36,52,plumber,plumber,1.0,,Labour
+37,45,mason,mason,1.0,,Labour
+38,34,chapen[2.00 #3],chapen,2.0,3,Labour
+39,60,heating,heating,1.0,,Equipment
+40,51,electrician,electrician,1.0,,Labour
+42,57,flooring,flooring,1.0,,Equipment
+44,53,plumber,plumber,1.0,,Labour
+45,55,mason,mason,1.0,,Labour
+46,56,chapen,chapen,1.0,,Labour
+47,61,electrician,electrician,1.0,,Labour
+48,54,electrician,electrician,1.0,,Labour
+50,58,flooring,flooring,1.0,,Equipment
+52,32,stucco[3.00 #4],stucco,3.0,4,Labour
+60,39,painter[4.00 #6],painter,4.0,6,Labour
+61,40,furniture[5.00 #5],furniture,5.0,5,Equipment

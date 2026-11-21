@@ -1,0 +1,25 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Herassen,Renewable,100,0,0,6[50.00 Herassen];,0
+4,2,Vergaderkeet,Renewable,1,0,0,6;,0
+5,3,Graafkraan + bestuurder,Renewable,1,0,150,8;10;22;,7200
+6,4,Vrachtwagen,Renewable,1,0,150,8;,3600
+7,5,Paalboorinstallatie + bestuurder,Renewable,1,0,350,9;51;,8400
+8,6,Arbeider,Renewable,20,0,40,8;9[2.00 Arbeider];10[3.00 Arbeider];12[4.00 Arbeider];13[2.00 Arbeider];15[3.00 Arbeider];16[3.00 Arbeider];17[3.00 Arbeider];19[2.00 Arbeider];20[2.00 Arbeider];21;22;23[4.00 Arbeider];24[4.00 Arbeider];25[2.00 Arbeider];26;27[2.00 Arbeider];28[2.00 Arbeider];29[2.00 Arbeider];31[2.00 Arbeider];46[2.00 Arbeider];48[2.00 Arbeider];49[4.00 Arbeider];51[3.00 Arbeider];59[2.00 Arbeider];,40000
+9,7,Montagekraan + bestuurder,Renewable,1,0,250,15;16;17;37;,24000
+10,8,Betonpomp + bediener,Renewable,1,0,75,19;24;,1800
+11,9,Vlindertoestel,Renewable,2,0,10,19;24[2.00 Vlindertoestel];,320
+12,10,Metser,Renewable,1,0,40,26;,960
+13,11,Hoogtewerker,Renewable,12,0,40,15[2.00 Hoogtewerker];16[2.00 Hoogtewerker];17[2.00 Hoogtewerker];37[2.00 Hoogtewerker];38[2.00 Hoogtewerker];39;40;42;43;44;46;52[2.00 Hoogtewerker];54;56;57;58;59;60;61;,20480
+14,12,Verreiker + bestuurder,Renewable,4,0,150,21;27;29;38;39;40;46;51;52;53;55;,19200
+15,13,Dakwerkers,Renewable,3,0,40,32[3.00 Dakwerkers];33[3.00 Dakwerkers];,4800
+16,14,Veiligheidsinstallateur,Renewable,1,0,60,34;,480
+17,15,Staalmonteur,Renewable,4,0,40,36[2.00 Staalmonteur];37[4.00 Staalmonteur];38[2.00 Staalmonteur];39[2.00 Staalmonteur];40[2.00 Staalmonteur];,6400
+18,16,Elektricien,Renewable,3,0,40,42[3.00 Elektricien];,4800
+19,17,Stukadoor,Renewable,1,0,40,48;,960
+20,18,Schilder,Renewable,1,0,40,48;,960
+21,19,Loodgieter,Renewable,5,0,40,43[3.00 Loodgieter];44[2.00 Loodgieter];,3200
+22,20,Techniekers Nut Mixing Station,Renewable,9,0,40,52[3.00 Techniekers Nut Mixing Station];53[3.00 Techniekers Nut Mixing Station];54[2.00 Techniekers Nut Mixing Station];55[2.00 Techniekers Nut Mixing Station];56[2.00 Techniekers Nut Mixing Station];58[2.00 Techniekers Nut Mixing Station];,8320
+23,21,Technieker Automatisering,Renewable,2,0,40,60;,1600
+24,22,Brandtechnicus,Renewable,2,0,40,61[2.00 Brandtechnicus];,1920
+25,23,Pneumatische drilhamer,Renewable,2,0,15,12;,600
+26,24,Chauffagist,Renewable,2,0,40,57[2.00 Chauffagist];,1920

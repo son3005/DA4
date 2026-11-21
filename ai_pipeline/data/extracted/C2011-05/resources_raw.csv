@@ -1,0 +1,7 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,project leader,Renewable,1 #persons,0,100.0,1;2;4;5;20;21;,7200.0
+4,2,procurement manager,Renewable,1 #persons,0,55.0,3;,440.0
+5,3,technician,Renewable,3 #persons,0,46.0,7[2.00 technician];8[3.00 technician];9[3.00 technician];12[3.00 technician];17[3.00 technician];18;20;,30176.0
+6,4,programmer,Renewable,1 #persons,0,80.0,13;17;18;19;,6400.0
+7,5,steeplejack,Renewable,1 #persons,200,0.0,12;,200.0
+8,6,subcontracted technicians,Renewable,9 #persons,0,55.2,10[3.00 subcontracted technicians];11[3.00 subcontracted technicians];14[3.00 subcontracted technicians];15[3.00 subcontracted technicians];16[3.00 subcontracted technicians];,63590.3984375

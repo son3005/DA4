@@ -1,0 +1,101 @@
+# =========================
+# Python / Backend
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+htmlcov/
+.coverage
+venv/
+.venv/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+/lib/
+/lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =========================
+# LaTeX generated files
+# =========================
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.bcf
+*.run.xml
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+dist/
+build/
+.npm/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Database & Logs
+# =========================
+*.db
+*.sqlite3
+*.sql
+!database/*.sql
+!database/**/*.sql
+
+# =========================
+# OS & IDEs generated files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.gemini/brain/
+.gemini/scratch/
+
+# =========================
+# Project Specific
+# =========================
+# Ignore large dataset
+ai_pipeline/data/raw/BPI_Challenge_2019/BPI_Challenge_2019.xes
+
+# Excel lock files
+~$*.xlsx
+
+# Diagnostic temp files
+docs/_diag/
+.codegraph/

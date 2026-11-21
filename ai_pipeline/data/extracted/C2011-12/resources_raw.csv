@@ -1,0 +1,13 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,plumber,Renewable,4 #4,0,36.0,30;52;53;,8640.0
+4,2,electrician,Renewable,4 #4,0,32.0,29;51;61;54;,24320.0
+5,3,team VDW,Renewable,8 #8,0,38.56,6[4.00 team VDW];17;69;18[3.00 team VDW];21[3.00 team VDW];23[5.00 team VDW];19[4.00 team VDW];20[4.00 team VDW];22[3.00 team VDW];24[4.00 team VDW];25[2.00 team VDW];28[5.00 team VDW];,173057.28125
+6,4,mason,Renewable,4 #4,0,40.65,27;45;55;,9756.0
+7,5,heating,Renewable,2 #2,0,43.2,59;60;,13824.0
+8,6,roofing,Renewable,4 #4,0,36.0,49[4.00 roofing];,11520.0
+9,7,windows,Renewable,3 #3,0,38.0,26[3.00 windows];,9120.0
+10,8,flooring,Renewable,4 #4,0,41.56,35;57;58;,19948.80078125
+11,9,chapen,Renewable,3 #3,0,0.0,34[2.00 chapen];56;,0.0
+12,10,stucco,Renewable,4 #4,0,41.38,32[3.00 stucco];,14896.80078125
+13,11,painter,Renewable,6 #6,0,35.0,39[4.00 painter];,16800.0
+14,12,furniture,Renewable,5 #5,0,42.0,40[5.00 furniture];,8400.0

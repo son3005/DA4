@@ -1,0 +1,46 @@
+{
+  "provenance_summary": {
+    "dataset": "DSLIB-88 Construction Portfolio (88 Projects, 3,118 Activities)",
+    "provenance_type": "Semi-Synthetic: Observed topological networks (DSLIB logic/tasks) combined with calibrated Monte Carlo forward simulation under 4-parameter Beta-PERT distributions.",
+    "random_seed": 42,
+    "monte_carlo_iterations": 500,
+    "distribution": "Beta-PERT(a, m, b, lambda=4.0)",
+    "rationale": "Real-world project archives record planned durations and network topology but lack dense task-level operational execution traces. Standard construction engineering practice applies Beta-PERT CPM simulation to establish rigorous operational targets without data leakage."
+  },
+  "targets": {
+    "duration_factor": {
+      "symbol": "alpha_i",
+      "source_variables": [
+        "optimistic_duration",
+        "most_probable_duration",
+        "pessimistic_duration",
+        "duration_hours"
+      ],
+      "mathematical_formula": "alpha_i = (1 / N_sim) * sum_{s=1}^{N_sim} (d_{i,s}^{sim} / max(d_i^{base}, 0.1))",
+      "unit": "Dimensionless ratio (typically [0.5, 2.5])",
+      "missing_outlier_handling": "Clamped to min 0.1 hours to prevent zero division. Non-negative.",
+      "classification": "Derived (Stochastic Beta-PERT CPM Forward Simulation)"
+    },
+    "expected_delay": {
+      "symbol": "delta_i",
+      "source_variables": [
+        "simulated_EF_hours",
+        "baseline_EF_hours"
+      ],
+      "mathematical_formula": "delta_i = (1 / N_sim) * sum_{s=1}^{N_sim} max(0, EF_{i,s}^{sim} - EF_i^{base})",
+      "unit": "Hours [h]",
+      "missing_outlier_handling": "Lower bounded at 0.0 h. Activities with no predecessors start at t=0.",
+      "classification": "Derived (Stochastic Topological Path Delay over Precedence DAG)"
+    },
+    "uncertainty_sigma": {
+      "symbol": "sigma_i",
+      "source_variables": [
+        "simulated_delays"
+      ],
+      "mathematical_formula": "sigma_i = sqrt( (1/N_sim) * sum_{s=1}^{N_sim} (delay_{i,s} - delta_i)^2 ) + 1e-4",
+      "unit": "Hours [h]",
+      "missing_outlier_handling": "Epsilon regularization (+1e-4) added to guarantee numerical strictly-positive bounds for Gaussian NLL loss.",
+      "classification": "Derived (Empirical Standard Deviation of Path Delay)"
+    }
+  }
+}

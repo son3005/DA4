@@ -1,0 +1,1213 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+7,3,Laborer[5.00 #60],Laborer,5.0,60,Labour
+7,3,Skipper,Skipper,1.0,,Labour
+7,3,Engineer[3.00 #18],Engineer,3.0,18,Labour
+7,3,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+11,6,Laborer[5.00 #60],Laborer,5.0,60,Labour
+11,6,Skipper,Skipper,1.0,,Labour
+11,6,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+12,7,Laborer[22.00 #60],Laborer,22.0,60,Labour
+12,7,Skipper,Skipper,1.0,,Labour
+12,7,Engineer[6.00 #18],Engineer,6.0,18,Labour
+12,7,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+14,526,Laborer[5.00 #60],Laborer,5.0,60,Labour
+14,526,Skipper[0.50 #4],Skipper,0.5,4,Labour
+14,526,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+14,526,Crane,Crane,1.0,,Equipment
+15,527,Laborer[5.00 #60],Laborer,5.0,60,Labour
+15,527,Skipper[0.50 #4],Skipper,0.5,4,Labour
+15,527,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+15,527,Crane,Crane,1.0,,Equipment
+16,528,Laborer[5.00 #60],Laborer,5.0,60,Labour
+16,528,Skipper[0.50 #4],Skipper,0.5,4,Labour
+16,528,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+16,528,Crane,Crane,1.0,,Equipment
+17,529,Laborer[5.00 #60],Laborer,5.0,60,Labour
+17,529,Skipper[0.50 #4],Skipper,0.5,4,Labour
+17,529,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+17,529,Crane,Crane,1.0,,Equipment
+18,530,Laborer[5.00 #60],Laborer,5.0,60,Labour
+18,530,Skipper[0.50 #4],Skipper,0.5,4,Labour
+18,530,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+18,530,Crane,Crane,1.0,,Equipment
+19,531,Laborer[5.00 #60],Laborer,5.0,60,Labour
+19,531,Skipper[0.50 #4],Skipper,0.5,4,Labour
+19,531,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+19,531,Crane,Crane,1.0,,Equipment
+20,532,Laborer[5.00 #60],Laborer,5.0,60,Labour
+20,532,Skipper[0.50 #4],Skipper,0.5,4,Labour
+20,532,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+20,532,Crane,Crane,1.0,,Equipment
+21,533,Laborer[5.00 #60],Laborer,5.0,60,Labour
+21,533,Skipper[0.50 #4],Skipper,0.5,4,Labour
+21,533,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+21,533,Crane,Crane,1.0,,Equipment
+22,534,Laborer[5.00 #60],Laborer,5.0,60,Labour
+22,534,Skipper[0.50 #4],Skipper,0.5,4,Labour
+22,534,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+22,534,Crane,Crane,1.0,,Equipment
+23,535,Laborer[5.00 #60],Laborer,5.0,60,Labour
+23,535,Skipper[0.50 #4],Skipper,0.5,4,Labour
+23,535,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+23,535,Crane,Crane,1.0,,Equipment
+24,536,Laborer[5.00 #60],Laborer,5.0,60,Labour
+24,536,Skipper[0.50 #4],Skipper,0.5,4,Labour
+24,536,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+24,536,Crane,Crane,1.0,,Equipment
+25,537,Laborer[5.00 #60],Laborer,5.0,60,Labour
+25,537,Skipper[0.50 #4],Skipper,0.5,4,Labour
+25,537,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+25,537,Crane,Crane,1.0,,Equipment
+26,538,Laborer[5.00 #60],Laborer,5.0,60,Labour
+26,538,Skipper[0.50 #4],Skipper,0.5,4,Labour
+26,538,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+26,538,Crane,Crane,1.0,,Equipment
+27,539,Laborer[5.00 #60],Laborer,5.0,60,Labour
+27,539,Skipper[0.50 #4],Skipper,0.5,4,Labour
+27,539,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+27,539,Crane,Crane,1.0,,Equipment
+28,540,Laborer[5.00 #60],Laborer,5.0,60,Labour
+28,540,Skipper[0.50 #4],Skipper,0.5,4,Labour
+28,540,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+28,540,Crane,Crane,1.0,,Equipment
+29,541,Laborer[5.00 #60],Laborer,5.0,60,Labour
+29,541,Skipper[0.50 #4],Skipper,0.5,4,Labour
+29,541,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+29,541,Crane,Crane,1.0,,Equipment
+30,542,Laborer[5.00 #60],Laborer,5.0,60,Labour
+30,542,Skipper[0.50 #4],Skipper,0.5,4,Labour
+30,542,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+30,542,Crane,Crane,1.0,,Equipment
+31,543,Laborer[5.00 #60],Laborer,5.0,60,Labour
+31,543,Skipper[0.50 #4],Skipper,0.5,4,Labour
+31,543,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+31,543,Crane,Crane,1.0,,Equipment
+32,544,Laborer[5.00 #60],Laborer,5.0,60,Labour
+32,544,Skipper[0.50 #4],Skipper,0.5,4,Labour
+32,544,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+32,544,Crane,Crane,1.0,,Equipment
+33,545,Laborer[5.00 #60],Laborer,5.0,60,Labour
+33,545,Skipper[0.50 #4],Skipper,0.5,4,Labour
+33,545,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+33,545,Crane,Crane,1.0,,Equipment
+34,546,Laborer[5.00 #60],Laborer,5.0,60,Labour
+34,546,Skipper[0.50 #4],Skipper,0.5,4,Labour
+34,546,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+34,546,Crane,Crane,1.0,,Equipment
+35,547,Laborer[5.00 #60],Laborer,5.0,60,Labour
+35,547,Skipper[0.50 #4],Skipper,0.5,4,Labour
+35,547,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+35,547,Crane,Crane,1.0,,Equipment
+36,548,Laborer[5.00 #60],Laborer,5.0,60,Labour
+36,548,Skipper[0.50 #4],Skipper,0.5,4,Labour
+36,548,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+36,548,Crane,Crane,1.0,,Equipment
+37,549,Laborer[5.00 #60],Laborer,5.0,60,Labour
+37,549,Skipper[0.50 #4],Skipper,0.5,4,Labour
+37,549,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+37,549,Crane,Crane,1.0,,Equipment
+38,550,Laborer[5.00 #60],Laborer,5.0,60,Labour
+38,550,Skipper[0.50 #4],Skipper,0.5,4,Labour
+38,550,Vessel Maersk[0.50 #1],Vessel Maersk,0.5,1,Equipment
+38,550,Crane,Crane,1.0,,Equipment
+39,12,Laborer[22.00 #60],Laborer,22.0,60,Labour
+39,12,Skipper,Skipper,1.0,,Labour
+39,12,Engineer[6.00 #18],Engineer,6.0,18,Labour
+39,12,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+40,13,Laborer[22.00 #60],Laborer,22.0,60,Labour
+40,13,Skipper,Skipper,1.0,,Labour
+40,13,Engineer[6.00 #18],Engineer,6.0,18,Labour
+40,13,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+41,14,Laborer[22.00 #60],Laborer,22.0,60,Labour
+41,14,Skipper,Skipper,1.0,,Labour
+41,14,Engineer[6.00 #18],Engineer,6.0,18,Labour
+41,14,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+42,196,Laborer[22.00 #60],Laborer,22.0,60,Labour
+42,196,Skipper,Skipper,1.0,,Labour
+42,196,Engineer[6.00 #18],Engineer,6.0,18,Labour
+42,196,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+43,197,Laborer[22.00 #60],Laborer,22.0,60,Labour
+43,197,Skipper,Skipper,1.0,,Labour
+43,197,Engineer[6.00 #18],Engineer,6.0,18,Labour
+43,197,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+44,198,Laborer[22.00 #60],Laborer,22.0,60,Labour
+44,198,Skipper,Skipper,1.0,,Labour
+44,198,Engineer[6.00 #18],Engineer,6.0,18,Labour
+44,198,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+45,199,Laborer[22.00 #60],Laborer,22.0,60,Labour
+45,199,Skipper,Skipper,1.0,,Labour
+45,199,Engineer[6.00 #18],Engineer,6.0,18,Labour
+45,199,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+46,200,Laborer[22.00 #60],Laborer,22.0,60,Labour
+46,200,Skipper,Skipper,1.0,,Labour
+46,200,Engineer[6.00 #18],Engineer,6.0,18,Labour
+46,200,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+47,201,Laborer[22.00 #60],Laborer,22.0,60,Labour
+47,201,Skipper,Skipper,1.0,,Labour
+47,201,Engineer[6.00 #18],Engineer,6.0,18,Labour
+47,201,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+48,202,Laborer[22.00 #60],Laborer,22.0,60,Labour
+48,202,Skipper,Skipper,1.0,,Labour
+48,202,Engineer[6.00 #18],Engineer,6.0,18,Labour
+48,202,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+49,203,Laborer[22.00 #60],Laborer,22.0,60,Labour
+49,203,Skipper,Skipper,1.0,,Labour
+49,203,Engineer[6.00 #18],Engineer,6.0,18,Labour
+49,203,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+50,204,Laborer[22.00 #60],Laborer,22.0,60,Labour
+50,204,Skipper,Skipper,1.0,,Labour
+50,204,Engineer[6.00 #18],Engineer,6.0,18,Labour
+50,204,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+51,205,Laborer[22.00 #60],Laborer,22.0,60,Labour
+51,205,Skipper,Skipper,1.0,,Labour
+51,205,Engineer[6.00 #18],Engineer,6.0,18,Labour
+51,205,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+52,206,Laborer[22.00 #60],Laborer,22.0,60,Labour
+52,206,Skipper,Skipper,1.0,,Labour
+52,206,Engineer[6.00 #18],Engineer,6.0,18,Labour
+52,206,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+53,207,Laborer[22.00 #60],Laborer,22.0,60,Labour
+53,207,Skipper,Skipper,1.0,,Labour
+53,207,Engineer[6.00 #18],Engineer,6.0,18,Labour
+53,207,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+54,208,Laborer[22.00 #60],Laborer,22.0,60,Labour
+54,208,Skipper,Skipper,1.0,,Labour
+54,208,Engineer[6.00 #18],Engineer,6.0,18,Labour
+54,208,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+55,209,Laborer[22.00 #60],Laborer,22.0,60,Labour
+55,209,Skipper,Skipper,1.0,,Labour
+55,209,Engineer[6.00 #18],Engineer,6.0,18,Labour
+55,209,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+56,210,Laborer[22.00 #60],Laborer,22.0,60,Labour
+56,210,Skipper,Skipper,1.0,,Labour
+56,210,Engineer[6.00 #18],Engineer,6.0,18,Labour
+56,210,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+57,211,Laborer[22.00 #60],Laborer,22.0,60,Labour
+57,211,Skipper,Skipper,1.0,,Labour
+57,211,Engineer[6.00 #18],Engineer,6.0,18,Labour
+57,211,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+58,212,Laborer[22.00 #60],Laborer,22.0,60,Labour
+58,212,Skipper,Skipper,1.0,,Labour
+58,212,Engineer[6.00 #18],Engineer,6.0,18,Labour
+58,212,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+59,213,Laborer[22.00 #60],Laborer,22.0,60,Labour
+59,213,Skipper,Skipper,1.0,,Labour
+59,213,Engineer[6.00 #18],Engineer,6.0,18,Labour
+59,213,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+60,214,Laborer[22.00 #60],Laborer,22.0,60,Labour
+60,214,Skipper,Skipper,1.0,,Labour
+60,214,Engineer[6.00 #18],Engineer,6.0,18,Labour
+60,214,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+61,215,Laborer[22.00 #60],Laborer,22.0,60,Labour
+61,215,Skipper,Skipper,1.0,,Labour
+61,215,Engineer[6.00 #18],Engineer,6.0,18,Labour
+61,215,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+62,216,Laborer[22.00 #60],Laborer,22.0,60,Labour
+62,216,Skipper,Skipper,1.0,,Labour
+62,216,Engineer[6.00 #18],Engineer,6.0,18,Labour
+62,216,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+63,217,Laborer[22.00 #60],Laborer,22.0,60,Labour
+63,217,Skipper,Skipper,1.0,,Labour
+63,217,Engineer[6.00 #18],Engineer,6.0,18,Labour
+63,217,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+66,16,Laborer[18.00 #60],Laborer,18.0,60,Labour
+66,16,Skipper,Skipper,1.0,,Labour
+66,16,Engineer[6.00 #18],Engineer,6.0,18,Labour
+66,16,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+67,17,Laborer[20.00 #60],Laborer,20.0,60,Labour
+67,17,Skipper,Skipper,1.0,,Labour
+67,17,Engineer[6.00 #18],Engineer,6.0,18,Labour
+67,17,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+69,162,Laborer[18.00 #60],Laborer,18.0,60,Labour
+69,162,Skipper,Skipper,1.0,,Labour
+69,162,Engineer[6.00 #18],Engineer,6.0,18,Labour
+69,162,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+70,218,Laborer[18.00 #60],Laborer,18.0,60,Labour
+70,218,Skipper,Skipper,1.0,,Labour
+70,218,Engineer[6.00 #18],Engineer,6.0,18,Labour
+70,218,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+71,219,Laborer[18.00 #60],Laborer,18.0,60,Labour
+71,219,Skipper,Skipper,1.0,,Labour
+71,219,Engineer[6.00 #18],Engineer,6.0,18,Labour
+71,219,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+72,220,Laborer[18.00 #60],Laborer,18.0,60,Labour
+72,220,Skipper,Skipper,1.0,,Labour
+72,220,Engineer[6.00 #18],Engineer,6.0,18,Labour
+72,220,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+73,221,Laborer[18.00 #60],Laborer,18.0,60,Labour
+73,221,Skipper,Skipper,1.0,,Labour
+73,221,Engineer[6.00 #18],Engineer,6.0,18,Labour
+73,221,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+74,222,Laborer[18.00 #60],Laborer,18.0,60,Labour
+74,222,Skipper,Skipper,1.0,,Labour
+74,222,Engineer[6.00 #18],Engineer,6.0,18,Labour
+74,222,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+75,223,Laborer[18.00 #60],Laborer,18.0,60,Labour
+75,223,Skipper,Skipper,1.0,,Labour
+75,223,Engineer[6.00 #18],Engineer,6.0,18,Labour
+75,223,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+76,224,Laborer[18.00 #60],Laborer,18.0,60,Labour
+76,224,Skipper,Skipper,1.0,,Labour
+76,224,Engineer[6.00 #18],Engineer,6.0,18,Labour
+76,224,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+77,225,Laborer[18.00 #60],Laborer,18.0,60,Labour
+77,225,Skipper,Skipper,1.0,,Labour
+77,225,Engineer[6.00 #18],Engineer,6.0,18,Labour
+77,225,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+78,226,Laborer[18.00 #60],Laborer,18.0,60,Labour
+78,226,Skipper,Skipper,1.0,,Labour
+78,226,Engineer[6.00 #18],Engineer,6.0,18,Labour
+78,226,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+79,227,Laborer[18.00 #60],Laborer,18.0,60,Labour
+79,227,Skipper,Skipper,1.0,,Labour
+79,227,Engineer[6.00 #18],Engineer,6.0,18,Labour
+79,227,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+80,228,Laborer[18.00 #60],Laborer,18.0,60,Labour
+80,228,Skipper,Skipper,1.0,,Labour
+80,228,Engineer[6.00 #18],Engineer,6.0,18,Labour
+80,228,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+81,229,Laborer[18.00 #60],Laborer,18.0,60,Labour
+81,229,Skipper,Skipper,1.0,,Labour
+81,229,Engineer[6.00 #18],Engineer,6.0,18,Labour
+81,229,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+82,230,Laborer[18.00 #60],Laborer,18.0,60,Labour
+82,230,Skipper,Skipper,1.0,,Labour
+82,230,Engineer[6.00 #18],Engineer,6.0,18,Labour
+82,230,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+83,231,Laborer[18.00 #60],Laborer,18.0,60,Labour
+83,231,Skipper,Skipper,1.0,,Labour
+83,231,Engineer[6.00 #18],Engineer,6.0,18,Labour
+83,231,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+84,232,Laborer[18.00 #60],Laborer,18.0,60,Labour
+84,232,Skipper,Skipper,1.0,,Labour
+84,232,Engineer[6.00 #18],Engineer,6.0,18,Labour
+84,232,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+85,233,Laborer[18.00 #60],Laborer,18.0,60,Labour
+85,233,Skipper,Skipper,1.0,,Labour
+85,233,Engineer[6.00 #18],Engineer,6.0,18,Labour
+85,233,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+86,234,Laborer[18.00 #60],Laborer,18.0,60,Labour
+86,234,Skipper,Skipper,1.0,,Labour
+86,234,Engineer[6.00 #18],Engineer,6.0,18,Labour
+86,234,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+87,235,Laborer[18.00 #60],Laborer,18.0,60,Labour
+87,235,Skipper,Skipper,1.0,,Labour
+87,235,Engineer[6.00 #18],Engineer,6.0,18,Labour
+87,235,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+88,236,Laborer[18.00 #60],Laborer,18.0,60,Labour
+88,236,Skipper,Skipper,1.0,,Labour
+88,236,Engineer[6.00 #18],Engineer,6.0,18,Labour
+88,236,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+89,237,Laborer[18.00 #60],Laborer,18.0,60,Labour
+89,237,Skipper,Skipper,1.0,,Labour
+89,237,Engineer[6.00 #18],Engineer,6.0,18,Labour
+89,237,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+90,238,Laborer[18.00 #60],Laborer,18.0,60,Labour
+90,238,Skipper,Skipper,1.0,,Labour
+90,238,Engineer[6.00 #18],Engineer,6.0,18,Labour
+90,238,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+91,239,Laborer[18.00 #60],Laborer,18.0,60,Labour
+91,239,Skipper,Skipper,1.0,,Labour
+91,239,Engineer[6.00 #18],Engineer,6.0,18,Labour
+91,239,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+92,240,Laborer[18.00 #60],Laborer,18.0,60,Labour
+92,240,Skipper,Skipper,1.0,,Labour
+92,240,Engineer[6.00 #18],Engineer,6.0,18,Labour
+92,240,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+93,241,Laborer[20.00 #60],Laborer,20.0,60,Labour
+93,241,Skipper,Skipper,1.0,,Labour
+93,241,Engineer[6.00 #18],Engineer,6.0,18,Labour
+93,241,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+94,242,Laborer[20.00 #60],Laborer,20.0,60,Labour
+94,242,Skipper,Skipper,1.0,,Labour
+94,242,Engineer[6.00 #18],Engineer,6.0,18,Labour
+94,242,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+95,243,Laborer[20.00 #60],Laborer,20.0,60,Labour
+95,243,Skipper,Skipper,1.0,,Labour
+95,243,Engineer[6.00 #18],Engineer,6.0,18,Labour
+95,243,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+96,244,Laborer[20.00 #60],Laborer,20.0,60,Labour
+96,244,Skipper,Skipper,1.0,,Labour
+96,244,Engineer[6.00 #18],Engineer,6.0,18,Labour
+96,244,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+97,245,Laborer[20.00 #60],Laborer,20.0,60,Labour
+97,245,Skipper,Skipper,1.0,,Labour
+97,245,Engineer[6.00 #18],Engineer,6.0,18,Labour
+97,245,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+98,246,Laborer[20.00 #60],Laborer,20.0,60,Labour
+98,246,Skipper,Skipper,1.0,,Labour
+98,246,Engineer[6.00 #18],Engineer,6.0,18,Labour
+98,246,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+99,247,Laborer[20.00 #60],Laborer,20.0,60,Labour
+99,247,Skipper,Skipper,1.0,,Labour
+99,247,Engineer[6.00 #18],Engineer,6.0,18,Labour
+99,247,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+100,248,Laborer[20.00 #60],Laborer,20.0,60,Labour
+100,248,Skipper,Skipper,1.0,,Labour
+100,248,Engineer[6.00 #18],Engineer,6.0,18,Labour
+100,248,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+101,249,Laborer[20.00 #60],Laborer,20.0,60,Labour
+101,249,Skipper,Skipper,1.0,,Labour
+101,249,Engineer[6.00 #18],Engineer,6.0,18,Labour
+101,249,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+102,250,Laborer[20.00 #60],Laborer,20.0,60,Labour
+102,250,Skipper,Skipper,1.0,,Labour
+102,250,Engineer[6.00 #18],Engineer,6.0,18,Labour
+102,250,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+103,251,Laborer[20.00 #60],Laborer,20.0,60,Labour
+103,251,Skipper,Skipper,1.0,,Labour
+103,251,Engineer[6.00 #18],Engineer,6.0,18,Labour
+103,251,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+104,252,Laborer[20.00 #60],Laborer,20.0,60,Labour
+104,252,Skipper,Skipper,1.0,,Labour
+104,252,Engineer[6.00 #18],Engineer,6.0,18,Labour
+104,252,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+105,253,Laborer[20.00 #60],Laborer,20.0,60,Labour
+105,253,Skipper,Skipper,1.0,,Labour
+105,253,Engineer[6.00 #18],Engineer,6.0,18,Labour
+105,253,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+106,254,Laborer[20.00 #60],Laborer,20.0,60,Labour
+106,254,Skipper,Skipper,1.0,,Labour
+106,254,Engineer[6.00 #18],Engineer,6.0,18,Labour
+106,254,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+107,255,Laborer[20.00 #60],Laborer,20.0,60,Labour
+107,255,Skipper,Skipper,1.0,,Labour
+107,255,Engineer[6.00 #18],Engineer,6.0,18,Labour
+107,255,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+108,256,Laborer[20.00 #60],Laborer,20.0,60,Labour
+108,256,Skipper,Skipper,1.0,,Labour
+108,256,Engineer[6.00 #18],Engineer,6.0,18,Labour
+108,256,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+109,257,Laborer[20.00 #60],Laborer,20.0,60,Labour
+109,257,Skipper,Skipper,1.0,,Labour
+109,257,Engineer[6.00 #18],Engineer,6.0,18,Labour
+109,257,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+110,258,Laborer[20.00 #60],Laborer,20.0,60,Labour
+110,258,Skipper,Skipper,1.0,,Labour
+110,258,Engineer[6.00 #18],Engineer,6.0,18,Labour
+110,258,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+111,259,Laborer[20.00 #60],Laborer,20.0,60,Labour
+111,259,Skipper,Skipper,1.0,,Labour
+111,259,Engineer[6.00 #18],Engineer,6.0,18,Labour
+111,259,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+112,260,Laborer[20.00 #60],Laborer,20.0,60,Labour
+112,260,Skipper,Skipper,1.0,,Labour
+112,260,Engineer[6.00 #18],Engineer,6.0,18,Labour
+112,260,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+113,261,Laborer[20.00 #60],Laborer,20.0,60,Labour
+113,261,Skipper,Skipper,1.0,,Labour
+113,261,Engineer[6.00 #18],Engineer,6.0,18,Labour
+113,261,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+114,262,Laborer[20.00 #60],Laborer,20.0,60,Labour
+114,262,Skipper,Skipper,1.0,,Labour
+114,262,Engineer[6.00 #18],Engineer,6.0,18,Labour
+114,262,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+115,263,Laborer[20.00 #60],Laborer,20.0,60,Labour
+115,263,Skipper,Skipper,1.0,,Labour
+115,263,Engineer[6.00 #18],Engineer,6.0,18,Labour
+115,263,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+116,264,Laborer[20.00 #60],Laborer,20.0,60,Labour
+116,264,Skipper,Skipper,1.0,,Labour
+116,264,Engineer[6.00 #18],Engineer,6.0,18,Labour
+116,264,Vessel Buzzard,Vessel Buzzard,1.0,,Equipment
+195,313,Laborer[6.00 #60],Laborer,6.0,60,Labour
+195,313,Skipper,Skipper,1.0,,Labour
+195,313,Towning tugs,Towning tugs,1.0,,Equipment
+195,313,Transport barges,Transport barges,1.0,,Equipment
+195,313,Crane[2.00 #3],Crane,2.0,3,Equipment
+196,314,Laborer[6.00 #60],Laborer,6.0,60,Labour
+196,314,Skipper,Skipper,1.0,,Labour
+196,314,Towning tugs,Towning tugs,1.0,,Equipment
+196,314,Transport barges,Transport barges,1.0,,Equipment
+196,314,Crane[2.00 #3],Crane,2.0,3,Equipment
+197,315,Laborer[6.00 #60],Laborer,6.0,60,Labour
+197,315,Skipper,Skipper,1.0,,Labour
+197,315,Towning tugs,Towning tugs,1.0,,Equipment
+197,315,Transport barges,Transport barges,1.0,,Equipment
+197,315,Crane[2.00 #3],Crane,2.0,3,Equipment
+198,316,Laborer[6.00 #60],Laborer,6.0,60,Labour
+198,316,Skipper,Skipper,1.0,,Labour
+198,316,Towning tugs,Towning tugs,1.0,,Equipment
+198,316,Transport barges,Transport barges,1.0,,Equipment
+198,316,Crane[2.00 #3],Crane,2.0,3,Equipment
+199,317,Laborer[6.00 #60],Laborer,6.0,60,Labour
+199,317,Skipper,Skipper,1.0,,Labour
+199,317,Towning tugs,Towning tugs,1.0,,Equipment
+199,317,Transport barges,Transport barges,1.0,,Equipment
+199,317,Crane[2.00 #3],Crane,2.0,3,Equipment
+200,318,Laborer[6.00 #60],Laborer,6.0,60,Labour
+200,318,Skipper,Skipper,1.0,,Labour
+200,318,Towning tugs,Towning tugs,1.0,,Equipment
+200,318,Transport barges,Transport barges,1.0,,Equipment
+200,318,Crane[2.00 #3],Crane,2.0,3,Equipment
+201,319,Laborer[6.00 #60],Laborer,6.0,60,Labour
+201,319,Skipper,Skipper,1.0,,Labour
+201,319,Towning tugs,Towning tugs,1.0,,Equipment
+201,319,Transport barges,Transport barges,1.0,,Equipment
+201,319,Crane[2.00 #3],Crane,2.0,3,Equipment
+202,320,Laborer[6.00 #60],Laborer,6.0,60,Labour
+202,320,Skipper,Skipper,1.0,,Labour
+202,320,Towning tugs,Towning tugs,1.0,,Equipment
+202,320,Transport barges,Transport barges,1.0,,Equipment
+202,320,Crane[2.00 #3],Crane,2.0,3,Equipment
+203,321,Laborer[6.00 #60],Laborer,6.0,60,Labour
+203,321,Skipper,Skipper,1.0,,Labour
+203,321,Towning tugs,Towning tugs,1.0,,Equipment
+203,321,Transport barges,Transport barges,1.0,,Equipment
+203,321,Crane[2.00 #3],Crane,2.0,3,Equipment
+204,322,Laborer[6.00 #60],Laborer,6.0,60,Labour
+204,322,Skipper,Skipper,1.0,,Labour
+204,322,Towning tugs,Towning tugs,1.0,,Equipment
+204,322,Transport barges,Transport barges,1.0,,Equipment
+204,322,Crane[2.00 #3],Crane,2.0,3,Equipment
+205,323,Laborer[6.00 #60],Laborer,6.0,60,Labour
+205,323,Skipper,Skipper,1.0,,Labour
+205,323,Towning tugs,Towning tugs,1.0,,Equipment
+205,323,Transport barges,Transport barges,1.0,,Equipment
+205,323,Crane[2.00 #3],Crane,2.0,3,Equipment
+206,324,Laborer[6.00 #60],Laborer,6.0,60,Labour
+206,324,Skipper,Skipper,1.0,,Labour
+206,324,Towning tugs,Towning tugs,1.0,,Equipment
+206,324,Transport barges,Transport barges,1.0,,Equipment
+206,324,Crane[2.00 #3],Crane,2.0,3,Equipment
+207,325,Laborer[6.00 #60],Laborer,6.0,60,Labour
+207,325,Skipper,Skipper,1.0,,Labour
+207,325,Towning tugs,Towning tugs,1.0,,Equipment
+207,325,Transport barges,Transport barges,1.0,,Equipment
+207,325,Crane[2.00 #3],Crane,2.0,3,Equipment
+208,326,Laborer[6.00 #60],Laborer,6.0,60,Labour
+208,326,Skipper,Skipper,1.0,,Labour
+208,326,Towning tugs,Towning tugs,1.0,,Equipment
+208,326,Transport barges,Transport barges,1.0,,Equipment
+208,326,Crane[2.00 #3],Crane,2.0,3,Equipment
+209,327,Laborer[6.00 #60],Laborer,6.0,60,Labour
+209,327,Skipper,Skipper,1.0,,Labour
+209,327,Towning tugs,Towning tugs,1.0,,Equipment
+209,327,Transport barges,Transport barges,1.0,,Equipment
+209,327,Crane[2.00 #3],Crane,2.0,3,Equipment
+210,328,Laborer[6.00 #60],Laborer,6.0,60,Labour
+210,328,Skipper,Skipper,1.0,,Labour
+210,328,Towning tugs,Towning tugs,1.0,,Equipment
+210,328,Transport barges,Transport barges,1.0,,Equipment
+210,328,Crane[2.00 #3],Crane,2.0,3,Equipment
+211,329,Laborer[6.00 #60],Laborer,6.0,60,Labour
+211,329,Skipper,Skipper,1.0,,Labour
+211,329,Towning tugs,Towning tugs,1.0,,Equipment
+211,329,Transport barges,Transport barges,1.0,,Equipment
+211,329,Crane[2.00 #3],Crane,2.0,3,Equipment
+212,330,Laborer[6.00 #60],Laborer,6.0,60,Labour
+212,330,Skipper,Skipper,1.0,,Labour
+212,330,Towning tugs,Towning tugs,1.0,,Equipment
+212,330,Transport barges,Transport barges,1.0,,Equipment
+212,330,Crane[2.00 #3],Crane,2.0,3,Equipment
+213,331,Laborer[6.00 #60],Laborer,6.0,60,Labour
+213,331,Skipper,Skipper,1.0,,Labour
+213,331,Towning tugs,Towning tugs,1.0,,Equipment
+213,331,Transport barges,Transport barges,1.0,,Equipment
+213,331,Crane[2.00 #3],Crane,2.0,3,Equipment
+214,332,Laborer[6.00 #60],Laborer,6.0,60,Labour
+214,332,Skipper,Skipper,1.0,,Labour
+214,332,Towning tugs,Towning tugs,1.0,,Equipment
+214,332,Transport barges,Transport barges,1.0,,Equipment
+214,332,Crane[2.00 #3],Crane,2.0,3,Equipment
+215,333,Laborer[6.00 #60],Laborer,6.0,60,Labour
+215,333,Skipper,Skipper,1.0,,Labour
+215,333,Towning tugs,Towning tugs,1.0,,Equipment
+215,333,Transport barges,Transport barges,1.0,,Equipment
+215,333,Crane[2.00 #3],Crane,2.0,3,Equipment
+216,334,Laborer[6.00 #60],Laborer,6.0,60,Labour
+216,334,Skipper,Skipper,1.0,,Labour
+216,334,Towning tugs,Towning tugs,1.0,,Equipment
+216,334,Transport barges,Transport barges,1.0,,Equipment
+216,334,Crane[2.00 #3],Crane,2.0,3,Equipment
+217,335,Laborer[6.00 #60],Laborer,6.0,60,Labour
+217,335,Skipper,Skipper,1.0,,Labour
+217,335,Towning tugs,Towning tugs,1.0,,Equipment
+217,335,Transport barges,Transport barges,1.0,,Equipment
+217,335,Crane[2.00 #3],Crane,2.0,3,Equipment
+218,336,Laborer[6.00 #60],Laborer,6.0,60,Labour
+218,336,Skipper,Skipper,1.0,,Labour
+218,336,Towning tugs,Towning tugs,1.0,,Equipment
+218,336,Transport barges,Transport barges,1.0,,Equipment
+218,336,Crane[2.00 #3],Crane,2.0,3,Equipment
+219,289,Laborer[22.00 #60],Laborer,22.0,60,Labour
+219,289,Skipper,Skipper,1.0,,Labour
+219,289,Engineer[6.00 #18],Engineer,6.0,18,Labour
+219,289,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+220,290,Laborer[22.00 #60],Laborer,22.0,60,Labour
+220,290,Skipper,Skipper,1.0,,Labour
+220,290,Engineer[6.00 #18],Engineer,6.0,18,Labour
+220,290,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+221,291,Laborer[22.00 #60],Laborer,22.0,60,Labour
+221,291,Skipper,Skipper,1.0,,Labour
+221,291,Engineer[6.00 #18],Engineer,6.0,18,Labour
+221,291,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+222,292,Laborer[22.00 #60],Laborer,22.0,60,Labour
+222,292,Skipper,Skipper,1.0,,Labour
+222,292,Engineer[6.00 #18],Engineer,6.0,18,Labour
+222,292,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+223,293,Laborer[22.00 #60],Laborer,22.0,60,Labour
+223,293,Skipper,Skipper,1.0,,Labour
+223,293,Engineer[6.00 #18],Engineer,6.0,18,Labour
+223,293,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+224,294,Laborer[22.00 #60],Laborer,22.0,60,Labour
+224,294,Skipper,Skipper,1.0,,Labour
+224,294,Engineer[6.00 #18],Engineer,6.0,18,Labour
+224,294,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+225,295,Laborer[22.00 #60],Laborer,22.0,60,Labour
+225,295,Skipper,Skipper,1.0,,Labour
+225,295,Engineer[6.00 #18],Engineer,6.0,18,Labour
+225,295,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+226,296,Laborer[22.00 #60],Laborer,22.0,60,Labour
+226,296,Skipper,Skipper,1.0,,Labour
+226,296,Engineer[6.00 #18],Engineer,6.0,18,Labour
+226,296,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+227,297,Laborer[22.00 #60],Laborer,22.0,60,Labour
+227,297,Skipper,Skipper,1.0,,Labour
+227,297,Engineer[6.00 #18],Engineer,6.0,18,Labour
+227,297,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+228,298,Laborer[22.00 #60],Laborer,22.0,60,Labour
+228,298,Skipper,Skipper,1.0,,Labour
+228,298,Engineer[6.00 #18],Engineer,6.0,18,Labour
+228,298,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+229,299,Laborer[22.00 #60],Laborer,22.0,60,Labour
+229,299,Skipper,Skipper,1.0,,Labour
+229,299,Engineer[6.00 #18],Engineer,6.0,18,Labour
+229,299,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+230,300,Laborer[22.00 #60],Laborer,22.0,60,Labour
+230,300,Skipper,Skipper,1.0,,Labour
+230,300,Engineer[6.00 #18],Engineer,6.0,18,Labour
+230,300,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+231,301,Laborer[22.00 #60],Laborer,22.0,60,Labour
+231,301,Skipper,Skipper,1.0,,Labour
+231,301,Engineer[6.00 #18],Engineer,6.0,18,Labour
+231,301,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+232,302,Laborer[22.00 #60],Laborer,22.0,60,Labour
+232,302,Skipper,Skipper,1.0,,Labour
+232,302,Engineer[6.00 #18],Engineer,6.0,18,Labour
+232,302,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+233,303,Laborer[22.00 #60],Laborer,22.0,60,Labour
+233,303,Skipper,Skipper,1.0,,Labour
+233,303,Engineer[6.00 #18],Engineer,6.0,18,Labour
+233,303,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+234,304,Laborer[22.00 #60],Laborer,22.0,60,Labour
+234,304,Skipper,Skipper,1.0,,Labour
+234,304,Engineer[6.00 #18],Engineer,6.0,18,Labour
+234,304,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+235,305,Laborer[22.00 #60],Laborer,22.0,60,Labour
+235,305,Skipper,Skipper,1.0,,Labour
+235,305,Engineer[6.00 #18],Engineer,6.0,18,Labour
+235,305,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+236,306,Laborer[22.00 #60],Laborer,22.0,60,Labour
+236,306,Skipper,Skipper,1.0,,Labour
+236,306,Engineer[6.00 #18],Engineer,6.0,18,Labour
+236,306,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+237,307,Laborer[22.00 #60],Laborer,22.0,60,Labour
+237,307,Skipper,Skipper,1.0,,Labour
+237,307,Engineer[6.00 #18],Engineer,6.0,18,Labour
+237,307,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+238,308,Laborer[22.00 #60],Laborer,22.0,60,Labour
+238,308,Skipper,Skipper,1.0,,Labour
+238,308,Engineer[6.00 #18],Engineer,6.0,18,Labour
+238,308,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+239,309,Laborer[22.00 #60],Laborer,22.0,60,Labour
+239,309,Skipper,Skipper,1.0,,Labour
+239,309,Engineer[6.00 #18],Engineer,6.0,18,Labour
+239,309,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+240,310,Laborer[22.00 #60],Laborer,22.0,60,Labour
+240,310,Skipper,Skipper,1.0,,Labour
+240,310,Engineer[6.00 #18],Engineer,6.0,18,Labour
+240,310,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+241,311,Laborer[22.00 #60],Laborer,22.0,60,Labour
+241,311,Skipper,Skipper,1.0,,Labour
+241,311,Engineer[6.00 #18],Engineer,6.0,18,Labour
+241,311,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+242,312,Laborer[22.00 #60],Laborer,22.0,60,Labour
+242,312,Skipper,Skipper,1.0,,Labour
+242,312,Engineer[6.00 #18],Engineer,6.0,18,Labour
+242,312,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+243,265,Laborer[12.00 #60],Laborer,12.0,60,Labour
+243,265,Skipper,Skipper,1.0,,Labour
+243,265,Engineer[6.00 #18],Engineer,6.0,18,Labour
+243,265,Diving team,Diving team,1.0,,Labour
+243,265,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+244,266,Laborer[12.00 #60],Laborer,12.0,60,Labour
+244,266,Skipper,Skipper,1.0,,Labour
+244,266,Engineer[6.00 #18],Engineer,6.0,18,Labour
+244,266,Diving team,Diving team,1.0,,Labour
+244,266,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+245,267,Laborer[12.00 #60],Laborer,12.0,60,Labour
+245,267,Skipper,Skipper,1.0,,Labour
+245,267,Engineer[6.00 #18],Engineer,6.0,18,Labour
+245,267,Diving team,Diving team,1.0,,Labour
+245,267,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+246,268,Laborer[12.00 #60],Laborer,12.0,60,Labour
+246,268,Skipper,Skipper,1.0,,Labour
+246,268,Engineer[6.00 #18],Engineer,6.0,18,Labour
+246,268,Diving team,Diving team,1.0,,Labour
+246,268,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+247,269,Laborer[12.00 #60],Laborer,12.0,60,Labour
+247,269,Skipper,Skipper,1.0,,Labour
+247,269,Engineer[6.00 #18],Engineer,6.0,18,Labour
+247,269,Diving team,Diving team,1.0,,Labour
+247,269,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+248,270,Laborer[12.00 #60],Laborer,12.0,60,Labour
+248,270,Skipper,Skipper,1.0,,Labour
+248,270,Engineer[6.00 #18],Engineer,6.0,18,Labour
+248,270,Diving team,Diving team,1.0,,Labour
+248,270,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+249,271,Laborer[12.00 #60],Laborer,12.0,60,Labour
+249,271,Skipper,Skipper,1.0,,Labour
+249,271,Engineer[6.00 #18],Engineer,6.0,18,Labour
+249,271,Diving team,Diving team,1.0,,Labour
+249,271,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+250,272,Laborer[12.00 #60],Laborer,12.0,60,Labour
+250,272,Skipper,Skipper,1.0,,Labour
+250,272,Engineer[6.00 #18],Engineer,6.0,18,Labour
+250,272,Diving team,Diving team,1.0,,Labour
+250,272,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+251,273,Laborer[12.00 #60],Laborer,12.0,60,Labour
+251,273,Skipper,Skipper,1.0,,Labour
+251,273,Engineer[6.00 #18],Engineer,6.0,18,Labour
+251,273,Diving team,Diving team,1.0,,Labour
+251,273,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+252,274,Laborer[12.00 #60],Laborer,12.0,60,Labour
+252,274,Skipper,Skipper,1.0,,Labour
+252,274,Engineer[6.00 #18],Engineer,6.0,18,Labour
+252,274,Diving team,Diving team,1.0,,Labour
+252,274,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+253,275,Laborer[12.00 #60],Laborer,12.0,60,Labour
+253,275,Skipper,Skipper,1.0,,Labour
+253,275,Engineer[6.00 #18],Engineer,6.0,18,Labour
+253,275,Diving team,Diving team,1.0,,Labour
+253,275,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+254,276,Laborer[12.00 #60],Laborer,12.0,60,Labour
+254,276,Skipper,Skipper,1.0,,Labour
+254,276,Engineer[6.00 #18],Engineer,6.0,18,Labour
+254,276,Diving team,Diving team,1.0,,Labour
+254,276,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+255,277,Laborer[12.00 #60],Laborer,12.0,60,Labour
+255,277,Skipper,Skipper,1.0,,Labour
+255,277,Engineer[6.00 #18],Engineer,6.0,18,Labour
+255,277,Diving team,Diving team,1.0,,Labour
+255,277,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+256,278,Laborer[12.00 #60],Laborer,12.0,60,Labour
+256,278,Skipper,Skipper,1.0,,Labour
+256,278,Engineer[6.00 #18],Engineer,6.0,18,Labour
+256,278,Diving team,Diving team,1.0,,Labour
+256,278,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+257,279,Laborer[12.00 #60],Laborer,12.0,60,Labour
+257,279,Skipper,Skipper,1.0,,Labour
+257,279,Engineer[6.00 #18],Engineer,6.0,18,Labour
+257,279,Diving team,Diving team,1.0,,Labour
+257,279,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+258,280,Laborer[12.00 #60],Laborer,12.0,60,Labour
+258,280,Skipper,Skipper,1.0,,Labour
+258,280,Engineer[6.00 #18],Engineer,6.0,18,Labour
+258,280,Diving team,Diving team,1.0,,Labour
+258,280,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+259,281,Laborer[12.00 #60],Laborer,12.0,60,Labour
+259,281,Skipper,Skipper,1.0,,Labour
+259,281,Engineer[6.00 #18],Engineer,6.0,18,Labour
+259,281,Diving team,Diving team,1.0,,Labour
+259,281,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+260,282,Laborer[12.00 #60],Laborer,12.0,60,Labour
+260,282,Skipper,Skipper,1.0,,Labour
+260,282,Engineer[6.00 #18],Engineer,6.0,18,Labour
+260,282,Diving team,Diving team,1.0,,Labour
+260,282,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+261,283,Laborer[12.00 #60],Laborer,12.0,60,Labour
+261,283,Skipper,Skipper,1.0,,Labour
+261,283,Engineer[6.00 #18],Engineer,6.0,18,Labour
+261,283,Diving team,Diving team,1.0,,Labour
+261,283,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+262,284,Laborer[12.00 #60],Laborer,12.0,60,Labour
+262,284,Skipper,Skipper,1.0,,Labour
+262,284,Engineer[6.00 #18],Engineer,6.0,18,Labour
+262,284,Diving team,Diving team,1.0,,Labour
+262,284,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+263,285,Laborer[12.00 #60],Laborer,12.0,60,Labour
+263,285,Skipper,Skipper,1.0,,Labour
+263,285,Engineer[6.00 #18],Engineer,6.0,18,Labour
+263,285,Diving team,Diving team,1.0,,Labour
+263,285,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+264,286,Laborer[12.00 #60],Laborer,12.0,60,Labour
+264,286,Skipper,Skipper,1.0,,Labour
+264,286,Engineer[6.00 #18],Engineer,6.0,18,Labour
+264,286,Diving team,Diving team,1.0,,Labour
+264,286,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+265,287,Laborer[12.00 #60],Laborer,12.0,60,Labour
+265,287,Skipper,Skipper,1.0,,Labour
+265,287,Engineer[6.00 #18],Engineer,6.0,18,Labour
+265,287,Diving team,Diving team,1.0,,Labour
+265,287,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+266,288,Laborer[12.00 #60],Laborer,12.0,60,Labour
+266,288,Skipper,Skipper,1.0,,Labour
+266,288,Engineer[6.00 #18],Engineer,6.0,18,Labour
+266,288,Diving team,Diving team,1.0,,Labour
+266,288,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+279,56,Laborer[32.00 #60],Laborer,32.0,60,Labour
+279,56,Engineer[6.00 #18],Engineer,6.0,18,Labour
+279,56,Crane[3.00 #3],Crane,3.0,3,Equipment
+281,57,Laborer[16.00 #60],Laborer,16.0,60,Labour
+281,57,Welder,Welder,1.0,,Labour
+281,57,Engineer[3.00 #18],Engineer,3.0,18,Labour
+281,57,Crane,Crane,1.0,,Equipment
+282,58,Laborer[19.00 #60],Laborer,19.0,60,Labour
+282,58,Welder,Welder,1.0,,Labour
+282,58,Engineer[3.00 #18],Engineer,3.0,18,Labour
+282,58,Crane,Crane,1.0,,Equipment
+284,502,Laborer[16.00 #60],Laborer,16.0,60,Labour
+284,502,Skipper[2.00 #4],Skipper,2.0,4,Labour
+284,502,Engineer[8.00 #18],Engineer,8.0,18,Labour
+284,502,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+284,502,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+284,502,Crane,Crane,1.0,,Equipment
+285,503,Laborer[16.00 #60],Laborer,16.0,60,Labour
+285,503,Skipper[2.00 #4],Skipper,2.0,4,Labour
+285,503,Engineer[8.00 #18],Engineer,8.0,18,Labour
+285,503,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+285,503,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+285,503,Crane,Crane,1.0,,Equipment
+286,504,Laborer[16.00 #60],Laborer,16.0,60,Labour
+286,504,Skipper[2.00 #4],Skipper,2.0,4,Labour
+286,504,Engineer[8.00 #18],Engineer,8.0,18,Labour
+286,504,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+286,504,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+286,504,Crane,Crane,1.0,,Equipment
+287,505,Laborer[16.00 #60],Laborer,16.0,60,Labour
+287,505,Skipper[2.00 #4],Skipper,2.0,4,Labour
+287,505,Engineer[8.00 #18],Engineer,8.0,18,Labour
+287,505,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+287,505,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+287,505,Crane,Crane,1.0,,Equipment
+288,506,Laborer[16.00 #60],Laborer,16.0,60,Labour
+288,506,Skipper[2.00 #4],Skipper,2.0,4,Labour
+288,506,Engineer[8.00 #18],Engineer,8.0,18,Labour
+288,506,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+288,506,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+288,506,Crane,Crane,1.0,,Equipment
+289,507,Laborer[16.00 #60],Laborer,16.0,60,Labour
+289,507,Skipper[2.00 #4],Skipper,2.0,4,Labour
+289,507,Engineer[8.00 #18],Engineer,8.0,18,Labour
+289,507,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+289,507,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+289,507,Crane,Crane,1.0,,Equipment
+290,508,Laborer[16.00 #60],Laborer,16.0,60,Labour
+290,508,Skipper[2.00 #4],Skipper,2.0,4,Labour
+290,508,Engineer[8.00 #18],Engineer,8.0,18,Labour
+290,508,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+290,508,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+290,508,Crane,Crane,1.0,,Equipment
+291,509,Laborer[16.00 #60],Laborer,16.0,60,Labour
+291,509,Skipper[2.00 #4],Skipper,2.0,4,Labour
+291,509,Engineer[8.00 #18],Engineer,8.0,18,Labour
+291,509,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+291,509,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+291,509,Crane,Crane,1.0,,Equipment
+292,510,Laborer[16.00 #60],Laborer,16.0,60,Labour
+292,510,Skipper[2.00 #4],Skipper,2.0,4,Labour
+292,510,Engineer[8.00 #18],Engineer,8.0,18,Labour
+292,510,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+292,510,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+292,510,Crane,Crane,1.0,,Equipment
+293,511,Laborer[16.00 #60],Laborer,16.0,60,Labour
+293,511,Skipper[2.00 #4],Skipper,2.0,4,Labour
+293,511,Engineer[8.00 #18],Engineer,8.0,18,Labour
+293,511,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+293,511,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+293,511,Crane,Crane,1.0,,Equipment
+294,512,Laborer[16.00 #60],Laborer,16.0,60,Labour
+294,512,Skipper[2.00 #4],Skipper,2.0,4,Labour
+294,512,Engineer[8.00 #18],Engineer,8.0,18,Labour
+294,512,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+294,512,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+294,512,Crane,Crane,1.0,,Equipment
+295,513,Laborer[16.00 #60],Laborer,16.0,60,Labour
+295,513,Skipper[2.00 #4],Skipper,2.0,4,Labour
+295,513,Engineer[8.00 #18],Engineer,8.0,18,Labour
+295,513,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+295,513,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+295,513,Crane,Crane,1.0,,Equipment
+296,514,Laborer[16.00 #60],Laborer,16.0,60,Labour
+296,514,Skipper[2.00 #4],Skipper,2.0,4,Labour
+296,514,Engineer[8.00 #18],Engineer,8.0,18,Labour
+296,514,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+296,514,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+296,514,Crane,Crane,1.0,,Equipment
+297,515,Laborer[16.00 #60],Laborer,16.0,60,Labour
+297,515,Skipper[2.00 #4],Skipper,2.0,4,Labour
+297,515,Engineer[8.00 #18],Engineer,8.0,18,Labour
+297,515,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+297,515,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+297,515,Crane,Crane,1.0,,Equipment
+298,516,Laborer[16.00 #60],Laborer,16.0,60,Labour
+298,516,Skipper[2.00 #4],Skipper,2.0,4,Labour
+298,516,Engineer[8.00 #18],Engineer,8.0,18,Labour
+298,516,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+298,516,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+298,516,Crane,Crane,1.0,,Equipment
+299,517,Laborer[16.00 #60],Laborer,16.0,60,Labour
+299,517,Skipper[2.00 #4],Skipper,2.0,4,Labour
+299,517,Engineer[8.00 #18],Engineer,8.0,18,Labour
+299,517,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+299,517,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+299,517,Crane,Crane,1.0,,Equipment
+300,518,Laborer[16.00 #60],Laborer,16.0,60,Labour
+300,518,Skipper[2.00 #4],Skipper,2.0,4,Labour
+300,518,Engineer[8.00 #18],Engineer,8.0,18,Labour
+300,518,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+300,518,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+300,518,Crane,Crane,1.0,,Equipment
+301,519,Laborer[16.00 #60],Laborer,16.0,60,Labour
+301,519,Skipper[2.00 #4],Skipper,2.0,4,Labour
+301,519,Engineer[8.00 #18],Engineer,8.0,18,Labour
+301,519,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+301,519,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+301,519,Crane,Crane,1.0,,Equipment
+302,520,Laborer[16.00 #60],Laborer,16.0,60,Labour
+302,520,Skipper[2.00 #4],Skipper,2.0,4,Labour
+302,520,Engineer[8.00 #18],Engineer,8.0,18,Labour
+302,520,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+302,520,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+302,520,Crane,Crane,1.0,,Equipment
+303,521,Laborer[16.00 #60],Laborer,16.0,60,Labour
+303,521,Skipper[2.00 #4],Skipper,2.0,4,Labour
+303,521,Engineer[8.00 #18],Engineer,8.0,18,Labour
+303,521,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+303,521,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+303,521,Crane,Crane,1.0,,Equipment
+304,522,Laborer[16.00 #60],Laborer,16.0,60,Labour
+304,522,Skipper[2.00 #4],Skipper,2.0,4,Labour
+304,522,Engineer[8.00 #18],Engineer,8.0,18,Labour
+304,522,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+304,522,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+304,522,Crane,Crane,1.0,,Equipment
+305,523,Laborer[16.00 #60],Laborer,16.0,60,Labour
+305,523,Skipper[2.00 #4],Skipper,2.0,4,Labour
+305,523,Engineer[8.00 #18],Engineer,8.0,18,Labour
+305,523,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+305,523,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+305,523,Crane,Crane,1.0,,Equipment
+306,524,Laborer[16.00 #60],Laborer,16.0,60,Labour
+306,524,Skipper[2.00 #4],Skipper,2.0,4,Labour
+306,524,Engineer[8.00 #18],Engineer,8.0,18,Labour
+306,524,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+306,524,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+306,524,Crane,Crane,1.0,,Equipment
+307,525,Laborer[16.00 #60],Laborer,16.0,60,Labour
+307,525,Skipper[2.00 #4],Skipper,2.0,4,Labour
+307,525,Engineer[8.00 #18],Engineer,8.0,18,Labour
+307,525,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+307,525,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+307,525,Crane,Crane,1.0,,Equipment
+308,478,Laborer[16.00 #60],Laborer,16.0,60,Labour
+308,478,Skipper[2.00 #4],Skipper,2.0,4,Labour
+308,478,Engineer[8.00 #18],Engineer,8.0,18,Labour
+308,478,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+308,478,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+309,479,Laborer[16.00 #60],Laborer,16.0,60,Labour
+309,479,Skipper[2.00 #4],Skipper,2.0,4,Labour
+309,479,Engineer[8.00 #18],Engineer,8.0,18,Labour
+309,479,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+309,479,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+310,480,Laborer[16.00 #60],Laborer,16.0,60,Labour
+310,480,Skipper[2.00 #4],Skipper,2.0,4,Labour
+310,480,Engineer[8.00 #18],Engineer,8.0,18,Labour
+310,480,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+310,480,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+311,481,Laborer[16.00 #60],Laborer,16.0,60,Labour
+311,481,Skipper[2.00 #4],Skipper,2.0,4,Labour
+311,481,Engineer[8.00 #18],Engineer,8.0,18,Labour
+311,481,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+311,481,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+312,482,Laborer[16.00 #60],Laborer,16.0,60,Labour
+312,482,Skipper[2.00 #4],Skipper,2.0,4,Labour
+312,482,Engineer[8.00 #18],Engineer,8.0,18,Labour
+312,482,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+312,482,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+313,483,Laborer[16.00 #60],Laborer,16.0,60,Labour
+313,483,Skipper[2.00 #4],Skipper,2.0,4,Labour
+313,483,Engineer[8.00 #18],Engineer,8.0,18,Labour
+313,483,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+313,483,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+314,484,Laborer[16.00 #60],Laborer,16.0,60,Labour
+314,484,Skipper[2.00 #4],Skipper,2.0,4,Labour
+314,484,Engineer[8.00 #18],Engineer,8.0,18,Labour
+314,484,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+314,484,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+315,485,Laborer[16.00 #60],Laborer,16.0,60,Labour
+315,485,Skipper[2.00 #4],Skipper,2.0,4,Labour
+315,485,Engineer[8.00 #18],Engineer,8.0,18,Labour
+315,485,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+315,485,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+316,486,Laborer[16.00 #60],Laborer,16.0,60,Labour
+316,486,Skipper[2.00 #4],Skipper,2.0,4,Labour
+316,486,Engineer[8.00 #18],Engineer,8.0,18,Labour
+316,486,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+316,486,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+317,487,Laborer[16.00 #60],Laborer,16.0,60,Labour
+317,487,Skipper[2.00 #4],Skipper,2.0,4,Labour
+317,487,Engineer[8.00 #18],Engineer,8.0,18,Labour
+317,487,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+317,487,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+318,488,Laborer[16.00 #60],Laborer,16.0,60,Labour
+318,488,Skipper[2.00 #4],Skipper,2.0,4,Labour
+318,488,Engineer[8.00 #18],Engineer,8.0,18,Labour
+318,488,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+318,488,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+319,489,Laborer[16.00 #60],Laborer,16.0,60,Labour
+319,489,Skipper[2.00 #4],Skipper,2.0,4,Labour
+319,489,Engineer[8.00 #18],Engineer,8.0,18,Labour
+319,489,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+319,489,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+320,490,Laborer[16.00 #60],Laborer,16.0,60,Labour
+320,490,Skipper[2.00 #4],Skipper,2.0,4,Labour
+320,490,Engineer[8.00 #18],Engineer,8.0,18,Labour
+320,490,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+320,490,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+321,491,Laborer[16.00 #60],Laborer,16.0,60,Labour
+321,491,Skipper[2.00 #4],Skipper,2.0,4,Labour
+321,491,Engineer[8.00 #18],Engineer,8.0,18,Labour
+321,491,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+321,491,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+322,492,Laborer[16.00 #60],Laborer,16.0,60,Labour
+322,492,Skipper[2.00 #4],Skipper,2.0,4,Labour
+322,492,Engineer[8.00 #18],Engineer,8.0,18,Labour
+322,492,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+322,492,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+323,493,Laborer[16.00 #60],Laborer,16.0,60,Labour
+323,493,Skipper[2.00 #4],Skipper,2.0,4,Labour
+323,493,Engineer[8.00 #18],Engineer,8.0,18,Labour
+323,493,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+323,493,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+324,494,Laborer[16.00 #60],Laborer,16.0,60,Labour
+324,494,Skipper[2.00 #4],Skipper,2.0,4,Labour
+324,494,Engineer[8.00 #18],Engineer,8.0,18,Labour
+324,494,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+324,494,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+325,495,Laborer[16.00 #60],Laborer,16.0,60,Labour
+325,495,Skipper[2.00 #4],Skipper,2.0,4,Labour
+325,495,Engineer[8.00 #18],Engineer,8.0,18,Labour
+325,495,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+325,495,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+326,496,Laborer[16.00 #60],Laborer,16.0,60,Labour
+326,496,Skipper[2.00 #4],Skipper,2.0,4,Labour
+326,496,Engineer[8.00 #18],Engineer,8.0,18,Labour
+326,496,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+326,496,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+327,497,Laborer[16.00 #60],Laborer,16.0,60,Labour
+327,497,Skipper[2.00 #4],Skipper,2.0,4,Labour
+327,497,Engineer[8.00 #18],Engineer,8.0,18,Labour
+327,497,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+327,497,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+328,498,Laborer[16.00 #60],Laborer,16.0,60,Labour
+328,498,Skipper[2.00 #4],Skipper,2.0,4,Labour
+328,498,Engineer[8.00 #18],Engineer,8.0,18,Labour
+328,498,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+328,498,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+329,499,Laborer[16.00 #60],Laborer,16.0,60,Labour
+329,499,Skipper[2.00 #4],Skipper,2.0,4,Labour
+329,499,Engineer[8.00 #18],Engineer,8.0,18,Labour
+329,499,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+329,499,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+330,500,Laborer[16.00 #60],Laborer,16.0,60,Labour
+330,500,Skipper[2.00 #4],Skipper,2.0,4,Labour
+330,500,Engineer[8.00 #18],Engineer,8.0,18,Labour
+330,500,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+330,500,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+331,501,Laborer[16.00 #60],Laborer,16.0,60,Labour
+331,501,Skipper[2.00 #4],Skipper,2.0,4,Labour
+331,501,Engineer[8.00 #18],Engineer,8.0,18,Labour
+331,501,Vessel Neptune,Vessel Neptune,1.0,,Equipment
+331,501,Vessel Vagant,Vessel Vagant,1.0,,Equipment
+332,454,Special team,Special team,1.0,,Labour
+333,455,Special team,Special team,1.0,,Labour
+334,456,Special team,Special team,1.0,,Labour
+335,457,Special team,Special team,1.0,,Labour
+336,458,Special team,Special team,1.0,,Labour
+337,459,Special team,Special team,1.0,,Labour
+338,460,Special team,Special team,1.0,,Labour
+339,461,Special team,Special team,1.0,,Labour
+340,462,Special team,Special team,1.0,,Labour
+341,463,Special team,Special team,1.0,,Labour
+342,464,Special team,Special team,1.0,,Labour
+343,465,Special team,Special team,1.0,,Labour
+344,466,Special team,Special team,1.0,,Labour
+345,467,Special team,Special team,1.0,,Labour
+346,468,Special team,Special team,1.0,,Labour
+347,469,Special team,Special team,1.0,,Labour
+348,470,Special team,Special team,1.0,,Labour
+349,471,Special team,Special team,1.0,,Labour
+350,472,Special team,Special team,1.0,,Labour
+351,473,Special team,Special team,1.0,,Labour
+352,474,Special team,Special team,1.0,,Labour
+353,475,Special team,Special team,1.0,,Labour
+354,476,Special team,Special team,1.0,,Labour
+355,477,Special team,Special team,1.0,,Labour
+356,430,Commissioning team,Commissioning team,1.0,,Labour
+357,431,Commissioning team,Commissioning team,1.0,,Labour
+358,432,Commissioning team,Commissioning team,1.0,,Labour
+359,433,Commissioning team,Commissioning team,1.0,,Labour
+360,434,Commissioning team,Commissioning team,1.0,,Labour
+361,435,Commissioning team,Commissioning team,1.0,,Labour
+362,436,Commissioning team,Commissioning team,1.0,,Labour
+363,437,Commissioning team,Commissioning team,1.0,,Labour
+364,438,Commissioning team,Commissioning team,1.0,,Labour
+365,439,Commissioning team,Commissioning team,1.0,,Labour
+366,440,Commissioning team,Commissioning team,1.0,,Labour
+367,441,Commissioning team,Commissioning team,1.0,,Labour
+368,442,Commissioning team,Commissioning team,1.0,,Labour
+369,443,Commissioning team,Commissioning team,1.0,,Labour
+370,444,Commissioning team,Commissioning team,1.0,,Labour
+371,445,Commissioning team,Commissioning team,1.0,,Labour
+372,446,Commissioning team,Commissioning team,1.0,,Labour
+373,447,Commissioning team,Commissioning team,1.0,,Labour
+374,448,Commissioning team,Commissioning team,1.0,,Labour
+375,449,Commissioning team,Commissioning team,1.0,,Labour
+376,450,Commissioning team,Commissioning team,1.0,,Labour
+377,451,Commissioning team,Commissioning team,1.0,,Labour
+378,452,Commissioning team,Commissioning team,1.0,,Labour
+379,453,Commissioning team,Commissioning team,1.0,,Labour
+380,406,Testing team[0.20 #1],Testing team,0.2,1,Labour
+381,407,Testing team[0.20 #1],Testing team,0.2,1,Labour
+382,408,Testing team[0.20 #1],Testing team,0.2,1,Labour
+383,409,Testing team[0.20 #1],Testing team,0.2,1,Labour
+384,410,Testing team[0.20 #1],Testing team,0.2,1,Labour
+385,411,Testing team[0.20 #1],Testing team,0.2,1,Labour
+386,412,Testing team[0.20 #1],Testing team,0.2,1,Labour
+387,413,Testing team[0.20 #1],Testing team,0.2,1,Labour
+388,414,Testing team[0.20 #1],Testing team,0.2,1,Labour
+389,415,Testing team[0.20 #1],Testing team,0.2,1,Labour
+390,416,Testing team[0.20 #1],Testing team,0.2,1,Labour
+391,417,Testing team[0.20 #1],Testing team,0.2,1,Labour
+392,418,Testing team[0.20 #1],Testing team,0.2,1,Labour
+393,419,Testing team[0.20 #1],Testing team,0.2,1,Labour
+394,421,Testing team[0.20 #1],Testing team,0.2,1,Labour
+395,420,Testing team[0.20 #1],Testing team,0.2,1,Labour
+396,422,Testing team[0.20 #1],Testing team,0.2,1,Labour
+397,423,Testing team[0.20 #1],Testing team,0.2,1,Labour
+398,424,Testing team[0.20 #1],Testing team,0.2,1,Labour
+399,425,Testing team[0.20 #1],Testing team,0.2,1,Labour
+400,426,Testing team[0.20 #1],Testing team,0.2,1,Labour
+401,427,Testing team[0.20 #1],Testing team,0.2,1,Labour
+402,428,Testing team[0.20 #1],Testing team,0.2,1,Labour
+403,429,Testing team[0.20 #1],Testing team,0.2,1,Labour
+408,77,Laborer[8.00 #60],Laborer,8.0,60,Labour
+408,77,Skipper,Skipper,1.0,,Labour
+408,77,Towning tugs,Towning tugs,1.0,,Equipment
+408,77,Transport barges,Transport barges,1.0,,Equipment
+408,77,Crane,Crane,1.0,,Equipment
+410,82,Laborer[8.00 #60],Laborer,8.0,60,Labour
+410,82,Skipper,Skipper,1.0,,Labour
+410,82,Engineer[4.00 #18],Engineer,4.0,18,Labour
+410,82,Towning tugs,Towning tugs,1.0,,Equipment
+410,82,Transport barges,Transport barges,1.0,,Equipment
+410,82,Crane,Crane,1.0,,Equipment
+411,81,Laborer[18.00 #60],Laborer,18.0,60,Labour
+411,81,Skipper,Skipper,1.0,,Labour
+411,81,Engineer[6.00 #18],Engineer,6.0,18,Labour
+411,81,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+422,94,Laborer[4.00 #60],Laborer,4.0,60,Labour
+422,94,Skipper,Skipper,1.0,,Labour
+422,94,Engineer,Engineer,1.0,,Labour
+422,94,Towning tugs,Towning tugs,1.0,,Equipment
+422,94,Transport barges,Transport barges,1.0,,Equipment
+422,94,Crane,Crane,1.0,,Equipment
+423,95,Laborer[18.00 #60],Laborer,18.0,60,Labour
+423,95,Skipper,Skipper,1.0,,Labour
+423,95,Engineer[6.00 #18],Engineer,6.0,18,Labour
+423,95,Vessel Rambiz,Vessel Rambiz,1.0,,Equipment
+426,100,Laborer[5.00 #60],Laborer,5.0,60,Labour
+426,100,Skipper,Skipper,1.0,,Labour
+426,100,Engineer[4.00 #18],Engineer,4.0,18,Labour
+426,100,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+427,101,Laborer[5.00 #60],Laborer,5.0,60,Labour
+427,101,Skipper,Skipper,1.0,,Labour
+427,101,Engineer[4.00 #18],Engineer,4.0,18,Labour
+427,101,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+428,102,Laborer[5.00 #60],Laborer,5.0,60,Labour
+428,102,Skipper,Skipper,1.0,,Labour
+428,102,Engineer[3.00 #18],Engineer,3.0,18,Labour
+428,102,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+431,105,Laborer[10.00 #60],Laborer,10.0,60,Labour
+431,105,Skipper,Skipper,1.0,,Labour
+431,105,Vessel Souverreign,Vessel Souverreign,1.0,,Equipment
+431,105,Crane,Crane,1.0,,Equipment
+432,106,Laborer[18.00 #60],Laborer,18.0,60,Labour
+432,106,Skipper,Skipper,1.0,,Labour
+432,106,Engineer[3.00 #18],Engineer,3.0,18,Labour
+432,106,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+433,107,Laborer[12.00 #60],Laborer,12.0,60,Labour
+433,107,Testing team,Testing team,1.0,,Labour
+434,108,Laborer[22.00 #60],Laborer,22.0,60,Labour
+434,108,Skipper,Skipper,1.0,,Labour
+434,108,Vessel Innovator,Vessel Innovator,1.0,,Equipment
+435,109,Special team[2.00 #2],Special team,2.0,2,Labour
+436,110,Laborer[22.00 #60],Laborer,22.0,60,Labour
+436,110,Skipper,Skipper,1.0,,Labour
+436,110,Engineer[4.00 #18],Engineer,4.0,18,Labour
+436,110,Vessel Innovator,Vessel Innovator,1.0,,Equipment
+437,111,Engineer[4.00 #18],Engineer,4.0,18,Labour
+438,112,Laborer[22.00 #60],Laborer,22.0,60,Labour
+438,112,Skipper,Skipper,1.0,,Labour
+438,112,Engineer[4.00 #18],Engineer,4.0,18,Labour
+438,112,Vessel Innovator,Vessel Innovator,1.0,,Equipment
+440,126,Laborer[5.00 #60],Laborer,5.0,60,Labour
+440,126,Skipper,Skipper,1.0,,Labour
+440,126,Engineer[3.00 #18],Engineer,3.0,18,Labour
+440,126,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+444,130,Laborer[6.00 #60],Laborer,6.0,60,Labour
+444,130,Skipper,Skipper,1.0,,Labour
+444,130,Vessel Sternat Spirit,Vessel Sternat Spirit,1.0,,Equipment
+445,131,Laborer[6.00 #60],Laborer,6.0,60,Labour
+445,131,Skipper,Skipper,1.0,,Labour
+445,131,Vessel Sternat Spirit,Vessel Sternat Spirit,1.0,,Equipment
+445,131,Crane[2.00 #3],Crane,2.0,3,Equipment
+447,133,Laborer[18.00 #60],Laborer,18.0,60,Labour
+447,133,Skipper,Skipper,1.0,,Labour
+447,133,Engineer[4.00 #18],Engineer,4.0,18,Labour
+447,133,Vessel Breughel,Vessel Breughel,1.0,,Equipment
+448,134,Laborer[18.00 #60],Laborer,18.0,60,Labour
+448,134,Skipper,Skipper,1.0,,Labour
+448,134,Engineer[4.00 #18],Engineer,4.0,18,Labour
+448,134,Vessel Breughel,Vessel Breughel,1.0,,Equipment
+451,193,Laborer[12.00 #60],Laborer,12.0,60,Labour
+451,193,Welder[8.00 #8],Welder,8.0,8,Labour
+451,193,Crane,Crane,1.0,,Equipment
+451,193,Engineer,Engineer,1.0,,Labour
+452,137,Laborer[16.00 #60],Laborer,16.0,60,Labour
+452,137,Engineer[4.00 #18],Engineer,4.0,18,Labour
+452,137,Drilling machine[2.00 #2],Drilling machine,2.0,2,Equipment
+453,138,Laborer[14.00 #60],Laborer,14.0,60,Labour
+453,138,Engineer[4.00 #18],Engineer,4.0,18,Labour
+453,138,Pulling machine,Pulling machine,1.0,,Equipment
+454,139,Testing team,Testing team,1.0,,Labour
+455,140,Laborer[13.00 #60],Laborer,13.0,60,Labour
+455,140,Engineer[4.00 #18],Engineer,4.0,18,Labour
+455,140,Pulling machine,Pulling machine,1.0,,Equipment
+455,140,Crane,Crane,1.0,,Equipment
+456,141,Disconnecting team,Disconnecting team,1.0,,Labour
+457,194,Testing team,Testing team,1.0,,Labour
+459,149,Laborer[17.00 #60],Laborer,17.0,60,Labour
+459,149,Skipper,Skipper,1.0,,Labour
+459,149,Engineer[4.00 #18],Engineer,4.0,18,Labour
+459,149,Vessel Breydel,Vessel Breydel,1.0,,Equipment
+460,150,Laborer[13.00 #60],Laborer,13.0,60,Labour
+460,150,Engineer[3.00 #18],Engineer,3.0,18,Labour
+460,150,Pulling machine,Pulling machine,1.0,,Equipment
+461,195,Disconnecting team,Disconnecting team,1.0,,Labour
+462,151,Laborer[12.00 #60],Laborer,12.0,60,Labour
+462,151,Skipper,Skipper,1.0,,Labour
+462,151,Engineer[6.00 #18],Engineer,6.0,18,Labour
+462,151,Vessel Pearl River,Vessel Pearl River,1.0,,Equipment
+463,152,Laborer[20.00 #60],Laborer,20.0,60,Labour
+463,152,Engineer[6.00 #18],Engineer,6.0,18,Labour
+464,153,Disconnecting team,Disconnecting team,1.0,,Labour
+465,154,Testing team,Testing team,1.0,,Labour
+468,157,Laborer[5.00 #60],Laborer,5.0,60,Labour
+468,157,Skipper,Skipper,1.0,,Labour
+468,157,Vessel Pompei,Vessel Pompei,1.0,,Equipment
+469,158,Laborer[5.00 #60],Laborer,5.0,60,Labour
+469,158,Skipper,Skipper,1.0,,Labour
+469,158,Vessel Pompei,Vessel Pompei,1.0,,Equipment

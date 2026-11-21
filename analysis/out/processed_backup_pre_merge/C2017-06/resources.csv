@@ -1,0 +1,5 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2017-06_R1,Consultant,5000.0,5000.0,1.0,1.0,1.5,4.0
+C2017-06_R2,Engineers,1500.0,7500.0,1.0,1.0,1.5,4.0
+C2017-06_R3,Workers,1000.0,10000.0,1.0,1.0,1.5,4.0
+C2017-06_R4,The Graduates,2500.0,5000.0,1.0,1.0,1.5,4.0

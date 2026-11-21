@@ -1,0 +1,4 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2019-21_R1,Workers,125.0,0.0,58.0,1.0,1.5,4.0
+C2019-21_R2,Engineers,31.25,0.0,8.0,1.0,1.5,4.0
+C2019-21_R3,Purchasepeople,150.0,0.0,6.0,1.0,1.5,4.0

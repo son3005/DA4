@@ -1,0 +1,4 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2012-15_R1,Ann-Sophie,Renewable,1 #Ann-Sophie,0.0,0.0,1.0
+C2012-15_R2,Sanne,Renewable,1 #Sanne,0.0,0.0,1.0
+C2012-15_R3,Eline,Renewable,1 #Eline,0.0,0.0,1.0

@@ -1,0 +1,3 @@
+task_id,task_name,wbs,baseline_start,baseline_end,duration_hours,optimistic_duration,most_probable_duration,pessimistic_duration,pert_mean,pert_std,labor_cost,equipment_cost,fixed_cost,total_direct_cost,in_degree,out_degree,topological_depth,num_resources_required,total_resource_quantity,avg_resource_scarcity,uncertainty_ratio,cost_rate_per_hour
+C2025-22_1.1.1,Cartel de Identificacion de la Obra 2.40x3.60m.,1.1.1,2020-05-08 00:00:00,,8.0,4.0,8.0,12.0,8.0,1.3333,312.0,0.0,992.83,1304.83,0,0,0,1,1.0,0.5,1.0,163.1037
+C2025-22_1.4.2,Evacuación de Agua de Napa Freatica,1.4.2,2020-05-19 00:00:00,,64.0,32.0,64.0,96.0,64.0,10.6667,1715.2,0.0,1656.8,3372.0,0,0,0,1,1.0,0.3333,1.0,52.6875

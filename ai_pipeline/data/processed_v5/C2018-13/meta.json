@@ -1,0 +1,19 @@
+{
+  "project_id": "C2018-13",
+  "n_tasks": 33,
+  "n_resources": 2,
+  "n_logic": 45,
+  "n_task_resources": 31,
+  "total_cost": 58900.0,
+  "s_p": 3872.0000000000005,
+  "median_duration": 16.0,
+  "bucket": "S",
+  "hours_per_day": 8.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 0,
+  "removed_orphan_edges": 0,
+  "removed_cycle_edges": 0,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

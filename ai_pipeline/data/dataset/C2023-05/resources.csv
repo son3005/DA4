@@ -1,0 +1,4 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2023-05_R1,Chief Engineering Officer before,renewable,1,0.0,500.0
+C2023-05_R2,Software developers,renewable,2,0.0,500.0
+C2023-05_R3,Chief Engineering Officer after,renewable,1,0.0,500.0

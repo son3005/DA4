@@ -1,0 +1,7 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2015-20_R1,Employee A,90.0,0.0,1.0,1.0,1.5,4.0
+C2015-20_R2,Employee B,75.0,0.0,1.0,1.0,1.5,4.0
+C2015-20_R3,Employee C,75.0,0.0,1.0,1.0,1.5,4.0
+C2015-20_R4,Employee D,75.0,0.0,1.0,1.0,1.5,4.0
+C2015-20_R5,Employee E,75.0,0.0,1.0,1.0,1.5,4.0
+C2015-20_R6,Employee F,75.0,0.0,1.0,1.0,1.5,4.0

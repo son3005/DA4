@@ -1,0 +1,4 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2019-13_R1,Organizer,Renewable,10 #organizers,0.0,0.0
+C2019-13_R2,Beers,Consumable,-1 #cans,0.0,1.2
+C2019-13_R3,Music Speakers,Renewable,4 #speakers,0.0,10.5

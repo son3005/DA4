@@ -1,0 +1,76 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2011-06_1.1.1,Start-up meeting,1.1.1,,2010-11-17 08:00:00,1d,1.0,Previous Exposition Commission,0.0,0.0,0.0,99,100,101
+C2011-06_1.1.2,Appointing a new Main Officer,1.1.2,,2011-02-25 08:00:00,1d,1.0,Core Staff,0.0,0.0,0.0,6,7,10
+C2011-06_1.1.3,Composition of a new Exposition Commission,1.1.3,3FS,2011-02-28 08:00:00,15d,15.0,Previous Exposition Commission;Main Officer,0.0,0.0,0.0,80,100,120
+C2011-06_1.1.4,Meeting with Partner,1.1.4,4FS,2011-04-12 08:00:00,1d,1.0,Conference Supervisor,0.0,0.0,0.0,80,90,120
+C2011-06_1.1.5,Meeting with Exhibition Company,1.1.5,4FS,2011-04-14 08:00:00,1d,1.0,Exhibition Company;Main Officer,0.0,0.0,0.0,80,90,120
+C2011-06_1.1.6,Meeting with the Layout Man,1.1.6,4FS,2011-04-19 08:00:00,1d,1.0,Main Officer;Catering Supervisor,0.0,3000.0,0.0,80,90,120
+C2011-06_1.1.7,Meeting with the Event Caterer,1.1.7,4FS,2011-04-21 08:00:00,1d,1.0,Catering Supervisor,0.0,0.0,0.0,80,90,120
+C2011-06_1.1.8,Meeting with the Webmaster,1.1.8,4FS,2011-04-25 08:00:00,1d,1.0,Finance Manager,0.0,0.0,0.0,80,90,120
+C2011-06_1.1.9,Meeting with the Exposition Commission: division of tasks,1.1.9,6FS;8FS;9FS;5FS;7FS,2011-05-11 08:00:00,1d,1.0,Main Officer;Bar Supervisor;Public Relations;Catering Supervisor;Catalogue Supervisor;Finance Manager;Conference Supervisor,0.0,0.0,0.0,99,100,101
+C2011-06_1.1.10,Planning phase complete,1.1.10,10FS,2011-05-12 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2011-06_1.2.1,Finding a translator among staff,1.2.1,2FS,2010-12-06 08:00:00,10d,10.0,Previous Exposition Commission,0.0,0.0,0.0,80,100,120
+C2011-06_1.2.2,Preparing the registration brochure,1.2.2,2FS,2010-12-27 08:00:00,5d,5.0,Previous Exposition Commission,0.0,0.0,0.0,80,100,120
+C2011-06_1.2.3,Translating the registration brochure,1.2.3,14FS;13FS,2011-01-03 08:00:00,4d,4.0,Translator,0.0,0.0,0.0,80,100,120
+C2011-06_1.2.4,Layouting of the registration brochure,1.2.4,15FS,2011-02-03 08:00:00,15d,15.0,Layouter,0.0,0.0,0.0,80,90,120
+C2011-06_1.2.5,Mailing of the registration brochure,1.2.5,16FS,2011-02-24 08:00:00,1d,1.0,Previous Exposition Commission,0.0,0.0,0.0,99,100,101
+C2011-06_1.2.6,Registration brochure phase complete,1.2.6,17FS,2011-02-25 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2011-06_1.3.1,Contracting known companies,1.3.1,3FS;18FS,2011-02-28 08:00:00,100d,100.0,Main Officer,0.0,200.0,0.0,80,90,120
+C2011-06_1.3.2,Contracting new companies,1.3.2,20FS,2011-07-18 08:00:00,60d,60.0,Main Officer,0.0,300.0,0.0,80,90,120
+C2011-06_1.3.3,Sending the toolbox and invoicing,1.3.3,6FS,2011-04-26 08:00:00,132d,132.0,Exhibition Company,0.0,0.0,0.0,99,100,101
+C2011-06_1.3.4,Mailing sponsorship letters,1.3.4,11FS,2011-05-12 08:00:00,2d,2.0,Public Relations,0.0,150.0,0.0,99,100,101
+C2011-06_1.3.5,Active search for sponsors,1.3.5,23FS,2011-05-17 08:00:00,116d,116.0,Public Relations,0.0,100.0,0.0,99,100,101
+C2011-06_1.3.6,Contracting companies phase complete,1.3.6,24FS;21FS;22FS,2011-10-27 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2011-06_1.4.1,Making a draft of the floor plan,1.4.1,20FS,2011-08-05 08:00:00,1d,1.0,Finance Manager,0.0,0.0,0.0,99,100,101
+C2011-06_1.4.2,Taking a picture of the Commission,1.4.2,11FS,2011-08-09 08:00:00,1d,1.0,Main Officer;Catalogue Supervisor,0.0,50.0,0.0,80,100,120
+C2011-06_1.4.3,Decision concerning the new layout,1.4.3,11FS,2011-07-18 08:00:00,15d,15.0,Main Officer,0.0,0.0,0.0,80,100,120
+C2011-06_1.4.4,Organisation of evening activities,1.4.4,11FS,2011-07-04 08:00:00,28d,28.0,Main Officer,0.0,0.0,0.0,80,100,120
+C2011-06_1.4.5,Organisation of the introductory day and retraining courses,1.4.5,11FS,2011-07-04 08:00:00,28d,28.0,Conference Supervisor,0.0,0.0,0.0,80,100,120
+C2011-06_1.4.6,Collecting articles and advertentions,1.4.6,11FS,2011-07-04 08:00:00,33d,33.0,Catalogue Supervisor,0.0,0.0,0.0,80,90,120
+C2011-06_1.4.7,Compiling the exhibition catalogue,1.4.7,30FS;31FS;32FS;29FS;27FS;28FS,2011-08-18 08:00:00,5d,5.0,Main Officer;Catalogue Supervisor,0.0,0.0,0.0,80,100,120
+C2011-06_1.4.8,Translating the exhibition catalogue,1.4.8,33FS,2011-08-25 08:00:00,17d,17.0,Translator,0.0,0.0,0.0,80,90,120
+C2011-06_1.4.9,Layouting of the French exhibition catalogue,1.4.9,34FS,2011-09-19 08:00:00,10d,10.0,Layouter,0.0,0.0,0.0,80,90,120
+C2011-06_1.4.10,"Layouting of the Dutch exhibition catalogue, publicity and entrance tickets",1.4.10,34SS,2011-08-25 08:00:00,10d,10.0,Layouter,0.0,0.0,0.0,80,90,120
+C2011-06_1.4.11,Printing the Dutch exhibition catalogue and entrance tickets,1.4.11,36FS,2011-09-08 08:00:00,8d,8.0,Printing Company,0.0,5000.0,0.0,80,100,120
+C2011-06_1.4.12,Gathering addresses and emails of vets,1.4.12,11FS,2011-07-04 08:00:00,56d,56.0,Main Officer;Catalogue Supervisor,0.0,0.0,0.0,80,100,120
+C2011-06_1.4.13,Mailing of the Dutch exhibition catalogue by email and postal service,1.4.13,38FS;37FS,2011-09-28 08:00:00,1d,1.0,Printing Company;Catalogue Supervisor,0.0,4100.0,0.0,99,100,101
+C2011-06_1.4.14,Mailing of the French exhibition catalogue by email,1.4.14,35FS;38FS,2011-10-03 08:00:00,1d,1.0,Catalogue Supervisor,0.0,0.0,0.0,99,100,101
+C2011-06_1.4.15,Exhibition catalogue phase complete,1.4.15,40FS+3w;39FS+4w,2011-10-27 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2011-06_1.5.1,Making a new website,1.5.1,33SS,2011-08-18 08:00:00,10d,10.0,Webmaster;Translator;Finance Manager,0.0,200.0,0.0,80,100,120
+C2011-06_1.5.2,Making the press release,1.5.2,33SS,2011-09-12 08:00:00,10d,10.0,Main Officer,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.3,Mailing the press release,1.5.3,44FS,2011-09-26 08:00:00,21d,21.0,Main Officer,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.4,Meeting with the wine merchant and wholesale business of beer,1.5.4,11FS,2011-09-12 08:00:00,10d,10.0,Bar Supervisor,0.0,0.0,0.0,80,100,120
+C2011-06_1.5.5,Compiling the menu,1.5.5,11FS,2011-09-12 08:00:00,5d,5.0,Catering Supervisor,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.6,Determining prices of food and beverages,1.5.6,46FS;47FS,2011-10-10 08:00:00,1d,1.0,Finance Manager,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.7,Making the final floor plan,1.5.7,21FS,2011-10-10 08:00:00,1d,1.0,Finance Manager,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.8,"Drafting badges, leaflet, food and drink vouchers",1.5.8,49FS;48FS;33SS,2011-10-11 08:00:00,1d,1.0,Main Officer,0.0,0.0,0.0,80,100,120
+C2011-06_1.5.9,"Layouting of badges, leaflet, food and drink vouchers",1.5.9,50FS,2011-10-12 08:00:00,5d,5.0,Layouter,0.0,0.0,0.0,80,90,120
+C2011-06_1.5.10,"Printing (and glueing) badges, leaflet, food and drink vouchers",1.5.10,51FS,2011-10-19 08:00:00,5d,5.0,Printing Company,0.0,500.0,0.0,80,100,120
+C2011-06_1.5.11,Assembling the exhibitors folder,1.5.11,52FS,2011-10-26 08:00:00,1d,1.0,Main Officer;Catering Supervisor;Bar Supervisor;Conference Supervisor;Catalogue Supervisor;Public Relations;Finance Manager,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.12,Sampling the polo shirts,1.5.12,11FS,2011-09-12 08:00:00,1d,1.0,Public Relations,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.13,Placing an order for the polo shirts,1.5.13,54FS+1w 4d,2011-09-26 08:00:00,1d,1.0,Public Relations,0.0,3500.0,0.0,99,100,101
+C2011-06_1.5.14,Composing a questionnaire for the collaborators,1.5.14,11FS,2011-09-19 08:00:00,1d,1.0,Public Relations,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.15,Attracting collaborators,1.5.15,56FS,2011-09-26 08:00:00,15d,15.0,Public Relations,0.0,0.0,0.0,80,90,120
+C2011-06_1.5.16,Assigning the collaborators,1.5.16,57FS,2011-10-17 08:00:00,5d,5.0,Public Relations,0.0,0.0,0.0,80,100,120
+C2011-06_1.5.17,Mailing the collaborators,1.5.17,58FS,2011-10-24 08:00:00,2d,2.0,Public Relations,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.18,Placing several orders,1.5.18,30FS,2011-08-11 08:00:00,30d,30.0,Main Officer;Catalogue Supervisor;Bar Supervisor,0.0,3000.0,0.0,80,100,120
+C2011-06_1.5.19,Request for sponsored cars,1.5.19,11FS,2011-05-12 08:00:00,5d,5.0,Main Officer,0.0,0.0,0.0,80,90,120
+C2011-06_1.5.20,Final purchases,1.5.20,61FS;60FS,2011-10-10 08:00:00,12d,12.0,Main Officer;Bar Supervisor;Catering Supervisor,0.0,4000.0,0.0,80,100,120
+C2011-06_1.5.21,Mailing of newsletter 1,1.5.21,30FS;31FS,2011-09-26 08:00:00,1d,1.0,Translator;Main Officer,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.22,Final meeting with Exhibition Company,1.5.22,63SS,2011-10-11 08:00:00,1d,1.0,Exhibition Company;Main Officer,0.0,0.0,0.0,80,100,120
+C2011-06_1.5.23,Mailing of newsletter 2,1.5.23,64FS;63FS,2011-10-17 08:00:00,1d,1.0,Translator;Main Officer,0.0,0.0,0.0,99,100,101
+C2011-06_1.5.24,Preparations phase complete,1.5.24,53FS;62FS;59FS;65FS;51FS;60FS;55FS+3w;43FS;45FS;48FS,2011-10-27 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2011-06_1.6.1,Exposition build up,1.6.1,25FS;66FS;41FS,2011-10-27 08:00:00,1d,1.0,Bar Supervisor;Catalogue Supervisor;Conference Supervisor;Catering Supervisor;Main Officer;Finance Manager;Public Relations;Exhibition Company;Core Staff;Treasurer,0.0,100.0,0.0,99,100,101
+C2011-06_1.6.2,Exposition,1.6.2,68FS,2011-10-28 08:00:00,1d,1.0,Bar Supervisor;Catalogue Supervisor;Conference Supervisor;Catering Supervisor;Main Officer;Finance Manager;Public Relations;Exhibition Company;Core Staff;Treasurer,0.0,0.0,0.0,99,100,101
+C2011-06_1.6.3,Breaking down of Exposition,1.6.3,69FS,2011-10-31 08:00:00,1d,1.0,Bar Supervisor;Catalogue Supervisor;Conference Supervisor;Catering Supervisor;Main Officer;Finance Manager;Public Relations;Core Staff;Treasurer,0.0,150.0,0.0,99,100,101
+C2011-06_1.6.4,Trade fair phase complete,1.6.4,70FS+4d,2011-11-07 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2011-06_1.7.1,Payments to suppliers,1.7.1,71FS,2011-11-07 08:00:00,5d,5.0,Treasurer,0.0,30000.0,0.0,80,100,120
+C2011-06_1.7.2,Updating the website,1.7.2,71FS,2011-11-07 08:00:00,5d,5.0,Finance Manager,0.0,0.0,0.0,80,100,120
+C2011-06_1.7.3,Handing out a questionnaire to all companies and vets,1.7.3,71FS,2011-11-07 08:00:00,10d,10.0,Finance Manager,0.0,0.0,0.0,80,100,120
+C2011-06_1.7.4,Evaluation meeting,1.7.4,74FS;77FS,2011-11-23 08:00:00,1d,1.0,Bar Supervisor;Catalogue Supervisor;Conference Supervisor;Catering Supervisor;Main Officer;Finance Manager;Public Relations,0.0,0.0,0.0,99,100,101
+C2011-06_1.7.5,Counting food and drinkvouchers,1.7.5,71FS,2011-11-07 08:00:00,2d,2.0,Bar Supervisor;Catalogue Supervisor;Conference Supervisor;Catering Supervisor;Main Officer;Finance Manager;Public Relations;Core Staff;Treasurer,0.0,0.0,0.0,99,100,101
+C2011-06_1.7.6,Constructing the income and expenditure report,1.7.6,76FS,2011-11-09 08:00:00,3d,3.0,Main Officer;Finance Manager;Treasurer,0.0,0.0,0.0,80,100,120
+C2011-06_1.7.7,Final invoice is sent to all companies,1.7.7,77FS,2011-11-14 08:00:00,5d,5.0,Treasurer,0.0,0.0,0.0,80,100,120
+C2011-06_1.7.8,Financial meeting with Exhibition Company,1.7.8,77FS,2011-11-14 08:00:00,9d,9.0,Main Officer;Finance Manager,0.0,0.0,0.0,80,90,120
+C2011-06_1.7.9,Invoice from Exposition to Exhibition Company,1.7.9,79FS,2011-11-25 08:00:00,1d,1.0,Finance Manager,0.0,0.0,0.0,99,100,101
+C2011-06_1.7.10,Follow-up phase complete,1.7.10,78FS+10w;84FS+9w;72FS+2w;73FS;75FS,2012-01-31 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120

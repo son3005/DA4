@@ -1,0 +1,172 @@
+{
+  "style": "Minimalist Scientific",
+  "aspect_ratio": "16:9",
+  "dpi": 300,
+  "font": "Arial",
+  "palette": {
+    "background": "#FFFFFF",
+    "neutral": "#F1F5F9",
+    "light_teal": "#DCEFEB",
+    "input": "#0072B2",
+    "processing": "#009E73",
+    "output": "#E69F00",
+    "warning": "#D55E00",
+    "text": "#334155",
+    "muted_text": "#64748B"
+  },
+  "negative_prompt": "no gradient, no drop shadow, no 3D, no bevel, no glow, no cartoon icons, no clipart, no decorative background, no rainbow palette, no dense paragraphs, no crossed arrows, no tiny unreadable text, no extra labels outside the provided list",
+  "figures": [
+    {
+      "id": "H1.1",
+      "chapter": 1,
+      "priority": "P0",
+      "title": "Vòng lặp lập lịch động",
+      "target_file": "image/fig_ch1_1_dynamic_loop",
+      "prompt_file": "prompt_H1_1.md"
+    },
+    {
+      "id": "H1.2",
+      "chapter": 1,
+      "priority": "P1",
+      "title": "Rescheduling baseline vs updated",
+      "target_file": "image/fig_ch1_2_rescheduling",
+      "prompt_file": "prompt_H1_2.md"
+    },
+    {
+      "id": "H1.3",
+      "chapter": 1,
+      "priority": "P0",
+      "title": "AON network",
+      "target_file": "image/fig_ch1_3_aon",
+      "prompt_file": "prompt_H1_3.md"
+    },
+    {
+      "id": "H1.4",
+      "chapter": 1,
+      "priority": "P0",
+      "title": "CPM ES/EF/LS/LF",
+      "target_file": "image/fig_ch1_4_cpm",
+      "prompt_file": "prompt_H1_4.md"
+    },
+    {
+      "id": "H1.5",
+      "chapter": 1,
+      "priority": "P0",
+      "title": "RCPSP schema",
+      "target_file": "image/fig_ch1_5_rcpsp",
+      "prompt_file": "prompt_H1_5.md"
+    },
+    {
+      "id": "H1.7",
+      "chapter": 1,
+      "priority": "P0",
+      "title": "Cost engine J/K/M + OT/AddRes",
+      "target_file": "image/fig_ch1_7_cost_engine",
+      "prompt_file": "prompt_H1_7.md"
+    },
+    {
+      "id": "H1.8",
+      "chapter": 1,
+      "priority": "P0",
+      "title": "HGT architecture",
+      "target_file": "image/fig_ch1_8_hgt",
+      "prompt_file": "prompt_H1_8.md"
+    },
+    {
+      "id": "H1.9",
+      "chapter": 1,
+      "priority": "P1",
+      "title": "Heterograph task–resource–shift",
+      "target_file": "image/fig_ch1_9_heterograph",
+      "prompt_file": "prompt_H1_9.md"
+    },
+    {
+      "id": "H1.10",
+      "chapter": 1,
+      "priority": "P1",
+      "title": "Taxonomy lập lịch",
+      "target_file": "image/fig_ch1_10_taxonomy",
+      "prompt_file": "prompt_H1_10.md"
+    },
+    {
+      "id": "H2.1",
+      "chapter": 2,
+      "priority": "P0",
+      "title": "Pipeline 5 khối",
+      "target_file": "image/fig_ch2_1_pipeline",
+      "prompt_file": "prompt_H2_1.md"
+    },
+    {
+      "id": "H2.2",
+      "chapter": 2,
+      "priority": "P1",
+      "title": "ERD schema v5",
+      "target_file": "image/fig_ch2_2_erd",
+      "prompt_file": "prompt_H2_2.md"
+    },
+    {
+      "id": "H2.5",
+      "chapter": 2,
+      "priority": "P1",
+      "title": "33 → 21 features",
+      "target_file": "image/fig_ch2_5_features",
+      "prompt_file": "prompt_H2_5.md"
+    },
+    {
+      "id": "H2.6",
+      "chapter": 2,
+      "priority": "P2",
+      "title": "10-fold split",
+      "target_file": "image/fig_ch2_6_folds",
+      "prompt_file": "prompt_H2_6.md"
+    },
+    {
+      "id": "H2.7",
+      "chapter": 2,
+      "priority": "P1",
+      "title": "Pretrain → finetune",
+      "target_file": "image/fig_ch2_7_pretrain_finetune",
+      "prompt_file": "prompt_H2_7.md"
+    },
+    {
+      "id": "H2.8",
+      "chapter": 2,
+      "priority": "P0",
+      "title": "Kiến trúc 4 tầng",
+      "target_file": "image/fig_ch2_8_architecture",
+      "prompt_file": "prompt_H2_8.md"
+    },
+    {
+      "id": "H2.9",
+      "chapter": 2,
+      "priority": "P0",
+      "title": "Sequence AI optimize",
+      "target_file": "image/fig_ch2_9_sequence",
+      "prompt_file": "prompt_H2_9.md"
+    },
+    {
+      "id": "H2.10",
+      "chapter": 2,
+      "priority": "P1",
+      "title": "Sinh Pareto trong CP-SAT",
+      "target_file": "image/fig_ch2_10_pareto_flow",
+      "prompt_file": "prompt_H2_10.md"
+    },
+    {
+      "id": "H4.1",
+      "chapter": 4,
+      "priority": "P1",
+      "title": "Bản đồ đóng góp",
+      "target_file": "image/fig_ch4_1_contributions",
+      "prompt_file": "prompt_H4_1.md"
+    },
+    {
+      "id": "H4.2",
+      "chapter": 4,
+      "priority": "P2",
+      "title": "Roadmap",
+      "target_file": "image/fig_ch4_2_roadmap",
+      "prompt_file": "prompt_H4_2.md"
+    }
+  ]
+}

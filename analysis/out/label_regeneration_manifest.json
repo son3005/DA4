@@ -1,0 +1,978 @@
+{
+  "seed": 42,
+  "simulations": 200,
+  "projects": {
+    "C2011-01": {
+      "task_count": 153,
+      "digest": "672d4fb2692445d7e532",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003456862745098035,
+        "mae_delay": 1.3134960784313727,
+        "max_delay": 4.257899999999999,
+        "identical": false
+      }
+    },
+    "C2011-02": {
+      "task_count": 113,
+      "digest": "0f90ca57a9dfe6fa6124",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003046017699115047,
+        "mae_delay": 0.17912831858407083,
+        "max_delay": 1.2058,
+        "identical": false
+      }
+    },
+    "C2011-03": {
+      "task_count": 22,
+      "digest": "57c89a0df558db3ab80f",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0032545454545454544,
+        "mae_delay": 0.8162227272727272,
+        "max_delay": 1.4686000000000003,
+        "identical": false
+      }
+    },
+    "C2011-04": {
+      "task_count": 18,
+      "digest": "30d41ed24753bd1f2c12",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0020999999999999908,
+        "mae_delay": 0.5677888888888891,
+        "max_delay": 1.3544000000000018,
+        "identical": false
+      }
+    },
+    "C2011-05": {
+      "task_count": 21,
+      "digest": "bc539321cc9311c828f1",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003019047619047604,
+        "mae_delay": 0.09499999999999999,
+        "max_delay": 0.22190000000000065,
+        "identical": false
+      }
+    },
+    "C2011-06": {
+      "task_count": 75,
+      "digest": "523103e9f935eab53f9b",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.001959999999999996,
+        "mae_delay": 0.3952413333333333,
+        "max_delay": 1.1512000000000011,
+        "identical": false
+      }
+    },
+    "C2011-07": {
+      "task_count": 49,
+      "digest": "e6871ee583bedbe416a1",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0032326530612244667,
+        "mae_delay": 0.26156734693877554,
+        "max_delay": 1.4025999999999996,
+        "identical": false
+      }
+    },
+    "C2011-08": {
+      "task_count": 26,
+      "digest": "d1100fe1483d1e61270c",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.00268076923076923,
+        "mae_delay": 0.20747692307692306,
+        "max_delay": 0.5306999999999995,
+        "identical": false
+      }
+    },
+    "C2011-09": {
+      "task_count": 41,
+      "digest": "a0a40d22f821ae42b2b0",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0029195121951219602,
+        "mae_delay": 0.19177073170731707,
+        "max_delay": 0.6925999999999997,
+        "identical": false
+      }
+    },
+    "C2011-10": {
+      "task_count": 34,
+      "digest": "f71f71e1bb4402b52ae0",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003238235294117653,
+        "mae_delay": 1.3081911764705898,
+        "max_delay": 2.4132000000000033,
+        "identical": false
+      }
+    },
+    "C2011-11": {
+      "task_count": 24,
+      "digest": "915c5798f0a8315c661e",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0036999999999999997,
+        "mae_delay": 0.25020000000000014,
+        "max_delay": 1.2413000000000007,
+        "identical": false
+      }
+    },
+    "C2011-12": {
+      "task_count": 49,
+      "digest": "3f427ad9f38c75df34d7",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.005353061224489811,
+        "mae_delay": 1.6066326530612227,
+        "max_delay": 11.939399999999978,
+        "identical": false
+      }
+    },
+    "C2012-01": {
+      "task_count": 30,
+      "digest": "d0e9e8f7a8421971e6af",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.002253333333333348,
+        "mae_delay": 0.1747933333333333,
+        "max_delay": 0.30469999999999997,
+        "identical": false
+      }
+    },
+    "C2012-02": {
+      "task_count": 47,
+      "digest": "c859d0dce200afdd267e",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0034148936170212644,
+        "mae_delay": 0.1054872340425532,
+        "max_delay": 0.30490000000000017,
+        "identical": false
+      }
+    },
+    "C2012-04": {
+      "task_count": 67,
+      "digest": "8531e04c3bcad35416df",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0038477611940298394,
+        "mae_delay": 1.4904955223880594,
+        "max_delay": 3.5535999999999994,
+        "identical": false
+      }
+    },
+    "C2012-05": {
+      "task_count": 19,
+      "digest": "bbfc6b50d3559c6a46ba",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.004515789473684216,
+        "mae_delay": 2.8770947368421056,
+        "max_delay": 8.475499999999997,
+        "identical": false
+      }
+    },
+    "C2012-06": {
+      "task_count": 46,
+      "digest": "815eca2b3b711c7124c1",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003321739130434774,
+        "mae_delay": 0.23271086956521733,
+        "max_delay": 0.724499999999999,
+        "identical": false
+      }
+    },
+    "C2012-08": {
+      "task_count": 437,
+      "digest": "17f729681987d5cc4f70",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0031359267734553773,
+        "mae_delay": 1.0787860411899315,
+        "max_delay": 6.0855999999999995,
+        "identical": false
+      }
+    },
+    "C2012-09": {
+      "task_count": 279,
+      "digest": "d5f7ad6ae835eff16ee9",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0032749103942652383,
+        "mae_delay": 0.11633763440860215,
+        "max_delay": 0.6659999999999999,
+        "identical": false
+      }
+    },
+    "C2012-10": {
+      "task_count": 18,
+      "digest": "d84f41674e53637d9cd9",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0020999999999999908,
+        "mae_delay": 0.11761666666666663,
+        "max_delay": 0.2795000000000001,
+        "identical": false
+      }
+    },
+    "C2012-11": {
+      "task_count": 24,
+      "digest": "fdeb5d7f50a4e8c30a74",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0034458333333333238,
+        "mae_delay": 0.050941666666666684,
+        "max_delay": 0.12780000000000014,
+        "identical": false
+      }
+    },
+    "C2012-13": {
+      "task_count": 74,
+      "digest": "be5fd6cd3a63083450a6",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0034108108108108267,
+        "mae_delay": 0.09026621621621622,
+        "max_delay": 0.5961999999999996,
+        "identical": false
+      }
+    },
+    "C2012-14": {
+      "task_count": 49,
+      "digest": "8c9684269a0889c23785",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0030591836734693637,
+        "mae_delay": 3.6876693877551014,
+        "max_delay": 9.092699999999994,
+        "identical": false
+      }
+    },
+    "C2012-15": {
+      "task_count": 134,
+      "digest": "0fb170fb53528d8fdfd2",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0019708955223880498,
+        "mae_delay": 0.010036567164179104,
+        "max_delay": 0.058099999999999985,
+        "identical": false
+      }
+    },
+    "C2012-16": {
+      "task_count": 86,
+      "digest": "a23ec98bb775fb6de224",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003201162790697673,
+        "mae_delay": 0.12705000000000002,
+        "max_delay": 0.3547,
+        "identical": false
+      }
+    },
+    "C2012-17": {
+      "task_count": 33,
+      "digest": "9d9e5bae852918d9cc9b",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0031363636363636207,
+        "mae_delay": 0.3605151515151515,
+        "max_delay": 0.8198999999999996,
+        "identical": false
+      }
+    },
+    "C2014-03": {
+      "task_count": 112,
+      "digest": "3d9129f4167467998e9f",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003539285714285703,
+        "mae_delay": 0.5577866071428572,
+        "max_delay": 2.1537000000000006,
+        "identical": false
+      }
+    },
+    "C2015-10": {
+      "task_count": 20,
+      "digest": "387b0a410d64f5992ffa",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0024349999999999984,
+        "mae_delay": 0.03484,
+        "max_delay": 0.08489999999999998,
+        "identical": false
+      }
+    },
+    "C2015-11": {
+      "task_count": 13,
+      "digest": "396c103af08bb956e5e1",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0023538461538461677,
+        "mae_delay": 0.03513846153846153,
+        "max_delay": 0.11370000000000013,
+        "identical": false
+      }
+    },
+    "C2015-12": {
+      "task_count": 42,
+      "digest": "45cd0f29ffa5f737c6af",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003088095238095236,
+        "mae_delay": 0.19837142857142856,
+        "max_delay": 0.5715000000000003,
+        "identical": false
+      }
+    },
+    "C2015-13": {
+      "task_count": 22,
+      "digest": "e5ccfe981200fd6a1c61",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.002681818181818174,
+        "mae_delay": 0.019209090909090922,
+        "max_delay": 0.13960000000000006,
+        "identical": false
+      }
+    },
+    "C2015-14": {
+      "task_count": 24,
+      "digest": "9ddb38250e23f61894aa",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0031999999999999854,
+        "mae_delay": 0.051483333333333325,
+        "max_delay": 0.18030000000000013,
+        "identical": false
+      }
+    },
+    "C2015-15": {
+      "task_count": 19,
+      "digest": "adaf7a1dccdb8bfb0516",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003368421052631576,
+        "mae_delay": 0.055515789473684206,
+        "max_delay": 0.22720000000000007,
+        "identical": false
+      }
+    },
+    "C2015-16": {
+      "task_count": 30,
+      "digest": "ead1003a7ece5e11097a",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0024433333333333416,
+        "mae_delay": 0.1010566666666667,
+        "max_delay": 0.47189999999999976,
+        "identical": false
+      }
+    },
+    "C2015-17": {
+      "task_count": 91,
+      "digest": "065818deddced853e6e1",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003231868131868132,
+        "mae_delay": 0.1619054945054945,
+        "max_delay": 0.9962999999999997,
+        "identical": false
+      }
+    },
+    "C2015-18": {
+      "task_count": 21,
+      "digest": "a2aa36b80ab0d322fd22",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0024095238095238137,
+        "mae_delay": 0.07284761904761904,
+        "max_delay": 0.21019999999999994,
+        "identical": false
+      }
+    },
+    "C2015-19": {
+      "task_count": 24,
+      "digest": "1c5978e37757c0999859",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0033874999999999925,
+        "mae_delay": 0.23396250000000007,
+        "max_delay": 0.5780000000000003,
+        "identical": false
+      }
+    },
+    "C2015-20": {
+      "task_count": 11,
+      "digest": "f95cdfd8ef41113a5367",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.002436363636363671,
+        "mae_delay": 0.06108181818181819,
+        "max_delay": 0.10899999999999999,
+        "identical": false
+      }
+    },
+    "C2015-21": {
+      "task_count": 17,
+      "digest": "3c1f0e1234ca86eab0cf",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0032,
+        "mae_delay": 0.02256470588235294,
+        "max_delay": 0.042100000000000026,
+        "identical": false
+      }
+    },
+    "C2015-22": {
+      "task_count": 31,
+      "digest": "7c094736d6f549097012",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003938709677419368,
+        "mae_delay": 0.09240967741935487,
+        "max_delay": 0.37949999999999995,
+        "identical": false
+      }
+    },
+    "C2015-23": {
+      "task_count": 40,
+      "digest": "6696c362b272fe2a06fc",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.002702500000000002,
+        "mae_delay": 0.04394749999999999,
+        "max_delay": 0.12970000000000015,
+        "identical": false
+      }
+    },
+    "C2015-24": {
+      "task_count": 29,
+      "digest": "ccb6a89f67cb16fbe90b",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.002844827586206878,
+        "mae_delay": 0.03835862068965521,
+        "max_delay": 0.24220000000000041,
+        "identical": false
+      }
+    },
+    "C2015-25": {
+      "task_count": 26,
+      "digest": "7e7e1cf5ed222e2a4df9",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0023923076923077023,
+        "mae_delay": 0.006980769230769233,
+        "max_delay": 0.02760000000000007,
+        "identical": false
+      }
+    },
+    "C2015-26": {
+      "task_count": 220,
+      "digest": "06832312c1a474e97fe3",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003379545454545457,
+        "mae_delay": 0.14555454545454544,
+        "max_delay": 1.1976999999999993,
+        "identical": false
+      }
+    },
+    "C2015-27": {
+      "task_count": 18,
+      "digest": "3dd260fcd47db0dd4917",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0020999999999999908,
+        "mae_delay": 0.08268333333333328,
+        "max_delay": 0.3099999999999996,
+        "identical": false
+      }
+    },
+    "C2015-28": {
+      "task_count": 27,
+      "digest": "af3cd97a54c6d34c44d0",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0024962962962962764,
+        "mae_delay": 0.16023703703703707,
+        "max_delay": 0.5093999999999994,
+        "identical": false
+      }
+    },
+    "C2016-38": {
+      "task_count": 29,
+      "digest": "f7e2d61797116c56d907",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0033172413793103395,
+        "mae_delay": 0.27059655172413793,
+        "max_delay": 0.5976999999999997,
+        "identical": false
+      }
+    },
+    "C2016-40": {
+      "task_count": 100,
+      "digest": "8b858d9972c195bf1359",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003518000000000019,
+        "mae_delay": 0.267485,
+        "max_delay": 1.5236000000000018,
+        "identical": false
+      }
+    },
+    "C2016-41": {
+      "task_count": 100,
+      "digest": "42e810294512e33c9d61",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003518000000000019,
+        "mae_delay": 0.267485,
+        "max_delay": 1.5236000000000018,
+        "identical": false
+      }
+    },
+    "C2016-42": {
+      "task_count": 32,
+      "digest": "bff5ca05d32e5a396d3d",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0031406249999999976,
+        "mae_delay": 0.76674375,
+        "max_delay": 1.9486999999999988,
+        "identical": false
+      }
+    },
+    "C2017-04": {
+      "task_count": 46,
+      "digest": "4ec16f9f7e79ed919d44",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0030717391304347775,
+        "mae_delay": 0.05522608695652176,
+        "max_delay": 0.15610000000000035,
+        "identical": false
+      }
+    },
+    "C2017-05": {
+      "task_count": 25,
+      "digest": "0952d262b49c2cc87d89",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.002715999999999972,
+        "mae_delay": 0.5773799999999999,
+        "max_delay": 1.6597,
+        "identical": false
+      }
+    },
+    "C2017-06": {
+      "task_count": 21,
+      "digest": "6d1a12ac9aef536c4617",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0029285714285714076,
+        "mae_delay": 1.6099428571428573,
+        "max_delay": 3.343399999999999,
+        "identical": false
+      }
+    },
+    "C2018-02": {
+      "task_count": 19,
+      "digest": "5639525a1fdb20bfab4a",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.004515789473684216,
+        "mae_delay": 0.5730789473684212,
+        "max_delay": 2.237000000000002,
+        "identical": false
+      }
+    },
+    "C2018-03": {
+      "task_count": 20,
+      "digest": "f85a5edbee3beee5fc7a",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0020150000000000055,
+        "mae_delay": 0.25424000000000013,
+        "max_delay": 0.8816999999999986,
+        "identical": false
+      }
+    },
+    "C2018-06": {
+      "task_count": 16,
+      "digest": "859438549d8115809eab",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.004549999999999985,
+        "mae_delay": 0.05072500000000001,
+        "max_delay": 0.08800000000000008,
+        "identical": false
+      }
+    },
+    "C2018-07": {
+      "task_count": 10,
+      "digest": "0fa8f7ea461452bd5a3d",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.004009999999999991,
+        "mae_delay": 0.16353000000000012,
+        "max_delay": 0.5086000000000004,
+        "identical": false
+      }
+    },
+    "C2018-08": {
+      "task_count": 23,
+      "digest": "373a006a370ec6af03e1",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0040869565217391485,
+        "mae_delay": 1.074686956521739,
+        "max_delay": 3.0762,
+        "identical": false
+      }
+    },
+    "C2018-09": {
+      "task_count": 37,
+      "digest": "4ef1ba5c42034bc32a4b",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0032243243243243354,
+        "mae_delay": 0.885645945945946,
+        "max_delay": 3.9025999999999996,
+        "identical": false
+      }
+    },
+    "C2018-10": {
+      "task_count": 42,
+      "digest": "2331836feb643d85f4e5",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.00329047619047619,
+        "mae_delay": 0.12852380952380957,
+        "max_delay": 0.4269000000000007,
+        "identical": false
+      }
+    },
+    "C2018-12": {
+      "task_count": 18,
+      "digest": "72a20575ec0fd4cd8628",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0020999999999999908,
+        "mae_delay": 0.5539611111111107,
+        "max_delay": 1.4144000000000005,
+        "identical": false
+      }
+    },
+    "C2018-13": {
+      "task_count": 33,
+      "digest": "61c60b0a086e3630eca0",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0038545454545454404,
+        "mae_delay": 0.5058757575757578,
+        "max_delay": 1.1616999999999997,
+        "identical": false
+      }
+    },
+    "C2019-11": {
+      "task_count": 30,
+      "digest": "ebf985084a4a5fc36cc8",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003283333333333338,
+        "mae_delay": 0.014453333333333334,
+        "max_delay": 0.04880000000000001,
+        "identical": false
+      }
+    },
+    "C2019-12": {
+      "task_count": 52,
+      "digest": "7ba6a98c923d72bc79ca",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.00021730769230768118,
+        "mae_delay": 0.04655769230769229,
+        "max_delay": 0.14210000000000012,
+        "identical": false
+      }
+    },
+    "C2019-13": {
+      "task_count": 19,
+      "digest": "77a83b91ffb814428184",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0030263157894736665,
+        "mae_delay": 0.00951578947368421,
+        "max_delay": 0.0179,
+        "identical": false
+      }
+    },
+    "C2019-14": {
+      "task_count": 24,
+      "digest": "e85a250fd0940b2c6404",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003195833333333333,
+        "mae_delay": 0.040350000000000004,
+        "max_delay": 0.2117,
+        "identical": false
+      }
+    },
+    "C2019-15": {
+      "task_count": 30,
+      "digest": "020add45e170ccb722c4",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0026500000000000043,
+        "mae_delay": 1.1761000000000001,
+        "max_delay": 3.8088999999999977,
+        "identical": false
+      }
+    },
+    "C2019-16": {
+      "task_count": 32,
+      "digest": "b17c7c9dbf6c6f1cdd33",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.003884375000000013,
+        "mae_delay": 0.04452187499999999,
+        "max_delay": 0.11139999999999994,
+        "identical": false
+      }
+    },
+    "C2019-18": {
+      "task_count": 23,
+      "digest": "d778b4a5070559c6d8b7",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.00403043478260872,
+        "mae_delay": 0.7523695652173913,
+        "max_delay": 1.4634999999999998,
+        "identical": false
+      }
+    },
+    "C2019-19": {
+      "task_count": 25,
+      "digest": "506c54f20849f6d4c99f",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.006279999999999979,
+        "mae_delay": 0.2841439999999998,
+        "max_delay": 0.7195,
+        "identical": false
+      }
+    },
+    "C2019-21": {
+      "task_count": 31,
+      "digest": "bcd43c6c0e93491f413e",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.004516129032258058,
+        "mae_delay": 9.544883870967741,
+        "max_delay": 19.327600000000004,
+        "identical": false
+      }
+    },
+    "C2023-01": {
+      "task_count": 29,
+      "digest": "909ca03ac00b4d15616a",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0028999999999999985,
+        "mae_delay": 0.404644827586207,
+        "max_delay": 1.0777999999999999,
+        "identical": false
+      }
+    },
+    "C2023-02": {
+      "task_count": 55,
+      "digest": "5d81fd27065118269713",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0033836363636363625,
+        "mae_delay": 0.3410399999999999,
+        "max_delay": 1.2734999999999994,
+        "identical": false
+      }
+    },
+    "C2023-03": {
+      "task_count": 85,
+      "digest": "6bac7a589936cffb3ae4",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0031788235294117817,
+        "mae_delay": 0.6427164705882354,
+        "max_delay": 2.5885,
+        "identical": false
+      }
+    },
+    "C2023-05": {
+      "task_count": 63,
+      "digest": "063844354b7b2030c62e",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0034428571428571373,
+        "mae_delay": 0.18391111111111108,
+        "max_delay": 0.4786999999999999,
+        "identical": false
+      }
+    },
+    "C2024-01": {
+      "task_count": 67,
+      "digest": "4647000ffcff89693da0",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.008470149253731341,
+        "mae_delay": 0.18856268656716405,
+        "max_delay": 1.9937999999999967,
+        "identical": false
+      }
+    },
+    "C2025-01": {
+      "task_count": 45,
+      "digest": "0497bf659f7457c983ae",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.008311111111111128,
+        "mae_delay": 1.1640844444444443,
+        "max_delay": 4.875,
+        "identical": false
+      }
+    },
+    "C2025-02": {
+      "task_count": 100,
+      "digest": "e2a56ef573fd76a7087c",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.016793000000000013,
+        "mae_delay": 0.7460939999999997,
+        "max_delay": 5.598599999999976,
+        "identical": false
+      }
+    },
+    "C2025-08": {
+      "task_count": 75,
+      "digest": "49c7c9b4162146e2d569",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.01137466666666667,
+        "mae_delay": 0.18298799999999996,
+        "max_delay": 0.7125000000000004,
+        "identical": false
+      }
+    },
+    "C2025-10": {
+      "task_count": 114,
+      "digest": "567d10cca8326192d337",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.001703508771929818,
+        "mae_delay": 0.08194649122807017,
+        "max_delay": 0.3285999999999998,
+        "identical": false
+      }
+    },
+    "C2025-11": {
+      "task_count": 33,
+      "digest": "6ac76865221510cba0d6",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0007242424242424084,
+        "mae_delay": 0.5488757575757577,
+        "max_delay": 0.7980999999999998,
+        "identical": false
+      }
+    },
+    "C2025-12": {
+      "task_count": 75,
+      "digest": "537a3e6896260102f886",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.010130666666666652,
+        "mae_delay": 0.16665599999999997,
+        "max_delay": 1.2871999999999986,
+        "identical": false
+      }
+    },
+    "C2025-14": {
+      "task_count": 121,
+      "digest": "b9bc52f455f7f13762db",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.007590082644628114,
+        "mae_delay": 0.11299586776859508,
+        "max_delay": 0.5400999999999998,
+        "identical": false
+      }
+    },
+    "C2025-16": {
+      "task_count": 45,
+      "digest": "7c295e3dad1ce844f067",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.009993333333333328,
+        "mae_delay": 0.2824533333333334,
+        "max_delay": 0.7856000000000005,
+        "identical": false
+      }
+    },
+    "C2025-20": {
+      "task_count": 31,
+      "digest": "f6c18c0a6d870bafbc6d",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.009122580645161298,
+        "mae_delay": 0.13860645161290325,
+        "max_delay": 0.4064000000000001,
+        "identical": false
+      }
+    },
+    "C2025-22": {
+      "task_count": 2,
+      "digest": "253a9a5a8cb132c33d8b",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.0012499999999999734,
+        "mae_delay": 0.13184999999999963,
+        "max_delay": 0.21369999999999933,
+        "identical": false
+      }
+    },
+    "C2025-24": {
+      "task_count": 77,
+      "digest": "94b5f7cc9fa718a8b489",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.009807792207792206,
+        "mae_delay": 0.4102974025974026,
+        "max_delay": 1.0669000000000004,
+        "identical": false
+      }
+    },
+    "C2025-25": {
+      "task_count": 73,
+      "digest": "b4cdff7baa84f34d1e57",
+      "deterministic": true,
+      "vs_shipped": {
+        "mae_dfac": 0.009136986301369863,
+        "mae_delay": 0.14580684931506852,
+        "max_delay": 0.6934000000000005,
+        "identical": false
+      }
+    }
+  },
+  "n_projects": 88,
+  "n_nondeterministic": 0,
+  "n_changed_vs_shipped": 88,
+  "nondeterministic_projects": []
+}

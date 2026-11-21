@@ -1,0 +1,6 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Dirk Pilu,Renewable,1,0,72.8,3;4;5;8;9;10;11;12;38;,10337.599609375
+4,2,Geert Engelrest,Renewable,1,0,61.35,3;4;5;8;9;10;11;12;38;,8711.69921875
+5,3,Hubert Lutters,Renewable,1,0,50.45,8;9;10;11;12;16;17;30;34;35;38;39;,16547.6015625
+6,4,Kristof Himpens,Renewable,1,0,50.45,8;9;10;11;12;20;21;22;25;26;27;34;35;38;39;,17758.40234375
+7,5,Youri Deweerdt,Renewable,1,0,61.35,8;9;10;11;12;38;,8343.599609375

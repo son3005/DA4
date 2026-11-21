@@ -1,0 +1,272 @@
+\chapter{KẾT QUẢ VÀ THẢO LUẬN}
+\label{ch:chuong3}
+
+Chương này trình bày các kết quả thực nghiệm đánh giá khả năng khái quát hóa xuyên dự án của mô hình học đồ thị dị thể (HGT) trên bộ dữ liệu 87 dự án thực địa, hiệu quả lập lịch đa mục tiêu của bộ giải CP-SAT và sản phẩm giao diện trực quan hóa. Ở mỗi biểu đồ và bảng số liệu, báo cáo thực hiện phân tích quy nạp từ quan sát chi tiết để rút ra nhận định về hành vi mô hình, trước khi tổng hợp ưu điểm và hạn chế ở cuối chương.
+
+% ==========================================
+% 1. KẾT QUẢ HUẤN LUYỆN VÀ ĐÁNH GIÁ KHẢ NĂNG KHÁI QUÁT HÓA MÔ HÌNH AI
+% ==========================================
+\section{Kết quả huấn luyện và đánh giá khả năng khái quát hóa mô hình AI}
+\label{sec:3.1_ket_qua_ai}
+
+\subsection{So sánh hiệu năng dự báo với các mô hình cơ sở}
+\label{sec:3.1.1_so_sanh_baseline}
+
+Để kiểm chứng xem mô hình HGT có thực sự học được quy luật rủi ro tổng quát khi suy luận sang dự án mới hay chỉ ghi nhớ giá trị trung bình của tập huấn luyện, nghiên cứu đối chiếu kết quả kiểm thử 10 nhóm (LOPO CV) với bốn mốc đối chứng thống kê và trần tham chiếu Oracle (xem Bảng~\ref{tab:ch3_baseline_comparison} và Hình~\ref{fig:ch3_1_benchmark}). Các mốc đối chứng lần lượt đại diện cho dự báo không trễ (0 giờ), trung bình tập huấn luyện, trung vị trong không gian logarit và ngưỡng tham chiếu lý thuyết tính trên từng dự án kiểm định.
+
+\begin{table}[htbp]
+    \centering
+    \caption{So sánh hiệu năng dự báo độ trễ kỳ vọng trên toàn bộ 87 dự án (4.612 công việc)}
+    \label{tab:ch3_baseline_comparison}
+    \begin{tabular}{lrrrrr}
+        \toprule
+        \textbf{Mô hình / Mốc đối chứng} & \textbf{MAE (giờ)} & \textbf{Trung vị AE} & \textbf{Pinball p50} & \textbf{Pinball p90} & \textbf{$R^2$} \\
+        \midrule
+        Trung bình tập huấn luyện & 13,88 & 9,13 & 6,94 & 7,18 & -0,0048 \\
+        Dự báo hằng số 0 giờ & 11,95 & 3,17 & 5,98 & 10,76 & -0,1069 \\
+        Trung vị không gian log & 10,81 & 2,43 & 5,41 & 9,08 & -0,0651 \\
+        \textbf{Mô hình HGT (đề xuất)} & \textbf{8,77} & \textbf{1,82} & \textbf{4,38} & \textbf{6,62} & \textbf{0,0596} \\
+        \midrule
+        Trần tham chiếu Oracle & 7,32 & 1,80 & 3,66 & 3,66 & 0,5753 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.70\textwidth]{fig_ch3_1_benchmark.pdf}
+    \caption{So sánh sai số dự báo độ trễ giữa mô hình HGT và các mốc đối chứng}
+    \label{fig:ch3_1_benchmark}
+\end{figure}
+
+Quan sát Bảng~\ref{tab:ch3_baseline_comparison} và Hình~\ref{fig:ch3_1_benchmark} cho thấy mô hình HGT đạt sai số tuyệt đối trung bình gộp là \textbf{8,77 giờ} và sai số phân vị đuôi (Pinball p90) là \textbf{6,62 giờ}, giảm từ 18,9\% đến 36,8\% so với toàn bộ các mốc đối chứng thống kê và tiệm cận trần tham chiếu Oracle (7,32 giờ). Điểm đáng chú ý là trong khi cả ba mốc thống kê đều cho hệ số xác định $R^2$ âm, HGT là mô hình duy nhất đạt $R^2$ dương ($0{,}0596$) cùng tương quan hạng Spearman đạt \textbf{0,7009}.
+
+Tìm hiểu sâu hơn về ý nghĩa của các chỉ số này, mức giảm mạnh của \textbf{Pinball p90} (từ 10,76 giờ ở mốc \textit{Zero Predictor} xuống còn 6,62 giờ) cho thấy HGT không chỉ dự báo quanh giá trị trung bình mà thực sự nắm bắt được tín hiệu rủi ro ở vùng trễ cao nhờ thông tin cấu trúc đồ thị dị thể và tiền huấn luyện GraphMAE. Tuy nhiên, trên mục tiêu phụ là hệ số co giãn thời lượng, sai số của HGT vẫn ở mức 0,0965 (chưa cải thiện so với 0,0939 của hằng số cơ sở bằng 1,0) do biên độ biến thiên của tỷ lệ này khá hẹp và dễ chịu nhiễu thực địa. Từ những đối chiếu đó, có thể đánh giá rằng giá trị thực tiễn cốt lõi của mô hình học đồ thị nằm ở khả năng dự báo định hướng độ trễ và xếp hạng đúng thứ tự công việc rủi ro cao khi chuyển sang dự án mới.
+
+\subsection{Phân tích sai số theo từng dự án và mức độ tập trung sai số}
+\label{sec:3.1.2_sai_so_du_an}
+
+Giá trị sai số trung bình gộp dễ bị chi phối bởi một vài dự án có thang thời lượng lớn bất thường, do đó cần khảo sát phân bố sai số riêng lẻ trên từng dự án. Hình~\ref{fig:ch3_2_per_project_mae} trình bày sai số tuyệt đối trung bình của cả 87 dự án kết hợp biểu đồ hộp xác định ngưỡng ngoại lệ tại mức $12{,}42$ giờ.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.72\textwidth]{fig_ch3_2_per_project_mae.pdf}
+    \caption{Phân bố sai số dự báo theo từng dự án và các điểm ngoại lệ trên 87 dự án}
+    \label{fig:ch3_2_per_project_mae}
+\end{figure}
+
+Từ Hình~\ref{fig:ch3_2_per_project_mae}, phần lớn các dự án hội tụ ở vùng sai số thấp với giá trị nhỏ nhất đạt \textbf{0,11 giờ} và \textbf{trung vị đạt 2,24 giờ}, tức nhỏ hơn gần bốn lần so với mức trung bình gộp 8,77 giờ. Trái lại, một nhóm nhỏ dự án vượt ngưỡng ngoại lệ $12{,}42$ giờ như \texttt{C2011-10} (225,2 giờ), \texttt{C2011-12} (111,4 giờ) và \texttt{C2025-02} (96,4 giờ) đã kéo vọt giá trị trung bình chung. Lý giải cho sự chênh lệch này, các dự án ngoại lệ thường sở hữu những công việc kéo dài hàng nghìn giờ hoặc có chuỗi phụ thuộc đặc thù ít xuất hiện trong tập huấn luyện, khiến mô hình có xu hướng co dự báo về vùng phổ thông. Thực tế này chứng minh rằng việc đánh giá năng lực khái quát hóa không thể chỉ dựa vào một con số trung bình gộp mà cần kết hợp trung vị để phản ánh đúng độ chính xác trên đa số dự án.
+
+Để định lượng cụ thể hơn mức độ tập trung sai số vừa quan sát, Hình~\ref{fig:ch3_3_cumulative_error} biểu diễn đường cong tích lũy Lorenz trên 87 dự án sắp xếp theo sai số giảm dần.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch3_3_cumulative_error.pdf}
+    \caption{Đường cong tích lũy mức độ tập trung sai số qua 87 dự án}
+    \label{fig:ch3_3_cumulative_error}
+\end{figure}
+
+Đường cong tại Hình~\ref{fig:ch3_3_cumulative_error} cho thấy mức độ phân hóa rất rõ nét: chỉ \textbf{1\%} dự án sai số cao nhất chiếm tới \textbf{34,0\%} tổng sai số toàn tập, nhóm \textbf{5\%} đầu chiếm \textbf{65,5\%}, và nhóm \textbf{10\%} đầu chiếm \textbf{74,7\%} tổng sai số. Tóm lại, mô hình HGT đã khái quát hóa tốt trên khoảng 90\% số dự án thông thường, đồng thời kết quả này cũng chỉ ra rằng các hướng cải tiến hàm mất mát kháng ngoại lệ hoặc chuẩn hóa theo thang thời lượng tương đối cần tập trung xử lý chính nhóm 10\% đuôi lệch trên.
+
+\subsection{Độ ổn định qua 10 nhóm kiểm định và theo quy mô dự án}
+\label{sec:3.1.3_on_dinh_quy_mo}
+
+Bên cạnh phân tích theo từng dự án, một mô hình có năng lực khái quát hóa tốt cần duy trì hiệu năng ổn định khi thay đổi tập kiểm định và qua các phân khúc quy mô khác nhau. Trước hết, Hình~\ref{fig:ch3_4_fold_stability} thể hiện biến động sai số giữa 10 lượt trong quy trình kiểm thử LOPO CV.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.70\textwidth]{fig_ch3_4_fold_stability.pdf}
+    \caption{Độ ổn định sai số dự báo qua 10 nhóm kiểm định LOPO CV}
+    \label{fig:ch3_4_fold_stability}
+\end{figure}
+
+Kết quả tại Hình~\ref{fig:ch3_4_fold_stability} cho thấy phần lớn các nhóm kiểm định giữ mức sai số thấp và đồng đều; chỉ những nhóm chứa các dự án ngoại lệ mới ghi nhận đỉnh sai số cao hơn. Xét về tính ổn định xuyên suốt các lượt kiểm định, việc các nhóm không chứa ngoại lệ đều đạt sai số tương đương nhau chứng minh quá trình tiền huấn luyện GraphMAE độc lập kết hợp chuẩn hóa theo thống kê tập huấn luyện đã ngăn chặn hiệu quả hiện tượng suy giảm đột ngột khi gặp phân hoạch dữ liệu mới. Tóm lại, độ biến thiên quan sát được giữa các lượt xuất phát từ phân bố tự nhiên của dữ liệu ngoại lệ hơn là sự thiếu ổn định của kiến trúc mô hình.
+
+Tiếp tục đi sâu vào từng phân khúc quy mô theo chính sách phân tầng, Bảng~\ref{tab:ch3_scale_eval} và Hình~\ref{fig:ch3_5_bucket_mae} đối chiếu hiệu năng dự báo trên nhóm chính S+M+L (82 dự án, 3.608 công việc) và nhóm rất lớn XL (5 dự án, 1.004 công việc).
+
+\begin{table}[htbp]
+    \centering
+    \caption{Hiệu năng dự báo độ trễ phân tách theo nhóm quy mô S+M+L và XL}
+    \label{tab:ch3_scale_eval}
+    \begin{tabular}{llrrrr}
+        \toprule
+        \textbf{Nhóm quy mô} & \textbf{Mô hình / Mốc đối chứng} & \textbf{MAE (giờ)} & \textbf{Trung vị AE} & \textbf{MAE chuẩn hóa} & \textbf{Spearman $\rho$} \\
+        \midrule
+        \multirow{4}{*}{S+M+L (82 dự án)} & Trung bình tập huấn luyện & 14,77 & 9,22 & 1,1638 & -- \\
+         & Dự báo hằng số 0 giờ & 12,44 & 2,76 & 0,4323 & -- \\
+         & Trung vị không gian log & 11,36 & 2,38 & 0,4795 & -- \\
+         & \textbf{Mô hình HGT} & \textbf{9,86} & \textbf{1,75} & \textbf{0,3559} & \textbf{0,6973} \\
+        \midrule
+        \multirow{4}{*}{XL (5 dự án)} & Trung bình tập huấn luyện & 10,71 & 8,38 & 0,4461 & -- \\
+         & Dự báo hằng số 0 giờ & 10,18 & 4,67 & 0,2355 & -- \\
+         & Trung vị không gian log & 8,82 & 2,66 & 0,2037 & -- \\
+         & \textbf{Mô hình HGT} & \textbf{4,84} & \textbf{2,09} & \textbf{0,1101} & \textbf{0,7592} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.72\textwidth]{fig_ch3_5_bucket_mae.pdf}
+    \caption{So sánh sai số dự báo theo bốn nhóm quy mô S, M, L, XL và tổng hợp}
+    \label{fig:ch3_5_bucket_mae}
+\end{figure}
+
+Số liệu từ Bảng~\ref{tab:ch3_scale_eval} và Hình~\ref{fig:ch3_5_bucket_mae} khẳng định hiệu quả cải thiện đồng đều trên cả hai nhóm: ở nhóm chính S+M+L, HGT đạt MAE \textbf{9,86 giờ} và tương quan hạng \textbf{0,6973}, giảm 20,7\% so với dự báo 0 giờ (12,44 giờ); còn ở nhóm XL, HGT đạt MAE chỉ \textbf{4,84 giờ} (sai số chuẩn hóa \textbf{0,1101}, Spearman \textbf{0,7592}), vượt cả mốc tham chiếu cục bộ (5,13 giờ).
+
+Tìm hiểu sâu hơn về nghịch lý tưởng chừng giữa hai nhóm, có thể thấy dù nhóm XL gồm các dự án rất lớn (1.004 công việc), sai số trung bình MAE lại thấp hơn một nửa so với nhóm S+M+L (4,84 giờ so với 9,86 giờ). Nguyên nhân nằm ở hai yếu tố cấu trúc: thứ nhất, đồ thị nhóm XL có mật độ liên kết dày và quy trình chuẩn hóa chặt, giúp cơ chế lan truyền chú ý của HGT khai thác được nhiều ngữ cảnh lân cận hơn; thứ hai, nếu xét theo thước đo kháng ngoại lệ là trung vị sai số (Median AE), nhóm S+M+L thực tế chỉ ở mức \textbf{1,75 giờ} -- thấp hơn cả nhóm XL (2,09 giờ) -- khẳng định sai số trung bình cao ở S+M+L chủ yếu do một vài dự án ngoại lệ ở phân khúc M và L kéo lên. Từ những phân tích trên, có thể đánh giá rằng việc bổ sung ba đặc trưng bối cảnh dự án cùng trọng số cân bằng $1/\sqrt{n_p}$ đã giúp mô hình khái quát hóa ổn định sang đồ thị quy mô lớn mà không đánh mất độ chính xác xếp hạng rủi ro ($\rho \approx 0{,}70\text{--}0{,}76$) trên các dự án vừa và nhỏ.
+
+% ==========================================
+% 2. KẾT QUẢ MÔ PHỎNG MONTE CARLO VÀ TỐI ƯU HÓA CP-SAT PARETO
+% ==========================================
+\section{Kết quả mô phỏng Monte Carlo và tối ưu hóa CP-SAT Pareto}
+\label{sec:3.2_ket_qua_toi_uu}
+
+\subsection{Phân bố phương án Pareto trên bốn cỡ dự án S, M, L và XL}
+\label{sec:3.2.1_pareto_smlxl}
+
+Để kiểm chứng khả năng chuyển hóa dự báo rủi ro thành phương án lập lịch cụ thể trên nhiều quy mô khác nhau, toàn bộ đường ống được thực nghiệm với 200 vòng mô phỏng Monte Carlo và 15 phương án Pareto trên bốn dự án đại diện cho bốn cỡ: \texttt{C2018-06} (cỡ S, 16 công việc), \texttt{C2011-07} (cỡ M, 49 công việc), \texttt{C2025-10} (cỡ L, 114 công việc) và \texttt{C2012-14} (cỡ XL, 49 công việc có tổng giá trị vốn vượt trội). Biểu đồ kết hợp tại Hình~\ref{fig:ch3_4_pareto} trình bày đồng thời đường tăng tổng chi phí và cơ cấu năm trạng thái công việc qua từng bước ép tiến độ.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.70\textwidth]{fig_ch3_4_pareto.pdf}
+    \caption{Đánh đổi thời gian -- chi phí và phân bố loại công việc qua 15 phương án Pareto trên bốn cỡ S, M, L, XL}
+    \label{fig:ch3_4_pareto}
+\end{figure}
+
+Từ biểu đồ tại Hình~\ref{fig:ch3_4_pareto}, có thể rút ra quy luật ứng xử của bộ giải tối ưu qua bốn dự án đại diện như sau:
+\begin{itemize}
+    \item \textbf{Dự án \texttt{C2018-06} (S, 16 công việc):} Thời gian hoàn thành rút từ 168 giờ xuống 111 giờ, chi phí tăng từ 37,98 nghìn lên 44,31 nghìn USD. Ở giai đoạn ép nhẹ tới mốc 138 giờ, vẫn có 10 công việc giữ nguyên lịch gốc; khi ép xuống dưới 136 giờ, số công việc \textit{dịch lịch không thêm chi phí} tăng mạnh lên 7--11 công việc song hành cùng chế độ \textbf{AddRes} (bổ sung nhân lực, tối đa 9 công việc), không phát sinh \textbf{Overtime} do AddRes đạt hiệu quả kinh tế cao hơn.
+    \item \textbf{Dự án \texttt{C2011-07} (M, 49 công việc):} Thời gian rút từ 3.112 giờ xuống 2.988 giờ (chi phí từ 180,76 nghìn lên 195,84 nghìn USD), phối hợp giữa dịch lịch miễn phí, \textbf{Overtime} (tối đa 19 công việc) và \textbf{Hybrid} (kết hợp, 15 công việc).
+    \item \textbf{Dự án \texttt{C2025-10} (L, 114 công việc):} Thời gian rút mạnh từ 896 giờ xuống 356 giờ (chi phí từ 381,68 nghìn lên 425,08 nghìn USD), huy động đủ cả năm trạng thái công việc, trong đó chế độ \textbf{Hybrid} tăng nhanh khi ép sâu xuống dưới 550 giờ.
+    \item \textbf{Dự án \texttt{C2012-14} (XL, 49 công việc):} Thời gian giảm từ 7.577 giờ xuống 5.812 giờ (chi phí từ 528,57 triệu lên 540,28 triệu USD), chuyển từ dịch lịch và \textbf{AddRes} ở vùng trung gian sang \textbf{Hybrid} ở các phương án ép tối đa.
+\end{itemize}
+Nhìn ở góc độ quy nạp từ cả bốn biểu đồ tại Hình~\ref{fig:ch3_4_pareto}, quá trình ép tiến độ của bộ giải luôn vận hành theo \textbf{ba pha chuyển tiếp rõ rệt}. Ở pha đầu (vùng ép nhẹ như 168 giờ xuống 138 giờ ở cỡ S hay 896 giờ xuống 788 giờ ở cỡ L), phần lớn công việc giữ nguyên lịch gốc và chỉ một nhóm nhỏ dịch lịch trong khoảng dự trữ rảnh nên chi phí tăng rất chậm. Bước sang pha hai, khi khoảng dự trữ bị thu hẹp tới ngưỡng tới hạn, hiệu ứng lan truyền dây chuyền xuất hiện: chẳng hạn ở \texttt{C2018-06}, chỉ cần ép thêm từ 138 giờ xuống 136 giờ, số công việc phải dịch lịch không thêm chi phí tăng vọt từ 2 lên 10 công việc trong khi số việc AddRes giữ nguyên ở mức 4 để tái phân bổ tránh xung đột tài nguyên. Đến pha ba (vùng ép sâu gần giới hạn $T_{\min}$), toàn bộ dự trữ rảnh đã cạn kiệt, buộc bộ giải phải kích hoạt mạnh chế độ tốn kém nhất phù hợp với cơ cấu đơn giá từng dự án (AddRes ở cỡ S, Overtime ở cỡ M và Hybrid ở cỡ L--XL), khiến đường tổng chi phí dốc lên nhanh chóng. Đối chiếu trên cả bốn quy mô, thực nghiệm này khẳng định một nguyên tắc điều hành quan trọng: vùng chuyển tiếp ngay trước pha ba chính là khoảng lựa chọn cân bằng nhất vì đạt mức rút ngắn tiến độ đáng kể mà vẫn hạn chế được chi phí tăng đột biến và sự xáo trộn dây chuyền.
+
+\subsection{Ảnh hưởng của mật độ phương án Pareto trên dự án C2025-10}
+\label{sec:3.2.2_mat_do_pareto}
+
+Khi triển khai thực tế, người dùng có thể tùy chọn số lượng phương án đầu ra, từ đó đặt ra câu hỏi mật độ lấy mẫu ảnh hưởng như thế nào đến độ chi tiết của biên đánh đổi. Hình~\ref{fig:ch3_4b_pareto_c2025_sweep} đối chiếu bốn cấu hình với số phương án lần lượt là 5, 10, 15 và 20 trên dự án \texttt{C2025-10} (114 công việc).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.70\textwidth]{fig_ch3_4b_pareto_c2025_sweep.pdf}
+    \caption{So sánh phân bố phương án và đường chi phí của dự án C2025-10 với 5, 10, 15 và 20 phương án Pareto}
+    \label{fig:ch3_4b_pareto_c2025_sweep}
+\end{figure}
+
+Quan sát Hình~\ref{fig:ch3_4b_pareto_c2025_sweep} cho thấy cả bốn cấu hình đều giữ ổn định hai điểm neo gồm mốc cơ sở (896 giờ -- 381,68 nghìn USD) và mốc ép tối đa (356 giờ -- 425,08 nghìn USD). Tuy nhiên, ở cấu hình 5 phương án, khoảng cách giữa các nấc thời gian quá thưa (từ 896 giờ nhảy thẳng xuống 749 giờ), bỏ qua toàn bộ vùng chuyển tiếp sớm; ngược lại, khi tăng lên 15 và 20 phương án, bước nhảy được chia mịn khoảng 21--22 giờ mỗi nấc, làm lộ rõ giai đoạn đệm giữ nguyên khoảng 43--71 công việc trước khi chuyển dần sang chế độ kết hợp. Xét trên góc độ đánh đổi giữa thời gian tính toán và độ chi tiết ra quyết định, việc tăng từ 15 lên 20 phương án không làm thay đổi biên tối ưu nhưng đòi hỏi nhiều lần gọi bộ giải hơn, trong khi mức 5 hoặc 10 phương án dễ bỏ sót các điểm gãy chi phí quan trọng. Tóm lại, cấu hình 15 phương án là điểm cân bằng hợp lý cho nhu cầu điều hành thực tế.
+
+\subsection{Cơ cấu chế độ thực hiện, đường cong S-Curve và biên chuẩn hóa}
+\label{sec:3.2.3_co_cau_scurve}
+
+Để đánh giá xu hướng lựa chọn cơ chế tăng tốc khi thay đổi cơ cấu nguồn lực dự án, Hình~\ref{fig:ch3_6_mode_composition} thống kê tỷ trọng các chế độ điều chỉnh qua bốn dự án đại diện.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch3_6_mode_composition.pdf}
+    \caption{Tỷ trọng các chế độ tăng tốc theo từng nhóm quy mô dự án}
+    \label{fig:ch3_6_mode_composition}
+\end{figure}
+
+Biểu đồ tại Hình~\ref{fig:ch3_6_mode_composition} khẳng định không có một chế độ đơn lẻ nào chiếm ưu thế tuyệt đối trên mọi dự án: bộ giải tự động ưu tiên bổ sung nhân lực ở cỡ nhỏ, tăng ca ở cỡ trung bình và chuyển sang phương án kết hợp ở cỡ lớn. Nguyên nhân là bộ giải cân nhắc đồng thời giữa lượng công suất nhân sự còn dư, bậc thang phụ trội tăng ca (1,25 đến 2,00 lần) và hiệu suất giảm dần $\eta = 0{,}7$ khi thêm nhân lực. Qua đó cho thấy các quy tắc ép tiến độ cứng nhắc theo một kịch bản cố định thường kém hiệu quả hơn so với cơ chế phối hợp đa chế độ tự thích nghi của CP-SAT.
+
+Bên cạnh cơ cấu chế độ, tác động phân bổ dòng tiền theo thời gian thực hiện được khảo sát thông qua đường cong chi phí tích lũy (S-Curve) tại Hình~\ref{fig:ch3_7_scurve_comparison}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.70\textwidth]{fig_ch3_7_scurve_comparison.pdf}
+    \caption{So sánh đường cong chi phí tích lũy S-Curve giữa kế hoạch cơ sở và phương án tối ưu}
+    \label{fig:ch3_7_scurve_comparison}
+\end{figure}
+
+Từ Hình~\ref{fig:ch3_7_scurve_comparison}, đường cong tích lũy của phương án tối ưu dốc hơn ở giai đoạn đầu và chạm mốc kết thúc sớm hơn so với kế hoạch cơ sở. Về mặt quản trị tài chính dự án, điều này cho thấy việc rút ngắn tiến độ không chỉ làm tăng tổng ngân sách mà còn dồn áp lực giải ngân vốn lưu động vào giai đoạn sớm hơn. Như vậy, đánh giá phương án tối ưu cần song hành giữa tổng chi phí cuối kỳ và khả năng đáp ứng dòng tiền theo đường cong S-Curve.
+
+Cuối cùng, để đặt các dự án có ngân sách chênh lệch hàng nghìn lần lên cùng một thước đo so sánh, Hình~\ref{fig:ch3_8_pareto_normalized} chuẩn hóa tỷ lệ phần trăm thời gian rút ngắn và tỷ lệ phần trăm chi phí tăng thêm trên cả bốn dự án đại diện.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch3_8_pareto_normalized.pdf}
+    \caption{Biên Pareto chuẩn hóa tỷ lệ giảm thời gian và tăng chi phí trên bốn cỡ dự án}
+    \label{fig:ch3_8_pareto_normalized}
+\end{figure}
+
+Hình~\ref{fig:ch3_8_pareto_normalized} bộc lộ một quy luật kinh tế nhất quán: ở vùng ép tiến độ từ 10\% đến 25\% đầu tiên, độ dốc tăng chi phí rất thoải nhờ tận dụng triệt để việc dịch lịch không tốn phí và các công việc găng có chi phí biên thấp; chỉ khi ép sâu vượt ngưỡng này, đường chi phí mới dốc lên nhanh chóng do phải huy động đồng thời nhiều biện pháp đắt đỏ. Từ dạng đường cong lồi đặc trưng này, có thể đánh giá rằng vùng khuỷu từ 10\% đến 25\% mức nén tiến độ là vùng vận hành kinh tế hợp lý xuyên suốt nhiều quy mô ngân sách khác nhau.
+
+% ==========================================
+% 3. SẢN PHẨM PHẦN MỀM VÀ GIAO DIỆN TRỰC QUAN HÓA
+% ==========================================
+\section{Sản phẩm phần mềm và giao diện trực quan hóa}
+\label{sec:3.3_san_pham_giao_dien}
+
+\subsection{Giao diện tổng quan danh mục dự án và phân tích chi phí -- rủi ro}
+\label{sec:3.3.1_giao_dien_dashboard}
+
+Nhằm chuyển hóa các kết quả mô hình thành công cụ hỗ trợ ra quyết định trực tiếp, toàn bộ đường ống đã được tích hợp vào ứng dụng web hoàn chỉnh. Màn hình tổng quan danh mục tại Hình~\ref{fig:ui_dashboard} đóng vai trò điểm khởi đầu cho phép theo dõi bức tranh toàn cục của dữ liệu thực nghiệm.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.74\textwidth]{fig_ui_dashboard.png}
+    \caption{Giao diện bảng điều khiển tổng quan danh mục 87 dự án thực địa}
+    \label{fig:ui_dashboard}
+\end{figure}
+
+Như minh họa ở Hình~\ref{fig:ui_dashboard}, giao diện hiển thị chính xác quy mô 87 dự án và 4.612 công việc cùng mật độ mạng trung bình, đồng thời cung cấp biểu đồ đối chiếu chi phí cơ sở và tổng chi phí ở cả thang tuyến tính lẫn logarit. Về mặt thiết kế trải nghiệm kỹ thuật, việc tích hợp nút chuyển sang trục logarit là giải pháp cần thiết để các dự án cỡ nhỏ (hàng chục nghìn USD) không bị che khuất hoàn toàn bởi các dự án cỡ rất lớn (hàng trăm triệu USD) trên cùng màn hình tổng quan. Qua đó cho thấy tầng giao diện đã giải quyết tốt bài toán chênh lệch quy mô dữ liệu ngay ở bước quan sát danh mục.
+
+Khi đi sâu vào một dự án cụ thể, phân hệ phân tích chi phí và tiến độ tại Hình~\ref{fig:ui_analysis} cung cấp bức tranh định lượng trước khi chạy tối ưu hóa.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.74\textwidth]{fig_ui_analysis.png}
+    \caption{Giao diện phân tích đường cong S-Curve, phân phối Monte Carlo và mật độ công việc}
+    \label{fig:ui_analysis}
+\end{figure}
+
+Qua Hình~\ref{fig:ui_analysis}, người dùng quan sát đồng thời ba biểu đồ gồm đường cong chi phí tích lũy theo thời gian, phân phối xác suất thời gian hoàn thành từ mô phỏng Monte Carlo và mật độ công việc thực hiện song song theo ngày. Sự kết hợp ba góc nhìn này giúp người quản lý phát hiện ngay các ngày dồn ứ nhiều công việc đồng thời (tạo đỉnh sử dụng tài nguyên) cũng như khoảng biến động thời gian hoàn thành trước khi kích hoạt thuật toán tối ưu. Điều này khẳng định hệ thống hỗ trợ chuẩn bị quyết định theo quy trình phân tích rủi ro trước khi tối ưu hóa.
+
+\subsection{Trực quan hóa mạng công việc, biểu đồ Gantt và kết quả Pareto}
+\label{sec:3.3.2_giao_dien_gantt_pareto}
+
+Để kiểm tra tính hợp lệ về thứ tự phụ thuộc và phân bổ công việc sau khi lập lịch, phân hệ trực quan hóa tại Hình~\ref{fig:ui_gantt_dag} kết hợp đồng bộ sơ đồ mạng công việc, biểu đồ Gantt và bảng chi tiết công việc.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=0.44\textheight,keepaspectratio]{fig_ui_gantt_dag.png}
+    \caption{Giao diện sơ đồ mạng công việc, biểu đồ Gantt theo chế độ tăng tốc và bảng công việc}
+    \label{fig:ui_gantt_dag}
+\end{figure}
+
+Trên Hình~\ref{fig:ui_gantt_dag}, từng thanh công việc trên biểu đồ Gantt được tô màu phân biệt theo chế độ thực hiện (bình thường, tăng ca, bổ sung nhân lực, kết hợp), gắn liền với bảng danh mục ghi rõ thời lượng, mốc bắt đầu -- kết thúc theo ca làm việc và trạng thái đường găng. Cách hiển thị liên kết hai chiều giữa đồ thị phụ thuộc và trục thời gian giúp người dùng thẩm định nhanh xem việc rút ngắn thời lượng công việc này có làm phát sinh chồng chéo ca làm việc hay kéo trễ công việc kế tiếp hay không. Như vậy, sản phẩm phần mềm không chỉ xuất nghiệm tối ưu mà còn bảo đảm tính giải thích và khả năng kiểm chứng trực quan cho từng đầu việc.
+
+Cuối cùng, toàn bộ quá trình cấu hình tham số và lựa chọn phương án tối ưu được thực hiện tại phân hệ biên Pareto ở Hình~\ref{fig:ui_pareto_results}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=0.44\textheight,keepaspectratio]{fig_ui_pareto_results.png}
+    \caption{Giao diện cấu hình tối ưu hóa, biểu đồ biên Pareto và bảng lựa chọn phương án}
+    \label{fig:ui_pareto_results}
+\end{figure}
+
+Tại Hình~\ref{fig:ui_pareto_results}, người dùng có thể nhập trực tiếp hạn chót mục tiêu, mức phạt trễ -- thưởng sớm, số vòng chạy Monte Carlo và số lượng phương án Pareto, sau đó quan sát biểu đồ biên đánh đổi kèm bảng xếp hạng chi tiết từng phương án với các nút xem thử và áp dụng trực tiếp. Đáng chú ý trên bảng kết quả là sự sụt giảm rõ rệt của cột xác suất rủi ro trễ (từ mức cao ở phương án cơ sở xuống mức an toàn ở các phương án nén tiến độ), giúp người ra quyết định cân nhắc trực tiếp giữa chi phí tăng thêm và độ an toàn tiến độ trước khi lưu phương án vào cơ sở dữ liệu. Kết quả thực thi trên giao diện cho thấy toàn bộ đường ống AI -- tối ưu hóa đã vận hành khép kín, sẵn sàng làm nền tảng cho các nâng cấp ở giai đoạn tiếp theo.
+
+% ==========================================
+% 4. THẢO LUẬN, ĐÁNH GIÁ ƯU ĐIỂM VÀ HẠN CHẾ
+% ==========================================
+\section{Thảo luận, đánh giá ưu điểm và hạn chế}
+\label{sec:3.4_thao_luan}
+
+\subsection{Đánh giá mức độ đạt mục tiêu và ưu điểm nổi bật}
+\label{sec:3.4.1_uu_diem}
+
+Tổng hợp các kết quả thực nghiệm ở ba mục trên cho thấy đồ án đã hoàn thành đầy đủ ba mục tiêu nghiên cứu ban đầu. Thứ nhất, quy trình kiểm thử LOPO CV trên 87 dự án thực địa đa lĩnh vực \cite{batselier2015database} đánh giá khách quan khả năng khái quát hóa xuyên dự án, ngăn chặn sai lệch do rò rỉ dữ liệu giữa tập huấn luyện và kiểm định. Thứ hai, việc kết hợp tiền huấn luyện tự giám sát GraphMAE \cite{hou2022graphmae}, chuẩn hóa theo thống kê tập huấn luyện và bổ sung đặc trưng bối cảnh giúp mô hình HGT vượt qua các mốc đối chứng thống kê về dự báo độ trễ (MAE 8,77 giờ, trung vị 2,24 giờ) và duy trì độ chính xác cao ngay cả trên nhóm dự án rất lớn (XL đạt 4,84 giờ). Thứ ba, luồng tích hợp khép kín sang mô phỏng Monte Carlo và bộ giải CP-SAT \cite{lan2025pyjobshop} cùng giao diện web trực quan tạo ra tập phương án Pareto liên tục trên cả bốn quy mô S, M, L và XL.
+
+\subsection{Phân tích các hạn chế khách quan}
+\label{sec:3.4.2_han_che}
+
+Bên cạnh những kết quả đạt được, quá trình phân tích cũng chỉ ra ba hạn chế kỹ thuật cần tiếp tục hoàn thiện ở giai đoạn tiếp theo:
+\begin{itemize}
+    \item \textbf{Chưa hoàn tất thí nghiệm cắt bỏ và đối chứng mô hình học máy khác trên tập v5:} Do bộ đối chứng chính thức trên 87 dự án hiện mới so sánh HGT với các mốc thống kê cơ bản, nghiên cứu chưa có số liệu đo lường riêng lẻ mức đóng góp của từng thành phần (như HGT không tiền huấn luyện GraphMAE, bộ 18 đặc trưng so với 21 đặc trưng) hay đối chứng trực tiếp với mô hình đồ thị đồng nhất (GCN) trên cùng phân hoạch dữ liệu v5.
+    \item \textbf{Độ nhạy với nhóm dự án ngoại lệ và mục tiêu hệ số thời lượng:} Sai số trung bình gộp vẫn chịu tác động mạnh từ 10\% dự án có thời lượng đột biến, đồng thời mục tiêu dự báo trực tiếp hệ số co giãn thời lượng chưa vượt qua hằng số 1,0.
+    \item \textbf{Mô phỏng Monte Carlo chưa xét ràng buộc tài nguyên và lập lịch tĩnh một lần:} Phân hệ mô phỏng hiện tính theo mạng phụ thuộc chưa kèm giới hạn công suất đồng thời của nguồn lực, còn bộ giải CP-SAT hiện tối ưu một lần tại mốc khởi công thay vì tái lập lịch cuốn chiếu khi có sự cố thực địa \cite{herroelen2005uncertainty}.
+\end{itemize}
+Những phát hiện và hạn chế thẳng thắn này tạo tiền đề trực tiếp cho phần tổng kết đóng góp và đề xuất lộ trình nâng cấp lên Đồ án tốt nghiệp ở Chương 4.

@@ -1,0 +1,2 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2019-11_R1,Volunteers,4.0,0.0,15.0,1.0,1.5,4.0

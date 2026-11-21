@@ -1,0 +1,25 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Founder,Founder,1.0,,Labour
+5,2,Consultant,Consultant,1.0,,Labour
+6,3,Founder,Founder,1.0,,Labour
+7,4,Founder[2.00 #2],Founder,2.0,2,Labour
+8,5,Founder,Founder,1.0,,Labour
+9,6,Founder,Founder,1.0,,Labour
+10,7,Founder,Founder,1.0,,Labour
+11,8,Founder[2.00 #2],Founder,2.0,2,Labour
+11,8,Consultant[2.00 #2],Consultant,2.0,2,Labour
+12,9,Founder,Founder,1.0,,Labour
+13,10,Founder,Founder,1.0,,Labour
+14,11,Software Engineer[4.00 #4],Software Engineer,4.0,4,Labour
+15,12,Legal Counselor,Legal Counselor,1.0,,Labour
+16,13,Founder[2.00 #2],Founder,2.0,2,Labour
+16,13,Software Engineer,Software Engineer,1.0,,Labour
+16,13,Technician[2.00 #2],Technician,2.0,2,Labour
+17,14,Founder,Founder,1.0,,Labour
+18,15,Founder[2.00 #2],Founder,2.0,2,Labour
+19,16,Founder[2.00 #2],Founder,2.0,2,Labour
+19,16,Consultant,Consultant,1.0,,Labour
+20,17,Founder,Founder,1.0,,Labour
+20,17,Technician[2.00 #2],Technician,2.0,2,Labour
+21,18,Founder[2.00 #2],Founder,2.0,2,Labour
+22,19,Founder[2.00 #2],Founder,2.0,2,Labour

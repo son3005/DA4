@@ -1,0 +1,23 @@
+{
+  "project_id": "C2017-04",
+  "working_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "daily_shifts": [
+    {
+      "shift": 1,
+      "start_time": "12:00",
+      "end_time": "17:00",
+      "start_h": 12.0,
+      "end_h": 17.0,
+      "hours": 5.0
+    }
+  ],
+  "holidays": [],
+  "hours_per_day": 5.0,
+  "hours_per_week": 25.0
+}

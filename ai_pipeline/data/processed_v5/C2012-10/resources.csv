@@ -1,0 +1,10 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2012-10_R1,Standard operator,Renewable,3,0.0,15.0,3.0
+C2012-10_R2,Bricklayers,Renewable,3,0.0,20.0,3.0
+C2012-10_R3,Concrete finisher,Renewable,3,0.0,23.0,3.0
+C2012-10_R4,Tilers,Renewable,2,0.0,20.0,2.0
+C2012-10_R5,Plumber,Renewable,3,0.0,28.0,3.0
+C2012-10_R6,Heating and cooling specialist,Renewable,2,0.0,27.0,2.0
+C2012-10_R7,Designer,Renewable,1,0.0,50.0,1.0
+C2012-10_R8,Chemical cleaning specialist,Renewable,1,0.0,30.0,1.0
+C2012-10_R9,Electrician,Renewable,1,0.0,40.0,1.0

@@ -1,0 +1,19 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2012-04_R1,Labourers,Renewable,10 men,0.0,60.0,10.0
+C2012-04_R2,Truck IVECO Trakker,Renewable,6 mach,0.0,70.0,6.0
+C2012-04_R3,Bulldozer D8T,Renewable,1 mach,0.0,75.0,1.0
+C2012-04_R4,Wheel Loader,Renewable,2 mach,0.0,60.0,2.0
+C2012-04_R5,Sheepfoot rolles,Renewable,2 mach,0.0,70.0,2.0
+C2012-04_R6,Smooth Roller,Renewable,2 mach,0.0,60.0,2.0
+C2012-04_R7,Crawler Excavator,Renewable,2 mach,0.0,98.0,2.0
+C2012-04_R8,Drilling Rid,Renewable,1 mach,0.0,75.0,1.0
+C2012-04_R9,Concrete Mixer Truck,Renewable,1 mach,0.0,95.0,1.0
+C2012-04_R10,Crane,Renewable,1 mach,0.0,105.0,1.0
+C2012-04_R11,Paler,Renewable,1 mach,0.0,65.0,1.0
+C2012-04_R12,Cold Milling Machine,Renewable,1 mach,0.0,230.0,1.0
+C2012-04_R13,Pile Driver,Renewable,1 mach,0.0,48.0,1.0
+C2012-04_R14,Pruning Machine,Renewable,1 mach,0.0,40.0,1.0
+C2012-04_R15,Tank Truck,Renewable,1 mach,0.0,78.0,1.0
+C2012-04_R16,Line Striper Machine,Renewable,1 mach,0.0,30.0,1.0
+C2012-04_R17,Materials,Consumable,-1 €,0.0,1.0,-1.0
+C2012-04_R18,Paving Material,Consumable,-1 €,0.0,1.0,-1.0

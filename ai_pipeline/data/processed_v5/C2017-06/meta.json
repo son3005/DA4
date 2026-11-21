@@ -1,0 +1,19 @@
+{
+  "project_id": "C2017-06",
+  "n_tasks": 21,
+  "n_resources": 4,
+  "n_logic": 25,
+  "n_task_resources": 33,
+  "total_cost": 11562500.0,
+  "s_p": 1089000.0,
+  "median_duration": 120.0,
+  "bucket": "L",
+  "hours_per_day": 8.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 0,
+  "removed_orphan_edges": 0,
+  "removed_cycle_edges": 0,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

@@ -1,0 +1,20 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+4,1,Demographic Study,1.1,,FS4,2019-01-07 08:00:00,2019-01-07 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Founder,0,0,80,100,120,FF9BBB59,FF9BBB59,1,600,0,600
+5,2,Competitor Analysis,1.2,,FS4,2019-01-07 08:00:00,2019-01-07 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Consultant,2000,0,80,100,120,FF9BBB59,FF9BBB59,1,4000,0,6000
+6,3,Customer Survey,1.3,,FS4,2019-01-07 08:00:00,2019-01-07 08:00:00,dd/mm/yyyy\ h:mm,value,15d,Founder,50,0,80,100,120,FF9BBB59,FF9BBB59,1,1800,0,1850
+7,4,Business Plan,1.4,1FS;2FS;3FS,FS5;FS7;FS8,2019-01-28 08:00:00,2019-01-28 08:00:00,dd/mm/yyyy\ h:mm,value,25d,Founder[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,6000,0,6000
+8,5,Explore possibility of bank loan,1.5,4FS,FS6,2019-03-04 08:00:00,2019-03-04 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Founder,520,0,80,100,120,FF9BBB59,FF9BBB59,1,600,0,1120
+9,6,Find Business Angels,1.6,5FS,FS9,2019-04-08 08:00:00,2019-04-08 08:00:00,dd/mm/yyyy\ h:mm,value,20d,Founder,490,0,80,100,120,FF9BBB59,FF9BBB59,1,2400,0,2890
+10,7,Obtain license from city,1.7,4FS,FS15,2019-04-08 08:00:00,2019-04-08 08:00:00,dd/mm/yyyy\ h:mm,value,80d,Founder,450,0,80,100,120,FF9BBB59,FF9BBB59,1,9600,0,10050
+11,8,Cost and time estimations,1.8,4FS,FS9,2019-03-11 08:00:00,2019-03-11 08:00:00,dd/mm/yyyy\ h:mm,value,20d,Founder[2.00 #2];Consultant[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,36800,0,36800
+12,9,Recruitment of employees,1.9,8FS;6FS,FS10;FS11,2019-05-06 08:00:00,2019-05-06 08:00:00,dd/mm/yyyy\ h:mm,value,30d,Founder,1000,0,80,100,120,FF9BBB59,FF9BBB59,1,3600,0,4600
+13,10,Buy eScooters,1.10,9FS,FS13,2019-06-17 08:00:00,2019-06-17 08:00:00,dd/mm/yyyy\ h:mm,value,15d,Founder,130000,0,80,100,120,FF9BBB59,FF9BBB59,1,1800,0,131800
+14,11,App development,1.11,9FS,FS12,2019-06-17 08:00:00,2019-06-17 08:00:00,dd/mm/yyyy\ h:mm,value,60d,Software Engineer[4.00 #4],20000,0,80,100,120,FF9BBB59,FF9BBB59,1,96000,0,116000
+15,12,App legal affairs,1.12,11FS,FS13;FS14,2019-09-09 08:00:00,2019-09-09 08:00:00,dd/mm/yyyy\ h:mm,value,15d,Legal Counselor,0,0,80,100,120,FF9BBB59,FF9BBB59,1,9600,0,9600
+16,13,Hardware development and configuration,1.13,10FS;12FS,FS15;FS16,2019-10-07 08:00:00,2019-10-07 08:00:00,dd/mm/yyyy\ h:mm,value,30d,Founder[2.00 #2];Software Engineer;Technician[2.00 #2],10000,0,80,100,120,FF9BBB59,FF9BBB59,1,33600,0,43600
+17,14,Charger network,1.14,12FS,FS17,2019-09-30 08:00:00,2019-09-30 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Founder,400,0,80,100,120,FF9BBB59,FF9BBB59,1,600,0,1000
+18,15,eScooter installation,1.15,13FS;7FS,FS17,2019-11-18 08:00:00,2019-11-18 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Founder[2.00 #2],1200,0,80,100,120,FF9BBB59,FF9BBB59,1,1200,0,2400
+19,16,Testing phase,1.16,13FS,FS17,2019-11-25 08:00:00,2019-11-25 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Founder[2.00 #2];Consultant,100,0,80,100,120,FF9BBB59,FF9BBB59,1,5200,0,5300
+20,17,Improvement,1.17,14FS;15FS;16FS,FS18,2019-12-02 08:00:00,2019-12-02 08:00:00,dd/mm/yyyy\ h:mm,value,10d,Founder;Technician[2.00 #2],5000,0,80,100,120,FF9BBB59,FF9BBB59,1,6000,0,11000
+21,18,Opening event,1.18,17FS,FS19,2019-12-16 08:00:00,2019-12-16 08:00:00,dd/mm/yyyy\ h:mm,value,10d,Founder[2.00 #2],2500,0,80,100,120,FF9BBB59,FF9BBB59,1,2400,0,4900
+22,19,Final report,1.19,18FS,,2019-12-30 08:00:00,2019-12-30 08:00:00,dd/mm/yyyy\ h:mm,value,5d,Founder[2.00 #2],50,0,80,100,120,FF9BBB59,FF9BBB59,1,1200,0,1250

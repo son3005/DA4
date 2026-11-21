@@ -1,0 +1,8 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,Employee A,Employee A,1.0,,Labour
+6,2,Employee B,Employee B,1.0,,Labour
+7,3,Employee C,Employee C,1.0,,Labour
+9,4,Employee D,Employee D,1.0,,Labour
+12,6,Employee A,Employee A,1.0,,Labour
+15,8,Employee D,Employee D,1.0,,Labour
+16,9,Employee D,Employee D,1.0,,Labour

@@ -1,0 +1,7 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,electrician,Renewable,5 people,0,28.0,,
+4,2,team subcontractor,Renewable,7 people,0,26.0,,
+5,3,mason,Renewable,2 people,0,38.0,,
+6,4,carpenter,Renewable,3 people,0,26.8,,
+7,5,painter,Renewable,6 people,0,29.0,,
+8,6,plasterer,Renewable,2 people,0,39.0,,

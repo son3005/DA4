@@ -1,0 +1,5 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2015-25_R1,Account Manager,25.0,0.0,1.0,1.0,1.5,4.0
+C2015-25_R2,Project Manager,30.0,0.0,1.0,1.0,1.5,4.0
+C2015-25_R3,Animator,15.0,0.0,1.0,1.0,1.5,4.0
+C2015-25_R4,HR,25.0,0.0,1.0,1.0,1.5,4.0

@@ -1,0 +1,50 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Arbeider,Arbeider,1.0,,Labour
+5,2,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+6,3,Arbeider,Arbeider,1.0,,Labour
+7,4,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+8,5,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+9,6,Arbeider,Arbeider,1.0,,Labour
+10,7,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+11,8,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+12,9,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+13,10,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+14,11,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+15,12,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+16,13,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+17,14,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+18,15,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+19,16,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+20,17,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+21,18,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+22,19,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+23,20,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+24,21,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+25,22,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+26,23,Arbeider,Arbeider,1.0,,Labour
+27,24,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+28,25,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+29,26,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+30,27,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+31,28,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+32,29,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+33,30,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+34,31,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+35,32,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+36,33,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+37,34,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+38,35,Arbeider[4.00 #4],Arbeider,4.0,4,Labour
+39,36,Schrijnwerker,Schrijnwerker,1.0,,Labour
+39,36,Arbeider[2.00 #4],Arbeider,2.0,4,Labour
+40,37,Arbeider,Arbeider,1.0,,Labour
+41,38,Chauffagist,Chauffagist,1.0,,Labour
+42,39,Chauffagist,Chauffagist,1.0,,Labour
+43,40,Schrijnwerker,Schrijnwerker,1.0,,Labour
+43,40,Arbeider,Arbeider,1.0,,Labour
+44,41,Electricien,Electricien,1.0,,Labour
+45,42,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+46,43,Arbeider[3.00 #4],Arbeider,3.0,4,Labour
+47,44,Stukadoor[2.00 #2],Stukadoor,2.0,2,Labour
+48,45,Schrijnwerker,Schrijnwerker,1.0,,Labour
+49,46,Chauffagist,Chauffagist,1.0,,Labour
+49,46,Arbeider[2.00 #4],Arbeider,2.0,4,Labour

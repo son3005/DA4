@@ -1,0 +1,48 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+7,1,Analyst programmer,Analyst programmer,1.0,,Labour
+7,1,IT Manager[0.20 #1],IT Manager,0.2,1,Labour
+8,39,Marketing manager[0.50 #1],Marketing manager,0.5,1,Labour
+8,39,IT Manager[0.10 #1],IT Manager,0.1,1,Labour
+9,40,IT Manager[0.10 #1],IT Manager,0.1,1,Labour
+9,40,Marketing manager[0.50 #1],Marketing manager,0.5,1,Labour
+10,2,Analyst programmer,Analyst programmer,1.0,,Labour
+11,3,Analyst programmer,Analyst programmer,1.0,,Labour
+12,4,Database administrator,Database administrator,1.0,,Labour
+13,5,Analyst programmer[0.50 #1],Analyst programmer,0.5,1,Labour
+13,5,Database administrator[0.50 #1],Database administrator,0.5,1,Labour
+14,6,Database administrator,Database administrator,1.0,,Labour
+15,7,Analyst programmer[0.30 #1],Analyst programmer,0.3,1,Labour
+16,8,Database administrator,Database administrator,1.0,,Labour
+17,9,Database administrator,Database administrator,1.0,,Labour
+18,10,Programmers,Programmers,1.0,,Labour
+19,11,Programmers[1.50 #3],Programmers,1.5,3,Labour
+22,12,Database administrator[0.40 #1],Database administrator,0.4,1,Labour
+23,13,Database administrator[0.60 #1],Database administrator,0.6,1,Labour
+24,14,Database administrator[0.40 #1],Database administrator,0.4,1,Labour
+25,15,Database administrator[0.60 #1],Database administrator,0.6,1,Labour
+26,16,Programmers[2.00 #3],Programmers,2.0,3,Labour
+27,17,Programmers[2.50 #3],Programmers,2.5,3,Labour
+28,18,Programmers[2.00 #3],Programmers,2.0,3,Labour
+29,19,Programmers[3.00 #3],Programmers,3.0,3,Labour
+30,20,Programmers[2.00 #3],Programmers,2.0,3,Labour
+31,21,Programmers[3.00 #3],Programmers,3.0,3,Labour
+32,38,Sales representatives[2.00 #2],Sales representatives,2.0,2,Labour
+33,37,Secretary,Secretary,1.0,,Labour
+33,37,Marketing manager[0.50 #1],Marketing manager,0.5,1,Labour
+34,27,Secretary,Secretary,1.0,,Labour
+34,27,Analyst programmer[0.30 #1],Analyst programmer,0.3,1,Labour
+35,28,IT Manager,IT Manager,1.0,,Labour
+35,28,Analyst programmer,Analyst programmer,1.0,,Labour
+36,29,IT Manager[0.50 #1],IT Manager,0.5,1,Labour
+37,31,Programmers[2.00 #3],Programmers,2.0,3,Labour
+37,31,Database administrator[0.30 #1],Database administrator,0.3,1,Labour
+37,31,Analyst programmer[0.10 #1],Analyst programmer,0.1,1,Labour
+38,32,Programmers,Programmers,1.0,,Labour
+39,33,Secretary,Secretary,1.0,,Labour
+39,33,Analyst programmer[0.20 #1],Analyst programmer,0.2,1,Labour
+40,34,IT Manager,IT Manager,1.0,,Labour
+40,34,Analyst programmer,Analyst programmer,1.0,,Labour
+41,35,IT Manager[0.50 #1],IT Manager,0.5,1,Labour
+42,36,Technicians[3.00 #3],Technicians,3.0,3,Labour
+43,41,Technicians,Technicians,1.0,,Labour
+44,42,Technicians,Technicians,1.0,,Labour

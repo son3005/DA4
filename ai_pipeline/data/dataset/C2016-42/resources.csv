@@ -1,0 +1,9 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2016-42_R1,Engineer,Renewable,2,0.0,45.0
+C2016-42_R2,Electr,Renewable,5,0.0,32.0
+C2016-42_R3,Arb,Renewable,4,0.0,24.0
+C2016-42_R4,Admin,Renewable,2,0.0,26.0
+C2016-42_R5,Aankoop,Renewable,2,0.0,34.0
+C2016-42_R6,Concrete Worker,Renewable,4,0.0,36.0
+C2016-42_R7,Construction Labor,Renewable,20,0.0,36.0
+C2016-42_R8,Engineer,Renewable,5,0.0,45.0

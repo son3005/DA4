@@ -1,0 +1,44 @@
+artifact,field,kind,source_sheet,source_column,formula,units,missing_rule,provenance,notes
+tasks.csv,task_id,metadata,(composed),-,"f""{project_id}_{wbs}""",id,never missing,derived,wbs from Baseline Schedule column C; falls back to the raw ID
+tasks.csv,task_name,metadata,Baseline Schedule,B Name,verbatim,text,empty string,observed,
+tasks.csv,wbs,metadata,Baseline Schedule,C WBS,verbatim,text,falls back to the raw ID,observed,
+tasks.csv,baseline_start,metadata,Baseline Schedule,F Baseline Start,verbatim,datetime,empty when the cell is blank,observed,
+tasks.csv,baseline_end,metadata,Baseline Schedule,G Baseline End,verbatim,datetime,empty when the cell is blank (892 activities),observed,
+tasks.csv,duration_hours,feature,Baseline Schedule,"F Baseline Start, G Baseline End, H Duration","calendar working hours between Baseline Start and End (intersection with the Agenda shift windows, holidays excluded); if that is <= 0, parse the Duration cell ('114d 7h' -> days*avg_hours_per_day + hours); then floor at 0.1",hours,blank dates -> Duration cell; blank Duration -> 0 -> floored to 0.1,observed,Calendar path and Duration cell agree exactly in all 3635 cases where both exist
+tasks.csv,optimistic_duration,feature,Risk Analysis,"D Description, E Optimistic",see the three-convention rule below,hours,no Risk Analysis row -> equals duration_hours,derived,CONVENTION: 'manual - absolute' -> hours as given; 'manual - relative' -> pct of duration; 'standard - *' with M < 50 and O<=M<=P -> anchor M to duration; otherwise percentage of duration
+tasks.csv,most_probable_duration,feature,Risk Analysis,F Most Probable,same three-convention rule,hours,no row -> duration_hours,derived,
+tasks.csv,pessimistic_duration,feature,Risk Analysis,G Pessimistic,same three-convention rule,hours,no row -> duration_hours,derived,
+tasks.csv,pert_mean,feature,(computed),-,(a + 4m + b) / 6,hours,inherits from a/m/b,derived,
+tasks.csv,pert_std,feature,(computed),-,(b - a) / 6,hours,clamped at 0,derived,
+tasks.csv,labor_cost,feature,"Resources, task_resources","E Cost/Unit, I Resource Demand",sum over human resources of duration_hours * request_quantity * unit_cost,currency,resource not found in the master catalog -> skipped,derived,"human vs machine comes from resource_master_catalog.csv (352 curated entries, 100% coverage of the 642 resource assignments)"
+tasks.csv,equipment_cost,feature,"Resources, task_resources","E Cost/Unit, I Resource Demand",same formula for non-human resources,currency,as above,derived,
+tasks.csv,fixed_cost,feature,Baseline Schedule,K Fixed Cost,verbatim,currency,blank -> 0.0,observed,
+tasks.csv,total_direct_cost,feature,(computed),-,labor_cost + equipment_cost + fixed_cost,currency,-,derived,
+tasks.csv,in_degree,feature,Baseline Schedule,D Predecessors,count of FS predecessors in the task DAG,count,0 when absent,derived,
+tasks.csv,out_degree,feature,Baseline Schedule,E Successors,count of FS successors in the task DAG,count,0 when absent,derived,
+tasks.csv,topological_depth,feature,Baseline Schedule,D Predecessors,"longest path length from any source, in hops",hops,0 if the graph is cyclic,derived,
+tasks.csv,num_resources_required,feature,task_resources,-,count of distinct resources demanded by the task,count,0 when absent,derived,
+tasks.csv,total_resource_quantity,feature,task_resources,-,sum of request_quantity over the task's resources,mixed units,0 when absent,derived,sums heterogeneous units; see the units caveat in the notes file
+tasks.csv,avg_resource_scarcity,feature,"Resources, task_resources",D Availability,mean over the task's resources of request_quantity / capacity,ratio,capacity defaults to 1.0 when unparseable,derived,
+tasks.csv,uncertainty_ratio,feature,(computed),-,(b - a) / m,ratio,0.0 when m <= 0,derived,
+tasks.csv,cost_rate_per_hour,feature,(computed),-,total_direct_cost / duration_hours,currency/hour,0.0 when duration is 0,derived,
+resources.csv,resource_id,metadata,Resources,A ID,"f""{project_id}_R{id}""",id,never missing,derived,
+resources.csv,resource_name,metadata,Resources,B Name,verbatim,text,row skipped when blank,observed,
+resources.csv,unit_cost,feature,Resources,F Cost/Unit,verbatim,currency/unit,unparseable -> 0.0,observed,
+resources.csv,cost_use,feature,Resources,E Cost/Use,verbatim,currency,unparseable -> 0.0,observed,
+resources.csv,capacity,feature,Resources,D Availability,first number in the availability string,units of the resource,unparseable -> 1.0,derived,"strings look like '6 people', '2 ', '4 #4'"
+resources.csv,is_human,feature,resource_master_catalog.csv,is_human,lookup by lower-cased resource name; falls back to a unit/keyword heuristic,0/1,not in catalog -> heuristic -> default human,observed,"catalog covers 642/642 assignments, so the heuristic never actually fires here"
+resources.csv,ot_multi,feature,(assumption),-,1.5 if human else 1.0,multiplier,-,synthetic,NOT in DSLIB; an assumption of this project
+resources.csv,max_ot_day,feature,(assumption),-,4.0 if human else 16.0,hours/day,-,synthetic,NOT in DSLIB; an assumption of this project
+agenda.json,working_days,metadata,Agenda,"D Working Days, E yes/no",list of day names where the flag is 'yes',day names,default Mon-Fri,observed,
+agenda.json,daily_shifts,metadata,Agenda,"A Working Hours, B yes/no","contiguous runs of hourly slots flagged 'yes', parsed from '7:00 - 8:00'",clock times,empty -> engine default 8h,observed,
+agenda.json,holidays,metadata,Agenda,G Holidays,"date list, normalised to %Y-%m-%d",dates,absent -> empty list (the median project has none),observed,
+agenda.json,hours_per_day,feature,(computed),-,hours_per_week / working_days_per_week,hours,-,derived,
+agenda.json,hours_per_week,feature,(computed),-,sum of the daily shift hours over working days,hours,-,derived,
+logic.csv,predecessor_id,metadata,Baseline Schedule,D/E columns,verbatim,id,edge skipped if either endpoint is not a leaf task,observed,
+logic.csv,successor_id,metadata,Baseline Schedule,D/E columns,verbatim,id,as above,observed,
+logic.csv,dependency_type,metadata,Baseline Schedule,D/E columns,parsed from the relation string: FS/SS/FF/SF,enum,defaults to FS,observed,"distribution: FS 4985, SS 428, FF 61, SF 5"
+logic.csv,lag_hours,metadata,Baseline Schedule,D/E columns,parsed lag converted to hours,hours,0 when absent,observed,
+labels.csv,duration_factor,target,(simulated),-,mean over 500 Monte-Carlo runs of sim_duration / planned_duration,ratio,never missing,synthetic,"SIMULATED, not observed. E[value] = 1.0 exactly for ~85% of activities because DSLIB's dominant profiles are symmetric around the planned duration"
+labels.csv,expected_delay,target,(simulated),-,"mean over 500 runs of max(0, sim_EF - baseline_EF), EF from a CPM forward pass",hours,never missing,synthetic,"topology-dependent, so NOT profile-pinned"
+labels.csv,uncertainty_sigma,target,(simulated),-,"std over 500 runs of the same per-activity delay, plus 1e-4",hours,never missing,synthetic,

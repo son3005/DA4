@@ -1,0 +1,58 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Organizer[8.00 #10],Organizer,8.0,10,Labour
+4,1,Beers[0.00 #-1],Beers,0.0,-1,Equipment
+4,1,Music Speakers[2.00 #4],Music Speakers,2.0,4,Equipment
+5,2,Organizer[3.00 #10],Organizer,3.0,10,Labour
+5,2,Beers[3.00 #-1],Beers,3.0,-1,Equipment
+5,2,Music Speakers[2.00 #4],Music Speakers,2.0,4,Equipment
+6,3,Organizer[6.00 #10],Organizer,6.0,10,Labour
+6,3,Beers[60.00 #-1],Beers,60.0,-1,Equipment
+6,3,Music Speakers[4.00 #4],Music Speakers,4.0,4,Equipment
+7,4,Organizer[5.00 #10],Organizer,5.0,10,Labour
+7,4,Beers[60.00 #-1],Beers,60.0,-1,Equipment
+7,4,Music Speakers[2.00 #4],Music Speakers,2.0,4,Equipment
+8,5,Organizer[3.00 #10],Organizer,3.0,10,Labour
+8,5,Beers[3.00 #-1],Beers,3.0,-1,Equipment
+8,5,Music Speakers[0.00 #4],Music Speakers,0.0,4,Equipment
+9,6,Organizer[5.00 #10],Organizer,5.0,10,Labour
+9,6,Beers[0.00 #-1],Beers,0.0,-1,Equipment
+9,6,Music Speakers[0.00 #4],Music Speakers,0.0,4,Equipment
+10,7,Organizer[4.00 #10],Organizer,4.0,10,Labour
+10,7,Beers[12.00 #-1],Beers,12.0,-1,Equipment
+10,7,Music Speakers[2.00 #4],Music Speakers,2.0,4,Equipment
+11,8,Organizer[2.00 #10],Organizer,2.0,10,Labour
+11,8,Beers[2.00 #-1],Beers,2.0,-1,Equipment
+11,8,Music Speakers[2.00 #4],Music Speakers,2.0,4,Equipment
+12,9,Organizer[6.00 #10],Organizer,6.0,10,Labour
+12,9,Beers[120.00 #-1],Beers,120.0,-1,Equipment
+12,9,Music Speakers,Music Speakers,1.0,,Equipment
+13,10,Organizer[8.00 #10],Organizer,8.0,10,Labour
+13,10,Beers[300.00 #-1],Beers,300.0,-1,Equipment
+13,10,Music Speakers[4.00 #4],Music Speakers,4.0,4,Equipment
+14,11,Organizer[4.00 #10],Organizer,4.0,10,Labour
+14,11,Beers[0.00 #-1],Beers,0.0,-1,Equipment
+14,11,Music Speakers[0.00 #4],Music Speakers,0.0,4,Equipment
+15,12,Organizer[2.00 #10],Organizer,2.0,10,Labour
+15,12,Beers[0.00 #-1],Beers,0.0,-1,Equipment
+15,12,Music Speakers[0.00 #4],Music Speakers,0.0,4,Equipment
+16,13,Organizer[3.00 #10],Organizer,3.0,10,Labour
+16,13,Beers[0.00 #-1],Beers,0.0,-1,Equipment
+16,13,Music Speakers,Music Speakers,1.0,,Equipment
+17,14,Organizer[4.00 #10],Organizer,4.0,10,Labour
+17,14,Beers[60.00 #-1],Beers,60.0,-1,Equipment
+17,14,Music Speakers[4.00 #4],Music Speakers,4.0,4,Equipment
+18,15,Organizer[3.00 #10],Organizer,3.0,10,Labour
+18,15,Beers[0.00 #-1],Beers,0.0,-1,Equipment
+18,15,Music Speakers[2.00 #4],Music Speakers,2.0,4,Equipment
+19,16,Organizer[5.00 #10],Organizer,5.0,10,Labour
+19,16,Beers[60.00 #-1],Beers,60.0,-1,Equipment
+19,16,Music Speakers[2.00 #4],Music Speakers,2.0,4,Equipment
+20,18,Organizer[4.00 #10],Organizer,4.0,10,Labour
+20,18,Beers[0.00 #-1],Beers,0.0,-1,Equipment
+20,18,Music Speakers[0.00 #4],Music Speakers,0.0,4,Equipment
+21,17,Organizer[8.00 #10],Organizer,8.0,10,Labour
+21,17,Beers[0.00 #-1],Beers,0.0,-1,Equipment
+21,17,Music Speakers[2.00 #4],Music Speakers,2.0,4,Equipment
+22,19,Organizer[8.00 #10],Organizer,8.0,10,Labour
+22,19,Beers[8.00 #-1],Beers,8.0,-1,Equipment
+22,19,Music Speakers,Music Speakers,1.0,,Equipment

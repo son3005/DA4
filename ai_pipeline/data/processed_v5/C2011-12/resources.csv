@@ -1,0 +1,13 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2011-12_R1,plumber,Renewable,4 #4,0.0,36.0,4.0
+C2011-12_R2,electrician,Renewable,4 #4,0.0,32.0,4.0
+C2011-12_R3,team VDW,Renewable,8 #8,0.0,38.56,8.0
+C2011-12_R4,mason,Renewable,4 #4,0.0,40.65,4.0
+C2011-12_R5,heating,Renewable,2 #2,0.0,43.2,2.0
+C2011-12_R6,roofing,Renewable,4 #4,0.0,36.0,4.0
+C2011-12_R7,windows,Renewable,3 #3,0.0,38.0,3.0
+C2011-12_R8,flooring,Renewable,4 #4,0.0,41.56,4.0
+C2011-12_R9,chapen,Renewable,3 #3,0.0,0.0,3.0
+C2011-12_R10,stucco,Renewable,4 #4,0.0,41.38,4.0
+C2011-12_R11,painter,Renewable,6 #6,0.0,35.0,6.0
+C2011-12_R12,furniture,Renewable,5 #5,0.0,42.0,5.0

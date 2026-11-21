@@ -1,0 +1,25 @@
+task_id,resource_name,quantity
+C2011-05_1.1,project leader,
+C2011-05_1.2,project leader,
+C2011-05_1.3,procurement manager,
+C2011-05_1.4,project leader,
+C2011-05_1.5,project leader,
+C2011-05_1.7,technician,2.00 #3
+C2011-05_1.8,technician,3.00 #3
+C2011-05_1.9,technician,3.00 #3
+C2011-05_1.10,subcontracted technicians,3.00 #9
+C2011-05_1.11,subcontracted technicians,3.00 #9
+C2011-05_1.12,steeplejack,
+C2011-05_1.12,technician,3.00 #3
+C2011-05_1.13,programmer,
+C2011-05_1.14,subcontracted technicians,3.00 #9
+C2011-05_1.15,subcontracted technicians,3.00 #9
+C2011-05_1.16,subcontracted technicians,3.00 #9
+C2011-05_1.17,programmer,
+C2011-05_1.17,technician,3.00 #3
+C2011-05_1.18,programmer,
+C2011-05_1.18,technician,
+C2011-05_1.19,programmer,
+C2011-05_1.20,project leader,
+C2011-05_1.20,technician,
+C2011-05_1.21,project leader,

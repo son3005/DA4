@@ -1,0 +1,4 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2023-02_R1,Project Manager,renewable,1,0.0,100.0
+C2023-02_R2,technicien,renewable,4,0.0,100.0
+C2023-02_R3,engineer,renewable,2,0.0,100.0

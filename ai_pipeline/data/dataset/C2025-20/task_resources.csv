@@ -1,0 +1,31 @@
+task_id,resource_name,quantity
+C2025-20_1.1.1,mason,
+C2025-20_1.1.2,mason,
+C2025-20_1.2.2.1,mason,
+C2025-20_1.2.3.1,carpenter,
+C2025-20_1.2.4.1,team subcontractor,2.00 #8
+C2025-20_1.2.5.1,team subcontractor,2.00 #8
+C2025-20_1.2.5.2,team subcontractor,2.00 #8
+C2025-20_1.2.6.1,team subcontractor,3.00 #8
+C2025-20_1.2.7.1,team subcontractor,3.00 #8
+C2025-20_1.3.1.1,painter,
+C2025-20_1.3.1.2,plasterer,
+C2025-20_1.3.2.1,mason,
+C2025-20_1.3.2.2,electrician,
+C2025-20_1.3.2.3,carpenter,
+C2025-20_1.3.3.2,plasterer,
+C2025-20_1.3.3.3,mason,
+C2025-20_1.3.3.4,carpenter,
+C2025-20_1.3.4.1,plasterer,
+C2025-20_1.3.4.2,plasterer,
+C2025-20_1.3.4.3,electrician,
+C2025-20_1.3.4.4,painter,
+C2025-20_1.3.4.5,mason,
+C2025-20_1.3.4.6,plasterer,
+C2025-20_1.3.4.7,painter,
+C2025-20_1.3.5.1,painter,
+C2025-20_1.3.5.2,plasterer,
+C2025-20_1.3.5.3,mason,
+C2025-20_1.3.5.4,mason,
+C2025-20_1.3.5.5,plasterer,
+C2025-20_1.3.5.6,painter,

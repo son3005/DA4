@@ -1,0 +1,74 @@
+task_id,resource_name,quantity
+C2025-25_1.2.1.1.1,mason,
+C2025-25_1.2.1.1.2,mason,
+C2025-25_1.2.1.1.3,team subcontractor,2.00 #8
+C2025-25_1.2.1.1.4,mason,
+C2025-25_1.2.1.1.5,team subcontractor,
+C2025-25_1.2.1.2.1,plasterer,
+C2025-25_1.2.1.2.2,team subcontractor,2.00 #8
+C2025-25_1.2.1.2.3,electrician,
+C2025-25_1.2.1.2.4,electrician,
+C2025-25_1.2.1.3.1,team subcontractor,2.00 #8
+C2025-25_1.2.1.3.2,electrician,
+C2025-25_1.2.1.3.3,team subcontractor,3.00 #8
+C2025-25_1.2.1.4.1.1,mason,
+C2025-25_1.2.1.4.1.2,carpenter,
+C2025-25_1.2.1.4.2.1,electrician,
+C2025-25_1.2.1.4.2.2,mason,
+C2025-25_1.2.1.4.2.3,carpenter,
+C2025-25_1.2.1.4.2.4,mason,
+C2025-25_1.2.1.4.2.5,electrician,
+C2025-25_1.2.1.4.2.6,carpenter,
+C2025-25_1.2.1.5.1,mason,
+C2025-25_1.2.2.1.1,carpenter,
+C2025-25_1.2.2.1.2,painter,
+C2025-25_1.2.2.1.3,plasterer,
+C2025-25_1.2.2.1.4,mason,
+C2025-25_1.2.2.1.5,electrician,
+C2025-25_1.2.2.2.1.1,mason,
+C2025-25_1.2.2.2.1.2,mason,
+C2025-25_1.2.2.2.1.3,electrician,
+C2025-25_1.2.2.2.1.4,team subcontractor,3.00 #8
+C2025-25_1.2.2.2.1.5,team subcontractor,3.00 #8
+C2025-25_1.2.2.2.1.6,team subcontractor,3.00 #8
+C2025-25_1.2.2.2.1.7,team subcontractor,3.00 #8
+C2025-25_1.2.2.2.2.1,electrician,
+C2025-25_1.2.2.2.2.2,team subcontractor,3.00 #8
+C2025-25_1.2.2.2.3.1,electrician,
+C2025-25_1.2.2.2.3.2,team subcontractor,3.00 #8
+C2025-25_1.2.2.2.3.3,team subcontractor,3.00 #8
+C2025-25_1.2.2.2.3.4,electrician,
+C2025-25_1.2.2.2.3.5,electrician,
+C2025-25_1.2.2.3.1,mason,
+C2025-25_1.2.2.3.2,team subcontractor,3.00 #8
+C2025-25_1.2.2.3.3,electrician,
+C2025-25_1.2.2.3.4,mason,
+C2025-25_1.2.2.3.5,electrician,
+C2025-25_1.2.2.3.6,electrician,
+C2025-25_1.2.2.4.1,team subcontractor,3.00 #8
+C2025-25_1.2.2.4.2,electrician,
+C2025-25_1.2.2.4.3,electrician,
+C2025-25_1.2.3.1.1,mason,
+C2025-25_1.2.3.1.2,electrician,
+C2025-25_1.2.3.1.3,mason,
+C2025-25_1.2.3.1.4,plasterer,
+C2025-25_1.2.3.1.5,team subcontractor,3.00 #8
+C2025-25_1.2.3.1.6,mason,
+C2025-25_1.2.3.1.7,electrician,
+C2025-25_1.2.3.1.8,mason,
+C2025-25_1.2.3.2.1,electrician,
+C2025-25_1.2.3.2.2,mason,
+C2025-25_1.2.3.3.1,mason,
+C2025-25_1.2.3.3.2,plasterer,
+C2025-25_1.2.3.3.3,mason,
+C2025-25_1.2.4.1,electrician,
+C2025-25_1.2.5.1,mason,
+C2025-25_1.2.5.2,plasterer,
+C2025-25_1.2.5.3,mason,
+C2025-25_1.2.5.4,electrician,
+C2025-25_1.2.5.5,electrician,
+C2025-25_1.2.5.6,plasterer,
+C2025-25_1.2.5.7,mason,
+C2025-25_1.2.5.8,electrician,
+C2025-25_1.2.5.9,team subcontractor,3.00 #8
+C2025-25_1.2.5.10,electrician,

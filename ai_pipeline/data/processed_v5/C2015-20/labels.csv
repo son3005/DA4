@@ -1,0 +1,12 @@
+task_id,duration_factor,expected_delay,uncertainty_sigma,label_source
+C2015-20_1.1.1,1.0419,0.2283,0.3272,simulated_hybrid_v3
+C2015-20_1.2.1,0.9876,0.373,0.6247,simulated_hybrid_v3
+C2015-20_1.2.2,1.0,0.3743,0.6257,simulated_hybrid_v3
+C2015-20_1.3.1,1.0348,1.3192,1.8055,simulated_hybrid_v3
+C2015-20_1.3.2,1.0,1.3207,1.8064,simulated_hybrid_v3
+C2015-20_1.4.1,0.918,1.3517,2.0582,simulated_hybrid_v3
+C2015-20_1.4.2,0.9719,1.0654,1.5398,simulated_hybrid_v3
+C2015-20_1.4.3,0.9321,0.457,0.6371,simulated_hybrid_v3
+C2015-20_1.4.4,1.008,1.3533,2.0592,simulated_hybrid_v3
+C2015-20_1.5.1,1.0,0.003,0.0045,simulated_hybrid_v3
+C2015-20_1.5.2,1.0,1.3548,2.0605,simulated_hybrid_v3

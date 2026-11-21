@@ -1,0 +1,6 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2018-09_R1,Project Leader,Renewable,1,0.0,30.0,1.0
+C2018-09_R2,Engineer,Renewable,3,0.0,50.0,3.0
+C2018-09_R3,Worker,Renewable,2,0.0,24.0,2.0
+C2018-09_R4,Marketeer,Renewable,1,0.0,28.0,1.0
+C2018-09_R5,Administrator,Renewable,1,0.0,30.0,1.0

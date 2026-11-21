@@ -1,0 +1,34 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,Consultant,Consultant,1.0,,Labour
+7,3,Consultant,Consultant,1.0,,Labour
+7,3,Engineers,Engineers,1.0,,Labour
+8,4,Consultant,Consultant,1.0,,Labour
+8,4,Engineers,Engineers,1.0,,Labour
+9,5,Engineers,Engineers,1.0,,Labour
+10,6,Consultant,Consultant,1.0,,Labour
+10,6,Engineers,Engineers,1.0,,Labour
+11,7,Consultant,Consultant,1.0,,Labour
+11,7,Engineers,Engineers,1.0,,Labour
+13,9,Consultant,Consultant,1.0,,Labour
+14,10,Consultant,Consultant,1.0,,Labour
+15,11,Consultant,Consultant,1.0,,Labour
+17,13,Engineers,Engineers,1.0,,Labour
+17,13,Workers,Workers,1.0,,Labour
+18,14,Engineers,Engineers,1.0,,Labour
+18,14,Workers[0.40 #1],Workers,0.4,1,Labour
+19,15,Engineers,Engineers,1.0,,Labour
+19,15,Workers[0.40 #1],Workers,0.4,1,Labour
+20,16,Workers[0.20 #1],Workers,0.2,1,Labour
+20,16,Consultant,Consultant,1.0,,Labour
+22,18,Workers[0.20 #1],Workers,0.2,1,Labour
+22,18,The Graduates,The Graduates,1.0,,Labour
+23,19,Workers[0.60 #1],Workers,0.6,1,Labour
+24,20,Workers[0.40 #1],Workers,0.4,1,Labour
+24,20,The Graduates,The Graduates,1.0,,Labour
+26,22,Consultant,Consultant,1.0,,Labour
+26,22,Workers[0.40 #1],Workers,0.4,1,Labour
+27,23,Engineers,Engineers,1.0,,Labour
+27,23,Workers[0.60 #1],Workers,0.6,1,Labour
+28,24,Workers,Workers,1.0,,Labour
+29,25,Workers,Workers,1.0,,Labour
+29,25,The Graduates,The Graduates,1.0,,Labour

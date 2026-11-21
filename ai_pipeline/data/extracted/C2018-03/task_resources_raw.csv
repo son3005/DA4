@@ -1,0 +1,21 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+12,9,Labour[4.00 #10],Labour,4.0,10,Labour
+12,9,Pole machine,Pole machine,1.0,,Equipment
+13,10,Labour[5.00 #10],Labour,5.0,10,Labour
+13,10,X-crane,X-crane,1.0,,Equipment
+14,11,Labour[10.00 #10],Labour,10.0,10,Labour
+14,11,Assembly crane,Assembly crane,1.0,,Equipment
+15,12,Labour[6.00 #10],Labour,6.0,10,Labour
+16,13,Labour[8.00 #10],Labour,8.0,10,Labour
+16,13,Scissor lift,Scissor lift,1.0,,Equipment
+17,14,Labour[10.00 #10],Labour,10.0,10,Labour
+17,14,Telehandler,Telehandler,1.0,,Equipment
+17,14,Concrete pump and mixer,Concrete pump and mixer,1.0,,Equipment
+18,15,Labour[4.00 #10],Labour,4.0,10,Labour
+18,15,Scissor lift,Scissor lift,1.0,,Equipment
+19,16,Labour[6.00 #10],Labour,6.0,10,Labour
+19,16,Telehandler,Telehandler,1.0,,Equipment
+20,17,Labour[6.00 #10],Labour,6.0,10,Labour
+20,17,Scissor lift,Scissor lift,1.0,,Equipment
+21,18,Labour[4.00 #10],Labour,4.0,10,Labour
+22,19,Other labour[8.00 #8],Other labour,8.0,8,Labour

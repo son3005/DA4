@@ -1,0 +1,44 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,Engineers[2.00 #8],Engineers,2.0,8,Labour
+7,3,Engineers[2.00 #8],Engineers,2.0,8,Labour
+8,4,Engineers[4.00 #8],Engineers,4.0,8,Labour
+9,5,Engineers[3.00 #8],Engineers,3.0,8,Labour
+10,6,Engineers[2.00 #8],Engineers,2.0,8,Labour
+11,8,Engineers[2.00 #8],Engineers,2.0,8,Labour
+11,8,Workers[10.00 #58],Workers,10.0,58,Labour
+12,7,Engineers,Engineers,1.0,,Labour
+13,2,Engineers[3.00 #8],Engineers,3.0,8,Labour
+15,9,Purchasepeople,Purchasepeople,1.0,,Labour
+16,10,Purchasepeople,Purchasepeople,1.0,,Labour
+17,11,Purchasepeople,Purchasepeople,1.0,,Labour
+18,12,Purchasepeople,Purchasepeople,1.0,,Labour
+19,13,Purchasepeople,Purchasepeople,1.0,,Labour
+20,14,Purchasepeople,Purchasepeople,1.0,,Labour
+21,15,Purchasepeople,Purchasepeople,1.0,,Labour
+22,16,Purchasepeople,Purchasepeople,1.0,,Labour
+23,17,Workers[15.00 #58],Workers,15.0,58,Labour
+25,18,Engineers[2.00 #8],Engineers,2.0,8,Labour
+25,18,Workers[25.00 #58],Workers,25.0,58,Labour
+26,19,Engineers[4.00 #8],Engineers,4.0,8,Labour
+26,19,Workers[35.00 #58],Workers,35.0,58,Labour
+27,20,Workers[5.00 #58],Workers,5.0,58,Labour
+28,21,Workers[5.00 #58],Workers,5.0,58,Labour
+29,22,Engineers,Engineers,1.0,,Labour
+29,22,Workers[7.00 #58],Workers,7.0,58,Labour
+30,23,Engineers[2.00 #8],Engineers,2.0,8,Labour
+30,23,Workers[13.00 #58],Workers,13.0,58,Labour
+31,25,Workers[15.00 #58],Workers,15.0,58,Labour
+32,24,Engineers,Engineers,1.0,,Labour
+32,24,Workers[15.00 #58],Workers,15.0,58,Labour
+33,26,Engineers[5.00 #8],Engineers,5.0,8,Labour
+33,26,Workers[15.00 #58],Workers,15.0,58,Labour
+35,27,Engineers[5.00 #8],Engineers,5.0,8,Labour
+35,27,Workers[42.00 #58],Workers,42.0,58,Labour
+37,29,Engineers[2.00 #8],Engineers,2.0,8,Labour
+37,29,Workers[10.00 #58],Workers,10.0,58,Labour
+38,30,Engineers[2.00 #8],Engineers,2.0,8,Labour
+38,30,Workers[10.00 #58],Workers,10.0,58,Labour
+39,31,Engineers[3.00 #8],Engineers,3.0,8,Labour
+39,31,Workers[12.00 #58],Workers,12.0,58,Labour
+40,28,Engineers,Engineers,1.0,,Labour
+40,28,Workers[22.00 #58],Workers,22.0,58,Labour

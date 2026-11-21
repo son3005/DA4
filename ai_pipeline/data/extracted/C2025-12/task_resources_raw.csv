@@ -1,0 +1,76 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+6,4,welder,welder,1.0,,Labour
+7,5,carpenter,carpenter,1.0,,Labour
+9,7,plumber,plumber,1.0,,Labour
+10,8,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+12,10,team subcontractor,team subcontractor,1.0,,Labour
+13,11,carpenter,carpenter,1.0,,Labour
+15,13,welder,welder,1.0,,Labour
+16,14,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+17,15,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+18,16,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+19,17,welder,welder,1.0,,Labour
+20,18,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+23,21,steel worker,steel worker,1.0,,Labour
+24,22,mason,mason,1.0,,Labour
+25,23,electrician,electrician,1.0,,Labour
+26,24,mason,mason,1.0,,Labour
+27,25,plasterer,plasterer,1.0,,Labour
+29,27,carpenter,carpenter,1.0,,Labour
+30,28,painter,painter,1.0,,Labour
+31,29,mason,mason,1.0,,Labour
+34,32,mason,mason,1.0,,Labour
+35,33,welder,welder,1.0,,Labour
+37,35,mason,mason,1.0,,Labour
+38,36,mason,mason,1.0,,Labour
+40,38,mason,mason,1.0,,Labour
+41,39,carpenter,carpenter,1.0,,Labour
+113,111,plasterer,plasterer,1.0,,Labour
+114,112,mason,mason,1.0,,Labour
+115,113,electrician,electrician,1.0,,Labour
+116,114,plasterer,plasterer,1.0,,Labour
+117,115,carpenter,carpenter,1.0,,Labour
+120,118,welder,welder,1.0,,Labour
+122,120,mason,mason,1.0,,Labour
+124,122,mason,mason,1.0,,Labour
+126,124,carpenter,carpenter,1.0,,Labour
+128,126,mason,mason,1.0,,Labour
+129,127,mason,mason,1.0,,Labour
+130,128,mason,mason,1.0,,Labour
+131,129,electrician,electrician,1.0,,Labour
+132,130,electrician,electrician,1.0,,Labour
+135,133,electrician,electrician,1.0,,Labour
+136,134,welder,welder,1.0,,Labour
+137,135,mason,mason,1.0,,Labour
+139,137,mason,mason,1.0,,Labour
+142,140,carpenter,carpenter,1.0,,Labour
+143,141,electrician,electrician,1.0,,Labour
+145,143,electrician,electrician,1.0,,Labour
+146,144,carpenter,carpenter,1.0,,Labour
+148,146,plasterer,plasterer,1.0,,Labour
+149,147,mason,mason,1.0,,Labour
+151,149,welder,welder,1.0,,Labour
+154,152,plasterer,plasterer,1.0,,Labour
+155,153,mason,mason,1.0,,Labour
+156,154,mason,mason,1.0,,Labour
+157,155,carpenter,carpenter,1.0,,Labour
+158,156,electrician,electrician,1.0,,Labour
+159,157,plasterer,plasterer,1.0,,Labour
+161,159,electrician,electrician,1.0,,Labour
+164,162,electrician,electrician,1.0,,Labour
+165,163,mason,mason,1.0,,Labour
+166,164,electrician,electrician,1.0,,Labour
+167,165,carpenter,carpenter,1.0,,Labour
+168,166,welder,welder,1.0,,Labour
+169,167,electrician,electrician,1.0,,Labour
+172,170,mason,mason,1.0,,Labour
+173,171,plasterer,plasterer,1.0,,Labour
+174,172,mason,mason,1.0,,Labour
+175,173,carpenter,carpenter,1.0,,Labour
+176,174,plasterer,plasterer,1.0,,Labour
+178,176,carpenter,carpenter,1.0,,Labour
+179,177,electrician,electrician,1.0,,Labour
+182,180,carpenter,carpenter,1.0,,Labour
+184,182,welder,welder,1.0,,Labour
+186,184,mason,mason,1.0,,Labour
+188,186,carpenter,carpenter,1.0,,Labour

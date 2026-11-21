@@ -1,0 +1,9 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2011-09_R1,Programmers,17.0,0.0,3.0,1.0,1.5,4.0
+C2011-09_R2,IT Manager,29.0,0.0,1.0,1.0,1.5,4.0
+C2011-09_R3,Database administrator,19.0,0.0,1.0,1.0,1.5,4.0
+C2011-09_R4,Analyst programmer,19.0,0.0,1.0,1.0,1.5,4.0
+C2011-09_R5,Secretary,11.0,0.0,1.0,1.0,1.5,4.0
+C2011-09_R6,Marketing manager,30.0,0.0,1.0,1.0,1.5,4.0
+C2011-09_R7,Sales representatives,15.0,0.0,2.0,1.0,1.5,4.0
+C2011-09_R8,Technicians,13.0,0.0,3.0,1.0,1.5,4.0

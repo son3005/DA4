@@ -1,0 +1,16 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Previous Exposition Commission,Renewable,1,0,0,2;4;13;14;17;,0
+4,2,Core Staff,Renewable,1,0,0,3;68;69;70;76;,0
+5,3,Main Officer,Renewable,1,0,0,4;6;7;10;20;21;28;29;30;33;38;44;45;50;53;60;61;62;63;64;65;68;69;70;75;76;77;79;,0
+6,4,Conference Supervisor,Renewable,1,0,0,5;10;31;53;68;69;70;75;76;,0
+7,5,Catalogue Supervisor,Renewable,1,0,0,10;28;32;33;38;39;40;53;60;68;69;70;75;76;,0
+8,6,Catering Supervisor,Renewable,1,0,0,7;8;10;47;53;62;68;69;70;75;76;,0
+9,7,Finance Manager,Renewable,1,0,0,9;10;27;43;48;49;53;68;69;70;73;74;75;76;77;79;84;,0
+10,8,Translator,Renewable,1,0,0,15;34;43;63;65;,0
+11,9,Layouter,Renewable,1,0,0,16;35;36;51;,0
+12,10,Exhibition Company,Renewable,1,0,0,6;22;64;68;69;,0
+13,11,Public Relations,Renewable,1,0,0,10;23;24;53;54;55;56;57;58;59;68;69;70;75;76;,0
+14,12,Treasurer,Renewable,1,0,0,68;69;70;72;76;77;78;,0
+15,13,Webmaster,Renewable,1,0,0,43;,0
+16,14,Printing Company,Renewable,1,0,0,37;39;52;,0
+17,15,Bar Supervisor,Renewable,1,0,0,10;46;53;60;62;68;69;70;75;76;,0

@@ -1,0 +1,22 @@
+task_id,resource_name,quantity,resource_id
+C2015-28_1.1.1,developer,1.0,C2015-28_R3
+C2015-28_1.1.2,project manager,1.0,C2015-28_R4
+C2015-28_1.2.1,senior consultant,1.0,C2015-28_R1
+C2015-28_1.2.2,senior consultant,1.0,C2015-28_R1
+C2015-28_1.2.3,senior consultant,1.0,C2015-28_R1
+C2015-28_1.3.1,senior developer,1.0,C2015-28_R2
+C2015-28_1.3.2.1,developer,1.0,C2015-28_R3
+C2015-28_1.3.2.1,extra developer,1.0,C2015-28_R5
+C2015-28_1.3.3.1,developer,1.0,C2015-28_R3
+C2015-28_1.3.3.2,developer,1.0,C2015-28_R3
+C2015-28_1.3.3.3,developer,1.0,C2015-28_R3
+C2015-28_1.3.3.4,developer,1.0,C2015-28_R3
+C2015-28_1.3.3.6,senior developer,1.0,C2015-28_R2
+C2015-28_1.3.4.1,senior developer,1.0,C2015-28_R2
+C2015-28_1.3.4.2,developer,1.0,C2015-28_R3
+C2015-28_1.3.4.3,developer,1.0,C2015-28_R3
+C2015-28_1.3.5.1,developer,1.0,C2015-28_R3
+C2015-28_1.3.5.2,senior developer,1.0,C2015-28_R2
+C2015-28_1.3.5.4,senior developer,1.0,C2015-28_R2
+C2015-28_1.3.5.5,senior developer,1.0,C2015-28_R2
+C2015-28_1.3.5.6,developer,1.0,C2015-28_R3

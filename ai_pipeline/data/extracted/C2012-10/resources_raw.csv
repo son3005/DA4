@@ -1,0 +1,10 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Standard operator,Renewable,3,0,15,1[3.00 Standard operator];3[2.00 Standard operator];4[3.00 Standard operator];6[2.00 Standard operator];10[2.00 Standard operator];11;14[2.00 Standard operator];15[2.00 Standard operator];16[2.00 Standard operator];17;,7800
+4,2,Bricklayers,Renewable,3,0,20,2[3.00 Bricklayers];,3360
+5,3,Concrete finisher,Renewable,3,0,23,5[3.00 Concrete finisher];,3312
+6,4,Tilers,Renewable,2,0,20,7[2.00 Tilers];,1600
+7,5,Plumber,Renewable,3,0,28,8[3.00 Plumber];9[2.00 Plumber];,4704
+8,6,Heating and cooling specialist,Renewable,2,0,27,12[2.00 Heating and cooling specialist];14;,864
+9,7,Designer,Renewable,1,0,50,16;,2000
+10,8,Chemical cleaning specialist,Renewable,1,0,30,18;,480
+11,9,Electrician,Renewable,1,0,40,14;16;,2240

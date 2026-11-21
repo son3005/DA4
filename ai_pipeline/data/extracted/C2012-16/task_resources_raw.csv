@@ -1,0 +1,226 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+11,8,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+12,9,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+13,10,4 Telescope lifting platform,4 Telescope lifting platform,1.0,,Equipment
+14,11,Construction[2.00 #8],Construction,2.0,8,Labour
+15,12,Construction[2.00 #8],Construction,2.0,8,Labour
+16,13,Construction[2.00 #8],Construction,2.0,8,Labour
+17,14,Construction[2.00 #8],Construction,2.0,8,Labour
+18,15,Construction[2.00 #8],Construction,2.0,8,Labour
+25,22,Construction[4.00 #8],Construction,4.0,8,Labour
+25,22,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+25,22,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+25,22,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+26,23,Construction[4.00 #8],Construction,4.0,8,Labour
+26,23,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+26,23,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+27,24,Construction[4.00 #8],Construction,4.0,8,Labour
+27,24,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+27,24,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+28,25,Construction[4.00 #8],Construction,4.0,8,Labour
+28,25,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+28,25,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+29,26,Construction[3.00 #8],Construction,3.0,8,Labour
+29,26,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+29,26,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+29,26,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+29,26,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+29,26,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+30,27,Construction[3.00 #8],Construction,3.0,8,Labour
+30,27,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+30,27,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+30,27,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+30,27,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+30,27,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+31,28,Construction[3.00 #8],Construction,3.0,8,Labour
+31,28,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+31,28,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+31,28,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+31,28,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+31,28,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+32,29,Construction[3.00 #8],Construction,3.0,8,Labour
+32,29,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+32,29,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+32,29,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+32,29,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+32,29,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+33,30,Construction[3.00 #8],Construction,3.0,8,Labour
+33,30,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+33,30,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+33,30,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+33,30,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+33,30,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+34,31,Construction[3.00 #8],Construction,3.0,8,Labour
+34,31,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+34,31,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+34,31,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+34,31,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+34,31,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+35,32,Construction[3.00 #8],Construction,3.0,8,Labour
+35,32,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+35,32,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+35,32,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+35,32,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+35,32,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+36,33,Construction[2.00 #8],Construction,2.0,8,Labour
+36,33,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+37,34,Construction[3.00 #8],Construction,3.0,8,Labour
+37,34,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+37,34,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+37,34,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+37,34,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+37,34,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+38,35,Construction[2.00 #8],Construction,2.0,8,Labour
+38,35,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+38,35,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+38,35,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+39,36,Construction[2.00 #8],Construction,2.0,8,Labour
+39,36,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+39,36,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+39,36,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+40,37,Construction[2.00 #8],Construction,2.0,8,Labour
+40,37,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+40,37,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+40,37,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+41,38,Construction[3.00 #8],Construction,3.0,8,Labour
+41,38,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+41,38,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+41,38,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+42,39,Construction[3.00 #8],Construction,3.0,8,Labour
+42,39,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+42,39,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+42,39,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+43,40,Construction[2.00 #8],Construction,2.0,8,Labour
+43,40,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+43,40,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+43,40,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+43,40,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+44,41,Construction[2.00 #8],Construction,2.0,8,Labour
+44,41,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+44,41,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+44,41,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+45,42,Construction[2.00 #8],Construction,2.0,8,Labour
+45,42,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+45,42,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+45,42,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+46,43,Construction[2.00 #8],Construction,2.0,8,Labour
+46,43,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+46,43,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+46,43,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+47,44,Construction[2.00 #8],Construction,2.0,8,Labour
+47,44,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+47,44,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+47,44,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+48,45,Construction[2.00 #8],Construction,2.0,8,Labour
+48,45,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+48,45,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+48,45,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+49,46,Construction[2.00 #8],Construction,2.0,8,Labour
+49,46,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+49,46,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+49,46,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+50,47,Construction[2.00 #8],Construction,2.0,8,Labour
+50,47,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+50,47,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+50,47,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+51,48,Construction[2.00 #8],Construction,2.0,8,Labour
+51,48,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+51,48,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+51,48,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+52,49,Construction[3.00 #8],Construction,3.0,8,Labour
+52,49,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+52,49,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+52,49,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+53,50,Construction[2.00 #8],Construction,2.0,8,Labour
+53,50,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+53,50,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+53,50,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+54,51,Construction[2.00 #8],Construction,2.0,8,Labour
+54,51,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+54,51,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+54,51,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+55,52,Construction[3.00 #8],Construction,3.0,8,Labour
+55,52,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+55,52,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+55,52,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+56,53,Construction[2.00 #8],Construction,2.0,8,Labour
+56,53,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+56,53,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+56,53,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+57,54,Construction[3.00 #8],Construction,3.0,8,Labour
+57,54,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+57,54,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+57,54,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+58,55,Construction[2.00 #8],Construction,2.0,8,Labour
+58,55,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+58,55,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+58,55,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+59,56,Construction[2.00 #8],Construction,2.0,8,Labour
+59,56,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+59,56,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+59,56,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+60,57,Construction[2.00 #8],Construction,2.0,8,Labour
+60,57,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+60,57,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+60,57,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+61,58,Construction[2.00 #8],Construction,2.0,8,Labour
+61,58,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+61,58,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+61,58,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+62,59,Construction[2.00 #8],Construction,2.0,8,Labour
+62,59,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+62,59,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+62,59,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+63,60,Construction[2.00 #8],Construction,2.0,8,Labour
+63,60,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+63,60,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+63,60,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+64,61,Construction[2.00 #8],Construction,2.0,8,Labour
+64,61,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+64,61,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+64,61,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+65,62,Construction[3.00 #8],Construction,3.0,8,Labour
+65,62,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+65,62,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+66,63,Construction[3.00 #8],Construction,3.0,8,Labour
+66,63,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+66,63,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+67,64,Construction[3.00 #8],Construction,3.0,8,Labour
+67,64,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+67,64,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+67,64,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+67,64,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+68,65,Construction[2.00 #8],Construction,2.0,8,Labour
+68,65,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+68,65,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+69,66,Construction,Construction,1.0,,Labour
+69,66,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+69,66,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+70,67,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+70,67,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+70,67,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+71,68,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+71,68,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+71,68,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+71,68,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+72,69,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+72,69,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+72,69,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+74,71,1 Manitu 6t,1 Manitu 6t,1.0,,Equipment
+74,71,2 Hand lift truck,2 Hand lift truck,1.0,,Equipment
+74,71,3 Fork lift 6t[0.50 #1],3 Fork lift 6t,0.5,1,Equipment
+74,71,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+74,71,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+75,72,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+76,73,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+76,73,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+76,73,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+77,74,1 Manitu 6t[0.50 #2],1 Manitu 6t,0.5,2,Equipment
+77,74,3 Fork lift 6t[0.25 #1],3 Fork lift 6t,0.25,1,Equipment
+77,74,4 Telescope lifting platform[0.25 #1],4 Telescope lifting platform,0.25,1,Equipment
+81,78,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+81,78,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+82,79,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+82,79,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment
+83,80,4 Telescope lifting platform[0.50 #1],4 Telescope lifting platform,0.5,1,Equipment
+83,80,5 Scherenhubbuhne[0.50 #1],5 Scherenhubbuhne,0.5,1,Equipment

@@ -1,0 +1,75 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2012-13_1.1,start plaatsing looplatform ALSB,1.1,,2012-01-02 08:00:00,1d,1.0,ploeg 1&2,750.0,2850.0,0.0,80,100,120
+C2012-13_1.2,start plaatsing RVS looplatform krooshekreiniger,1.2,1FS,2012-01-03 08:00:00,1d,1.0,ploeg 1&2,750.0,10050.0,0.0,80,100,120
+C2012-13_1.3,start plaatsing trap krooshekreiniger,1.3,2FS,2012-01-04 08:00:00,1d,1.0,ploeg 1&2,750.0,17450.0,0.0,80,100,120
+C2012-13_1.4,startplaatsing RVS roosters uitstroom + veilgheidsleuning,1.4,3FS,2012-01-05 08:00:00,1d,1.0,ploeg 1&2,750.0,15200.0,0.0,80,100,120
+C2012-13_1.5,leveren en plaatsen opbergsysteem noodafsluitschotten,1.5,4FS,2012-01-06 08:00:00,1d,1.0,ploeg 1&2,750.0,4425.0,0.0,80,100,120
+C2012-13_1.6,constructie ALSB in atelier,1.6,5FS,2012-01-09 08:00:00,25d,25.0,ploeg 1&2,18750.0,3500.0,0.0,80,100,120
+C2012-13_1.7,"verplaatsen bord PLC , wegnemen stopcontacten en verwarming muur loopplatform ALSB",1.7,6SS,2012-01-17 08:00:00,1d,1.0,ploeg 1&2,750.0,282.0,0.0,80,100,120
+C2012-13_1.8,bespreken lay-out ALSB met Glenn,1.8,7FS,2012-01-18 08:00:00,1d,1.0,ploeg 1&2,750.0,0.0,0.0,80,100,120
+C2012-13_1.9,bestellen lay-out ALSB,1.9,8FS,2012-01-19 08:00:00,1d,1.0,ploeg 1&2,750.0,40.0,0.0,80,100,120
+C2012-13_1.10,"afwerking looplatform ALSBkroooshekreiniger,trap krooshekreiniger,leuning uitstroom",1.10,8FS,2012-01-19 08:00:00,2d,2.0,vandezande,1500.0,360.0,0.0,80,100,120
+C2012-13_1.11,verhogen rolbrug mits voorafgaandelijke goedkeuring offerte door bestuur + omwisselen manuele bediening takel,1.11,10FS,2012-02-06 08:00:00,1d,1.0,vandezande,750.0,4059.0,0.0,80,100,120
+C2012-13_1.12,programmatie en testen PLC en visualisatie  atelier Decat,1.12,7FS,2012-02-08 08:00:00,3d,3.0,ploeg 1&2,2250.0,6693.52001953125,0.0,80,100,120
+C2012-13_1.13,oplevering ALSB bij Decat door glenn Degros,1.13,6FS;9FS;12FS,2012-02-13 08:00:00,5d,5.0,ploeg 1&2,3750.0,1591.0,0.0,80,100,120
+C2012-13_1.14,uitvoeren nodige aanpassingen aan bord + software + schema's volgens opmerkingen glenn Degros,1.14,13SS,2012-02-20 08:00:00,5d,5.0,ploeg 1&2,3750.0,1115.0,0.0,80,100,120
+C2012-13_1.15,leveren en plaatsen van elektrische spindelaandrijving op de noodschuiven,1.15,5FS,2012-02-20 08:00:00,5d,5.0,vandezande,3750.0,10786.0,0.0,80,100,120
+C2012-13_1.16,nazicht en uit testen door Glenn Degros,1.16,14FS;15SS,2012-02-27 08:00:00,5d,5.0,ploeg 1&2,3750.0,1884.0,0.0,80,100,120
+C2012-13_1.17,graafwerken+ opstellen betonijzer + gieten fundering voor peilmeting stroom af en opwaarts + seinborden,1.17,11FS,2012-02-27 08:00:00,2d,2.0,ploeg 1&2,1500.0,7716.0,0.0,80,100,120
+C2012-13_1.18,maken sleuf voor peilmeting stroomopwaarts,1.18,17FS,2012-02-29 08:00:00,1d,1.0,ploeg 1&2,750.0,292.0,0.0,80,100,120
+C2012-13_1.19,leveren en plaatsen bekabeling tussen ALSB en peilmeting + vlotters stroomopwaarts+ seinborden,1.19,16SS;18FS,2012-03-01 08:00:00,4d,4.0,ploeg 1&2,3000.0,1567.0,0.0,80,100,120
+C2012-13_1.20,opstellen en aansluiten ALSB op loopplatform + kast no break,1.20,10FS,2012-03-05 08:00:00,5d,5.0,ploeg 1&2,3750.0,2839.0,0.0,80,100,120
+C2012-13_1.21,venster pomplokaal wegnemen + bijkomende doorgang maken naar loopplatform roosterreinigers,1.21,10FS,2012-03-05 08:00:00,1d,1.0,vandezande,750.0,1515.0,0.0,80,100,120
+C2012-13_1.22,plaatsen platform peilmeting af en opwaarts,1.22,19FS,2012-03-07 08:00:00,1d,1.0,ploeg 1&2,750.0,3497.2900390625,0.0,80,100,120
+C2012-13_1.23,opstelling radarpeilmeting op en afwaarts + vlotters,1.23,22FS,2012-03-08 08:00:00,1d,1.0,ploeg 1&2,750.0,4497.2900390625,0.0,80,100,120
+C2012-13_1.24,opstellen peilmetingen na de roosters,1.24,23FS,2012-03-09 08:00:00,3d,3.0,ploeg 1&2,2250.0,2997.2900390625,0.0,80,100,120
+C2012-13_1.25,leveren en plaatsen ventilatiekanalen voor koeling frequentieregelaars ALSB+geluidswerende wand,1.25,20FS;21FS,2012-03-12 08:00:00,5d,5.0,ploeg 1&2,3750.0,41704.7890625,0.0,80,100,120
+C2012-13_1.26,aansluitingen peilmetingen,1.26,24FS,2012-03-14 08:00:00,2d,2.0,ploeg 1&2,1500.0,3747.2900390625,0.0,80,100,120
+C2012-13_1.27,leveren en plaatsen nieuwe voedingskabels tussen ALSB en transfo HS lokaal voor voeding nieuw ALSB incl aansluiting op transformator,1.27,25FS;26FS,2012-03-19 08:00:00,2d,2.0,ploeg 1&2,1500.0,1858.0,0.0,80,100,120
+C2012-13_1.28,plaatsen geluidswerende wand + dubbel geluidswerende deur,1.28,25FS,2012-03-19 08:00:00,5d,5.0,ploeg 1&2,3750.0,1439.0,0.0,80,100,120
+C2012-13_1.29,uitvoeren van de nodige aardingen,1.29,27FS,2012-03-21 08:00:00,1d,1.0,ploeg 1&2,750.0,436.299987792969,0.0,80,100,120
+C2012-13_1.30,ALSB onder spanning brengen,1.30,29FS,2012-03-22 08:00:00,1d,1.0,ploeg 1&2,750.0,309.0,0.0,80,100,120
+C2012-13_1.31,omschakelen pomp 1 op nieuw ALSB,1.31,30FS,2012-03-26 08:00:00,4h,0.5,ploeg 1&2,375.0,918.0,0.0,80,100,120
+C2012-13_1.32,leveren en plaatsen werkschakelaar pomp 1,1.32,31SS,2012-03-26 13:00:00,4h,0.5,ploeg 1&2,375.0,1187.69995117188,0.0,80,100,120
+C2012-13_1.33,tussenwand tussen bureau en keuken,1.33,28FS,2012-03-26 08:00:00,1d,1.0,ploeg 1&2,750.0,1295.0,0.0,80,100,120
+C2012-13_1.34,leveren en plaatsen voedingskabel tussen pomp  en werkschakelaar + tussen werkschakelaar en nieuw bord 1,1.34,32FS,2012-03-27 08:00:00,1d,1.0,ploeg 1&2,750.0,608.0,0.0,80,100,120
+C2012-13_1.35,leveren en plaatsen keukenblok,1.35,33FS,2012-03-27 08:00:00,1d,1.0,ploeg 1&2,750.0,732.0,0.0,80,100,120
+C2012-13_1.36,leveren en plaatsen voedingskabel smeerpomp 1,1.36,34FS,2012-03-28 08:00:00,1d,1.0,ploeg 1&2,750.0,319.0,0.0,80,100,120
+C2012-13_1.37,Verplaatsen boiler en aanpassen leidingen,1.37,33FS;35FS,2012-03-28 08:00:00,1d,1.0,ploeg 1&2,750.0,790.0,0.0,80,100,120
+C2012-13_1.38,aanpassen smeersysteem pomp 1,1.38,36FS,2012-03-29 08:00:00,1d,1.0,ploeg 1&2,750.0,413.799987792969,0.0,80,100,120
+C2012-13_1.39,geluidsdichte omkasting rond boiler,1.39,37FS,2012-03-29 08:00:00,1d,1.0,ploeg 1&2,750.0,0.0,0.0,80,100,120
+C2012-13_1.40,proefdraaien pomp 1 op nieuw ALSB,1.40,38FS,2012-04-02 08:00:00,1d,1.0,ploeg 1&2,750.0,373.0,0.0,80,100,120
+C2012-13_1.41,leveren en plaatsen bekabeling roosterreinigers + transportband + noodstoppen + console + buitenverlichting,1.41,40SS,2012-04-02 08:00:00,5d,5.0,ploeg 1&2,3750.0,3905.60009765625,0.0,80,100,120
+C2012-13_1.42,aansluiten installatie op Abba,1.42,30FS,2012-04-03 08:00:00,1d,1.0,ploeg 1&2,750.0,814.0,0.0,80,100,120
+C2012-13_1.43,"aansluiten roosterreiniger 1 op nieuw ALSB , testen en in dienst stellen",1.43,41FS;42FS,2012-04-09 08:00:00,1d,1.0,ploeg 1&2,750.0,410.350006103516,0.0,80,100,120
+C2012-13_1.44,"aansluiten roosterreiniger 2 op nieuw ALSB , testen en in dienst stellen",1.44,43FS,2012-04-10 08:00:00,1d,1.0,ploeg 1&2,750.0,410.350006103516,0.0,80,100,120
+C2012-13_1.45,"aansluiten roosterreiniger 3 op nieuw ALSB , testen en in dienst stellen",1.45,44FS,2012-04-11 08:00:00,1d,1.0,ploeg 1&2,750.0,410.350006103516,0.0,80,100,120
+C2012-13_1.46,aansluiten transportband op nieuw ALSB,1.46,45FS,2012-04-12 08:00:00,1d,1.0,ploeg 1&2,750.0,348.0,0.0,80,100,120
+C2012-13_1.47,aansluiten noodstoppen op nieuw ALSB,1.47,46FS,2012-04-13 08:00:00,1d,1.0,ploeg 1&2,750.0,340.0,0.0,80,100,120
+C2012-13_1.48,omschakelen pomp 2 op nieuw ALSB,1.48,47FS,2012-04-24 08:00:00,4h,0.5,ploeg 1&2,375.0,918.0,0.0,80,100,120
+C2012-13_1.49,leveren en plaatsen werkschakelaar pomp 2,1.49,48SS,2012-04-24 13:00:00,4h,0.5,ploeg 1&2,375.0,750.0,0.0,80,100,120
+C2012-13_1.50,leveren en plaatsen voedingskabel tussen pomp  en werkschakelaar + tussen werkschakelaar en nieuw bord 2,1.50,49FS,2012-04-25 08:00:00,1d,1.0,ploeg 1&2,750.0,293.0,0.0,80,100,120
+C2012-13_1.51,leveren en plaatsen voedingskabel smeerpomp 2,1.51,50FS,2012-04-26 08:00:00,1d,1.0,ploeg 1&2,750.0,485.0,0.0,80,100,120
+C2012-13_1.52,aanpassen smeersysteem pomp 2,1.52,51FS,2012-04-27 08:00:00,1d,1.0,ploeg 1&2,750.0,335.0,0.0,80,100,120
+C2012-13_1.53,leveren en plaatsen bekabeling noodschuiven,1.53,41FS,2012-04-30 08:00:00,4d,4.0,ploeg 1&2,3000.0,1523.0,0.0,80,100,120
+C2012-13_1.54,proefdraaien pomp 2 op nieuw ALSB,1.54,52FS,2012-04-30 08:00:00,1d,1.0,ploeg 1&2,750.0,373.0,0.0,80,100,120
+C2012-13_1.55,aansluiten noodschuif 1 + in dienst stellen,1.55,53SS+1d;54FS,2012-05-02 08:00:00,1d,1.0,ploeg 1&2,750.0,485.0,0.0,80,100,120
+C2012-13_1.56,aansluiten noodschuif 2 + in dienst stellen,1.56,55FS,2012-05-03 08:00:00,1d,1.0,ploeg 1&2,750.0,485.0,0.0,80,100,120
+C2012-13_1.57,aansluiten noodschuif 3 + in dienst stellen,1.57,56FS,2012-05-04 08:00:00,1d,1.0,ploeg 1&2,750.0,485.0,0.0,80,100,120
+C2012-13_1.58,leveren en plaatsen seinborden,1.58,57FS,2012-05-07 08:00:00,3d,3.0,ploeg 1&2,2250.0,1314.0,0.0,80,100,120
+C2012-13_1.59,"leveren, plaatsen en aansluiten  buitenverlichtingspaal",1.59,58SS,2012-05-07 08:00:00,1d,1.0,ploeg 1&2,750.0,1089.7099609375,0.0,80,100,120
+C2012-13_1.60,"leveren en plaatsen bekabeling binnenverlichting , stopcontacten en klimatisatie",1.60,39FS,2012-05-08 08:00:00,4d,4.0,ploeg 1&2,3000.0,1241.0,0.0,80,100,120
+C2012-13_1.61,omschakelen pomp 3 op nieuw ALSB,1.61,57FS,2012-05-14 08:00:00,4h,0.5,ploeg 1&2,375.0,917.0,0.0,80,100,120
+C2012-13_1.62,plaatsen en aansluiten verlichting en stopcontacten pomplokaal,1.62,60FS,2012-05-14 08:00:00,5d,5.0,ploeg 1&2,3750.0,1478.0,0.0,80,100,120
+C2012-13_1.63,leveren en plaatsen werkschakelaar pomp 3,1.63,61SS,2012-05-14 13:00:00,4h,0.5,ploeg 1&2,375.0,1077.0,0.0,80,100,120
+C2012-13_1.64,leveren en plaatsen voedingskabel tussen pomp  en werkschakelaar + tussen werkschakelaar en nieuw bord 3,1.64,63FS,2012-05-15 08:00:00,1d,1.0,ploeg 1&2,750.0,480.0,0.0,80,100,120
+C2012-13_1.65,leveren en plaatsen voedingskabel smeerpomp 3,1.65,64FS,2012-05-16 08:00:00,1d,1.0,ploeg 1&2,750.0,406.0,0.0,80,100,120
+C2012-13_1.66,aanpassen smeersysteem pomp 3,1.66,65FS,2012-05-17 08:00:00,1d,1.0,ploeg 1&2,750.0,345.0,0.0,80,100,120
+C2012-13_1.67,proefdraaien pomp 3,1.67,66FS,2012-05-21 08:00:00,1d,1.0,ploeg 1&2,750.0,373.0,0.0,80,100,120
+C2012-13_1.68,leveren en installeren branddetectie,1.68,62FS,2012-05-21 08:00:00,5d,5.0,ploeg 1&2,3750.0,1729.63000488281,0.0,80,100,120
+C2012-13_1.69,"leveren en installeren klimatisatie in pomplokaal , bureau en HS",1.69,68FS,2012-05-28 08:00:00,8d,8.0,ploeg 1&2,6000.0,2398.0,0.0,80,100,120
+C2012-13_1.70,afbraak bestaand ALSB,1.70,61SS,2012-06-04 08:00:00,1d,1.0,ploeg 1&2,750.0,420.0,0.0,80,100,120
+C2012-13_1.71,opmaken as built dossier elekriciteit en mechanica,1.71,70FS,2012-06-05 08:00:00,2d,2.0,ploeg 1&2,1500.0,4078.0,0.0,80,100,120
+C2012-13_1.72,kabelnummering bord,1.72,71FS,2012-06-07 08:00:00,2d,2.0,ploeg 1&2,1500.0,1778.5,0.0,80,100,120
+C2012-13_1.73,identificatie kabels en toestellen,1.73,67FS;69FS;72FS,2012-06-12 08:00:00,9d,9.0,ploeg 1&2,6750.0,3690.4599609375,0.0,80,100,120
+C2012-13_1.74,schilderwerken,1.74,69FS,2012-06-12 08:00:00,9d,9.0,ploeg 1&2,6750.0,5236.93017578125,0.0,80,100,120

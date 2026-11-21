@@ -1,0 +1,53 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,54,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+5,2,Workers on site[5.00 #6],Workers on site,5.0,6,Labour
+6,3,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+7,4,Workers on site[4.00 #6],Workers on site,4.0,6,Labour
+8,5,Workers on site[4.00 #6],Workers on site,4.0,6,Labour
+9,6,Workers on site[4.00 #6],Workers on site,4.0,6,Labour
+10,7,Workers on site[4.00 #6],Workers on site,4.0,6,Labour
+11,8,Workers on site,Workers on site,1.0,,Labour
+12,9,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+13,10,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+14,11,Workers on site,Workers on site,1.0,,Labour
+15,12,Workers on site,Workers on site,1.0,,Labour
+16,13,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+17,14,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+18,15,Workers on site,Workers on site,1.0,,Labour
+19,16,Workers on site[6.00 #6],Workers on site,6.0,6,Labour
+20,53,Workers on site[4.00 #6],Workers on site,4.0,6,Labour
+21,17,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+22,18,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+23,19,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+24,20,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+25,21,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+26,22,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+27,23,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+28,24,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+29,25,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+30,26,Workers on site,Workers on site,1.0,,Labour
+31,27,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+32,28,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+33,29,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+34,30,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+35,31,Workers on site,Workers on site,1.0,,Labour
+36,32,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+37,33,Workers on site[4.00 #6],Workers on site,4.0,6,Labour
+38,34,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+39,35,Workers on site,Workers on site,1.0,,Labour
+40,36,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+41,37,Workers on site,Workers on site,1.0,,Labour
+42,38,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+43,39,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+44,40,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+45,41,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+46,42,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+47,43,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+48,44,Workers on site[4.00 #6],Workers on site,4.0,6,Labour
+49,45,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+50,46,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+51,48,Workers on site[4.00 #6],Workers on site,4.0,6,Labour
+52,47,Workers on site[3.00 #6],Workers on site,3.0,6,Labour
+53,49,Workers on site[5.00 #6],Workers on site,5.0,6,Labour
+54,50,Workers on site[2.00 #6],Workers on site,2.0,6,Labour
+55,51,Workers on site[3.00 #6],Workers on site,3.0,6,Labour

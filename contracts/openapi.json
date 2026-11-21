@@ -1,0 +1,5210 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "RCPSP Schedule Optimizer API",
+    "description": "API Backend cho hệ thống AI Lập lịch Dự án Xây dựng (RCPSP)",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/projects": {
+      "get": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Danh sách Dự án",
+        "description": "Lấy danh sách các Dự án, hỗ trợ Full-Text Search, Lọc theo Quy mô & Trạng thái, và Phân trang.",
+        "operationId": "get_projects_api_api_v1_projects_get",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Từ khóa tìm kiếm theo Tên hoặc Mã dự án",
+              "title": "Q"
+            },
+            "description": "Từ khóa tìm kiếm theo Tên hoặc Mã dự án"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Lọc theo trạng thái (ví dụ Planning, Executing, Closed)",
+              "title": "Status"
+            },
+            "description": "Lọc theo trạng thái (ví dụ Planning, Executing, Closed)"
+          },
+          {
+            "name": "size_bucket",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Lọc theo quy mô dự án (S, M, L, XL)",
+              "title": "Size Bucket"
+            },
+            "description": "Lọc theo quy mô dự án (S, M, L, XL)"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Trang hiện tại",
+              "default": 1,
+              "title": "Page"
+            },
+            "description": "Trang hiện tại"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Kích thước trang",
+              "default": 20,
+              "title": "Page Size"
+            },
+            "description": "Kích thước trang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_PaginatedResponse_ProjectSummary__"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Tạo Dự án mới",
+        "description": "Tạo một Dự án mới với tên và trạng thái khởi tạo.",
+        "operationId": "create_project_api_api_v1_projects_post",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProjectCreate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ProjectSummary_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}": {
+      "get": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Chi tiết Dự án",
+        "description": "Xem thông tin chi tiết một Dự án bao gồm toàn bộ Nodes (Tasks) và Edges (Logic).",
+        "operationId": "get_project_api_api_v1_projects__project_id__get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ProjectDetail_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Cập nhật Dự án",
+        "description": "Cập nhật thông tin cơ bản của Dự án (Tên, Trạng thái).",
+        "operationId": "update_project_api_api_v1_projects__project_id__put",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProjectUpdate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ProjectSummary_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Xóa Dự án",
+        "description": "Xóa toàn bộ Dự án cùng mọi Tasks và Ràng buộc bên trong (Cascade Delete).\n\nArgs:\n    project_id (int): ID dự án.\n    db (AsyncSession): Phiên DB (Dependency Injection).\n\nReturns:\n    APIResponse[DeleteResult]: Trạng thái xóa.\n    \nRaises:\n    NotFound: Nếu Dự án không tồn tại.",
+        "operationId": "delete_project_api_api_v1_projects__project_id__delete",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_DeleteResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/summary": {
+      "get": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Tóm tắt Dự án",
+        "description": "Lấy thông tin tóm tắt của một Dự án (số task, số cạnh, trạng thái).",
+        "operationId": "get_project_summary_api_api_v1_projects__project_id__summary_get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ProjectSummary_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/simulation-stream": {
+      "get": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Luồng sự kiện chạy mô phỏng AI (SSE Stream)",
+        "description": "Kết nối Server-Sent Events (SSE) để lắng nghe tiến trình chạy mô phỏng AI thời gian thực.",
+        "operationId": "stream_simulation_events_api_v1_projects__project_id__simulation_stream_get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/graph": {
+      "get": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Đồ thị Dự án",
+        "description": "Lấy toàn bộ dữ liệu Đồ thị mạng lưới (Nodes & Edges) của một Dự án.",
+        "operationId": "get_project_graph_api_api_v1_projects__project_id__graph_get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ProjectGraphResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/run-simulation": {
+      "post": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Chạy mô phỏng tối ưu AI",
+        "description": "Kích hoạt tiến trình chạy mô phỏng PPO/NSGA-II ngầm cho dự án.",
+        "operationId": "run_simulation_api_api_v1_projects__project_id__run_simulation_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "ID dự án",
+              "title": "Project Id"
+            },
+            "description": "ID dự án"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_SimulationInitResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/export-dataset": {
+      "post": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Xuất Dataset chuẩn AI Pipeline",
+        "description": "Xuất toàn bộ dữ liệu từ PostgreSQL thành bộ 6 tệp CSV/JSON chuẩn AI \nvào thư mục /ai_pipeline/data/processed/{project_code}/ để phục vụ Huấn luyện AI (Training).",
+        "operationId": "export_project_dataset_api_api_v1_projects__project_id__export_dataset_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ExportDatasetResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/import-dataset": {
+      "post": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Nhập lại Dataset chuẩn AI",
+        "description": "Nạp/Cập nhật lại toàn bộ dữ liệu từ thư mục /ai_pipeline/data/processed/{project_code}/ vào CSDL PostgreSQL.",
+        "operationId": "import_project_dataset_api_api_v1_projects__project_id__import_dataset_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ImportDatasetResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/tasks": {
+      "get": {
+        "tags": [
+          "Tasks"
+        ],
+        "summary": "Danh sách Tasks của Dự án",
+        "description": "Lấy danh sách tất cả các công việc (Tasks) thuộc về Dự án.",
+        "operationId": "get_project_tasks_api_api_v1_projects__project_id__tasks_get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "ID số (ví dụ 1) hoặc Mã dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "ID số (ví dụ 1) hoặc Mã dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_List_TaskResponse__"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Tasks"
+        ],
+        "summary": "Thêm Task mới",
+        "description": "Tạo mới một công việc (Task) và gắn vào Dự án.",
+        "operationId": "create_task_api_api_v1_projects__project_id__tasks_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "ID số (ví dụ 1) hoặc Mã dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "ID số (ví dụ 1) hoặc Mã dự án (ví dụ C2011-07)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskCreate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_TaskResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/tasks/{task_id}": {
+      "get": {
+        "tags": [
+          "Tasks"
+        ],
+        "summary": "Chi tiết một Task",
+        "description": "Xem thông tin chi tiết của 1 Task.",
+        "operationId": "get_task_detail_api_api_v1_projects__project_id__tasks__task_id__get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "ID số (ví dụ 1) hoặc Mã dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "ID số (ví dụ 1) hoặc Mã dự án (ví dụ C2011-07)"
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã task (ví dụ C2011-07_1)",
+              "title": "Task Id"
+            },
+            "description": "Mã task (ví dụ C2011-07_1)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_TaskResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Tasks"
+        ],
+        "summary": "Cập nhật Task",
+        "description": "Cập nhật thông tin của một công việc.",
+        "operationId": "update_task_api_api_v1_projects__project_id__tasks__task_id__put",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "ID số (ví dụ 1) hoặc Mã dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "ID số (ví dụ 1) hoặc Mã dự án (ví dụ C2011-07)"
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã task (ví dụ C2011-07_1)",
+              "title": "Task Id"
+            },
+            "description": "Mã task (ví dụ C2011-07_1)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskUpdate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_TaskResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Tasks"
+        ],
+        "summary": "Xóa Task",
+        "description": "Xóa một công việc khỏi Dự án.",
+        "operationId": "delete_task_api_api_v1_projects__project_id__tasks__task_id__delete",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã task cần xóa",
+              "title": "Task Id"
+            },
+            "description": "Mã task cần xóa"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_DeleteResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/tasks/{task_id}/resources": {
+      "get": {
+        "tags": [
+          "Tasks"
+        ],
+        "summary": "Lấy danh sách tài nguyên của Task",
+        "operationId": "get_task_resources_api_api_v1_projects__project_id__tasks__task_id__resources_get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Project Id"
+            }
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Task Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_List_TaskResourceResponse__"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Tasks"
+        ],
+        "summary": "Phân bổ tài nguyên cho Task",
+        "operationId": "assign_task_resource_api_api_v1_projects__project_id__tasks__task_id__resources_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Project Id"
+            }
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Task Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TaskResourceCreate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_TaskResourceResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/tasks/{task_id}/resources/{resource_tr_id}": {
+      "delete": {
+        "tags": [
+          "Tasks"
+        ],
+        "summary": "Xóa phân bổ tài nguyên",
+        "operationId": "delete_task_resource_api_api_v1_projects__project_id__tasks__task_id__resources__resource_tr_id__delete",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Project Id"
+            }
+          },
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Task Id"
+            }
+          },
+          {
+            "name": "resource_tr_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "description": "ID bản ghi phân bổ tài nguyên",
+              "title": "Resource Tr Id"
+            },
+            "description": "ID bản ghi phân bổ tài nguyên"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_DeleteResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/constraints/time": {
+      "get": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Lấy Lịch làm việc",
+        "operationId": "get_time_constraint_api_api_v1_projects__project_id__constraints_time_get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_Union_ConstraintTimeResponse__NoneType__"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Định nghĩa Lịch làm việc",
+        "operationId": "create_time_constraint_api_api_v1_projects__project_id__constraints_time_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConstraintTimeBase"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ConstraintTimeResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Cập nhật Lịch làm việc",
+        "operationId": "update_time_constraint_api_api_v1_projects__project_id__constraints_time_put",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConstraintTimeBase"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ConstraintTimeResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Xóa Lịch làm việc",
+        "operationId": "delete_time_constraint_api_api_v1_projects__project_id__constraints_time_delete",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_DeleteResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/constraints/resources": {
+      "get": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Danh sách Tài nguyên",
+        "description": "Lấy danh sách tất cả các tài nguyên của dự án.",
+        "operationId": "get_resource_constraints_api_api_v1_projects__project_id__constraints_resources_get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_List_ConstraintResourceResponse__"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Thêm Tài nguyên mới",
+        "operationId": "create_resource_constraint_api_api_v1_projects__project_id__constraints_resources_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConstraintResourceBase"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ConstraintResourceResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/constraints/resource": {
+      "get": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Danh sách Tài nguyên (alias cũ, deprecated)",
+        "description": "CẢNH BÁO: Endpoint này sẽ bị xoá ở phiên bản v2.\nVui lòng chuyển sang dùng GET /{project_id}/constraints/resources.",
+        "operationId": "get_resource_constraints_deprecated_api_api_v1_projects__project_id__constraints_resource_get",
+        "deprecated": true,
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_List_ConstraintResourceResponse__"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/constraints/resources/{resource_id}": {
+      "put": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Cập nhật Tài nguyên",
+        "operationId": "update_resource_constraint_api_api_v1_projects__project_id__constraints_resources__resource_id__put",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          },
+          {
+            "name": "resource_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "description": "ID tài nguyên",
+              "title": "Resource Id"
+            },
+            "description": "ID tài nguyên"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConstraintResourceBase"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ConstraintResourceResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Xóa Tài nguyên",
+        "operationId": "delete_resource_constraint_api_api_v1_projects__project_id__constraints_resources__resource_id__delete",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          },
+          {
+            "name": "resource_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "description": "ID tài nguyên",
+              "title": "Resource Id"
+            },
+            "description": "ID tài nguyên"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_DeleteResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/constraints/logic": {
+      "get": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Danh sách Phụ thuộc (Edges)",
+        "operationId": "get_logic_constraints_api_api_v1_projects__project_id__constraints_logic_get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_List_ConstraintLogicResponse__"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Thêm Liên kết (Edge)",
+        "operationId": "create_logic_constraint_api_api_v1_projects__project_id__constraints_logic_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConstraintLogicBase"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ConstraintLogicResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Cập nhật Liên kết (Edge)",
+        "operationId": "update_logic_constraint_api_api_v1_projects__project_id__constraints_logic_put",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConstraintLogicBase"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ConstraintLogicResponse_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/projects/{project_id}/constraints/logic/{predecessor_id}/{successor_id}": {
+      "delete": {
+        "tags": [
+          "Constraints"
+        ],
+        "summary": "Xóa Liên kết (Edge)",
+        "operationId": "delete_logic_constraint_api_api_v1_projects__project_id__constraints_logic__predecessor_id___successor_id__delete",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          },
+          {
+            "name": "predecessor_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "ID Task đứng trước",
+              "title": "Predecessor Id"
+            },
+            "description": "ID Task đứng trước"
+          },
+          {
+            "name": "successor_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "ID Task đứng sau",
+              "title": "Successor Id"
+            },
+            "description": "ID Task đứng sau"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_DeleteResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ai/{project_id}/glpo-optimize": {
+      "post": {
+        "tags": [
+          "AI"
+        ],
+        "summary": "Tối ưu hóa GLPO AI + OR",
+        "description": "Chạy Quy trình AI Pipeline 4 Bước Tự Động:\n  1. Xuất CSDL dự án ra thư mục chuẩn\n  2. Xử lý qua AI + OR + MC-CPM Pipeline\n  3. Ghi nhận kết quả & tập phương án Pareto vào Database PostgreSQL\n  4. Xóa dọn dẹp thư mục chuẩn tạm thời cho sạch hệ thống",
+        "operationId": "run_glpo_optimization_api_v1_ai__project_id__glpo_optimize_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã dự án (ví dụ C2011-07)"
+          },
+          {
+            "name": "mc_iterations",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 10000,
+              "title": "Mc Iterations"
+            }
+          },
+          {
+            "name": "pareto_count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 5,
+              "title": "Pareto Count"
+            }
+          },
+          {
+            "name": "target_deadline",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Target Deadline"
+            }
+          },
+          {
+            "name": "penalty_per_day",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "default": 0.0,
+              "title": "Penalty Per Day"
+            }
+          },
+          {
+            "name": "bonus_per_day",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "default": 0.0,
+              "title": "Bonus Per Day"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_OptimizationResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ai/{project_id}/simulate": {
+      "post": {
+        "tags": [
+          "AI"
+        ],
+        "summary": "Mô phỏng chi phí AI",
+        "description": "Chạy mô phỏng AI (Cost Model) cho một dự án cụ thể.",
+        "operationId": "run_ai_simulation_api_v1_ai__project_id__simulate_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án cần chạy mô phỏng AI",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án cần chạy mô phỏng AI"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_SimulationResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ai/{project_id}/apply-pareto": {
+      "post": {
+        "tags": [
+          "AI"
+        ],
+        "summary": "Áp dụng phương án Pareto",
+        "description": "Áp dụng Lịch trình Phương án Pareto Tối ưu được chọn vào CSDL Dự án.",
+        "operationId": "apply_pareto_option_api_api_v1_ai__project_id__apply_pareto_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApplyParetoRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_ApplyParetoResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ai/{project_id}/restore-baseline": {
+      "post": {
+        "tags": [
+          "AI"
+        ],
+        "summary": "Khôi phục Baseline gốc",
+        "description": "Khôi phục dữ liệu ban đầu (Baseline) của Dự án từ bản sao lưu bảo vệ.",
+        "operationId": "restore_baseline_api_api_v1_ai__project_id__restore_baseline_post",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_RestoreResult_"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ai/pipeline/runs/{project_id}": {
+      "get": {
+        "tags": [
+          "AI"
+        ],
+        "summary": "Lịch sử AI Pipeline Runs",
+        "description": "Lấy danh sách các phiên mô phỏng AI Pipeline của dự án.",
+        "operationId": "get_ai_pipeline_runs_api_api_v1_ai_pipeline_runs__project_id__get",
+        "parameters": [
+          {
+            "name": "project_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Mã/ID dự án (ví dụ C2011-07)",
+              "title": "Project Id"
+            },
+            "description": "Mã/ID dự án (ví dụ C2011-07)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_List_PipelineRun__"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/": {
+      "get": {
+        "tags": [
+          "System"
+        ],
+        "summary": "Root",
+        "description": "Kiểm tra xem API Server có đang hoạt động hay không.",
+        "operationId": "root__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_Dict_str__str__"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "tags": [
+          "System"
+        ],
+        "summary": "Health Check",
+        "description": "Kiểm tra tình trạng kết nối Cơ sở dữ liệu và sức khỏe toàn hệ thống.",
+        "operationId": "health_check_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/APIResponse_HealthCheckResponse_"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "APIResponse_ApplyParetoResult_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ApplyParetoResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ApplyParetoResult]"
+      },
+      "APIResponse_ConstraintLogicResponse_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ConstraintLogicResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ConstraintLogicResponse]"
+      },
+      "APIResponse_ConstraintResourceResponse_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ConstraintResourceResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ConstraintResourceResponse]"
+      },
+      "APIResponse_ConstraintTimeResponse_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ConstraintTimeResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ConstraintTimeResponse]"
+      },
+      "APIResponse_DeleteResult_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DeleteResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[DeleteResult]"
+      },
+      "APIResponse_Dict_str__str__": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data"
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[Dict[str, str]]"
+      },
+      "APIResponse_ExportDatasetResult_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ExportDatasetResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ExportDatasetResult]"
+      },
+      "APIResponse_HealthCheckResponse_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/HealthCheckResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[HealthCheckResponse]"
+      },
+      "APIResponse_ImportDatasetResult_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ImportDatasetResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ImportDatasetResult]"
+      },
+      "APIResponse_List_ConstraintLogicResponse__": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/ConstraintLogicResponse"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data"
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[List[ConstraintLogicResponse]]"
+      },
+      "APIResponse_List_ConstraintResourceResponse__": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/ConstraintResourceResponse"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data"
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[List[ConstraintResourceResponse]]"
+      },
+      "APIResponse_List_PipelineRun__": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/PipelineRun"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data"
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[List[PipelineRun]]"
+      },
+      "APIResponse_List_TaskResourceResponse__": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/TaskResourceResponse"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data"
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[List[TaskResourceResponse]]"
+      },
+      "APIResponse_List_TaskResponse__": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/TaskResponse"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data"
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[List[TaskResponse]]"
+      },
+      "APIResponse_OptimizationResult_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/OptimizationResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[OptimizationResult]"
+      },
+      "APIResponse_PaginatedResponse_ProjectSummary__": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PaginatedResponse_ProjectSummary_"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[PaginatedResponse[ProjectSummary]]"
+      },
+      "APIResponse_ProjectDetail_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ProjectDetail"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ProjectDetail]"
+      },
+      "APIResponse_ProjectGraphResponse_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ProjectGraphResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ProjectGraphResponse]"
+      },
+      "APIResponse_ProjectSummary_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ProjectSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[ProjectSummary]"
+      },
+      "APIResponse_RestoreResult_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RestoreResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[RestoreResult]"
+      },
+      "APIResponse_SimulationInitResult_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SimulationInitResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[SimulationInitResult]"
+      },
+      "APIResponse_SimulationResult_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SimulationResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[SimulationResult]"
+      },
+      "APIResponse_TaskResourceResponse_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TaskResourceResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[TaskResourceResponse]"
+      },
+      "APIResponse_TaskResponse_": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TaskResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[TaskResponse]"
+      },
+      "APIResponse_Union_ConstraintTimeResponse__NoneType__": {
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "title": "Success",
+            "default": true
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "default": "Success"
+          },
+          "data": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ConstraintTimeResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "errors": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Errors"
+          }
+        },
+        "type": "object",
+        "title": "APIResponse[Union[ConstraintTimeResponse, NoneType]]"
+      },
+      "ApplyParetoRequest": {
+        "properties": {
+          "option_index": {
+            "type": "integer",
+            "title": "Option Index"
+          },
+          "option_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Option Name"
+          },
+          "makespan_hours": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Makespan Hours"
+          },
+          "total_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Cost"
+          },
+          "tasks_schedule": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tasks Schedule"
+          }
+        },
+        "type": "object",
+        "required": [
+          "option_index"
+        ],
+        "title": "ApplyParetoRequest"
+      },
+      "ApplyParetoResult": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "title": "Project Id",
+            "description": "Mã dự án"
+          },
+          "updated_tasks": {
+            "type": "integer",
+            "title": "Updated Tasks",
+            "description": "Số lượng task được cập nhật lịch trình"
+          },
+          "modified_crashed_tasks": {
+            "type": "integer",
+            "title": "Modified Crashed Tasks",
+            "description": "Số lượng task bị crashing/overtime"
+          },
+          "option_index": {
+            "type": "integer",
+            "title": "Option Index",
+            "description": "Chỉ số phương án áp dụng"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id",
+          "updated_tasks",
+          "modified_crashed_tasks",
+          "option_index"
+        ],
+        "title": "ApplyParetoResult",
+        "description": "Kết quả áp dụng phương án Pareto tối ưu vào CSDL.",
+        "example": {
+          "modified_crashed_tasks": 4,
+          "option_index": 0,
+          "project_id": "C2011-07",
+          "updated_tasks": 35
+        }
+      },
+      "ConstraintLogicBase": {
+        "properties": {
+          "predecessor_id": {
+            "type": "string",
+            "title": "Predecessor Id",
+            "description": "ID của Task đứng trước"
+          },
+          "successor_id": {
+            "type": "string",
+            "title": "Successor Id",
+            "description": "ID của Task đứng sau"
+          },
+          "dependency_type": {
+            "type": "string",
+            "maxLength": 10,
+            "minLength": 2,
+            "title": "Dependency Type",
+            "default": "FS"
+          },
+          "lag_hours": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lag Hours",
+            "description": "Số giờ độ trễ (lag_hours)",
+            "default": 0.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "predecessor_id",
+          "successor_id"
+        ],
+        "title": "ConstraintLogicBase",
+        "example": {
+          "dependency_type": "FS",
+          "lag_hours": 0.0,
+          "predecessor_id": "C2011-07_1.1.1",
+          "successor_id": "C2011-07_1.1.2"
+        }
+      },
+      "ConstraintLogicResponse": {
+        "properties": {
+          "predecessor_id": {
+            "type": "string",
+            "title": "Predecessor Id",
+            "description": "ID của Task đứng trước"
+          },
+          "successor_id": {
+            "type": "string",
+            "title": "Successor Id",
+            "description": "ID của Task đứng sau"
+          },
+          "dependency_type": {
+            "type": "string",
+            "maxLength": 10,
+            "minLength": 2,
+            "title": "Dependency Type",
+            "default": "FS"
+          },
+          "lag_hours": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lag Hours",
+            "description": "Số giờ độ trễ (lag_hours)",
+            "default": 0.0
+          },
+          "id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "predecessor_id",
+          "successor_id",
+          "project_id"
+        ],
+        "title": "ConstraintLogicResponse",
+        "example": {
+          "dependency_type": "FS",
+          "id": 1,
+          "lag_hours": 0.0,
+          "predecessor_id": "C2011-07_1.1.1",
+          "project_id": "C2011-07",
+          "successor_id": "C2011-07_1.1.2"
+        }
+      },
+      "ConstraintResourceBase": {
+        "properties": {
+          "resource_id": {
+            "type": "string",
+            "maxLength": 100,
+            "title": "Resource Id",
+            "description": "Mã tài nguyên (ví dụ R1)"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 255
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name",
+            "description": "Tên tài nguyên"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 30
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Type",
+            "description": "Loại tài nguyên: Renewable | NonRenewable"
+          },
+          "availability": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Availability",
+            "description": "Chuỗi gốc biểu diễn khả năng đáp ứng (ví dụ: '65 #persons')"
+          },
+          "capacity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Capacity",
+            "description": "Công suất / số lượng tối đa parse từ availability"
+          },
+          "cost_use": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Cost Use",
+            "description": "Chi phí cố định khi huy động",
+            "default": 0.0
+          },
+          "cost_unit": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Cost Unit",
+            "description": "Đơn giá tài nguyên ($/giờ)",
+            "default": 0.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "resource_id"
+        ],
+        "title": "ConstraintResourceBase",
+        "example": {
+          "availability": "65 #persons",
+          "capacity": 65.0,
+          "cost_unit": 650.0,
+          "cost_use": 0.0,
+          "name": "Máy xúc bánh xích",
+          "resource_id": "R1",
+          "type": "Renewable"
+        }
+      },
+      "ConstraintResourceResponse": {
+        "properties": {
+          "resource_id": {
+            "type": "string",
+            "maxLength": 100,
+            "title": "Resource Id",
+            "description": "Mã tài nguyên (ví dụ R1)"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 255
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name",
+            "description": "Tên tài nguyên"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 30
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Type",
+            "description": "Loại tài nguyên: Renewable | NonRenewable"
+          },
+          "availability": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Availability",
+            "description": "Chuỗi gốc biểu diễn khả năng đáp ứng (ví dụ: '65 #persons')"
+          },
+          "capacity": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Capacity",
+            "description": "Công suất / số lượng tối đa parse từ availability"
+          },
+          "cost_use": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Cost Use",
+            "description": "Chi phí cố định khi huy động",
+            "default": 0.0
+          },
+          "cost_unit": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Cost Unit",
+            "description": "Đơn giá tài nguyên ($/giờ)",
+            "default": 0.0
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "resource_id",
+          "id",
+          "project_id"
+        ],
+        "title": "ConstraintResourceResponse",
+        "example": {
+          "availability": "65 #persons",
+          "capacity": 65.0,
+          "cost_unit": 650.0,
+          "cost_use": 0.0,
+          "id": 1,
+          "name": "Máy xúc bánh xích",
+          "project_id": "C2011-07",
+          "resource_id": "R1",
+          "type": "Renewable"
+        }
+      },
+      "ConstraintTimeBase": {
+        "properties": {
+          "weekly_schedule": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Weekly Schedule",
+            "description": "Lịch làm việc chi tiết từng ngày"
+          },
+          "holidays_list": {
+            "anyOf": [
+              {
+                "items": {},
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Holidays List"
+          },
+          "hours_per_day": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Hours Per Day",
+            "description": "Số giờ làm việc / ngày"
+          },
+          "hours_per_week": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Hours Per Week",
+            "description": "Số giờ làm việc / tuần"
+          }
+        },
+        "type": "object",
+        "required": [
+          "weekly_schedule"
+        ],
+        "title": "ConstraintTimeBase",
+        "example": {
+          "holidays_list": [
+            "2026-01-01",
+            "2026-04-30",
+            "2026-05-01"
+          ],
+          "hours_per_day": 8.0,
+          "hours_per_week": 40.0,
+          "weekly_schedule": {
+            "Friday": {
+              "hours": 8,
+              "work": true
+            },
+            "Monday": {
+              "hours": 8,
+              "work": true
+            },
+            "Saturday": {
+              "hours": 0,
+              "work": false
+            },
+            "Sunday": {
+              "hours": 0,
+              "work": false
+            },
+            "Thursday": {
+              "hours": 8,
+              "work": true
+            },
+            "Tuesday": {
+              "hours": 8,
+              "work": true
+            },
+            "Wednesday": {
+              "hours": 8,
+              "work": true
+            }
+          }
+        }
+      },
+      "ConstraintTimeResponse": {
+        "properties": {
+          "weekly_schedule": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Weekly Schedule",
+            "description": "Lịch làm việc chi tiết từng ngày"
+          },
+          "holidays_list": {
+            "anyOf": [
+              {
+                "items": {},
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Holidays List"
+          },
+          "hours_per_day": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Hours Per Day",
+            "description": "Số giờ làm việc / ngày"
+          },
+          "hours_per_week": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Hours Per Week",
+            "description": "Số giờ làm việc / tuần"
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "weekly_schedule",
+          "id",
+          "project_id"
+        ],
+        "title": "ConstraintTimeResponse",
+        "example": {
+          "holidays_list": [
+            "2026-01-01"
+          ],
+          "hours_per_day": 8.0,
+          "hours_per_week": 40.0,
+          "id": 1,
+          "project_id": "C2011-07",
+          "weekly_schedule": {
+            "Monday": {
+              "hours": 8,
+              "work": true
+            }
+          }
+        }
+      },
+      "DeleteResult": {
+        "properties": {
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "description": "Thông báo kết quả thao tác xóa",
+            "default": "Đã xóa thành công"
+          }
+        },
+        "type": "object",
+        "title": "DeleteResult",
+        "description": "Kết quả phản hồi cho các thao tác xóa thành công.",
+        "example": {
+          "message": "Đã xóa thành công"
+        }
+      },
+      "ExportDatasetResult": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "title": "Project Id",
+            "description": "Mã dự án"
+          },
+          "path": {
+            "type": "string",
+            "title": "Path",
+            "description": "Đường dẫn thư mục dataset đã xuất"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id",
+          "path"
+        ],
+        "title": "ExportDatasetResult",
+        "description": "Kết quả xuất bộ dữ liệu huấn luyện AI.",
+        "example": {
+          "path": "ai_pipeline/data/production/C2011-07",
+          "project_id": "C2011-07"
+        }
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "HealthCheckResponse": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "healthy"
+          },
+          "database": {
+            "type": "string",
+            "title": "Database",
+            "default": "connected"
+          },
+          "version": {
+            "type": "string",
+            "title": "Version",
+            "default": "1.0.0"
+          }
+        },
+        "type": "object",
+        "title": "HealthCheckResponse",
+        "example": {
+          "database": "connected",
+          "status": "healthy",
+          "version": "1.0.0"
+        }
+      },
+      "ImportDatasetResult": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "title": "Project Id",
+            "description": "Mã dự án"
+          },
+          "project_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Project Name",
+            "description": "Tên dự án sau khi import"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id"
+        ],
+        "title": "ImportDatasetResult",
+        "description": "Kết quả nạp bộ dữ liệu huấn luyện AI vào CSDL.",
+        "example": {
+          "project_id": "C2011-07",
+          "project_name": "Dự án Cầu Vàm Cống"
+        }
+      },
+      "OptimizationResult": {
+        "properties": {
+          "run_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Run Id",
+            "description": "ID phiên chạy AI Pipeline trong CSDL"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id",
+            "description": "Mã dự án"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "Trạng thái thực thi (Completed/Failed/Running)"
+          },
+          "pareto_solutions": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/ParetoOption"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pareto Solutions",
+            "description": "Danh sách các phương án Pareto"
+          },
+          "pareto_options": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/ParetoOption"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pareto Options",
+            "description": "Danh sách các phương án Pareto (alias)"
+          },
+          "mc_summary": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mc Summary",
+            "description": "Tóm tắt phân phối Monte Carlo CPM"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id",
+          "status"
+        ],
+        "title": "OptimizationResult",
+        "description": "Kết quả hoàn chỉnh của quy trình tối ưu hóa 4 bước GLPO AI Pipeline.",
+        "example": {
+          "mc_summary": {
+            "p50": 1180.0,
+            "p90": 1250.0
+          },
+          "pareto_options": [],
+          "pareto_solutions": [],
+          "project_id": "C2011-07",
+          "run_id": 1,
+          "status": "Completed"
+        }
+      },
+      "PaginatedResponse_ProjectSummary_": {
+        "properties": {
+          "total": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Total",
+            "description": "Tổng số bản ghi"
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page",
+            "description": "Trang hiện tại",
+            "default": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "maximum": 100.0,
+            "minimum": 1.0,
+            "title": "Page Size",
+            "description": "Kích thước một trang",
+            "default": 20
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Total Pages",
+            "description": "Tổng số trang",
+            "default": 0
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ProjectSummary"
+            },
+            "type": "array",
+            "title": "Items",
+            "description": "Danh sách bản ghi của trang"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total",
+          "items"
+        ],
+        "title": "PaginatedResponse[ProjectSummary]"
+      },
+      "ParetoOption": {
+        "properties": {
+          "option_name": {
+            "type": "string",
+            "title": "Option Name",
+            "description": "Tên phương án Pareto (ví dụ Option 1)"
+          },
+          "option_index": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Option Index",
+            "description": "Thứ tự phương án"
+          },
+          "makespan_hours": {
+            "type": "number",
+            "title": "Makespan Hours",
+            "description": "Thời gian hoàn thành dự án (giờ)"
+          },
+          "finish_datetime": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Finish Datetime",
+            "description": "Thời điểm hoàn thành dự kiến"
+          },
+          "base_project_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Project Cost",
+            "description": "Chi phí dự án gốc",
+            "default": 0.0
+          },
+          "penalty_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Penalty Cost",
+            "description": "Chi phí phạt trễ hạn",
+            "default": 0.0
+          },
+          "bonus_amount": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bonus Amount",
+            "description": "Tiền thưởng vượt tiến độ",
+            "default": 0.0
+          },
+          "total_cost": {
+            "type": "number",
+            "title": "Total Cost",
+            "description": "Tổng chi phí tối ưu"
+          },
+          "risk_pct": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Risk Pct",
+            "description": "Mức độ rủi ro (%)",
+            "default": 0.0
+          },
+          "tasks_schedule": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tasks Schedule",
+            "description": "Lịch trình chi tiết các tasks"
+          }
+        },
+        "type": "object",
+        "required": [
+          "option_name",
+          "makespan_hours",
+          "total_cost"
+        ],
+        "title": "ParetoOption",
+        "description": "Phương án Pareto Frontier được tính toán từ AI + CP-SAT.",
+        "example": {
+          "base_project_cost": 140000000.0,
+          "bonus_amount": 5000000.0,
+          "finish_datetime": "2026-12-15 17:00:00",
+          "makespan_hours": 1200.0,
+          "option_index": 0,
+          "option_name": "Option 1 (Cân bằng)",
+          "penalty_cost": 0.0,
+          "risk_pct": 8.5,
+          "tasks_schedule": {},
+          "total_cost": 135000000.0
+        }
+      },
+      "PipelineRun": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id",
+            "description": "ID phiên chạy"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id",
+            "description": "Mã dự án"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "Trạng thái (Running/Completed/Failed)"
+          },
+          "pareto_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pareto Count",
+            "description": "Số lượng nghiệm Pareto tìm được"
+          },
+          "created_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Created At",
+            "description": "Thời điểm khởi tạo"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "project_id",
+          "status"
+        ],
+        "title": "PipelineRun",
+        "description": "Bản ghi thông tin phiên chạy AI Pipeline.",
+        "example": {
+          "id": 1,
+          "pareto_count": 5,
+          "project_id": "C2011-07",
+          "status": "Completed"
+        }
+      },
+      "ProjectCreate": {
+        "properties": {
+          "id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "minLength": 2
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id",
+            "description": "Mã dự án duy nhất (ví dụ: C2011-07)"
+          },
+          "project_code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "minLength": 2
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Project Code",
+            "description": "Mã dự án alias (ví dụ: C2011-07)"
+          },
+          "project_name": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 3,
+            "title": "Project Name",
+            "description": "Tên hiển thị dự án"
+          },
+          "status": {
+            "type": "string",
+            "maxLength": 50,
+            "title": "Status",
+            "description": "Planning, Executing, Closed",
+            "default": "Planning"
+          },
+          "target_deadline": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Deadline",
+            "description": "Hạn chót hoàn thành (Datetime)"
+          },
+          "penalty_per_day": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Penalty Per Day",
+            "description": "Phạt trễ ($/ngày)",
+            "default": 0.0
+          },
+          "bonus_per_day": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bonus Per Day",
+            "description": "Thưởng làm sớm ($/ngày)",
+            "default": 0.0
+          },
+          "base_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Cost",
+            "description": "Tổng chi phí gốc",
+            "default": 0.0
+          },
+          "total_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Cost",
+            "description": "Tổng chi phí dự báo",
+            "default": 0.0
+          },
+          "size_bucket": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Size Bucket",
+            "description": "Phân loại quy mô dự án: S / M / L / XL",
+            "default": "S"
+          },
+          "data_version": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 10
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data Version",
+            "description": "Phiên bản dataset (mặc định v5)",
+            "default": "v5"
+          },
+          "metadata_json": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Metadata Json",
+            "description": "Metadata động"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_name"
+        ],
+        "title": "ProjectCreate",
+        "example": {
+          "base_cost": 150000000.0,
+          "bonus_per_day": 20000.0,
+          "data_version": "v5",
+          "id": "C2011-07",
+          "penalty_per_day": 50000.0,
+          "project_name": "Dự án Cầu Vàm Cống",
+          "size_bucket": "M",
+          "status": "Planning",
+          "total_cost": 150000000.0
+        }
+      },
+      "ProjectDetail": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id",
+            "description": "Mã dự án (ví dụ C2011-07)"
+          },
+          "project_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Project Code",
+            "description": "Mã dự án"
+          },
+          "project_name": {
+            "type": "string",
+            "title": "Project Name"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "Planning"
+          },
+          "target_deadline": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Deadline"
+          },
+          "penalty_per_day": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Penalty Per Day",
+            "default": 0.0
+          },
+          "bonus_per_day": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bonus Per Day",
+            "default": 0.0
+          },
+          "base_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Cost",
+            "default": 0.0
+          },
+          "total_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Cost",
+            "default": 0.0
+          },
+          "num_tasks": {
+            "type": "integer",
+            "title": "Num Tasks",
+            "default": 0
+          },
+          "num_edges": {
+            "type": "integer",
+            "title": "Num Edges",
+            "default": 0
+          },
+          "size_bucket": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Size Bucket",
+            "default": "S"
+          },
+          "data_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data Version",
+            "default": "v5"
+          },
+          "network_density": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Network Density",
+            "default": 0.0
+          },
+          "metadata_json": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Metadata Json"
+          },
+          "created_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Created At"
+          },
+          "updated_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Updated At"
+          },
+          "tasks": {
+            "items": {
+              "$ref": "#/components/schemas/TaskResponse"
+            },
+            "type": "array",
+            "title": "Tasks"
+          },
+          "constraint_logic": {
+            "items": {
+              "$ref": "#/components/schemas/ConstraintLogicResponse"
+            },
+            "type": "array",
+            "title": "Constraint Logic"
+          },
+          "constraint_resources": {
+            "items": {
+              "$ref": "#/components/schemas/ConstraintResourceResponse"
+            },
+            "type": "array",
+            "title": "Constraint Resources"
+          },
+          "constraint_time": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ConstraintTimeResponse"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "project_name"
+        ],
+        "title": "ProjectDetail",
+        "example": {
+          "constraint_logic": [],
+          "constraint_resources": [],
+          "data_version": "v5",
+          "id": "C2011-07",
+          "network_density": 0.07,
+          "num_edges": 42,
+          "num_tasks": 35,
+          "project_code": "C2011-07",
+          "project_name": "Dự án Cầu Vàm Cống",
+          "size_bucket": "M",
+          "status": "Planning",
+          "tasks": []
+        }
+      },
+      "ProjectGraphResponse": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "nodes": {
+            "items": {
+              "$ref": "#/components/schemas/TaskResponse"
+            },
+            "type": "array",
+            "title": "Nodes"
+          },
+          "edges": {
+            "items": {
+              "$ref": "#/components/schemas/ConstraintLogicResponse"
+            },
+            "type": "array",
+            "title": "Edges"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id"
+        ],
+        "title": "ProjectGraphResponse",
+        "example": {
+          "edges": [],
+          "nodes": [],
+          "project_id": "C2011-07"
+        }
+      },
+      "ProjectSummary": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id",
+            "description": "Mã dự án (ví dụ C2011-07)"
+          },
+          "project_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Project Code",
+            "description": "Mã dự án"
+          },
+          "project_name": {
+            "type": "string",
+            "title": "Project Name"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "Planning"
+          },
+          "target_deadline": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Deadline"
+          },
+          "penalty_per_day": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Penalty Per Day",
+            "default": 0.0
+          },
+          "bonus_per_day": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bonus Per Day",
+            "default": 0.0
+          },
+          "base_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Cost",
+            "default": 0.0
+          },
+          "total_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Cost",
+            "default": 0.0
+          },
+          "num_tasks": {
+            "type": "integer",
+            "title": "Num Tasks",
+            "default": 0
+          },
+          "num_edges": {
+            "type": "integer",
+            "title": "Num Edges",
+            "default": 0
+          },
+          "size_bucket": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Size Bucket",
+            "default": "S"
+          },
+          "data_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data Version",
+            "default": "v5"
+          },
+          "network_density": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Network Density",
+            "default": 0.0
+          },
+          "metadata_json": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Metadata Json"
+          },
+          "created_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Created At"
+          },
+          "updated_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Updated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "project_name"
+        ],
+        "title": "ProjectSummary",
+        "example": {
+          "base_cost": 150000000.0,
+          "bonus_per_day": 20000.0,
+          "data_version": "v5",
+          "id": "C2011-07",
+          "network_density": 0.07,
+          "num_edges": 42,
+          "num_tasks": 35,
+          "penalty_per_day": 50000.0,
+          "project_code": "C2011-07",
+          "project_name": "Dự án Cầu Vàm Cống",
+          "size_bucket": "M",
+          "status": "Planning",
+          "total_cost": 150000000.0
+        }
+      },
+      "ProjectUpdate": {
+        "properties": {
+          "project_name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 255,
+                "minLength": 3
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Project Name"
+          },
+          "status": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 50
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Status"
+          },
+          "target_deadline": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Deadline"
+          },
+          "penalty_per_day": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Penalty Per Day"
+          },
+          "bonus_per_day": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bonus Per Day"
+          },
+          "base_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Base Cost"
+          },
+          "total_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Cost"
+          },
+          "size_bucket": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Size Bucket"
+          },
+          "data_version": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 10
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Data Version"
+          },
+          "metadata_json": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Metadata Json"
+          }
+        },
+        "type": "object",
+        "title": "ProjectUpdate",
+        "example": {
+          "penalty_per_day": 55000.0,
+          "project_name": "Dự án Cầu Vàm Cống (Điều chỉnh)",
+          "size_bucket": "L",
+          "status": "Executing"
+        }
+      },
+      "RestoreResult": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "title": "Project Id",
+            "description": "Mã dự án"
+          },
+          "restored_tasks": {
+            "type": "integer",
+            "title": "Restored Tasks",
+            "description": "Số lượng task đã khôi phục về Baseline"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id",
+          "restored_tasks"
+        ],
+        "title": "RestoreResult",
+        "description": "Kết quả khôi phục Baseline gốc.",
+        "example": {
+          "project_id": "C2011-07",
+          "restored_tasks": 35
+        }
+      },
+      "SimulationInitResult": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "title": "Project Id",
+            "description": "Mã dự án"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "Trạng thái dự án sau khi kích hoạt mô phỏng",
+            "default": "Simulating"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id"
+        ],
+        "title": "SimulationInitResult",
+        "description": "Kết quả khởi tạo tiến trình mô phỏng AI nền.",
+        "example": {
+          "project_id": "C2011-07",
+          "status": "Simulating"
+        }
+      },
+      "SimulationResult": {
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "title": "Project Id",
+            "description": "Mã dự án"
+          },
+          "base_cost": {
+            "type": "number",
+            "title": "Base Cost",
+            "description": "Chi phí cơ sở sau mô phỏng"
+          },
+          "total_cost": {
+            "type": "number",
+            "title": "Total Cost",
+            "description": "Tổng chi phí sau mô phỏng"
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id",
+          "base_cost",
+          "total_cost"
+        ],
+        "title": "SimulationResult",
+        "description": "Kết quả chạy mô phỏng chi phí AI (Cost Model).",
+        "example": {
+          "base_cost": 130000000.0,
+          "project_id": "C2011-07",
+          "total_cost": 142000000.0
+        }
+      },
+      "TaskCreate": {
+        "properties": {
+          "task_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Task Id",
+            "description": "Mã công việc (ví dụ C2011-07_1.1.1)"
+          },
+          "task_name": {
+            "type": "string",
+            "maxLength": 500,
+            "title": "Task Name",
+            "description": "Tên công việc"
+          },
+          "wbs": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 50
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Wbs",
+            "description": "Mã WBS"
+          },
+          "baseline_start": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Baseline Start",
+            "description": "Thời điểm bắt đầu cơ sở"
+          },
+          "duration_hours": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Duration Hours",
+            "description": "Thời gian thực hiện (giờ)"
+          },
+          "resource_cost": {
+            "type": "number",
+            "title": "Resource Cost",
+            "description": "Chi phí tài nguyên (nhân công + thiết bị từ Excel J)",
+            "default": 0.0
+          },
+          "fixed_cost": {
+            "type": "number",
+            "title": "Fixed Cost",
+            "description": "Chi phí cố định (Excel K)",
+            "default": 0.0
+          },
+          "variable_cost": {
+            "type": "number",
+            "title": "Variable Cost",
+            "description": "Chi phí biến đổi (Excel M)",
+            "default": 0.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "task_name",
+          "duration_hours"
+        ],
+        "title": "TaskCreate",
+        "example": {
+          "duration_hours": 48.0,
+          "fixed_cost": 5000.0,
+          "resource_cost": 20000.0,
+          "task_id": "C2011-07_1.1.1",
+          "task_name": "Khảo sát và định vị mốc tim tuyến",
+          "variable_cost": 0.0,
+          "wbs": "1.1.1"
+        }
+      },
+      "TaskResourceCreate": {
+        "properties": {
+          "resource_id": {
+            "type": "string",
+            "title": "Resource Id",
+            "description": "Mã tài nguyên (ví dụ R1)"
+          },
+          "request_quantity": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Request Quantity",
+            "description": "Số lượng tài nguyên yêu cầu",
+            "default": 1.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "resource_id"
+        ],
+        "title": "TaskResourceCreate"
+      },
+      "TaskResourceResponse": {
+        "properties": {
+          "id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "task_id": {
+            "type": "string",
+            "title": "Task Id"
+          },
+          "resource_id": {
+            "type": "string",
+            "title": "Resource Id"
+          },
+          "resource_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Resource Name"
+          },
+          "resource_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Resource Type"
+          },
+          "request_quantity": {
+            "type": "number",
+            "title": "Request Quantity",
+            "default": 1.0
+          },
+          "cost_unit": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cost Unit",
+            "default": 0.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "project_id",
+          "task_id",
+          "resource_id"
+        ],
+        "title": "TaskResourceResponse"
+      },
+      "TaskResponse": {
+        "properties": {
+          "task_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Task Id",
+            "description": "Mã công việc (ví dụ C2011-07_1.1.1)"
+          },
+          "task_name": {
+            "type": "string",
+            "maxLength": 500,
+            "title": "Task Name",
+            "description": "Tên công việc"
+          },
+          "wbs": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 50
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Wbs",
+            "description": "Mã WBS"
+          },
+          "baseline_start": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Baseline Start",
+            "description": "Thời điểm bắt đầu cơ sở"
+          },
+          "duration_hours": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Duration Hours",
+            "description": "Thời gian thực hiện (giờ)"
+          },
+          "resource_cost": {
+            "type": "number",
+            "title": "Resource Cost",
+            "description": "Chi phí tài nguyên (nhân công + thiết bị từ Excel J)",
+            "default": 0.0
+          },
+          "fixed_cost": {
+            "type": "number",
+            "title": "Fixed Cost",
+            "description": "Chi phí cố định (Excel K)",
+            "default": 0.0
+          },
+          "variable_cost": {
+            "type": "number",
+            "title": "Variable Cost",
+            "description": "Chi phí biến đổi (Excel M)",
+            "default": 0.0
+          },
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "project_id": {
+            "type": "string",
+            "title": "Project Id"
+          },
+          "total_direct_cost": {
+            "type": "number",
+            "title": "Total Direct Cost",
+            "default": 0.0
+          },
+          "baseline_end": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Baseline End"
+          },
+          "created_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Created At"
+          },
+          "updated_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Updated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "task_name",
+          "duration_hours",
+          "id",
+          "project_id"
+        ],
+        "title": "TaskResponse",
+        "example": {
+          "baseline_end": "2010-01-03T08:00:00",
+          "baseline_start": "2010-01-01T08:00:00",
+          "duration_hours": 48.0,
+          "fixed_cost": 5000.0,
+          "id": 1,
+          "project_id": "C2011-07",
+          "resource_cost": 20000.0,
+          "task_id": "C2011-07_1.1.1",
+          "task_name": "Khảo sát và định vị mốc tim tuyến",
+          "total_direct_cost": 25000.0,
+          "variable_cost": 0.0,
+          "wbs": "1.1.1"
+        }
+      },
+      "TaskUpdate": {
+        "properties": {
+          "task_name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 500
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Task Name"
+          },
+          "wbs": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 50
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Wbs"
+          },
+          "baseline_start": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Baseline Start"
+          },
+          "duration_hours": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Duration Hours"
+          },
+          "resource_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Resource Cost"
+          },
+          "fixed_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fixed Cost"
+          },
+          "variable_cost": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Variable Cost"
+          }
+        },
+        "type": "object",
+        "title": "TaskUpdate",
+        "example": {
+          "duration_hours": 40.0,
+          "fixed_cost": 4000.0,
+          "resource_cost": 18000.0,
+          "task_name": "Khảo sát và định vị mốc tim tuyến (Cập nhật)",
+          "variable_cost": 0.0,
+          "wbs": "1.1.1"
+        }
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

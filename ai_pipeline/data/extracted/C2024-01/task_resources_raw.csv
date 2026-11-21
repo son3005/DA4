@@ -1,0 +1,48 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+12,9,team subcontractor,team subcontractor,1.0,,Labour
+13,10,team subcontractor,team subcontractor,1.0,,Labour
+15,12,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+16,13,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+17,14,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+18,15,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+19,16,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+20,17,team subcontractor[2.00 #8],team subcontractor,2.0,8,Labour
+21,18,team subcontractor[3.00 #8],team subcontractor,3.0,8,Labour
+24,21,mason,mason,1.0,,Labour
+26,23,mason,mason,1.0,,Labour
+28,25,mason,mason,1.0,,Labour
+29,26,carpenter,carpenter,1.0,,Labour
+31,28,mason,mason,1.0,,Labour
+32,29,carpenter,carpenter,1.0,,Labour
+33,30,mason,mason,1.0,,Labour
+36,33,mason,mason,1.0,,Labour
+37,34,mason,mason,1.0,,Labour
+38,35,mason,mason,1.0,,Labour
+40,37,mason,mason,1.0,,Labour
+41,38,carpenter,carpenter,1.0,,Labour
+42,39,mason,mason,1.0,,Labour
+45,42,mason,mason,1.0,,Labour
+46,43,plasterer,plasterer,1.0,,Labour
+48,45,painter,painter,1.0,,Labour
+49,46,painter,painter,1.0,,Labour
+50,47,painter,painter,1.0,,Labour
+52,49,team subcontractor[4.00 #8],team subcontractor,4.0,8,Labour
+53,50,team subcontractor[4.00 #8],team subcontractor,4.0,8,Labour
+54,51,team subcontractor[4.00 #8],team subcontractor,4.0,8,Labour
+56,53,painter,painter,1.0,,Labour
+57,54,painter,painter,1.0,,Labour
+59,56,mason,mason,1.0,,Labour
+60,57,mason,mason,1.0,,Labour
+61,58,mason,mason,1.0,,Labour
+64,61,painter,painter,1.0,,Labour
+70,67,electrician,electrician,1.0,,Labour
+71,68,electrician,electrician,1.0,,Labour
+73,70,electrician,electrician,1.0,,Labour
+74,71,electrician,electrician,1.0,,Labour
+75,72,electrician,electrician,1.0,,Labour
+76,73,electrician,electrician,1.0,,Labour
+78,75,electrician,electrician,1.0,,Labour
+89,86,electrician,electrician,1.0,,Labour
+90,87,electrician,electrician,1.0,,Labour
+91,88,electrician,electrician,1.0,,Labour
+92,89,electrician,electrician,1.0,,Labour

@@ -1,0 +1,21 @@
+task_id,resource_name,quantity
+C2018-03_1.9,Labour,4.00 #10
+C2018-03_1.9,Pole machine,
+C2018-03_1.10,Labour,5.00 #10
+C2018-03_1.10,X-crane,
+C2018-03_1.11,Labour,10.00 #10
+C2018-03_1.11,Assembly crane,
+C2018-03_1.12,Labour,6.00 #10
+C2018-03_1.13,Labour,8.00 #10
+C2018-03_1.13,Scissor lift,
+C2018-03_1.14,Labour,10.00 #10
+C2018-03_1.14,Telehandler,
+C2018-03_1.14,Concrete pump and mixer,
+C2018-03_1.15,Labour,4.00 #10
+C2018-03_1.15,Scissor lift,
+C2018-03_1.16,Labour,6.00 #10
+C2018-03_1.16,Telehandler,
+C2018-03_1.17,Labour,6.00 #10
+C2018-03_1.17,Scissor lift,
+C2018-03_1.18,Labour,4.00 #10
+C2018-03_1.19,Other labour,8.00 #8

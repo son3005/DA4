@@ -1,0 +1,6 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2015-28_R1,senior consultant,100.0,0.0,1.0,1.0,1.5,4.0
+C2015-28_R2,senior developer,93.75,0.0,1.0,1.0,1.5,4.0
+C2015-28_R3,developer,87.5,0.0,1.0,1.0,1.5,4.0
+C2015-28_R4,project manager,112.5,0.0,1.0,1.0,1.5,4.0
+C2015-28_R5,extra developer,87.5,0.0,1.0,1.0,1.5,4.0

@@ -1,0 +1,49 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+6,3,Cement Mason,Cement Mason,1.0,,Labour
+6,3,Labourer[3.00 #3],Labourer,3.0,3,Labour
+6,3,Digger,Digger,1.0,,Equipment
+7,4,Concrete Mixer[0.67 #1],Concrete Mixer,0.67,1,Equipment
+7,4,Cement Mason[0.67 #2],Cement Mason,0.67,2,Labour
+7,4,Labourer[2.00 #3],Labourer,2.0,3,Labour
+7,4,Digger[0.67 #1],Digger,0.67,1,Equipment
+8,5,Cement Mason,Cement Mason,1.0,,Labour
+8,5,Labourer[3.00 #3],Labourer,3.0,3,Labour
+8,5,Crane,Crane,1.0,,Equipment
+8,5,Digger,Digger,1.0,,Equipment
+9,6,Concrete Mixer,Concrete Mixer,1.0,,Equipment
+9,6,Cement Mason[2.00 #2],Cement Mason,2.0,2,Labour
+9,6,Labourer[3.00 #3],Labourer,3.0,3,Labour
+9,6,Crane,Crane,1.0,,Equipment
+10,7,Concrete Mixer,Concrete Mixer,1.0,,Equipment
+10,7,Cement Mason[2.00 #2],Cement Mason,2.0,2,Labour
+10,7,Labourer[3.00 #3],Labourer,3.0,3,Labour
+10,7,Crane,Crane,1.0,,Equipment
+11,8,Cement Mason[1.33 #2],Cement Mason,1.33,2,Labour
+12,9,Cement Mason[2.00 #2],Cement Mason,2.0,2,Labour
+13,10,Concrete Mixer[0.80 #1],Concrete Mixer,0.8,1,Equipment
+13,10,Cement Mason[1.60 #2],Cement Mason,1.6,2,Labour
+13,10,Labourer[0.80 #3],Labourer,0.8,3,Labour
+14,11,Labourer[1.60 #3],Labourer,1.6,3,Labour
+15,12,Labourer[0.67 #3],Labourer,0.67,3,Labour
+15,12,Roofer[1.33 #2],Roofer,1.33,2,Labour
+16,13,Labourer,Labourer,1.0,,Labour
+16,13,Crane,Crane,1.0,,Equipment
+16,13,Roofer[2.00 #2],Roofer,2.0,2,Labour
+17,14,Electrician[1.60 #2],Electrician,1.6,2,Labour
+18,15,Plumber[2.00 #2],Plumber,2.0,2,Labour
+19,16,Labourer[2.40 #3],Labourer,2.4,3,Labour
+20,17,Labourer[0.57 #3],Labourer,0.57,3,Labour
+20,17,Plumber[0.57 #2],Plumber,0.57,2,Labour
+21,18,Concrete Mixer[0.67 #1],Concrete Mixer,0.67,1,Equipment
+21,18,Cement Mason[0.67 #2],Cement Mason,0.67,2,Labour
+21,18,Labourer[2.00 #3],Labourer,2.0,3,Labour
+22,19,Plumber[0.67 #2],Plumber,0.67,2,Labour
+23,20,Labourer[2.00 #3],Labourer,2.0,3,Labour
+24,21,Labourer[2.00 #3],Labourer,2.0,3,Labour
+25,22,Carpenter[1.60 #2],Carpenter,1.6,2,Labour
+26,23,Painter[2.00 #2],Painter,2.0,2,Labour
+27,24,Labourer[2.00 #3],Labourer,2.0,3,Labour
+27,24,Carpenter[2.00 #2],Carpenter,2.0,2,Labour
+27,24,Plumber[2.00 #2],Plumber,2.0,2,Labour
+27,24,Electrician[2.00 #2],Electrician,2.0,2,Labour
+30,27,Labourer[1.71 #3],Labourer,1.71,3,Labour

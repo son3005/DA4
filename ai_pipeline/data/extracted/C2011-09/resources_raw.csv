@@ -1,0 +1,9 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Programmers,Renewable,3 Programmers,0,17,10;11[1.50 Programmers];16[2.00 Programmers];17[2.50 Programmers];18[2.00 Programmers];19[3.00 Programmers];20[2.00 Programmers];21[3.00 Programmers];31[2.00 Programmers];32;,4845.0
+4,2,IT Manager,Renewable,1 IT Manager,0,29,1[0.20 IT Manager];39[0.10 IT Manager];40[0.10 IT Manager];28;29[0.50 IT Manager];34;35[0.50 IT Manager];,493.0
+5,3,Database administrator,Renewable,1 Database administrator,0,19,4;5[0.50 Database administrator];6;8;9;12[0.40 Database administrator];13[0.60 Database administrator];14[0.40 Database administrator];15[0.60 Database administrator];31[0.30 Database administrator];,1103.90002441406
+6,4,Analyst programmer,Renewable,1 Analyst programmer,0,19,1;2;3;5[0.50 Analyst programmer];7[0.30 Analyst programmer];27[0.30 Analyst programmer];28;31[0.10 Analyst programmer];33[0.20 Analyst programmer];34;,1084.90002441406
+7,5,Secretary,Renewable,1 Secretary,0,11,37;27;33;,286.0
+8,6,Marketing manager,Renewable,1 Marketing manager,0,30,39[0.50 Marketing manager];40[0.50 Marketing manager];37[0.50 Marketing manager];,510.0
+9,7,Sales representatives,Renewable,2 Sales representatives,0,15,38[2.00 Sales representatives];,2400.0
+10,8,Technicians,Renewable,3 Technicians,0,13,36[3.00 Technicians];41;42;,2600.0

@@ -1,0 +1,21 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Sheetpile Vibratory Hammer,Renewable,3,0,2000,9[2.00 Sheetpile Vibratory Hammer];10[2.00 Sheetpile Vibratory Hammer];13;16;,6200000
+4,2,Barge Mounted 500 ton Crane,Renewable,1,0,3500,8;,4375000
+5,3,Barge Mounted 100 ton Crane,Renewable,8,0,1500,3[2.00 Barge Mounted 100 ton Crane];8[3.00 Barge Mounted 100 ton Crane];11[2.00 Barge Mounted 100 ton Crane];12[2.00 Barge Mounted 100 ton Crane];13;16;,13275000
+6,4,Pile Vibratory Hammer,Renewable,4,0,2695,8[4.00 Pile Vibratory Hammer];11[2.00 Pile Vibratory Hammer];12[2.00 Pile Vibratory Hammer];,19943000
+7,5,Compressors,Renewable,20,0,1560,1[4.00 Compressors];3[10.00 Compressors];9[15.00 Compressors];10[15.00 Compressors];13[15.00 Compressors];14[5.00 Compressors];16[15.00 Compressors];17[5.00 Compressors];,78780000
+8,6,Generators,Renewable,25,0,1000,1[16.00 Generators];2[5.00 Generators];3[15.00 Generators];8[10.00 Generators];9[15.00 Generators];10[15.00 Generators];11[10.00 Generators];12[10.00 Generators];13[15.00 Generators];14[10.00 Generators];15[5.00 Generators];16[15.00 Generators];17[10.00 Generators];18[5.00 Generators];,111750000
+9,7,Water Pumps,Renewable,25,0,1500,9[20.00 Water Pumps];10[20.00 Water Pumps];11[5.00 Water Pumps];12[5.00 Water Pumps];13[15.00 Water Pumps];15[5.00 Water Pumps];16[15.00 Water Pumps];18[5.00 Water Pumps];,81750000
+10,8,Rock Socket Drilling Rig,Renewable,4,0,3080,3[2.00 Rock Socket Drilling Rig];9[2.00 Rock Socket Drilling Rig];10[2.00 Rock Socket Drilling Rig];,8624000
+11,9,Tug Boats,Renewable,18,0,1540,3[2.00 Tug Boats];4[4.00 Tug Boats];5[4.00 Tug Boats];6[4.00 Tug Boats];7[8.00 Tug Boats];8[2.00 Tug Boats];9[4.00 Tug Boats];10[4.00 Tug Boats];11[4.00 Tug Boats];12[4.00 Tug Boats];13[2.00 Tug Boats];16[2.00 Tug Boats];,37730000
+12,10,Dredges,Renewable,2,0,5775,4[2.00 Dredges];5[2.00 Dredges];6[2.00 Dredges];,19057500
+13,11,Hopper Scows,Renewable,40,0,3080,3[12.00 Hopper Scows];7[12.00 Hopper Scows];8[20.00 Hopper Scows];9[8.00 Hopper Scows];10[8.00 Hopper Scows];11[12.00 Hopper Scows];12[12.00 Hopper Scows];13[10.00 Hopper Scows];16[10.00 Hopper Scows];,224224000
+14,12,Dump Scows,Renewable,6,0,2310,2;3;4[4.00 Dump Scows];5[4.00 Dump Scows];6[4.00 Dump Scows];9;10;11;12;13[2.00 Dump Scows];14[2.00 Dump Scows];16;17[2.00 Dump Scows];,32802000
+15,13,Flat Deck Barges,Renewable,20,0,0,,0
+16,14,Concrete Delivery Barges,Renewable,20,0,3080,,0
+17,15,Concrete Pumping Barges,Renewable,6,0,3850,3[4.00 Concrete Pumping Barges];9[5.00 Concrete Pumping Barges];10[5.00 Concrete Pumping Barges];13[2.00 Concrete Pumping Barges];16[2.00 Concrete Pumping Barges];,36190000
+18,16,Pile Delivery Barges,Renewable,8,0,3080,7[6.00 Pile Delivery Barges];11[2.00 Pile Delivery Barges];12[2.00 Pile Delivery Barges];,14784000
+19,17,Truss Delivery Barges,Renewable,2,0,4620,11[2.00 Truss Delivery Barges];12[2.00 Truss Delivery Barges];,11088000
+20,18,Truss Lifting Winches,Renewable,3,0,2695,11;12;,3234000
+21,19,Jacking T Cranes (pylons),Renewable,10,0,4620,8[2.00 Jacking T Cranes (pylons)];11;12;,17094000
+22,20,Temporary Cable Stayed Pylon,Renewable,8,0,1925,8[6.00 Temporary Cable Stayed Pylon];11[2.00 Temporary Cable Stayed Pylon];12[2.00 Temporary Cable Stayed Pylon];,19057500

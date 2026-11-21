@@ -1,0 +1,101 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+4,1,Funderingen TK,1.1,,FS2,2017-01-20 08:00:00,2017-01-20 08:00:00,dd/mm/yyyy\ h:mm,value,4d,work hours/day[13.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+5,2,Montage TK,1.2,1FS,,2017-04-21 08:00:00,2017-04-21 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[18.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+6,3,Voorbereidende werken afbraak bestaand gebouw,1.3,,,2017-07-03 08:00:00,2017-07-03 08:00:00,dd/mm/yyyy\ h:mm,value,18d,work hours/day[30.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+7,4,Afbraak bestaand gebouw,1.4,,FS6;FS15,2016-11-07 08:00:00,2016-11-07 08:00:00,dd/mm/yyyy\ h:mm,value,14d,work hours/day[27.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+8,5,Grondwerk beton,1.5,6SS+2d,SS7+2d;FS9;FS18,2016-11-29 08:00:00,2016-11-29 08:00:00,dd/mm/yyyy\ h:mm,value,10d,work hours/day[6.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+9,6,Riolering,1.6,4FS,SS5+2d,2016-11-25 08:00:00,2016-11-25 08:00:00,dd/mm/yyyy\ h:mm,value,7d,work hours/day[7.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+10,7,Wapening,1.7,5SS+2d,,2017-04-07 08:00:00,2017-04-07 08:00:00,dd/mm/yyyy\ h:mm,value,7d,work hours/day[7.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+11,8,Grondwerk beton,1.8,9SS+2d,SS10+1d;FS11,2016-12-28 08:00:00,2016-12-28 08:00:00,dd/mm/yyyy\ h:mm,value,7d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+12,9,Riolering,1.9,5FS,SS8+2d;FS12,2016-12-13 08:00:00,2016-12-13 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[5.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+13,10,Wapening,1.10,8SS+1d,,2017-01-02 08:00:00,2017-01-02 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+14,11,Grondwerk beton,1.11,12FS;8FS,SS14+1d;FS27,2017-01-06 08:00:00,2017-01-06 08:00:00,dd/mm/yyyy\ h:mm,value,11d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+15,12,Riolering,1.12,9FS,FS11,2016-12-28 08:00:00,2016-12-28 08:00:00,dd/mm/yyyy\ h:mm,value,1d,work hours/day[4.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+16,13,Waterbehandeling,1.13,14SS+3d,,2017-01-12 08:00:00,2017-01-12 08:00:00,dd/mm/yyyy\ h:mm,value,4d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+17,14,Wapening,1.14,11SS+1d,SS13+3d,2017-01-09 08:00:00,2017-01-09 08:00:00,dd/mm/yyyy\ h:mm,value,9d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+18,15,Grondwerk beton,1.15,4FS,SS16;SS17+2d;FS35;FS37,2016-11-25 08:00:00,2016-11-25 08:00:00,dd/mm/yyyy\ h:mm,value,10d,work hours/day[8.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+19,16,Riolering in opbouw,1.16,15SS,,2016-12-06 08:00:00,2016-12-06 08:00:00,dd/mm/yyyy\ h:mm,value,1d,work hours/day[8.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+20,17,Wapening,1.17,15SS+2d,,2017-04-11 08:00:00,2017-04-11 08:00:00,dd/mm/yyyy\ h:mm,value,8d,work hours/day[7.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+21,18,Kolommen,1.18,5FS,FS19;SS20+1d;FS21,2016-12-13 08:00:00,2016-12-13 08:00:00,dd/mm/yyyy\ h:mm,value,8d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+22,19,Balken GLV,1.19,18FS,FS21;FS22,2016-12-23 08:00:00,2016-12-23 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[6.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+23,20,Metselwerk GLV,1.20,18SS+1d,FS21;SS98,2016-12-21 08:00:00,2016-12-21 08:00:00,dd/mm/yyyy\ h:mm,value,16d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+24,21,Gewelven GLV + Vloeren ter plaatse,1.21,18FS;19FS;20FS,FS40,2017-01-12 08:00:00,2017-01-12 08:00:00,dd/mm/yyyy\ h:mm,value,9d,work hours/day[5.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+25,22,Kolommen,1.22,19FS,FS23;SS25+3d;FS26,2016-12-28 08:00:00,2016-12-28 08:00:00,dd/mm/yyyy\ h:mm,value,8d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+26,23,Balken GLV,1.23,22FS,FS24;FS26,2017-01-09 08:00:00,2017-01-09 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+27,24,Wanden,1.24,23FS,FS26,2017-01-16 08:00:00,2017-01-16 08:00:00,dd/mm/yyyy\ h:mm,value,6d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+28,25,Metselwerk GLV,1.25,22SS+3d,FS26,2017-01-02 08:00:00,2017-01-02 08:00:00,dd/mm/yyyy\ h:mm,value,7d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+29,26,Gewelven GLV + Vloeren ter plaatse,1.26,22FS;23FS;24FS;25FS,FS46,2017-01-24 08:00:00,2017-01-24 08:00:00,dd/mm/yyyy\ h:mm,value,9d,work hours/day[5.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+30,27,Kolommen,1.27,11FS,FS28;SS33+1w;FS34,2017-01-23 08:00:00,2017-01-23 08:00:00,dd/mm/yyyy\ h:mm,value,8d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+31,28,Balken GLV,1.28,27FS,FS34,2017-02-02 08:00:00,2017-02-02 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[4.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+32,29,Buffer,1.29,30SS,FS31;FS34,2016-11-25 08:00:00,2016-11-25 08:00:00,dd/mm/yyyy\ h:mm,value,8d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+33,30,wanden groot bad,1.30,,SS29;FS34,2016-11-07 08:00:00,2016-11-07 08:00:00,dd/mm/yyyy\ h:mm,value,20d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+34,31,afdek klein bad,1.31,29FS,FS32;FS34,2016-12-07 08:00:00,2016-12-07 08:00:00,dd/mm/yyyy\ h:mm,value,7d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+35,32,wanden klein bad,1.32,31FS,FS34,2016-12-16 08:00:00,2016-12-16 08:00:00,dd/mm/yyyy\ h:mm,value,8d,work hours/day[8.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+36,33,Metselwerk GLV,1.33,27SS+1w,FS34;FS34,2017-01-30 08:00:00,2017-01-30 08:00:00,dd/mm/yyyy\ h:mm,value,11d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+37,34,Afdek GLV (filters edm binnen!),1.34,27FS;28FS;33FS;29FS;30FS;31FS;32FS;33FS,FS52,2017-02-14 08:00:00,2017-02-14 08:00:00,dd/mm/yyyy\ h:mm,value,20d,work hours/day[9.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+38,35,Kolommen,1.35,15FS,FS36;SS38;FS39,2016-12-09 08:00:00,2016-12-09 08:00:00,dd/mm/yyyy\ h:mm,value,8d,work hours/day[5.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+39,36,Balken GLV,1.36,35FS,FS39,2016-12-29 08:00:00,2016-12-29 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+40,37,Wanden,1.37,15FS,FS39,2016-12-09 08:00:00,2016-12-09 08:00:00,dd/mm/yyyy\ h:mm,value,16d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+41,38,Metselwerk GLV,1.38,35SS,FS39,2016-12-09 08:00:00,2016-12-09 08:00:00,dd/mm/yyyy\ h:mm,value,18d,work hours/day[5.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+42,39,Gewelven GLV + vloer ter plaatse,1.39,35FS;36FS;37FS;38FS,FS57,2017-01-04 08:00:00,2017-01-04 08:00:00,dd/mm/yyyy\ h:mm,value,6d,work hours/day[5.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+43,40,kolommen,1.40,21FS,FS41,2017-01-25 08:00:00,2017-01-25 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+44,41,Balken +1,1.41,40FS,SS42;FS43,2017-02-01 08:00:00,2017-02-01 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[4.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+45,42,Metselwerk +1 (niet dragend),1.42,41SS,,2017-02-01 08:00:00,2017-02-01 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[4.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+46,43,Gelammeleerde liggers +1,1.43,41FS,FS44;SF59,2017-02-08 08:00:00,2017-02-08 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+47,44,Houten kanaalplaten,1.44,43FS,SS45+1d,2017-02-10 08:00:00,2017-02-10 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+48,45,Dampscherm,1.45,44SS+1d,FS62;FS75;FS84,2017-02-13 08:00:00,2017-02-13 08:00:00,dd/mm/yyyy\ h:mm,value,4d,work hours/day[7.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+49,46,kolommen,1.46,26FS,FS47,2017-02-06 08:00:00,2017-02-06 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[10.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+50,47,Balken +1,1.47,46FS,FS48;FS49,2017-02-13 08:00:00,2017-02-13 08:00:00,dd/mm/yyyy\ h:mm,value,4d,work hours/day[7.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+51,48,Metselwerk +1 (niet dragend),1.48,47FS,,2017-02-17 08:00:00,2017-02-17 08:00:00,dd/mm/yyyy\ h:mm,value,6d,work hours/day[6.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+52,49,Gelammeleerde liggers +1,1.49,47FS,FS50,2017-02-17 08:00:00,2017-02-17 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[6.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+53,50,Houten Kanaalplaten,1.50,49FS,SS51+1d,2017-03-03 08:00:00,2017-03-03 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[18.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+54,51,Dampscherm,1.51,50SS+1d,FS68;FS75;FS85,2017-03-08 08:00:00,2017-03-08 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[6.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+55,52,Balken +1,1.52,34FS,SS53;SS54,2017-03-14 08:00:00,2017-03-14 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[6.40 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+56,53,Metselwerk +1 (niet dragend),1.53,52SS,,2017-03-15 08:00:00,2017-03-15 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[6.40 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+57,54,tribune,1.54,52SS,FS55,2017-03-14 08:00:00,2017-03-14 08:00:00,dd/mm/yyyy\ h:mm,value,4d,work hours/day[6.40 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+58,55,Gelammeleerde liggers +1,1.55,54FS,SS56+1d,2017-03-20 08:00:00,2017-03-20 08:00:00,dd/mm/yyyy\ h:mm,value,4d,work hours/day[6.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+59,56,Dampscherm,1.56,55SS+1d,FS70;SS71;FS75;FS86,2017-03-21 08:00:00,2017-03-21 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[6.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+60,57,Balken +1,1.57,39FS,SS58,2017-01-12 08:00:00,2017-01-12 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+61,58,Metselwerk +1 (niet dragend),1.58,57SS,,2017-01-26 08:00:00,2017-01-26 08:00:00,dd/mm/yyyy\ h:mm,value,10d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+62,59,Gelammeleerde liggers +1,1.59,43SF,FS60,2017-02-03 08:00:00,2017-02-03 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[4.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+63,60,Houten kanaalplaten,1.60,59FS,SS61+1d,2017-02-08 08:00:00,2017-02-08 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[4.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+64,61,Dampscherm,1.61,60SS+1d,FS75;FS87,2017-02-09 08:00:00,2017-02-09 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[5.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+65,62,kolommen,1.62,45FS,FS63,2017-02-17 08:00:00,2017-02-17 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[10.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+66,63,Balken +2,1.63,62FS,FS64;FS65,2017-02-22 08:00:00,2017-02-22 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[10.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+67,64,Metselwerk +2 (niet dragend),1.64,63FS,,2017-02-24 08:00:00,2017-02-24 08:00:00,dd/mm/yyyy\ h:mm,value,4d,work hours/day[7.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+68,65,Gelammeleerde liggers +2,1.65,63FS,FS66,2017-02-24 08:00:00,2017-02-24 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[8.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+69,66,Houten kanaalplaten,1.66,65FS,SS67+1d,2017-02-28 08:00:00,2017-02-28 08:00:00,dd/mm/yyyy\ h:mm,value,1d,work hours/day[6.40 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+70,67,Dampscherm,1.67,66SS+1d,FS76;FS81,2017-03-01 08:00:00,2017-03-01 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[6.40 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+71,68,Betonwanden,1.68,51FS,FS69,2017-03-13 08:00:00,2017-03-13 08:00:00,dd/mm/yyyy\ h:mm,value,7d,work hours/day[12.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+72,69,Gewelven +2,1.69,68FS,FS76;FS82,2017-03-22 08:00:00,2017-03-22 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[9.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+73,70,Balken +2,1.70,56FS,FS72,2017-03-24 08:00:00,2017-03-24 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[16.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+74,71,Metselwerk +2 (niet dragend),1.71,56SS,,2017-03-21 08:00:00,2017-03-21 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[6.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+75,72,Gelammeleerde liggers +2,1.72,70FS,FS73;SS74,2017-03-28 08:00:00,2017-03-28 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[10.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+76,73,Houten kanaalplaten,1.73,72FS,,2017-03-31 08:00:00,2017-03-31 08:00:00,dd/mm/yyyy\ h:mm,value,2d,work hours/day[10.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+77,74,Dampscherm,1.74,72SS,FS76;FS83,2017-03-28 08:00:00,2017-03-28 08:00:00,dd/mm/yyyy\ h:mm,value,3d,work hours/day[10.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+78,75,Dakdichting Afdek +1,1.75,51FS;56FS;61FS;45FS,,2017-05-15 08:00:00,2017-05-15 08:00:00,dd/mm/yyyy\ h:mm,value,25d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+79,76,Dakdichting Afdek +2,1.76,67FS;69FS;74FS,,2017-05-22 08:00:00,2017-05-22 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+80,77,Fase 1,1.77,84FS,FS88,2017-04-13 08:00:00,2017-04-13 08:00:00,dd/mm/yyyy\ h:mm,value,15d,work hours/day[8.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+81,78,Fase 2,1.78,85FS,FS89,2017-05-05 08:00:00,2017-05-05 08:00:00,dd/mm/yyyy\ h:mm,value,12d,work hours/day[10.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+82,79,Fase 3,1.79,86FS,FS90;FS92+2w,2017-05-29 08:00:00,2017-05-29 08:00:00,dd/mm/yyyy\ h:mm,value,25d,work hours/day[32.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+83,80,Fase 4,1.80,87FS,FS91,2017-03-30 08:00:00,2017-03-30 08:00:00,dd/mm/yyyy\ h:mm,value,6d,work hours/day[6.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+84,81,Fase 1,1.81,67FS,,2017-03-08 08:00:00,2017-03-08 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[6.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+85,82,Fase 2,1.82,69FS,,2017-03-27 08:00:00,2017-03-27 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[6.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+86,83,Fase 3,1.83,74FS,,2017-04-04 08:00:00,2017-04-04 08:00:00,dd/mm/yyyy\ h:mm,value,5d,work hours/day[24.50 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+87,84,BA Fase 1,1.84,45FS;87FS,FS77;FS85,2017-03-30 08:00:00,2017-03-30 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+88,85,BA Fase 2,1.85,51FS;84FS,FS78;FS86,2017-04-21 08:00:00,2017-04-21 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+89,86,BA fase 3,1.86,56FS;85FS,FS79,2017-05-15 08:00:00,2017-05-15 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+90,87,BA fase 4,1.87,61FS,FS80;FS84,2017-03-16 08:00:00,2017-03-16 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+91,88,O&s Fase 1,1.88,77FS,,2017-05-15 08:00:00,2017-05-15 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+92,89,O&s Fase 2,1.89,78FS,,2017-05-24 08:00:00,2017-05-24 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+93,90,O&s Fase 3,1.90,79FS,,2017-07-06 08:00:00,2017-07-06 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+94,91,O&s Fase 4,1.91,80FS,,2017-04-07 08:00:00,2017-04-07 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+95,92,PUR,1.92,79FS+2w,FS93,2017-08-11 08:00:00,2017-08-11 08:00:00,dd/mm/yyyy\ h:mm,value,5d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+96,93,Chapewerken,1.93,92FS,SS94+1w;SS95+2w,2017-08-21 08:00:00,2017-08-21 08:00:00,dd/mm/yyyy\ h:mm,value,10d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+97,94,Plakwerken,1.94,93SS+1w,,2017-08-28 08:00:00,2017-08-28 08:00:00,dd/mm/yyyy\ h:mm,value,20d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+98,95,Waterdichtingswerken,1.95,93SS+2w,SS96+1w,2017-09-04 08:00:00,2017-09-04 08:00:00,dd/mm/yyyy\ h:mm,value,20d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+99,96,Tegelwerken,1.96,95SS+1w,SS97+4w,2017-09-11 08:00:00,2017-09-11 08:00:00,dd/mm/yyyy\ h:mm,value,70d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+100,97,Afwerking droog,1.97,96SS+4w,FS100,2017-10-09 08:00:00,2017-10-09 08:00:00,dd/mm/yyyy\ h:mm,value,70d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+101,98,Technieken,1.98,20SS,FF99;FS100,2017-01-26 08:00:00,2017-01-26 08:00:00,dd/mm/yyyy\ h:mm,value,225d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+102,99,Buitenaanleg,1.99,98FF,FS100,2017-12-07 08:00:00,2017-12-07 08:00:00,dd/mm/yyyy\ h:mm,value,30d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+103,100,Oplevering,1.100,97FS;98FS;99FS,,2018-02-01 08:00:00,2018-02-01 08:00:00,dd/mm/yyyy\ h:mm,value,11d,work hours/day[32.00 #32],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0

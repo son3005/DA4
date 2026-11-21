@@ -1,0 +1,7 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2019-19_R1,Arbeider 1 vaste ploeg,35.0,0.0,1.0,1.0,1.5,4.0
+C2019-19_R2,Calculator,60.0,0.0,1.0,1.0,1.5,4.0
+C2019-19_R3,Arbeider 2 vaste ploeg,35.0,0.0,1.0,1.0,1.5,4.0
+C2019-19_R4,Arbeider 3 vaste ploeg,35.0,0.0,1.0,1.0,1.5,4.0
+C2019-19_R5,Arbeider 1 los,35.0,0.0,1.0,1.0,1.5,4.0
+C2019-19_R6,Arbeider 2 los,35.0,0.0,1.0,1.0,1.5,4.0

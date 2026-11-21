@@ -1,0 +1,38 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2018-09_1.1.1.1,"1. Analysis of car usage in general, link to car sharing, environment, cost of parking",1.1.1.1,,2019-01-01 08:00:00,10d,10.0,Project Leader,2400.0,0.0,0.0,80,100,120
+C2018-09_1.1.1.2,2. Type of cars,1.1.1.2,3FS,2019-01-15 08:00:00,6d,6.0,Engineer,2400.0,0.0,0.0,80,100,120
+C2018-09_1.1.1.3,3. Determine amount of ars needed and parking place,1.1.1.3,4FS,2019-01-23 08:00:00,6d,6.0,Engineer,2400.0,0.0,0.0,80,100,120
+C2018-09_1.1.1.4,4. Research for charging stations (suppliers),1.1.1.4,5FS,2019-01-31 08:00:00,2d,2.0,Engineer,800.0,0.0,0.0,80,100,120
+C2018-09_1.1.1.5,5. Research use of exsisting charging stations,1.1.1.5,5FS,2019-01-31 08:00:00,1d,1.0,Engineer,400.0,0.0,0.0,80,100,120
+C2018-09_1.1.1.6,6. Research for traffic sign supplier (Trafiroad),1.1.1.6,5FS,2019-01-31 08:00:00,1d,1.0,Engineer,400.0,0.0,0.0,80,100,120
+C2018-09_1.1.1.7,7. Research amount of staff needed (extra contractors),1.1.1.7,6FS;8FS;7FS,2019-02-04 08:00:00,3d,3.0,Engineer,1200.0,0.0,0.0,80,100,120
+C2018-09_1.1.1.8,8. Feasibility study,1.1.1.8,9FS,2019-02-07 08:00:00,7d,7.0,Engineer,2800.0,0.0,0.0,80,100,120
+C2018-09_1.1.1.9,"9. Search for funding (VC, Business angels, bankloan)",1.1.1.9,10FS,2019-02-18 08:00:00,12d,12.0,Project Leader,2880.0,0.0,0.0,80,100,120
+C2018-09_1.1.2.1,10. Contact city to get the approval,1.1.2.1,11FS,2019-03-06 08:00:00,20d,20.0,Project Leader,4800.0,0.0,0.0,80,100,120
+C2018-09_1.1.2.2,11. Asking city for blue prints power network,1.1.2.2,13FS,2019-04-10 08:00:00,20d,20.0,Project Leader,4800.0,0.0,0.0,80,100,120
+C2018-09_1.1.2.3,12. Meeting with car leasers + quotation,1.1.2.3,13FS,2019-04-10 08:00:00,25d,25.0,Project Leader,6000.0,0.0,0.0,80,100,120
+C2018-09_1.1.2.4,13. Meeting with docking station suppliers,1.1.2.4,14FS,2019-05-08 08:00:00,25d,25.0,Project Leader,6000.0,0.0,0.0,80,100,120
+C2018-09_1.1.2.5,14. Meeting with possible contractors,1.1.2.5,16FS,2019-06-12 08:00:00,10d,10.0,Project Leader,2400.0,0.0,0.0,80,100,120
+C2018-09_1.1.3.1,15. Web/app developer search,1.1.3.1,13FS,2019-04-03 08:00:00,5d,5.0,Project Leader,1200.0,0.0,0.0,80,100,120
+C2018-09_1.1.3.2,16. Developing website/app,1.1.3.2,19FS,2019-04-10 08:00:00,70d,70.0,,0.0,90000.0,0.0,80,100,120
+C2018-09_1.1.3.3,17. Developing payment system,1.1.3.3,20FS,2019-07-17 08:00:00,55d,55.0,,0.0,20000.0,0.0,80,100,120
+C2018-09_1.1.3.4,18. Testing & approving app,1.1.3.4,21FS,2019-10-02 08:00:00,15d,15.0,,0.0,4500.0,0.0,80,100,120
+C2018-09_1.1.3.5,19. Testing & approving payment system,1.1.3.5,21FS,2019-10-02 08:00:00,15d,15.0,,0.0,1500.0,0.0,80,100,120
+C2018-09_1.1.4.1,20. Negotiate maintenance contract with possible partners,1.1.4.1,15FS,2019-06-19 08:00:00,20d,20.0,Project Leader,4800.0,0.0,0.0,80,100,120
+C2018-09_1.1.5.1,21. Drilling the holes where the charging blocks will be put by Eandis and where the traffic signs will be put,1.1.5.1,17FS,2019-06-26 08:00:00,12d,12.0,,0.0,10599.0,0.0,80,100,120
+C2018-09_1.1.5.2,22. Delivery and placing of the charging blocks (UwLaadpunt),1.1.5.2,27FS,2019-07-12 08:00:00,12d,12.0,,0.0,78715.0,0.0,80,100,120
+C2018-09_1.1.5.3,23. Access power network: connecting charging blocks to power grid (Eandis),1.1.5.3,28FS,2019-07-30 08:00:00,12d,12.0,,0.0,19500.0,0.0,80,100,120
+C2018-09_1.1.5.4,24. Installation of visibility marks (Trafiroad),1.1.5.4,28FS,2019-07-30 08:00:00,6d,6.0,,0.0,2480.0,0.0,80,100,120
+C2018-09_1.1.5.5,25. Installation of trafic signs (Trafiroad),1.1.5.5,28FS,2019-07-30 08:00:00,6d,6.0,,0.0,8500.0,0.0,80,100,120
+C2018-09_1.1.5.6,26. Testing of the charging blocks,1.1.5.6,29FS,2019-08-15 08:00:00,6d,6.0,,0.0,0.0,0.0,80,100,120
+C2018-09_1.1.6.1,27. Delivery cars,1.1.6.1,32FS;30FS;31FS;15FS,2019-08-23 08:00:00,6d,6.0,,0.0,144000.0,0.0,80,100,120
+C2018-09_1.1.7.1,28. Placing cars,1.1.7.1,34FS,2019-09-02 08:00:00,5d,5.0,Worker,960.0,0.0,0.0,80,100,120
+C2018-09_1.1.7.2,29. Final testing of the finished system,1.1.7.2,36FS,2019-09-09 08:00:00,20d,20.0,Engineer,8000.0,0.0,0.0,80,100,120
+C2018-09_1.1.8.1,30. Publicity campaign for our company,1.1.8.1,37FS,2019-10-07 08:00:00,15d,15.0,Marketeer,3360.0,0.0,0.0,80,100,120
+C2018-09_1.1.9.1,31. Payment of Web/app developers,1.1.9.1,23FS;22FS,2019-10-23 08:00:00,1d,1.0,Administrator,240.0,0.0,0.0,80,100,120
+C2018-09_1.1.9.2,32. Payment 'UwLaadpunt',1.1.9.2,28FS,2019-07-30 08:00:00,1d,1.0,Administrator,240.0,0.0,0.0,80,100,120
+C2018-09_1.1.9.3,33. Payment 'Eandis',1.1.9.3,29FS,2019-08-15 08:00:00,1d,1.0,Administrator,240.0,0.0,0.0,80,100,120
+C2018-09_1.1.9.4,34. Payment 'Traffiroad',1.1.9.4,30FS;31FS,2019-08-07 08:00:00,1d,1.0,Administrator,240.0,0.0,0.0,80,100,120
+C2018-09_1.1.9.5,35. Payment of the construction firm,1.1.9.5,27FS,2019-07-12 08:00:00,1d,1.0,Administrator,240.0,0.0,0.0,80,100,120
+C2018-09_1.1.9.6,36. Payment carleasing,1.1.9.6,34FS,2019-09-02 08:00:00,1d,1.0,Administrator,240.0,0.0,0.0,80,100,120
+C2018-09_1.1.10.1,37. Launch,1.1.10.1,41FS;42FS;43FS;44FS;45FS;46FS,2019-10-24 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120

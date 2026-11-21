@@ -1,0 +1,6 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Project Leader,Renewable,1,0,30,3;11;13;14;15;16;17;19;25;,35280
+4,2,Engineer,Renewable,3,0,50,4;5;6;7;8;9;10;37;,18400
+5,3,Worker,Renewable,2,0,24,36;,960
+6,4,Marketeer,Renewable,1,0,28,39;,3360
+7,5,Administrator,Renewable,1,0,30,41;42;43;44;45;46;,1440

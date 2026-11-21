@@ -1,0 +1,5 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2017-06_R1,Consultant,Renewable,1,5000.0,5000.0,1.0
+C2017-06_R2,Engineers,Renewable,1,7500.0,1500.0,1.0
+C2017-06_R3,Workers,Renewable,1,10000.0,1000.0,1.0
+C2017-06_R4,The Graduates,Renewable,1,5000.0,2500.0,1.0

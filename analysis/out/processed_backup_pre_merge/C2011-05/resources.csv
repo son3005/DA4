@@ -1,0 +1,7 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2011-05_R1,project leader,100.0,0.0,1.0,1.0,1.5,4.0
+C2011-05_R2,procurement manager,55.0,0.0,1.0,1.0,1.5,4.0
+C2011-05_R3,technician,46.0,0.0,3.0,1.0,1.5,4.0
+C2011-05_R4,programmer,80.0,0.0,1.0,1.0,1.5,4.0
+C2011-05_R5,steeplejack,0.0,200.0,1.0,1.0,1.5,4.0
+C2011-05_R6,subcontracted technicians,55.2,0.0,9.0,1.0,1.5,4.0

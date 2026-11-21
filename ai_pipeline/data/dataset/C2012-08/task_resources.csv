@@ -1,0 +1,1213 @@
+task_id,resource_name,quantity
+C2012-08_1.1.3,Laborer,5.00 #60
+C2012-08_1.1.3,Skipper,
+C2012-08_1.1.3,Engineer,3.00 #18
+C2012-08_1.1.3,Vessel Buzzard,
+C2012-08_1.1.6.1,Laborer,5.00 #60
+C2012-08_1.1.6.1,Skipper,
+C2012-08_1.1.6.1,Vessel Pompei,
+C2012-08_1.1.6.2,Laborer,22.00 #60
+C2012-08_1.1.6.2,Skipper,
+C2012-08_1.1.6.2,Engineer,6.00 #18
+C2012-08_1.1.6.2,Vessel Pompei,
+C2012-08_1.1.7.1,Laborer,5.00 #60
+C2012-08_1.1.7.1,Skipper,0.50 #4
+C2012-08_1.1.7.1,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.1,Crane,
+C2012-08_1.1.7.2,Laborer,5.00 #60
+C2012-08_1.1.7.2,Skipper,0.50 #4
+C2012-08_1.1.7.2,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.2,Crane,
+C2012-08_1.1.7.3,Laborer,5.00 #60
+C2012-08_1.1.7.3,Skipper,0.50 #4
+C2012-08_1.1.7.3,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.3,Crane,
+C2012-08_1.1.7.4,Laborer,5.00 #60
+C2012-08_1.1.7.4,Skipper,0.50 #4
+C2012-08_1.1.7.4,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.4,Crane,
+C2012-08_1.1.7.5,Laborer,5.00 #60
+C2012-08_1.1.7.5,Skipper,0.50 #4
+C2012-08_1.1.7.5,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.5,Crane,
+C2012-08_1.1.7.6,Laborer,5.00 #60
+C2012-08_1.1.7.6,Skipper,0.50 #4
+C2012-08_1.1.7.6,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.6,Crane,
+C2012-08_1.1.7.7,Laborer,5.00 #60
+C2012-08_1.1.7.7,Skipper,0.50 #4
+C2012-08_1.1.7.7,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.7,Crane,
+C2012-08_1.1.7.8,Laborer,5.00 #60
+C2012-08_1.1.7.8,Skipper,0.50 #4
+C2012-08_1.1.7.8,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.8,Crane,
+C2012-08_1.1.7.9,Laborer,5.00 #60
+C2012-08_1.1.7.9,Skipper,0.50 #4
+C2012-08_1.1.7.9,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.9,Crane,
+C2012-08_1.1.7.10,Laborer,5.00 #60
+C2012-08_1.1.7.10,Skipper,0.50 #4
+C2012-08_1.1.7.10,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.10,Crane,
+C2012-08_1.1.7.11,Laborer,5.00 #60
+C2012-08_1.1.7.11,Skipper,0.50 #4
+C2012-08_1.1.7.11,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.11,Crane,
+C2012-08_1.1.7.12,Laborer,5.00 #60
+C2012-08_1.1.7.12,Skipper,0.50 #4
+C2012-08_1.1.7.12,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.12,Crane,
+C2012-08_1.1.7.13,Laborer,5.00 #60
+C2012-08_1.1.7.13,Skipper,0.50 #4
+C2012-08_1.1.7.13,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.13,Crane,
+C2012-08_1.1.7.14,Laborer,5.00 #60
+C2012-08_1.1.7.14,Skipper,0.50 #4
+C2012-08_1.1.7.14,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.14,Crane,
+C2012-08_1.1.7.15,Laborer,5.00 #60
+C2012-08_1.1.7.15,Skipper,0.50 #4
+C2012-08_1.1.7.15,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.15,Crane,
+C2012-08_1.1.7.16,Laborer,5.00 #60
+C2012-08_1.1.7.16,Skipper,0.50 #4
+C2012-08_1.1.7.16,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.16,Crane,
+C2012-08_1.1.7.17,Laborer,5.00 #60
+C2012-08_1.1.7.17,Skipper,0.50 #4
+C2012-08_1.1.7.17,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.17,Crane,
+C2012-08_1.1.7.18,Laborer,5.00 #60
+C2012-08_1.1.7.18,Skipper,0.50 #4
+C2012-08_1.1.7.18,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.18,Crane,
+C2012-08_1.1.7.19,Laborer,5.00 #60
+C2012-08_1.1.7.19,Skipper,0.50 #4
+C2012-08_1.1.7.19,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.19,Crane,
+C2012-08_1.1.7.20,Laborer,5.00 #60
+C2012-08_1.1.7.20,Skipper,0.50 #4
+C2012-08_1.1.7.20,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.20,Crane,
+C2012-08_1.1.7.21,Laborer,5.00 #60
+C2012-08_1.1.7.21,Skipper,0.50 #4
+C2012-08_1.1.7.21,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.21,Crane,
+C2012-08_1.1.7.22,Laborer,5.00 #60
+C2012-08_1.1.7.22,Skipper,0.50 #4
+C2012-08_1.1.7.22,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.22,Crane,
+C2012-08_1.1.7.23,Laborer,5.00 #60
+C2012-08_1.1.7.23,Skipper,0.50 #4
+C2012-08_1.1.7.23,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.23,Crane,
+C2012-08_1.1.7.24,Laborer,5.00 #60
+C2012-08_1.1.7.24,Skipper,0.50 #4
+C2012-08_1.1.7.24,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.24,Crane,
+C2012-08_1.1.7.25,Laborer,5.00 #60
+C2012-08_1.1.7.25,Skipper,0.50 #4
+C2012-08_1.1.7.25,Vessel Maersk,0.50 #1
+C2012-08_1.1.7.25,Crane,
+C2012-08_1.1.7.26,Laborer,22.00 #60
+C2012-08_1.1.7.26,Skipper,
+C2012-08_1.1.7.26,Engineer,6.00 #18
+C2012-08_1.1.7.26,Vessel Buzzard,
+C2012-08_1.1.7.27,Laborer,22.00 #60
+C2012-08_1.1.7.27,Skipper,
+C2012-08_1.1.7.27,Engineer,6.00 #18
+C2012-08_1.1.7.27,Vessel Buzzard,
+C2012-08_1.1.7.28,Laborer,22.00 #60
+C2012-08_1.1.7.28,Skipper,
+C2012-08_1.1.7.28,Engineer,6.00 #18
+C2012-08_1.1.7.28,Vessel Buzzard,
+C2012-08_1.1.7.29,Laborer,22.00 #60
+C2012-08_1.1.7.29,Skipper,
+C2012-08_1.1.7.29,Engineer,6.00 #18
+C2012-08_1.1.7.29,Vessel Buzzard,
+C2012-08_1.1.7.30,Laborer,22.00 #60
+C2012-08_1.1.7.30,Skipper,
+C2012-08_1.1.7.30,Engineer,6.00 #18
+C2012-08_1.1.7.30,Vessel Buzzard,
+C2012-08_1.1.7.31,Laborer,22.00 #60
+C2012-08_1.1.7.31,Skipper,
+C2012-08_1.1.7.31,Engineer,6.00 #18
+C2012-08_1.1.7.31,Vessel Buzzard,
+C2012-08_1.1.7.32,Laborer,22.00 #60
+C2012-08_1.1.7.32,Skipper,
+C2012-08_1.1.7.32,Engineer,6.00 #18
+C2012-08_1.1.7.32,Vessel Buzzard,
+C2012-08_1.1.7.33,Laborer,22.00 #60
+C2012-08_1.1.7.33,Skipper,
+C2012-08_1.1.7.33,Engineer,6.00 #18
+C2012-08_1.1.7.33,Vessel Buzzard,
+C2012-08_1.1.7.34,Laborer,22.00 #60
+C2012-08_1.1.7.34,Skipper,
+C2012-08_1.1.7.34,Engineer,6.00 #18
+C2012-08_1.1.7.34,Vessel Buzzard,
+C2012-08_1.1.7.35,Laborer,22.00 #60
+C2012-08_1.1.7.35,Skipper,
+C2012-08_1.1.7.35,Engineer,6.00 #18
+C2012-08_1.1.7.35,Vessel Buzzard,
+C2012-08_1.1.7.36,Laborer,22.00 #60
+C2012-08_1.1.7.36,Skipper,
+C2012-08_1.1.7.36,Engineer,6.00 #18
+C2012-08_1.1.7.36,Vessel Buzzard,
+C2012-08_1.1.7.37,Laborer,22.00 #60
+C2012-08_1.1.7.37,Skipper,
+C2012-08_1.1.7.37,Engineer,6.00 #18
+C2012-08_1.1.7.37,Vessel Buzzard,
+C2012-08_1.1.7.38,Laborer,22.00 #60
+C2012-08_1.1.7.38,Skipper,
+C2012-08_1.1.7.38,Engineer,6.00 #18
+C2012-08_1.1.7.38,Vessel Buzzard,
+C2012-08_1.1.7.39,Laborer,22.00 #60
+C2012-08_1.1.7.39,Skipper,
+C2012-08_1.1.7.39,Engineer,6.00 #18
+C2012-08_1.1.7.39,Vessel Buzzard,
+C2012-08_1.1.7.40,Laborer,22.00 #60
+C2012-08_1.1.7.40,Skipper,
+C2012-08_1.1.7.40,Engineer,6.00 #18
+C2012-08_1.1.7.40,Vessel Buzzard,
+C2012-08_1.1.7.41,Laborer,22.00 #60
+C2012-08_1.1.7.41,Skipper,
+C2012-08_1.1.7.41,Engineer,6.00 #18
+C2012-08_1.1.7.41,Vessel Buzzard,
+C2012-08_1.1.7.42,Laborer,22.00 #60
+C2012-08_1.1.7.42,Skipper,
+C2012-08_1.1.7.42,Engineer,6.00 #18
+C2012-08_1.1.7.42,Vessel Buzzard,
+C2012-08_1.1.7.43,Laborer,22.00 #60
+C2012-08_1.1.7.43,Skipper,
+C2012-08_1.1.7.43,Engineer,6.00 #18
+C2012-08_1.1.7.43,Vessel Buzzard,
+C2012-08_1.1.7.44,Laborer,22.00 #60
+C2012-08_1.1.7.44,Skipper,
+C2012-08_1.1.7.44,Engineer,6.00 #18
+C2012-08_1.1.7.44,Vessel Buzzard,
+C2012-08_1.1.7.45,Laborer,22.00 #60
+C2012-08_1.1.7.45,Skipper,
+C2012-08_1.1.7.45,Engineer,6.00 #18
+C2012-08_1.1.7.45,Vessel Buzzard,
+C2012-08_1.1.7.46,Laborer,22.00 #60
+C2012-08_1.1.7.46,Skipper,
+C2012-08_1.1.7.46,Engineer,6.00 #18
+C2012-08_1.1.7.46,Vessel Buzzard,
+C2012-08_1.1.7.47,Laborer,22.00 #60
+C2012-08_1.1.7.47,Skipper,
+C2012-08_1.1.7.47,Engineer,6.00 #18
+C2012-08_1.1.7.47,Vessel Buzzard,
+C2012-08_1.1.7.48,Laborer,22.00 #60
+C2012-08_1.1.7.48,Skipper,
+C2012-08_1.1.7.48,Engineer,6.00 #18
+C2012-08_1.1.7.48,Vessel Buzzard,
+C2012-08_1.1.7.49,Laborer,22.00 #60
+C2012-08_1.1.7.49,Skipper,
+C2012-08_1.1.7.49,Engineer,6.00 #18
+C2012-08_1.1.7.49,Vessel Buzzard,
+C2012-08_1.1.7.50,Laborer,22.00 #60
+C2012-08_1.1.7.50,Skipper,
+C2012-08_1.1.7.50,Engineer,6.00 #18
+C2012-08_1.1.7.50,Vessel Buzzard,
+C2012-08_1.1.8.1.1,Laborer,18.00 #60
+C2012-08_1.1.8.1.1,Skipper,
+C2012-08_1.1.8.1.1,Engineer,6.00 #18
+C2012-08_1.1.8.1.1,Vessel Pompei,
+C2012-08_1.1.8.1.2,Laborer,20.00 #60
+C2012-08_1.1.8.1.2,Skipper,
+C2012-08_1.1.8.1.2,Engineer,6.00 #18
+C2012-08_1.1.8.1.2,Vessel Buzzard,
+C2012-08_1.1.8.2.1,Laborer,18.00 #60
+C2012-08_1.1.8.2.1,Skipper,
+C2012-08_1.1.8.2.1,Engineer,6.00 #18
+C2012-08_1.1.8.2.1,Vessel Pompei,
+C2012-08_1.1.8.2.2,Laborer,18.00 #60
+C2012-08_1.1.8.2.2,Skipper,
+C2012-08_1.1.8.2.2,Engineer,6.00 #18
+C2012-08_1.1.8.2.2,Vessel Pompei,
+C2012-08_1.1.8.2.3,Laborer,18.00 #60
+C2012-08_1.1.8.2.3,Skipper,
+C2012-08_1.1.8.2.3,Engineer,6.00 #18
+C2012-08_1.1.8.2.3,Vessel Pompei,
+C2012-08_1.1.8.2.4,Laborer,18.00 #60
+C2012-08_1.1.8.2.4,Skipper,
+C2012-08_1.1.8.2.4,Engineer,6.00 #18
+C2012-08_1.1.8.2.4,Vessel Pompei,
+C2012-08_1.1.8.2.5,Laborer,18.00 #60
+C2012-08_1.1.8.2.5,Skipper,
+C2012-08_1.1.8.2.5,Engineer,6.00 #18
+C2012-08_1.1.8.2.5,Vessel Pompei,
+C2012-08_1.1.8.2.6,Laborer,18.00 #60
+C2012-08_1.1.8.2.6,Skipper,
+C2012-08_1.1.8.2.6,Engineer,6.00 #18
+C2012-08_1.1.8.2.6,Vessel Pompei,
+C2012-08_1.1.8.2.7,Laborer,18.00 #60
+C2012-08_1.1.8.2.7,Skipper,
+C2012-08_1.1.8.2.7,Engineer,6.00 #18
+C2012-08_1.1.8.2.7,Vessel Pompei,
+C2012-08_1.1.8.2.8,Laborer,18.00 #60
+C2012-08_1.1.8.2.8,Skipper,
+C2012-08_1.1.8.2.8,Engineer,6.00 #18
+C2012-08_1.1.8.2.8,Vessel Pompei,
+C2012-08_1.1.8.2.9,Laborer,18.00 #60
+C2012-08_1.1.8.2.9,Skipper,
+C2012-08_1.1.8.2.9,Engineer,6.00 #18
+C2012-08_1.1.8.2.9,Vessel Pompei,
+C2012-08_1.1.8.2.10,Laborer,18.00 #60
+C2012-08_1.1.8.2.10,Skipper,
+C2012-08_1.1.8.2.10,Engineer,6.00 #18
+C2012-08_1.1.8.2.10,Vessel Pompei,
+C2012-08_1.1.8.2.11,Laborer,18.00 #60
+C2012-08_1.1.8.2.11,Skipper,
+C2012-08_1.1.8.2.11,Engineer,6.00 #18
+C2012-08_1.1.8.2.11,Vessel Pompei,
+C2012-08_1.1.8.2.12,Laborer,18.00 #60
+C2012-08_1.1.8.2.12,Skipper,
+C2012-08_1.1.8.2.12,Engineer,6.00 #18
+C2012-08_1.1.8.2.12,Vessel Pompei,
+C2012-08_1.1.8.2.13,Laborer,18.00 #60
+C2012-08_1.1.8.2.13,Skipper,
+C2012-08_1.1.8.2.13,Engineer,6.00 #18
+C2012-08_1.1.8.2.13,Vessel Pompei,
+C2012-08_1.1.8.2.14,Laborer,18.00 #60
+C2012-08_1.1.8.2.14,Skipper,
+C2012-08_1.1.8.2.14,Engineer,6.00 #18
+C2012-08_1.1.8.2.14,Vessel Pompei,
+C2012-08_1.1.8.2.15,Laborer,18.00 #60
+C2012-08_1.1.8.2.15,Skipper,
+C2012-08_1.1.8.2.15,Engineer,6.00 #18
+C2012-08_1.1.8.2.15,Vessel Pompei,
+C2012-08_1.1.8.2.16,Laborer,18.00 #60
+C2012-08_1.1.8.2.16,Skipper,
+C2012-08_1.1.8.2.16,Engineer,6.00 #18
+C2012-08_1.1.8.2.16,Vessel Pompei,
+C2012-08_1.1.8.2.17,Laborer,18.00 #60
+C2012-08_1.1.8.2.17,Skipper,
+C2012-08_1.1.8.2.17,Engineer,6.00 #18
+C2012-08_1.1.8.2.17,Vessel Pompei,
+C2012-08_1.1.8.2.18,Laborer,18.00 #60
+C2012-08_1.1.8.2.18,Skipper,
+C2012-08_1.1.8.2.18,Engineer,6.00 #18
+C2012-08_1.1.8.2.18,Vessel Pompei,
+C2012-08_1.1.8.2.19,Laborer,18.00 #60
+C2012-08_1.1.8.2.19,Skipper,
+C2012-08_1.1.8.2.19,Engineer,6.00 #18
+C2012-08_1.1.8.2.19,Vessel Pompei,
+C2012-08_1.1.8.2.20,Laborer,18.00 #60
+C2012-08_1.1.8.2.20,Skipper,
+C2012-08_1.1.8.2.20,Engineer,6.00 #18
+C2012-08_1.1.8.2.20,Vessel Pompei,
+C2012-08_1.1.8.2.21,Laborer,18.00 #60
+C2012-08_1.1.8.2.21,Skipper,
+C2012-08_1.1.8.2.21,Engineer,6.00 #18
+C2012-08_1.1.8.2.21,Vessel Pompei,
+C2012-08_1.1.8.2.22,Laborer,18.00 #60
+C2012-08_1.1.8.2.22,Skipper,
+C2012-08_1.1.8.2.22,Engineer,6.00 #18
+C2012-08_1.1.8.2.22,Vessel Pompei,
+C2012-08_1.1.8.2.23,Laborer,18.00 #60
+C2012-08_1.1.8.2.23,Skipper,
+C2012-08_1.1.8.2.23,Engineer,6.00 #18
+C2012-08_1.1.8.2.23,Vessel Pompei,
+C2012-08_1.1.8.2.24,Laborer,18.00 #60
+C2012-08_1.1.8.2.24,Skipper,
+C2012-08_1.1.8.2.24,Engineer,6.00 #18
+C2012-08_1.1.8.2.24,Vessel Pompei,
+C2012-08_1.1.8.2.25,Laborer,20.00 #60
+C2012-08_1.1.8.2.25,Skipper,
+C2012-08_1.1.8.2.25,Engineer,6.00 #18
+C2012-08_1.1.8.2.25,Vessel Buzzard,
+C2012-08_1.1.8.2.26,Laborer,20.00 #60
+C2012-08_1.1.8.2.26,Skipper,
+C2012-08_1.1.8.2.26,Engineer,6.00 #18
+C2012-08_1.1.8.2.26,Vessel Buzzard,
+C2012-08_1.1.8.2.27,Laborer,20.00 #60
+C2012-08_1.1.8.2.27,Skipper,
+C2012-08_1.1.8.2.27,Engineer,6.00 #18
+C2012-08_1.1.8.2.27,Vessel Buzzard,
+C2012-08_1.1.8.2.28,Laborer,20.00 #60
+C2012-08_1.1.8.2.28,Skipper,
+C2012-08_1.1.8.2.28,Engineer,6.00 #18
+C2012-08_1.1.8.2.28,Vessel Buzzard,
+C2012-08_1.1.8.2.29,Laborer,20.00 #60
+C2012-08_1.1.8.2.29,Skipper,
+C2012-08_1.1.8.2.29,Engineer,6.00 #18
+C2012-08_1.1.8.2.29,Vessel Buzzard,
+C2012-08_1.1.8.2.30,Laborer,20.00 #60
+C2012-08_1.1.8.2.30,Skipper,
+C2012-08_1.1.8.2.30,Engineer,6.00 #18
+C2012-08_1.1.8.2.30,Vessel Buzzard,
+C2012-08_1.1.8.2.31,Laborer,20.00 #60
+C2012-08_1.1.8.2.31,Skipper,
+C2012-08_1.1.8.2.31,Engineer,6.00 #18
+C2012-08_1.1.8.2.31,Vessel Buzzard,
+C2012-08_1.1.8.2.32,Laborer,20.00 #60
+C2012-08_1.1.8.2.32,Skipper,
+C2012-08_1.1.8.2.32,Engineer,6.00 #18
+C2012-08_1.1.8.2.32,Vessel Buzzard,
+C2012-08_1.1.8.2.33,Laborer,20.00 #60
+C2012-08_1.1.8.2.33,Skipper,
+C2012-08_1.1.8.2.33,Engineer,6.00 #18
+C2012-08_1.1.8.2.33,Vessel Buzzard,
+C2012-08_1.1.8.2.34,Laborer,20.00 #60
+C2012-08_1.1.8.2.34,Skipper,
+C2012-08_1.1.8.2.34,Engineer,6.00 #18
+C2012-08_1.1.8.2.34,Vessel Buzzard,
+C2012-08_1.1.8.2.35,Laborer,20.00 #60
+C2012-08_1.1.8.2.35,Skipper,
+C2012-08_1.1.8.2.35,Engineer,6.00 #18
+C2012-08_1.1.8.2.35,Vessel Buzzard,
+C2012-08_1.1.8.2.36,Laborer,20.00 #60
+C2012-08_1.1.8.2.36,Skipper,
+C2012-08_1.1.8.2.36,Engineer,6.00 #18
+C2012-08_1.1.8.2.36,Vessel Buzzard,
+C2012-08_1.1.8.2.37,Laborer,20.00 #60
+C2012-08_1.1.8.2.37,Skipper,
+C2012-08_1.1.8.2.37,Engineer,6.00 #18
+C2012-08_1.1.8.2.37,Vessel Buzzard,
+C2012-08_1.1.8.2.38,Laborer,20.00 #60
+C2012-08_1.1.8.2.38,Skipper,
+C2012-08_1.1.8.2.38,Engineer,6.00 #18
+C2012-08_1.1.8.2.38,Vessel Buzzard,
+C2012-08_1.1.8.2.39,Laborer,20.00 #60
+C2012-08_1.1.8.2.39,Skipper,
+C2012-08_1.1.8.2.39,Engineer,6.00 #18
+C2012-08_1.1.8.2.39,Vessel Buzzard,
+C2012-08_1.1.8.2.40,Laborer,20.00 #60
+C2012-08_1.1.8.2.40,Skipper,
+C2012-08_1.1.8.2.40,Engineer,6.00 #18
+C2012-08_1.1.8.2.40,Vessel Buzzard,
+C2012-08_1.1.8.2.41,Laborer,20.00 #60
+C2012-08_1.1.8.2.41,Skipper,
+C2012-08_1.1.8.2.41,Engineer,6.00 #18
+C2012-08_1.1.8.2.41,Vessel Buzzard,
+C2012-08_1.1.8.2.42,Laborer,20.00 #60
+C2012-08_1.1.8.2.42,Skipper,
+C2012-08_1.1.8.2.42,Engineer,6.00 #18
+C2012-08_1.1.8.2.42,Vessel Buzzard,
+C2012-08_1.1.8.2.43,Laborer,20.00 #60
+C2012-08_1.1.8.2.43,Skipper,
+C2012-08_1.1.8.2.43,Engineer,6.00 #18
+C2012-08_1.1.8.2.43,Vessel Buzzard,
+C2012-08_1.1.8.2.44,Laborer,20.00 #60
+C2012-08_1.1.8.2.44,Skipper,
+C2012-08_1.1.8.2.44,Engineer,6.00 #18
+C2012-08_1.1.8.2.44,Vessel Buzzard,
+C2012-08_1.1.8.2.45,Laborer,20.00 #60
+C2012-08_1.1.8.2.45,Skipper,
+C2012-08_1.1.8.2.45,Engineer,6.00 #18
+C2012-08_1.1.8.2.45,Vessel Buzzard,
+C2012-08_1.1.8.2.46,Laborer,20.00 #60
+C2012-08_1.1.8.2.46,Skipper,
+C2012-08_1.1.8.2.46,Engineer,6.00 #18
+C2012-08_1.1.8.2.46,Vessel Buzzard,
+C2012-08_1.1.8.2.47,Laborer,20.00 #60
+C2012-08_1.1.8.2.47,Skipper,
+C2012-08_1.1.8.2.47,Engineer,6.00 #18
+C2012-08_1.1.8.2.47,Vessel Buzzard,
+C2012-08_1.1.8.2.48,Laborer,20.00 #60
+C2012-08_1.1.8.2.48,Skipper,
+C2012-08_1.1.8.2.48,Engineer,6.00 #18
+C2012-08_1.1.8.2.48,Vessel Buzzard,
+C2012-08_1.2.2.1,Laborer,6.00 #60
+C2012-08_1.2.2.1,Skipper,
+C2012-08_1.2.2.1,Towning tugs,
+C2012-08_1.2.2.1,Transport barges,
+C2012-08_1.2.2.1,Crane,2.00 #3
+C2012-08_1.2.2.2,Laborer,6.00 #60
+C2012-08_1.2.2.2,Skipper,
+C2012-08_1.2.2.2,Towning tugs,
+C2012-08_1.2.2.2,Transport barges,
+C2012-08_1.2.2.2,Crane,2.00 #3
+C2012-08_1.2.2.3,Laborer,6.00 #60
+C2012-08_1.2.2.3,Skipper,
+C2012-08_1.2.2.3,Towning tugs,
+C2012-08_1.2.2.3,Transport barges,
+C2012-08_1.2.2.3,Crane,2.00 #3
+C2012-08_1.2.2.4,Laborer,6.00 #60
+C2012-08_1.2.2.4,Skipper,
+C2012-08_1.2.2.4,Towning tugs,
+C2012-08_1.2.2.4,Transport barges,
+C2012-08_1.2.2.4,Crane,2.00 #3
+C2012-08_1.2.2.5,Laborer,6.00 #60
+C2012-08_1.2.2.5,Skipper,
+C2012-08_1.2.2.5,Towning tugs,
+C2012-08_1.2.2.5,Transport barges,
+C2012-08_1.2.2.5,Crane,2.00 #3
+C2012-08_1.2.2.6,Laborer,6.00 #60
+C2012-08_1.2.2.6,Skipper,
+C2012-08_1.2.2.6,Towning tugs,
+C2012-08_1.2.2.6,Transport barges,
+C2012-08_1.2.2.6,Crane,2.00 #3
+C2012-08_1.2.2.7,Laborer,6.00 #60
+C2012-08_1.2.2.7,Skipper,
+C2012-08_1.2.2.7,Towning tugs,
+C2012-08_1.2.2.7,Transport barges,
+C2012-08_1.2.2.7,Crane,2.00 #3
+C2012-08_1.2.2.8,Laborer,6.00 #60
+C2012-08_1.2.2.8,Skipper,
+C2012-08_1.2.2.8,Towning tugs,
+C2012-08_1.2.2.8,Transport barges,
+C2012-08_1.2.2.8,Crane,2.00 #3
+C2012-08_1.2.2.9,Laborer,6.00 #60
+C2012-08_1.2.2.9,Skipper,
+C2012-08_1.2.2.9,Towning tugs,
+C2012-08_1.2.2.9,Transport barges,
+C2012-08_1.2.2.9,Crane,2.00 #3
+C2012-08_1.2.2.10,Laborer,6.00 #60
+C2012-08_1.2.2.10,Skipper,
+C2012-08_1.2.2.10,Towning tugs,
+C2012-08_1.2.2.10,Transport barges,
+C2012-08_1.2.2.10,Crane,2.00 #3
+C2012-08_1.2.2.11,Laborer,6.00 #60
+C2012-08_1.2.2.11,Skipper,
+C2012-08_1.2.2.11,Towning tugs,
+C2012-08_1.2.2.11,Transport barges,
+C2012-08_1.2.2.11,Crane,2.00 #3
+C2012-08_1.2.2.12,Laborer,6.00 #60
+C2012-08_1.2.2.12,Skipper,
+C2012-08_1.2.2.12,Towning tugs,
+C2012-08_1.2.2.12,Transport barges,
+C2012-08_1.2.2.12,Crane,2.00 #3
+C2012-08_1.2.2.13,Laborer,6.00 #60
+C2012-08_1.2.2.13,Skipper,
+C2012-08_1.2.2.13,Towning tugs,
+C2012-08_1.2.2.13,Transport barges,
+C2012-08_1.2.2.13,Crane,2.00 #3
+C2012-08_1.2.2.14,Laborer,6.00 #60
+C2012-08_1.2.2.14,Skipper,
+C2012-08_1.2.2.14,Towning tugs,
+C2012-08_1.2.2.14,Transport barges,
+C2012-08_1.2.2.14,Crane,2.00 #3
+C2012-08_1.2.2.15,Laborer,6.00 #60
+C2012-08_1.2.2.15,Skipper,
+C2012-08_1.2.2.15,Towning tugs,
+C2012-08_1.2.2.15,Transport barges,
+C2012-08_1.2.2.15,Crane,2.00 #3
+C2012-08_1.2.2.16,Laborer,6.00 #60
+C2012-08_1.2.2.16,Skipper,
+C2012-08_1.2.2.16,Towning tugs,
+C2012-08_1.2.2.16,Transport barges,
+C2012-08_1.2.2.16,Crane,2.00 #3
+C2012-08_1.2.2.17,Laborer,6.00 #60
+C2012-08_1.2.2.17,Skipper,
+C2012-08_1.2.2.17,Towning tugs,
+C2012-08_1.2.2.17,Transport barges,
+C2012-08_1.2.2.17,Crane,2.00 #3
+C2012-08_1.2.2.18,Laborer,6.00 #60
+C2012-08_1.2.2.18,Skipper,
+C2012-08_1.2.2.18,Towning tugs,
+C2012-08_1.2.2.18,Transport barges,
+C2012-08_1.2.2.18,Crane,2.00 #3
+C2012-08_1.2.2.19,Laborer,6.00 #60
+C2012-08_1.2.2.19,Skipper,
+C2012-08_1.2.2.19,Towning tugs,
+C2012-08_1.2.2.19,Transport barges,
+C2012-08_1.2.2.19,Crane,2.00 #3
+C2012-08_1.2.2.20,Laborer,6.00 #60
+C2012-08_1.2.2.20,Skipper,
+C2012-08_1.2.2.20,Towning tugs,
+C2012-08_1.2.2.20,Transport barges,
+C2012-08_1.2.2.20,Crane,2.00 #3
+C2012-08_1.2.2.21,Laborer,6.00 #60
+C2012-08_1.2.2.21,Skipper,
+C2012-08_1.2.2.21,Towning tugs,
+C2012-08_1.2.2.21,Transport barges,
+C2012-08_1.2.2.21,Crane,2.00 #3
+C2012-08_1.2.2.22,Laborer,6.00 #60
+C2012-08_1.2.2.22,Skipper,
+C2012-08_1.2.2.22,Towning tugs,
+C2012-08_1.2.2.22,Transport barges,
+C2012-08_1.2.2.22,Crane,2.00 #3
+C2012-08_1.2.2.23,Laborer,6.00 #60
+C2012-08_1.2.2.23,Skipper,
+C2012-08_1.2.2.23,Towning tugs,
+C2012-08_1.2.2.23,Transport barges,
+C2012-08_1.2.2.23,Crane,2.00 #3
+C2012-08_1.2.2.24,Laborer,6.00 #60
+C2012-08_1.2.2.24,Skipper,
+C2012-08_1.2.2.24,Towning tugs,
+C2012-08_1.2.2.24,Transport barges,
+C2012-08_1.2.2.24,Crane,2.00 #3
+C2012-08_1.2.2.25,Laborer,22.00 #60
+C2012-08_1.2.2.25,Skipper,
+C2012-08_1.2.2.25,Engineer,6.00 #18
+C2012-08_1.2.2.25,Vessel Rambiz,
+C2012-08_1.2.2.26,Laborer,22.00 #60
+C2012-08_1.2.2.26,Skipper,
+C2012-08_1.2.2.26,Engineer,6.00 #18
+C2012-08_1.2.2.26,Vessel Rambiz,
+C2012-08_1.2.2.27,Laborer,22.00 #60
+C2012-08_1.2.2.27,Skipper,
+C2012-08_1.2.2.27,Engineer,6.00 #18
+C2012-08_1.2.2.27,Vessel Rambiz,
+C2012-08_1.2.2.28,Laborer,22.00 #60
+C2012-08_1.2.2.28,Skipper,
+C2012-08_1.2.2.28,Engineer,6.00 #18
+C2012-08_1.2.2.28,Vessel Rambiz,
+C2012-08_1.2.2.29,Laborer,22.00 #60
+C2012-08_1.2.2.29,Skipper,
+C2012-08_1.2.2.29,Engineer,6.00 #18
+C2012-08_1.2.2.29,Vessel Rambiz,
+C2012-08_1.2.2.30,Laborer,22.00 #60
+C2012-08_1.2.2.30,Skipper,
+C2012-08_1.2.2.30,Engineer,6.00 #18
+C2012-08_1.2.2.30,Vessel Rambiz,
+C2012-08_1.2.2.31,Laborer,22.00 #60
+C2012-08_1.2.2.31,Skipper,
+C2012-08_1.2.2.31,Engineer,6.00 #18
+C2012-08_1.2.2.31,Vessel Rambiz,
+C2012-08_1.2.2.32,Laborer,22.00 #60
+C2012-08_1.2.2.32,Skipper,
+C2012-08_1.2.2.32,Engineer,6.00 #18
+C2012-08_1.2.2.32,Vessel Rambiz,
+C2012-08_1.2.2.33,Laborer,22.00 #60
+C2012-08_1.2.2.33,Skipper,
+C2012-08_1.2.2.33,Engineer,6.00 #18
+C2012-08_1.2.2.33,Vessel Rambiz,
+C2012-08_1.2.2.34,Laborer,22.00 #60
+C2012-08_1.2.2.34,Skipper,
+C2012-08_1.2.2.34,Engineer,6.00 #18
+C2012-08_1.2.2.34,Vessel Rambiz,
+C2012-08_1.2.2.35,Laborer,22.00 #60
+C2012-08_1.2.2.35,Skipper,
+C2012-08_1.2.2.35,Engineer,6.00 #18
+C2012-08_1.2.2.35,Vessel Rambiz,
+C2012-08_1.2.2.36,Laborer,22.00 #60
+C2012-08_1.2.2.36,Skipper,
+C2012-08_1.2.2.36,Engineer,6.00 #18
+C2012-08_1.2.2.36,Vessel Rambiz,
+C2012-08_1.2.2.37,Laborer,22.00 #60
+C2012-08_1.2.2.37,Skipper,
+C2012-08_1.2.2.37,Engineer,6.00 #18
+C2012-08_1.2.2.37,Vessel Rambiz,
+C2012-08_1.2.2.38,Laborer,22.00 #60
+C2012-08_1.2.2.38,Skipper,
+C2012-08_1.2.2.38,Engineer,6.00 #18
+C2012-08_1.2.2.38,Vessel Rambiz,
+C2012-08_1.2.2.39,Laborer,22.00 #60
+C2012-08_1.2.2.39,Skipper,
+C2012-08_1.2.2.39,Engineer,6.00 #18
+C2012-08_1.2.2.39,Vessel Rambiz,
+C2012-08_1.2.2.40,Laborer,22.00 #60
+C2012-08_1.2.2.40,Skipper,
+C2012-08_1.2.2.40,Engineer,6.00 #18
+C2012-08_1.2.2.40,Vessel Rambiz,
+C2012-08_1.2.2.41,Laborer,22.00 #60
+C2012-08_1.2.2.41,Skipper,
+C2012-08_1.2.2.41,Engineer,6.00 #18
+C2012-08_1.2.2.41,Vessel Rambiz,
+C2012-08_1.2.2.42,Laborer,22.00 #60
+C2012-08_1.2.2.42,Skipper,
+C2012-08_1.2.2.42,Engineer,6.00 #18
+C2012-08_1.2.2.42,Vessel Rambiz,
+C2012-08_1.2.2.43,Laborer,22.00 #60
+C2012-08_1.2.2.43,Skipper,
+C2012-08_1.2.2.43,Engineer,6.00 #18
+C2012-08_1.2.2.43,Vessel Rambiz,
+C2012-08_1.2.2.44,Laborer,22.00 #60
+C2012-08_1.2.2.44,Skipper,
+C2012-08_1.2.2.44,Engineer,6.00 #18
+C2012-08_1.2.2.44,Vessel Rambiz,
+C2012-08_1.2.2.45,Laborer,22.00 #60
+C2012-08_1.2.2.45,Skipper,
+C2012-08_1.2.2.45,Engineer,6.00 #18
+C2012-08_1.2.2.45,Vessel Rambiz,
+C2012-08_1.2.2.46,Laborer,22.00 #60
+C2012-08_1.2.2.46,Skipper,
+C2012-08_1.2.2.46,Engineer,6.00 #18
+C2012-08_1.2.2.46,Vessel Rambiz,
+C2012-08_1.2.2.47,Laborer,22.00 #60
+C2012-08_1.2.2.47,Skipper,
+C2012-08_1.2.2.47,Engineer,6.00 #18
+C2012-08_1.2.2.47,Vessel Rambiz,
+C2012-08_1.2.2.48,Laborer,22.00 #60
+C2012-08_1.2.2.48,Skipper,
+C2012-08_1.2.2.48,Engineer,6.00 #18
+C2012-08_1.2.2.48,Vessel Rambiz,
+C2012-08_1.2.2.49,Laborer,12.00 #60
+C2012-08_1.2.2.49,Skipper,
+C2012-08_1.2.2.49,Engineer,6.00 #18
+C2012-08_1.2.2.49,Diving team,
+C2012-08_1.2.2.49,Vessel Rambiz,
+C2012-08_1.2.2.50,Laborer,12.00 #60
+C2012-08_1.2.2.50,Skipper,
+C2012-08_1.2.2.50,Engineer,6.00 #18
+C2012-08_1.2.2.50,Diving team,
+C2012-08_1.2.2.50,Vessel Rambiz,
+C2012-08_1.2.2.51,Laborer,12.00 #60
+C2012-08_1.2.2.51,Skipper,
+C2012-08_1.2.2.51,Engineer,6.00 #18
+C2012-08_1.2.2.51,Diving team,
+C2012-08_1.2.2.51,Vessel Rambiz,
+C2012-08_1.2.2.52,Laborer,12.00 #60
+C2012-08_1.2.2.52,Skipper,
+C2012-08_1.2.2.52,Engineer,6.00 #18
+C2012-08_1.2.2.52,Diving team,
+C2012-08_1.2.2.52,Vessel Rambiz,
+C2012-08_1.2.2.53,Laborer,12.00 #60
+C2012-08_1.2.2.53,Skipper,
+C2012-08_1.2.2.53,Engineer,6.00 #18
+C2012-08_1.2.2.53,Diving team,
+C2012-08_1.2.2.53,Vessel Rambiz,
+C2012-08_1.2.2.54,Laborer,12.00 #60
+C2012-08_1.2.2.54,Skipper,
+C2012-08_1.2.2.54,Engineer,6.00 #18
+C2012-08_1.2.2.54,Diving team,
+C2012-08_1.2.2.54,Vessel Rambiz,
+C2012-08_1.2.2.55,Laborer,12.00 #60
+C2012-08_1.2.2.55,Skipper,
+C2012-08_1.2.2.55,Engineer,6.00 #18
+C2012-08_1.2.2.55,Diving team,
+C2012-08_1.2.2.55,Vessel Rambiz,
+C2012-08_1.2.2.56,Laborer,12.00 #60
+C2012-08_1.2.2.56,Skipper,
+C2012-08_1.2.2.56,Engineer,6.00 #18
+C2012-08_1.2.2.56,Diving team,
+C2012-08_1.2.2.56,Vessel Rambiz,
+C2012-08_1.2.2.57,Laborer,12.00 #60
+C2012-08_1.2.2.57,Skipper,
+C2012-08_1.2.2.57,Engineer,6.00 #18
+C2012-08_1.2.2.57,Diving team,
+C2012-08_1.2.2.57,Vessel Rambiz,
+C2012-08_1.2.2.58,Laborer,12.00 #60
+C2012-08_1.2.2.58,Skipper,
+C2012-08_1.2.2.58,Engineer,6.00 #18
+C2012-08_1.2.2.58,Diving team,
+C2012-08_1.2.2.58,Vessel Rambiz,
+C2012-08_1.2.2.59,Laborer,12.00 #60
+C2012-08_1.2.2.59,Skipper,
+C2012-08_1.2.2.59,Engineer,6.00 #18
+C2012-08_1.2.2.59,Diving team,
+C2012-08_1.2.2.59,Vessel Rambiz,
+C2012-08_1.2.2.60,Laborer,12.00 #60
+C2012-08_1.2.2.60,Skipper,
+C2012-08_1.2.2.60,Engineer,6.00 #18
+C2012-08_1.2.2.60,Diving team,
+C2012-08_1.2.2.60,Vessel Rambiz,
+C2012-08_1.2.2.61,Laborer,12.00 #60
+C2012-08_1.2.2.61,Skipper,
+C2012-08_1.2.2.61,Engineer,6.00 #18
+C2012-08_1.2.2.61,Diving team,
+C2012-08_1.2.2.61,Vessel Rambiz,
+C2012-08_1.2.2.62,Laborer,12.00 #60
+C2012-08_1.2.2.62,Skipper,
+C2012-08_1.2.2.62,Engineer,6.00 #18
+C2012-08_1.2.2.62,Diving team,
+C2012-08_1.2.2.62,Vessel Rambiz,
+C2012-08_1.2.2.63,Laborer,12.00 #60
+C2012-08_1.2.2.63,Skipper,
+C2012-08_1.2.2.63,Engineer,6.00 #18
+C2012-08_1.2.2.63,Diving team,
+C2012-08_1.2.2.63,Vessel Rambiz,
+C2012-08_1.2.2.64,Laborer,12.00 #60
+C2012-08_1.2.2.64,Skipper,
+C2012-08_1.2.2.64,Engineer,6.00 #18
+C2012-08_1.2.2.64,Diving team,
+C2012-08_1.2.2.64,Vessel Rambiz,
+C2012-08_1.2.2.65,Laborer,12.00 #60
+C2012-08_1.2.2.65,Skipper,
+C2012-08_1.2.2.65,Engineer,6.00 #18
+C2012-08_1.2.2.65,Diving team,
+C2012-08_1.2.2.65,Vessel Rambiz,
+C2012-08_1.2.2.66,Laborer,12.00 #60
+C2012-08_1.2.2.66,Skipper,
+C2012-08_1.2.2.66,Engineer,6.00 #18
+C2012-08_1.2.2.66,Diving team,
+C2012-08_1.2.2.66,Vessel Rambiz,
+C2012-08_1.2.2.67,Laborer,12.00 #60
+C2012-08_1.2.2.67,Skipper,
+C2012-08_1.2.2.67,Engineer,6.00 #18
+C2012-08_1.2.2.67,Diving team,
+C2012-08_1.2.2.67,Vessel Rambiz,
+C2012-08_1.2.2.68,Laborer,12.00 #60
+C2012-08_1.2.2.68,Skipper,
+C2012-08_1.2.2.68,Engineer,6.00 #18
+C2012-08_1.2.2.68,Diving team,
+C2012-08_1.2.2.68,Vessel Rambiz,
+C2012-08_1.2.2.69,Laborer,12.00 #60
+C2012-08_1.2.2.69,Skipper,
+C2012-08_1.2.2.69,Engineer,6.00 #18
+C2012-08_1.2.2.69,Diving team,
+C2012-08_1.2.2.69,Vessel Rambiz,
+C2012-08_1.2.2.70,Laborer,12.00 #60
+C2012-08_1.2.2.70,Skipper,
+C2012-08_1.2.2.70,Engineer,6.00 #18
+C2012-08_1.2.2.70,Diving team,
+C2012-08_1.2.2.70,Vessel Rambiz,
+C2012-08_1.2.2.71,Laborer,12.00 #60
+C2012-08_1.2.2.71,Skipper,
+C2012-08_1.2.2.71,Engineer,6.00 #18
+C2012-08_1.2.2.71,Diving team,
+C2012-08_1.2.2.71,Vessel Rambiz,
+C2012-08_1.2.2.72,Laborer,12.00 #60
+C2012-08_1.2.2.72,Skipper,
+C2012-08_1.2.2.72,Engineer,6.00 #18
+C2012-08_1.2.2.72,Diving team,
+C2012-08_1.2.2.72,Vessel Rambiz,
+C2012-08_1.3.1.3,Laborer,32.00 #60
+C2012-08_1.3.1.3,Engineer,6.00 #18
+C2012-08_1.3.1.3,Crane,3.00 #3
+C2012-08_1.3.1.4.1,Laborer,16.00 #60
+C2012-08_1.3.1.4.1,Welder,
+C2012-08_1.3.1.4.1,Engineer,3.00 #18
+C2012-08_1.3.1.4.1,Crane,
+C2012-08_1.3.1.4.2,Laborer,19.00 #60
+C2012-08_1.3.1.4.2,Welder,
+C2012-08_1.3.1.4.2,Engineer,3.00 #18
+C2012-08_1.3.1.4.2,Crane,
+C2012-08_1.3.2.1,Laborer,16.00 #60
+C2012-08_1.3.2.1,Skipper,2.00 #4
+C2012-08_1.3.2.1,Engineer,8.00 #18
+C2012-08_1.3.2.1,Vessel Neptune,
+C2012-08_1.3.2.1,Vessel Vagant,
+C2012-08_1.3.2.1,Crane,
+C2012-08_1.3.2.2,Laborer,16.00 #60
+C2012-08_1.3.2.2,Skipper,2.00 #4
+C2012-08_1.3.2.2,Engineer,8.00 #18
+C2012-08_1.3.2.2,Vessel Neptune,
+C2012-08_1.3.2.2,Vessel Vagant,
+C2012-08_1.3.2.2,Crane,
+C2012-08_1.3.2.3,Laborer,16.00 #60
+C2012-08_1.3.2.3,Skipper,2.00 #4
+C2012-08_1.3.2.3,Engineer,8.00 #18
+C2012-08_1.3.2.3,Vessel Neptune,
+C2012-08_1.3.2.3,Vessel Vagant,
+C2012-08_1.3.2.3,Crane,
+C2012-08_1.3.2.4,Laborer,16.00 #60
+C2012-08_1.3.2.4,Skipper,2.00 #4
+C2012-08_1.3.2.4,Engineer,8.00 #18
+C2012-08_1.3.2.4,Vessel Neptune,
+C2012-08_1.3.2.4,Vessel Vagant,
+C2012-08_1.3.2.4,Crane,
+C2012-08_1.3.2.5,Laborer,16.00 #60
+C2012-08_1.3.2.5,Skipper,2.00 #4
+C2012-08_1.3.2.5,Engineer,8.00 #18
+C2012-08_1.3.2.5,Vessel Neptune,
+C2012-08_1.3.2.5,Vessel Vagant,
+C2012-08_1.3.2.5,Crane,
+C2012-08_1.3.2.6,Laborer,16.00 #60
+C2012-08_1.3.2.6,Skipper,2.00 #4
+C2012-08_1.3.2.6,Engineer,8.00 #18
+C2012-08_1.3.2.6,Vessel Neptune,
+C2012-08_1.3.2.6,Vessel Vagant,
+C2012-08_1.3.2.6,Crane,
+C2012-08_1.3.2.7,Laborer,16.00 #60
+C2012-08_1.3.2.7,Skipper,2.00 #4
+C2012-08_1.3.2.7,Engineer,8.00 #18
+C2012-08_1.3.2.7,Vessel Neptune,
+C2012-08_1.3.2.7,Vessel Vagant,
+C2012-08_1.3.2.7,Crane,
+C2012-08_1.3.2.8,Laborer,16.00 #60
+C2012-08_1.3.2.8,Skipper,2.00 #4
+C2012-08_1.3.2.8,Engineer,8.00 #18
+C2012-08_1.3.2.8,Vessel Neptune,
+C2012-08_1.3.2.8,Vessel Vagant,
+C2012-08_1.3.2.8,Crane,
+C2012-08_1.3.2.9,Laborer,16.00 #60
+C2012-08_1.3.2.9,Skipper,2.00 #4
+C2012-08_1.3.2.9,Engineer,8.00 #18
+C2012-08_1.3.2.9,Vessel Neptune,
+C2012-08_1.3.2.9,Vessel Vagant,
+C2012-08_1.3.2.9,Crane,
+C2012-08_1.3.2.10,Laborer,16.00 #60
+C2012-08_1.3.2.10,Skipper,2.00 #4
+C2012-08_1.3.2.10,Engineer,8.00 #18
+C2012-08_1.3.2.10,Vessel Neptune,
+C2012-08_1.3.2.10,Vessel Vagant,
+C2012-08_1.3.2.10,Crane,
+C2012-08_1.3.2.11,Laborer,16.00 #60
+C2012-08_1.3.2.11,Skipper,2.00 #4
+C2012-08_1.3.2.11,Engineer,8.00 #18
+C2012-08_1.3.2.11,Vessel Neptune,
+C2012-08_1.3.2.11,Vessel Vagant,
+C2012-08_1.3.2.11,Crane,
+C2012-08_1.3.2.12,Laborer,16.00 #60
+C2012-08_1.3.2.12,Skipper,2.00 #4
+C2012-08_1.3.2.12,Engineer,8.00 #18
+C2012-08_1.3.2.12,Vessel Neptune,
+C2012-08_1.3.2.12,Vessel Vagant,
+C2012-08_1.3.2.12,Crane,
+C2012-08_1.3.2.13,Laborer,16.00 #60
+C2012-08_1.3.2.13,Skipper,2.00 #4
+C2012-08_1.3.2.13,Engineer,8.00 #18
+C2012-08_1.3.2.13,Vessel Neptune,
+C2012-08_1.3.2.13,Vessel Vagant,
+C2012-08_1.3.2.13,Crane,
+C2012-08_1.3.2.14,Laborer,16.00 #60
+C2012-08_1.3.2.14,Skipper,2.00 #4
+C2012-08_1.3.2.14,Engineer,8.00 #18
+C2012-08_1.3.2.14,Vessel Neptune,
+C2012-08_1.3.2.14,Vessel Vagant,
+C2012-08_1.3.2.14,Crane,
+C2012-08_1.3.2.15,Laborer,16.00 #60
+C2012-08_1.3.2.15,Skipper,2.00 #4
+C2012-08_1.3.2.15,Engineer,8.00 #18
+C2012-08_1.3.2.15,Vessel Neptune,
+C2012-08_1.3.2.15,Vessel Vagant,
+C2012-08_1.3.2.15,Crane,
+C2012-08_1.3.2.16,Laborer,16.00 #60
+C2012-08_1.3.2.16,Skipper,2.00 #4
+C2012-08_1.3.2.16,Engineer,8.00 #18
+C2012-08_1.3.2.16,Vessel Neptune,
+C2012-08_1.3.2.16,Vessel Vagant,
+C2012-08_1.3.2.16,Crane,
+C2012-08_1.3.2.17,Laborer,16.00 #60
+C2012-08_1.3.2.17,Skipper,2.00 #4
+C2012-08_1.3.2.17,Engineer,8.00 #18
+C2012-08_1.3.2.17,Vessel Neptune,
+C2012-08_1.3.2.17,Vessel Vagant,
+C2012-08_1.3.2.17,Crane,
+C2012-08_1.3.2.18,Laborer,16.00 #60
+C2012-08_1.3.2.18,Skipper,2.00 #4
+C2012-08_1.3.2.18,Engineer,8.00 #18
+C2012-08_1.3.2.18,Vessel Neptune,
+C2012-08_1.3.2.18,Vessel Vagant,
+C2012-08_1.3.2.18,Crane,
+C2012-08_1.3.2.19,Laborer,16.00 #60
+C2012-08_1.3.2.19,Skipper,2.00 #4
+C2012-08_1.3.2.19,Engineer,8.00 #18
+C2012-08_1.3.2.19,Vessel Neptune,
+C2012-08_1.3.2.19,Vessel Vagant,
+C2012-08_1.3.2.19,Crane,
+C2012-08_1.3.2.20,Laborer,16.00 #60
+C2012-08_1.3.2.20,Skipper,2.00 #4
+C2012-08_1.3.2.20,Engineer,8.00 #18
+C2012-08_1.3.2.20,Vessel Neptune,
+C2012-08_1.3.2.20,Vessel Vagant,
+C2012-08_1.3.2.20,Crane,
+C2012-08_1.3.2.21,Laborer,16.00 #60
+C2012-08_1.3.2.21,Skipper,2.00 #4
+C2012-08_1.3.2.21,Engineer,8.00 #18
+C2012-08_1.3.2.21,Vessel Neptune,
+C2012-08_1.3.2.21,Vessel Vagant,
+C2012-08_1.3.2.21,Crane,
+C2012-08_1.3.2.22,Laborer,16.00 #60
+C2012-08_1.3.2.22,Skipper,2.00 #4
+C2012-08_1.3.2.22,Engineer,8.00 #18
+C2012-08_1.3.2.22,Vessel Neptune,
+C2012-08_1.3.2.22,Vessel Vagant,
+C2012-08_1.3.2.22,Crane,
+C2012-08_1.3.2.23,Laborer,16.00 #60
+C2012-08_1.3.2.23,Skipper,2.00 #4
+C2012-08_1.3.2.23,Engineer,8.00 #18
+C2012-08_1.3.2.23,Vessel Neptune,
+C2012-08_1.3.2.23,Vessel Vagant,
+C2012-08_1.3.2.23,Crane,
+C2012-08_1.3.2.24,Laborer,16.00 #60
+C2012-08_1.3.2.24,Skipper,2.00 #4
+C2012-08_1.3.2.24,Engineer,8.00 #18
+C2012-08_1.3.2.24,Vessel Neptune,
+C2012-08_1.3.2.24,Vessel Vagant,
+C2012-08_1.3.2.24,Crane,
+C2012-08_1.3.2.25,Laborer,16.00 #60
+C2012-08_1.3.2.25,Skipper,2.00 #4
+C2012-08_1.3.2.25,Engineer,8.00 #18
+C2012-08_1.3.2.25,Vessel Neptune,
+C2012-08_1.3.2.25,Vessel Vagant,
+C2012-08_1.3.2.26,Laborer,16.00 #60
+C2012-08_1.3.2.26,Skipper,2.00 #4
+C2012-08_1.3.2.26,Engineer,8.00 #18
+C2012-08_1.3.2.26,Vessel Neptune,
+C2012-08_1.3.2.26,Vessel Vagant,
+C2012-08_1.3.2.27,Laborer,16.00 #60
+C2012-08_1.3.2.27,Skipper,2.00 #4
+C2012-08_1.3.2.27,Engineer,8.00 #18
+C2012-08_1.3.2.27,Vessel Neptune,
+C2012-08_1.3.2.27,Vessel Vagant,
+C2012-08_1.3.2.28,Laborer,16.00 #60
+C2012-08_1.3.2.28,Skipper,2.00 #4
+C2012-08_1.3.2.28,Engineer,8.00 #18
+C2012-08_1.3.2.28,Vessel Neptune,
+C2012-08_1.3.2.28,Vessel Vagant,
+C2012-08_1.3.2.29,Laborer,16.00 #60
+C2012-08_1.3.2.29,Skipper,2.00 #4
+C2012-08_1.3.2.29,Engineer,8.00 #18
+C2012-08_1.3.2.29,Vessel Neptune,
+C2012-08_1.3.2.29,Vessel Vagant,
+C2012-08_1.3.2.30,Laborer,16.00 #60
+C2012-08_1.3.2.30,Skipper,2.00 #4
+C2012-08_1.3.2.30,Engineer,8.00 #18
+C2012-08_1.3.2.30,Vessel Neptune,
+C2012-08_1.3.2.30,Vessel Vagant,
+C2012-08_1.3.2.31,Laborer,16.00 #60
+C2012-08_1.3.2.31,Skipper,2.00 #4
+C2012-08_1.3.2.31,Engineer,8.00 #18
+C2012-08_1.3.2.31,Vessel Neptune,
+C2012-08_1.3.2.31,Vessel Vagant,
+C2012-08_1.3.2.32,Laborer,16.00 #60
+C2012-08_1.3.2.32,Skipper,2.00 #4
+C2012-08_1.3.2.32,Engineer,8.00 #18
+C2012-08_1.3.2.32,Vessel Neptune,
+C2012-08_1.3.2.32,Vessel Vagant,
+C2012-08_1.3.2.33,Laborer,16.00 #60
+C2012-08_1.3.2.33,Skipper,2.00 #4
+C2012-08_1.3.2.33,Engineer,8.00 #18
+C2012-08_1.3.2.33,Vessel Neptune,
+C2012-08_1.3.2.33,Vessel Vagant,
+C2012-08_1.3.2.34,Laborer,16.00 #60
+C2012-08_1.3.2.34,Skipper,2.00 #4
+C2012-08_1.3.2.34,Engineer,8.00 #18
+C2012-08_1.3.2.34,Vessel Neptune,
+C2012-08_1.3.2.34,Vessel Vagant,
+C2012-08_1.3.2.35,Laborer,16.00 #60
+C2012-08_1.3.2.35,Skipper,2.00 #4
+C2012-08_1.3.2.35,Engineer,8.00 #18
+C2012-08_1.3.2.35,Vessel Neptune,
+C2012-08_1.3.2.35,Vessel Vagant,
+C2012-08_1.3.2.36,Laborer,16.00 #60
+C2012-08_1.3.2.36,Skipper,2.00 #4
+C2012-08_1.3.2.36,Engineer,8.00 #18
+C2012-08_1.3.2.36,Vessel Neptune,
+C2012-08_1.3.2.36,Vessel Vagant,
+C2012-08_1.3.2.37,Laborer,16.00 #60
+C2012-08_1.3.2.37,Skipper,2.00 #4
+C2012-08_1.3.2.37,Engineer,8.00 #18
+C2012-08_1.3.2.37,Vessel Neptune,
+C2012-08_1.3.2.37,Vessel Vagant,
+C2012-08_1.3.2.38,Laborer,16.00 #60
+C2012-08_1.3.2.38,Skipper,2.00 #4
+C2012-08_1.3.2.38,Engineer,8.00 #18
+C2012-08_1.3.2.38,Vessel Neptune,
+C2012-08_1.3.2.38,Vessel Vagant,
+C2012-08_1.3.2.39,Laborer,16.00 #60
+C2012-08_1.3.2.39,Skipper,2.00 #4
+C2012-08_1.3.2.39,Engineer,8.00 #18
+C2012-08_1.3.2.39,Vessel Neptune,
+C2012-08_1.3.2.39,Vessel Vagant,
+C2012-08_1.3.2.40,Laborer,16.00 #60
+C2012-08_1.3.2.40,Skipper,2.00 #4
+C2012-08_1.3.2.40,Engineer,8.00 #18
+C2012-08_1.3.2.40,Vessel Neptune,
+C2012-08_1.3.2.40,Vessel Vagant,
+C2012-08_1.3.2.41,Laborer,16.00 #60
+C2012-08_1.3.2.41,Skipper,2.00 #4
+C2012-08_1.3.2.41,Engineer,8.00 #18
+C2012-08_1.3.2.41,Vessel Neptune,
+C2012-08_1.3.2.41,Vessel Vagant,
+C2012-08_1.3.2.42,Laborer,16.00 #60
+C2012-08_1.3.2.42,Skipper,2.00 #4
+C2012-08_1.3.2.42,Engineer,8.00 #18
+C2012-08_1.3.2.42,Vessel Neptune,
+C2012-08_1.3.2.42,Vessel Vagant,
+C2012-08_1.3.2.43,Laborer,16.00 #60
+C2012-08_1.3.2.43,Skipper,2.00 #4
+C2012-08_1.3.2.43,Engineer,8.00 #18
+C2012-08_1.3.2.43,Vessel Neptune,
+C2012-08_1.3.2.43,Vessel Vagant,
+C2012-08_1.3.2.44,Laborer,16.00 #60
+C2012-08_1.3.2.44,Skipper,2.00 #4
+C2012-08_1.3.2.44,Engineer,8.00 #18
+C2012-08_1.3.2.44,Vessel Neptune,
+C2012-08_1.3.2.44,Vessel Vagant,
+C2012-08_1.3.2.45,Laborer,16.00 #60
+C2012-08_1.3.2.45,Skipper,2.00 #4
+C2012-08_1.3.2.45,Engineer,8.00 #18
+C2012-08_1.3.2.45,Vessel Neptune,
+C2012-08_1.3.2.45,Vessel Vagant,
+C2012-08_1.3.2.46,Laborer,16.00 #60
+C2012-08_1.3.2.46,Skipper,2.00 #4
+C2012-08_1.3.2.46,Engineer,8.00 #18
+C2012-08_1.3.2.46,Vessel Neptune,
+C2012-08_1.3.2.46,Vessel Vagant,
+C2012-08_1.3.2.47,Laborer,16.00 #60
+C2012-08_1.3.2.47,Skipper,2.00 #4
+C2012-08_1.3.2.47,Engineer,8.00 #18
+C2012-08_1.3.2.47,Vessel Neptune,
+C2012-08_1.3.2.47,Vessel Vagant,
+C2012-08_1.3.2.48,Laborer,16.00 #60
+C2012-08_1.3.2.48,Skipper,2.00 #4
+C2012-08_1.3.2.48,Engineer,8.00 #18
+C2012-08_1.3.2.48,Vessel Neptune,
+C2012-08_1.3.2.48,Vessel Vagant,
+C2012-08_1.3.2.49,Special team,
+C2012-08_1.3.2.50,Special team,
+C2012-08_1.3.2.51,Special team,
+C2012-08_1.3.2.52,Special team,
+C2012-08_1.3.2.53,Special team,
+C2012-08_1.3.2.54,Special team,
+C2012-08_1.3.2.55,Special team,
+C2012-08_1.3.2.56,Special team,
+C2012-08_1.3.2.57,Special team,
+C2012-08_1.3.2.58,Special team,
+C2012-08_1.3.2.59,Special team,
+C2012-08_1.3.2.60,Special team,
+C2012-08_1.3.2.61,Special team,
+C2012-08_1.3.2.62,Special team,
+C2012-08_1.3.2.63,Special team,
+C2012-08_1.3.2.64,Special team,
+C2012-08_1.3.2.65,Special team,
+C2012-08_1.3.2.66,Special team,
+C2012-08_1.3.2.67,Special team,
+C2012-08_1.3.2.68,Special team,
+C2012-08_1.3.2.69,Special team,
+C2012-08_1.3.2.70,Special team,
+C2012-08_1.3.2.71,Special team,
+C2012-08_1.3.2.72,Special team,
+C2012-08_1.3.2.73,Commissioning team,
+C2012-08_1.3.2.74,Commissioning team,
+C2012-08_1.3.2.75,Commissioning team,
+C2012-08_1.3.2.76,Commissioning team,
+C2012-08_1.3.2.77,Commissioning team,
+C2012-08_1.3.2.78,Commissioning team,
+C2012-08_1.3.2.79,Commissioning team,
+C2012-08_1.3.2.80,Commissioning team,
+C2012-08_1.3.2.81,Commissioning team,
+C2012-08_1.3.2.82,Commissioning team,
+C2012-08_1.3.2.83,Commissioning team,
+C2012-08_1.3.2.84,Commissioning team,
+C2012-08_1.3.2.85,Commissioning team,
+C2012-08_1.3.2.86,Commissioning team,
+C2012-08_1.3.2.87,Commissioning team,
+C2012-08_1.3.2.88,Commissioning team,
+C2012-08_1.3.2.89,Commissioning team,
+C2012-08_1.3.2.90,Commissioning team,
+C2012-08_1.3.2.91,Commissioning team,
+C2012-08_1.3.2.92,Commissioning team,
+C2012-08_1.3.2.93,Commissioning team,
+C2012-08_1.3.2.94,Commissioning team,
+C2012-08_1.3.2.95,Commissioning team,
+C2012-08_1.3.2.96,Commissioning team,
+C2012-08_1.3.2.97,Testing team,0.20 #1
+C2012-08_1.3.2.98,Testing team,0.20 #1
+C2012-08_1.3.2.99,Testing team,0.20 #1
+C2012-08_1.3.2.100,Testing team,0.20 #1
+C2012-08_1.3.2.101,Testing team,0.20 #1
+C2012-08_1.3.2.102,Testing team,0.20 #1
+C2012-08_1.3.2.103,Testing team,0.20 #1
+C2012-08_1.3.2.104,Testing team,0.20 #1
+C2012-08_1.3.2.105,Testing team,0.20 #1
+C2012-08_1.3.2.106,Testing team,0.20 #1
+C2012-08_1.3.2.107,Testing team,0.20 #1
+C2012-08_1.3.2.108,Testing team,0.20 #1
+C2012-08_1.3.2.109,Testing team,0.20 #1
+C2012-08_1.3.2.110,Testing team,0.20 #1
+C2012-08_1.3.2.111,Testing team,0.20 #1
+C2012-08_1.3.2.112,Testing team,0.20 #1
+C2012-08_1.3.2.113,Testing team,0.20 #1
+C2012-08_1.3.2.114,Testing team,0.20 #1
+C2012-08_1.3.2.115,Testing team,0.20 #1
+C2012-08_1.3.2.116,Testing team,0.20 #1
+C2012-08_1.3.2.117,Testing team,0.20 #1
+C2012-08_1.3.2.118,Testing team,0.20 #1
+C2012-08_1.3.2.119,Testing team,0.20 #1
+C2012-08_1.3.2.120,Testing team,0.20 #1
+C2012-08_1.4.1.3,Laborer,8.00 #60
+C2012-08_1.4.1.3,Skipper,
+C2012-08_1.4.1.3,Towning tugs,
+C2012-08_1.4.1.3,Transport barges,
+C2012-08_1.4.1.3,Crane,
+C2012-08_1.4.2.1,Laborer,8.00 #60
+C2012-08_1.4.2.1,Skipper,
+C2012-08_1.4.2.1,Engineer,4.00 #18
+C2012-08_1.4.2.1,Towning tugs,
+C2012-08_1.4.2.1,Transport barges,
+C2012-08_1.4.2.1,Crane,
+C2012-08_1.4.2.2,Laborer,18.00 #60
+C2012-08_1.4.2.2,Skipper,
+C2012-08_1.4.2.2,Engineer,6.00 #18
+C2012-08_1.4.2.2,Vessel Rambiz,
+C2012-08_1.4.4.1,Laborer,4.00 #60
+C2012-08_1.4.4.1,Skipper,
+C2012-08_1.4.4.1,Engineer,
+C2012-08_1.4.4.1,Towning tugs,
+C2012-08_1.4.4.1,Transport barges,
+C2012-08_1.4.4.1,Crane,
+C2012-08_1.4.4.2,Laborer,18.00 #60
+C2012-08_1.4.4.2,Skipper,
+C2012-08_1.4.4.2,Engineer,6.00 #18
+C2012-08_1.4.4.2,Vessel Rambiz,
+C2012-08_1.5.1.1,Laborer,5.00 #60
+C2012-08_1.5.1.1,Skipper,
+C2012-08_1.5.1.1,Engineer,4.00 #18
+C2012-08_1.5.1.1,Vessel Pompei,
+C2012-08_1.5.1.2,Laborer,5.00 #60
+C2012-08_1.5.1.2,Skipper,
+C2012-08_1.5.1.2,Engineer,4.00 #18
+C2012-08_1.5.1.2,Vessel Pompei,
+C2012-08_1.5.1.3,Laborer,5.00 #60
+C2012-08_1.5.1.3,Skipper,
+C2012-08_1.5.1.3,Engineer,3.00 #18
+C2012-08_1.5.1.3,Vessel Pompei,
+C2012-08_1.5.2.2,Laborer,10.00 #60
+C2012-08_1.5.2.2,Skipper,
+C2012-08_1.5.2.2,Vessel Souverreign,
+C2012-08_1.5.2.2,Crane,
+C2012-08_1.5.2.3,Laborer,18.00 #60
+C2012-08_1.5.2.3,Skipper,
+C2012-08_1.5.2.3,Engineer,3.00 #18
+C2012-08_1.5.2.3,Vessel Pompei,
+C2012-08_1.5.2.4,Laborer,12.00 #60
+C2012-08_1.5.2.4,Testing team,
+C2012-08_1.5.2.5,Laborer,22.00 #60
+C2012-08_1.5.2.5,Skipper,
+C2012-08_1.5.2.5,Vessel Innovator,
+C2012-08_1.5.2.6,Special team,2.00 #2
+C2012-08_1.5.2.7,Laborer,22.00 #60
+C2012-08_1.5.2.7,Skipper,
+C2012-08_1.5.2.7,Engineer,4.00 #18
+C2012-08_1.5.2.7,Vessel Innovator,
+C2012-08_1.5.2.8,Engineer,4.00 #18
+C2012-08_1.5.2.9,Laborer,22.00 #60
+C2012-08_1.5.2.9,Skipper,
+C2012-08_1.5.2.9,Engineer,4.00 #18
+C2012-08_1.5.2.9,Vessel Innovator,
+C2012-08_1.6.1,Laborer,5.00 #60
+C2012-08_1.6.1,Skipper,
+C2012-08_1.6.1,Engineer,3.00 #18
+C2012-08_1.6.1,Vessel Pompei,
+C2012-08_1.6.2.3,Laborer,6.00 #60
+C2012-08_1.6.2.3,Skipper,
+C2012-08_1.6.2.3,Vessel Sternat Spirit,
+C2012-08_1.6.2.4,Laborer,6.00 #60
+C2012-08_1.6.2.4,Skipper,
+C2012-08_1.6.2.4,Vessel Sternat Spirit,
+C2012-08_1.6.2.4,Crane,2.00 #3
+C2012-08_1.6.3.1,Laborer,18.00 #60
+C2012-08_1.6.3.1,Skipper,
+C2012-08_1.6.3.1,Engineer,4.00 #18
+C2012-08_1.6.3.1,Vessel Breughel,
+C2012-08_1.6.3.2,Laborer,18.00 #60
+C2012-08_1.6.3.2,Skipper,
+C2012-08_1.6.3.2,Engineer,4.00 #18
+C2012-08_1.6.3.2,Vessel Breughel,
+C2012-08_1.6.4.2,Laborer,12.00 #60
+C2012-08_1.6.4.2,Welder,8.00 #8
+C2012-08_1.6.4.2,Crane,
+C2012-08_1.6.4.2,Engineer,
+C2012-08_1.6.4.3,Laborer,16.00 #60
+C2012-08_1.6.4.3,Engineer,4.00 #18
+C2012-08_1.6.4.3,Drilling machine,2.00 #2
+C2012-08_1.6.4.4,Laborer,14.00 #60
+C2012-08_1.6.4.4,Engineer,4.00 #18
+C2012-08_1.6.4.4,Pulling machine,
+C2012-08_1.6.4.5,Testing team,
+C2012-08_1.6.4.6,Laborer,13.00 #60
+C2012-08_1.6.4.6,Engineer,4.00 #18
+C2012-08_1.6.4.6,Pulling machine,
+C2012-08_1.6.4.6,Crane,
+C2012-08_1.6.4.7,Disconnecting team,
+C2012-08_1.6.4.8,Testing team,
+C2012-08_1.6.5.1,Laborer,17.00 #60
+C2012-08_1.6.5.1,Skipper,
+C2012-08_1.6.5.1,Engineer,4.00 #18
+C2012-08_1.6.5.1,Vessel Breydel,
+C2012-08_1.6.5.2,Laborer,13.00 #60
+C2012-08_1.6.5.2,Engineer,3.00 #18
+C2012-08_1.6.5.2,Pulling machine,
+C2012-08_1.6.5.3,Disconnecting team,
+C2012-08_1.6.5.4,Laborer,12.00 #60
+C2012-08_1.6.5.4,Skipper,
+C2012-08_1.6.5.4,Engineer,6.00 #18
+C2012-08_1.6.5.4,Vessel Pearl River,
+C2012-08_1.6.5.5,Laborer,20.00 #60
+C2012-08_1.6.5.5,Engineer,6.00 #18
+C2012-08_1.6.5.6,Disconnecting team,
+C2012-08_1.6.5.7,Testing team,
+C2012-08_1.6.6.2,Laborer,5.00 #60
+C2012-08_1.6.6.2,Skipper,
+C2012-08_1.6.6.2,Vessel Pompei,
+C2012-08_1.6.6.3,Laborer,5.00 #60
+C2012-08_1.6.6.3,Skipper,
+C2012-08_1.6.6.3,Vessel Pompei,

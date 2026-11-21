@@ -1,0 +1,4 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2019-13_R1,Organizer,0.0,0.0,10.0,1.0,1.5,4.0
+C2019-13_R2,Beers,1.2,0.0,1.0,0.0,1.0,16.0
+C2019-13_R3,Music Speakers,10.5,0.0,4.0,0.0,1.0,16.0

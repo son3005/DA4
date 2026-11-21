@@ -1,0 +1,11 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2012-17_R1,Concrete Mixer,Renewable,1 CM,0.0,15.0
+C2012-17_R2,Cement Mason,Renewable,2,0.0,45.0
+C2012-17_R3,Carpenter,Renewable,2,0.0,40.0
+C2012-17_R4,Labourer,Renewable,3,0.0,30.0
+C2012-17_R5,Crane,Renewable,1 CR,0.0,125.0
+C2012-17_R6,Painter,Renewable,2,0.0,60.0
+C2012-17_R7,Digger,Renewable,1 DI,0.0,70.0
+C2012-17_R8,Roofer,Renewable,2,0.0,45.0
+C2012-17_R9,Plumber,Renewable,2,0.0,50.0
+C2012-17_R10,Electrician,Renewable,2,0.0,50.0

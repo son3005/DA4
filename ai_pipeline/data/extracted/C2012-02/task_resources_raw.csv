@@ -1,0 +1,96 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,6,Vergaderkeet,Vergaderkeet,1.0,,Equipment
+5,6,Herassen[50.00 #100],Herassen,50.0,100,Equipment
+7,8,Graafkraan + bestuurder,Graafkraan + bestuurder,1.0,,Labour
+7,8,Vrachtwagen,Vrachtwagen,1.0,,Equipment
+7,8,Arbeider,Arbeider,1.0,,Labour
+8,9,Paalboorinstallatie + bestuurder,Paalboorinstallatie + bestuurder,1.0,,Labour
+8,9,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+9,10,Graafkraan + bestuurder,Graafkraan + bestuurder,1.0,,Labour
+9,10,Arbeider[3.00 #20],Arbeider,3.0,20,Labour
+11,12,Pneumatische drilhamer,Pneumatische drilhamer,1.0,,Equipment
+11,12,Arbeider[4.00 #20],Arbeider,4.0,20,Labour
+12,13,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+14,15,Montagekraan + bestuurder,Montagekraan + bestuurder,1.0,,Labour
+14,15,Arbeider[3.00 #20],Arbeider,3.0,20,Labour
+14,15,Hoogtewerker[2.00 #12],Hoogtewerker,2.0,12,Equipment
+15,16,Montagekraan + bestuurder,Montagekraan + bestuurder,1.0,,Labour
+15,16,Arbeider[3.00 #20],Arbeider,3.0,20,Labour
+15,16,Hoogtewerker[2.00 #12],Hoogtewerker,2.0,12,Equipment
+16,17,Montagekraan + bestuurder,Montagekraan + bestuurder,1.0,,Labour
+16,17,Arbeider[3.00 #20],Arbeider,3.0,20,Labour
+16,17,Hoogtewerker[2.00 #12],Hoogtewerker,2.0,12,Equipment
+18,19,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+18,19,Betonpomp + bediener,Betonpomp + bediener,1.0,,Labour
+18,19,Vlindertoestel,Vlindertoestel,1.0,,Equipment
+19,20,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+20,21,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+20,21,Arbeider,Arbeider,1.0,,Labour
+21,22,Graafkraan + bestuurder,Graafkraan + bestuurder,1.0,,Labour
+21,22,Arbeider,Arbeider,1.0,,Labour
+22,23,Arbeider[4.00 #20],Arbeider,4.0,20,Labour
+23,24,Betonpomp + bediener,Betonpomp + bediener,1.0,,Labour
+23,24,Arbeider[4.00 #20],Arbeider,4.0,20,Labour
+23,24,Vlindertoestel[2.00 #2],Vlindertoestel,2.0,2,Equipment
+24,25,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+25,26,Arbeider,Arbeider,1.0,,Labour
+25,26,Metser,Metser,1.0,,Labour
+26,27,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+26,27,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+27,28,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+28,29,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+28,29,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+30,31,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+31,32,Dakwerkers[3.00 #3],Dakwerkers,3.0,3,Labour
+32,33,Dakwerkers[3.00 #3],Dakwerkers,3.0,3,Labour
+33,34,Veiligheidsinstallateur,Veiligheidsinstallateur,1.0,,Labour
+35,36,Staalmonteur[2.00 #4],Staalmonteur,2.0,4,Labour
+36,37,Staalmonteur[4.00 #4],Staalmonteur,4.0,4,Labour
+36,37,Hoogtewerker[2.00 #12],Hoogtewerker,2.0,12,Equipment
+36,37,Montagekraan + bestuurder,Montagekraan + bestuurder,1.0,,Labour
+37,38,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+37,38,Staalmonteur[2.00 #4],Staalmonteur,2.0,4,Labour
+37,38,Hoogtewerker[2.00 #12],Hoogtewerker,2.0,12,Equipment
+38,39,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+38,39,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+38,39,Staalmonteur[2.00 #4],Staalmonteur,2.0,4,Labour
+39,40,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+39,40,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+39,40,Staalmonteur[2.00 #4],Staalmonteur,2.0,4,Labour
+41,42,Elektricien[3.00 #3],Elektricien,3.0,3,Labour
+41,42,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+42,43,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+42,43,Loodgieter[3.00 #5],Loodgieter,3.0,5,Labour
+43,44,Loodgieter[2.00 #5],Loodgieter,2.0,5,Labour
+43,44,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+45,46,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+45,46,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+45,46,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+47,48,Stukadoor,Stukadoor,1.0,,Labour
+47,48,Schilder,Schilder,1.0,,Labour
+47,48,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+48,49,Arbeider[4.00 #20],Arbeider,4.0,20,Labour
+50,51,Arbeider[3.00 #20],Arbeider,3.0,20,Labour
+50,51,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+50,51,Paalboorinstallatie + bestuurder,Paalboorinstallatie + bestuurder,1.0,,Labour
+51,52,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+51,52,Techniekers Nut Mixing Station[3.00 #9],Techniekers Nut Mixing Station,3.0,9,Labour
+51,52,Hoogtewerker[2.00 #12],Hoogtewerker,2.0,12,Equipment
+52,53,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+52,53,Techniekers Nut Mixing Station[3.00 #9],Techniekers Nut Mixing Station,3.0,9,Labour
+53,54,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+53,54,Techniekers Nut Mixing Station[2.00 #9],Techniekers Nut Mixing Station,2.0,9,Labour
+54,55,Verreiker + bestuurder,Verreiker + bestuurder,1.0,,Labour
+54,55,Techniekers Nut Mixing Station[2.00 #9],Techniekers Nut Mixing Station,2.0,9,Labour
+55,56,Techniekers Nut Mixing Station[2.00 #9],Techniekers Nut Mixing Station,2.0,9,Labour
+55,56,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+56,57,Chauffagist[2.00 #2],Chauffagist,2.0,2,Labour
+56,57,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+57,58,Techniekers Nut Mixing Station[2.00 #9],Techniekers Nut Mixing Station,2.0,9,Labour
+57,58,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+58,59,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+58,59,Arbeider[2.00 #20],Arbeider,2.0,20,Labour
+59,60,Technieker Automatisering,Technieker Automatisering,1.0,,Labour
+59,60,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+60,61,Hoogtewerker,Hoogtewerker,1.0,,Equipment
+60,61,Brandtechnicus[2.00 #2],Brandtechnicus,2.0,2,Labour

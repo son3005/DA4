@@ -1,0 +1,9 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2016-42_R1,Engineer,45.0,0.0,2.0,1.0,1.5,4.0
+C2016-42_R2,Electr,32.0,0.0,5.0,1.0,1.5,4.0
+C2016-42_R3,Arb,24.0,0.0,4.0,1.0,1.5,4.0
+C2016-42_R4,Admin,26.0,0.0,2.0,1.0,1.5,4.0
+C2016-42_R5,Aankoop,34.0,0.0,2.0,1.0,1.5,4.0
+C2016-42_R6,Concrete Worker,36.0,0.0,4.0,1.0,1.5,4.0
+C2016-42_R7,Construction Labor,36.0,0.0,20.0,1.0,1.5,4.0
+C2016-42_R8,Engineer,45.0,0.0,5.0,1.0,1.5,4.0

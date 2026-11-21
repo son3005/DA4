@@ -1,0 +1,77 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,Project Coordinator,Project Coordinator,1.0,,Labour
+6,2,Headnurses[65.00 #65],Headnurses,65.0,65,Labour
+6,2,Stretcher-bearer/logisticians[24.00 #24],Stretcher-bearer/logisticians,24.0,24,Labour
+7,3,Project Coordinator,Project Coordinator,1.0,,Labour
+9,4,Project Coordinator,Project Coordinator,1.0,,Labour
+9,4,ICT committee[5.00 #5],ICT committee,5.0,5,Labour
+9,4,Board of directors[7.00 #7],Board of directors,7.0,7,Labour
+10,5,Project Coordinator,Project Coordinator,1.0,,Labour
+12,6,Project Coordinator,Project Coordinator,1.0,,Labour
+12,6,ICT committee,ICT committee,1.0,,Labour
+13,7,Project Coordinator,Project Coordinator,1.0,,Labour
+14,8,Project Coordinator,Project Coordinator,1.0,,Labour
+16,9,Project Coordinator,Project Coordinator,1.0,,Labour
+17,10,Project Coordinator,Project Coordinator,1.0,,Labour
+17,10,Board of directors[7.00 #7],Board of directors,7.0,7,Labour
+17,10,ICT committee,ICT committee,1.0,,Labour
+18,11,Project Coordinator,Project Coordinator,1.0,,Labour
+20,12,Project Coordinator,Project Coordinator,1.0,,Labour
+21,13,Project Coordinator,Project Coordinator,1.0,,Labour
+21,13,Board of directors[7.00 #7],Board of directors,7.0,7,Labour
+21,13,ICT committee[5.00 #5],ICT committee,5.0,5,Labour
+22,14,Project Coordinator,Project Coordinator,1.0,,Labour
+23,15,Project Coordinator,Project Coordinator,1.0,,Labour
+25,16,Project Coordinator,Project Coordinator,1.0,,Labour
+26,17,Project Coordinator,Project Coordinator,1.0,,Labour
+26,17,Board of directors[7.00 #7],Board of directors,7.0,7,Labour
+27,18,Project Coordinator,Project Coordinator,1.0,,Labour
+29,19,Project Coordinator,Project Coordinator,1.0,,Labour
+29,19,Board of directors,Board of directors,1.0,,Labour
+31,20,Project Coordinator,Project Coordinator,1.0,,Labour
+31,20,ICT committee[5.00 #5],ICT committee,5.0,5,Labour
+32,21,Project Coordinator,Project Coordinator,1.0,,Labour
+34,22,Project Coordinator,Project Coordinator,1.0,,Labour
+35,23,Project Coordinator,Project Coordinator,1.0,,Labour
+35,23,Board of directors[7.00 #7],Board of directors,7.0,7,Labour
+36,24,Project Coordinator,Project Coordinator,1.0,,Labour
+36,24,ICT committee[5.00 #5],ICT committee,5.0,5,Labour
+37,25,Project Coordinator,Project Coordinator,1.0,,Labour
+39,26,Project Coordinator,Project Coordinator,1.0,,Labour
+39,26,Board of directors,Board of directors,1.0,,Labour
+41,27,Project Coordinator,Project Coordinator,1.0,,Labour
+41,27,Board of directors[7.00 #7],Board of directors,7.0,7,Labour
+41,27,ICT committee[5.00 #5],ICT committee,5.0,5,Labour
+42,28,Project Coordinator,Project Coordinator,1.0,,Labour
+42,28,Stretcher-bearer/logisticians[24.00 #24],Stretcher-bearer/logisticians,24.0,24,Labour
+42,28,Headnurses[65.00 #65],Headnurses,65.0,65,Labour
+44,29,ICT committee[2.00 #5],ICT committee,2.0,5,Labour
+45,30,ICT committee[2.00 #5],ICT committee,2.0,5,Labour
+47,31,Project Coordinator,Project Coordinator,1.0,,Labour
+48,32,Project Coordinator,Project Coordinator,1.0,,Labour
+49,33,Project Coordinator,Project Coordinator,1.0,,Labour
+51,34,Project Coordinator,Project Coordinator,1.0,,Labour
+51,34,Stretcher-bearer/logisticians[24.00 #24],Stretcher-bearer/logisticians,24.0,24,Labour
+52,35,Project Coordinator,Project Coordinator,1.0,,Labour
+52,35,ICT committee,ICT committee,1.0,,Labour
+54,36,Project Coordinator,Project Coordinator,1.0,,Labour
+55,37,Project Coordinator,Project Coordinator,1.0,,Labour
+57,38,Project Coordinator,Project Coordinator,1.0,,Labour
+57,38,Stretcher-bearer/logisticians[12.00 #24],Stretcher-bearer/logisticians,12.0,24,Labour
+58,39,Project Coordinator,Project Coordinator,1.0,,Labour
+58,39,Stretcher-bearer/logisticians[12.00 #24],Stretcher-bearer/logisticians,12.0,24,Labour
+59,40,Project Coordinator,Project Coordinator,1.0,,Labour
+59,40,Headnurses[17.00 #65],Headnurses,17.0,65,Labour
+60,41,Project Coordinator,Project Coordinator,1.0,,Labour
+60,41,Headnurses[16.00 #65],Headnurses,16.0,65,Labour
+61,42,Project Coordinator,Project Coordinator,1.0,,Labour
+61,42,Headnurses[16.00 #65],Headnurses,16.0,65,Labour
+62,43,Project Coordinator,Project Coordinator,1.0,,Labour
+62,43,Headnurses[16.00 #65],Headnurses,16.0,65,Labour
+64,44,Project Coordinator,Project Coordinator,1.0,,Labour
+65,45,ICT committee[5.00 #5],ICT committee,5.0,5,Labour
+69,47,Project Coordinator,Project Coordinator,1.0,,Labour
+69,47,Board of directors[7.00 #7],Board of directors,7.0,7,Labour
+70,48,Project Coordinator,Project Coordinator,1.0,,Labour
+70,48,Headnurses[65.00 #65],Headnurses,65.0,65,Labour
+71,49,Project Coordinator,Project Coordinator,1.0,,Labour

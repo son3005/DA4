@@ -1,0 +1,22 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,Employee I,Employee I,1.0,,Labour
+7,27,Employee J,Employee J,1.0,,Labour
+9,2,Employee B,Employee B,1.0,,Labour
+10,3,Employee C,Employee C,1.0,,Labour
+11,4,Employee A,Employee A,1.0,,Labour
+14,5,Employee G,Employee G,1.0,,Labour
+15,6,Employee A,Employee A,1.0,,Labour
+16,7,Employee E,Employee E,1.0,,Labour
+17,8,Employee H,Employee H,1.0,,Labour
+20,10,Employee E,Employee E,1.0,,Labour
+21,12,Employee F,Employee F,1.0,,Labour
+22,13,Employee F,Employee F,1.0,,Labour
+23,14,Employee F,Employee F,1.0,,Labour
+25,15,Employee E,Employee E,1.0,,Labour
+26,16,Employee F,Employee F,1.0,,Labour
+29,18,Employee K,Employee K,1.0,,Labour
+30,37,Employee K,Employee K,1.0,,Labour
+32,20,Employee K,Employee K,1.0,,Labour
+33,38,Employee L,Employee L,1.0,,Labour
+40,25,Employee A,Employee A,1.0,,Labour
+41,26,Employee F,Employee F,1.0,,Labour

@@ -1,0 +1,27 @@
+task_id,resource_name,quantity
+C2011-04_1.1,werkkracht,0.83 #1
+C2011-04_1.1,kraan,0.25 #1
+C2011-04_1.2,werkkracht,
+C2011-04_1.2,kraan,0.25 #1
+C2011-04_1.3,werkkracht,0.50 #1
+C2011-04_1.3,kraan,0.75 #1
+C2011-04_1.4,werkkracht,0.83 #1
+C2011-04_1.4,kraan,0.50 #1
+C2011-04_1.5,werkkracht,0.83 #1
+C2011-04_1.5,kraan,0.50 #1
+C2011-04_1.6,werkkracht,0.50 #1
+C2011-04_1.6,kraan,0.25 #1
+C2011-04_1.7,werkkracht,0.50 #1
+C2011-04_1.8,werkkracht,0.33 #1
+C2011-04_1.9,werkkracht,0.50 #1
+C2011-04_1.9,kraan,0.75 #1
+C2011-04_1.10,werkkracht,0.50 #1
+C2011-04_1.11,werkkracht,0.50 #1
+C2011-04_1.12,werkkracht,0.50 #1
+C2011-04_1.13,werkkracht,0.83 #1
+C2011-04_1.14,werkkracht,0.50 #1
+C2011-04_1.15,werkkracht,0.50 #1
+C2011-04_1.16,werkkracht,0.50 #1
+C2011-04_1.17,werkkracht,0.33 #1
+C2011-04_1.18,werkkracht,
+C2011-04_1.18,kraan,0.50 #1

@@ -1,0 +1,9 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2011-09_R1,Programmers,Renewable,3 Programmers,0.0,17.0
+C2011-09_R2,IT Manager,Renewable,1 IT Manager,0.0,29.0
+C2011-09_R3,Database administrator,Renewable,1 Database administrator,0.0,19.0
+C2011-09_R4,Analyst programmer,Renewable,1 Analyst programmer,0.0,19.0
+C2011-09_R5,Secretary,Renewable,1 Secretary,0.0,11.0
+C2011-09_R6,Marketing manager,Renewable,1 Marketing manager,0.0,30.0
+C2011-09_R7,Sales representatives,Renewable,2 Sales representatives,0.0,15.0
+C2011-09_R8,Technicians,Renewable,3 Technicians,0.0,13.0

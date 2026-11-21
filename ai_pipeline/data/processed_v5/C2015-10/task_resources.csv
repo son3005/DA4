@@ -1,0 +1,16 @@
+task_id,resource_name,quantity,resource_id
+C2015-10_1.1.1,Employee A,1.0,C2015-10_R1
+C2015-10_1.2.1,Employee B,1.0,C2015-10_R2
+C2015-10_1.2.2,Employee C,1.0,C2015-10_R3
+C2015-10_1.2.3,Employee D,1.0,C2015-10_R4
+C2015-10_1.2.4,Employee F,1.0,C2015-10_R6
+C2015-10_1.2.5,Employee G,1.0,C2015-10_R7
+C2015-10_1.3.1,Employee B,1.0,C2015-10_R2
+C2015-10_1.3.2,Employee I,1.0,C2015-10_R9
+C2015-10_1.3.3,Employee J,1.0,C2015-10_R10
+C2015-10_1.3.4,Employee G,1.0,C2015-10_R7
+C2015-10_1.4.1,Employee G,1.0,C2015-10_R7
+C2015-10_1.4.2,Employee B,1.0,C2015-10_R2
+C2015-10_1.4.3,Employee C,1.0,C2015-10_R3
+C2015-10_1.4.4,Employee F,1.0,C2015-10_R6
+C2015-10_1.5.1,Employee B,1.0,C2015-10_R2

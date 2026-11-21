@@ -1,0 +1,19 @@
+{
+  "project_id": "C2014-03",
+  "n_tasks": 112,
+  "n_resources": 1,
+  "n_logic": 97,
+  "n_task_resources": 112,
+  "total_cost": 43170.15,
+  "s_p": 1620.0000000000034,
+  "median_duration": 40.0,
+  "bucket": "L",
+  "hours_per_day": 8.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 0,
+  "removed_orphan_edges": 0,
+  "removed_cycle_edges": 0,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

@@ -1,0 +1,17 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2015-23_R1,Employee A,Renewable,1,0.0,90.0
+C2015-23_R2,Employee B,Renewable,1,0.0,75.0
+C2015-23_R3,Employee C,Renewable,1,0.0,75.0
+C2015-23_R4,Employee D,Renewable,1,0.0,75.0
+C2015-23_R5,Employee E,Renewable,1,0.0,75.0
+C2015-23_R6,Employee F,Renewable,1,0.0,75.0
+C2015-23_R7,Employee G,Renewable,1,0.0,75.0
+C2015-23_R8,Employee H,Renewable,1,0.0,75.0
+C2015-23_R9,Employee I,Renewable,1,0.0,75.0
+C2015-23_R10,Employee J,Renewable,1,0.0,75.0
+C2015-23_R11,Employee K,Renewable,1,0.0,75.0
+C2015-23_R12,Employee L,Renewable,1,0.0,75.0
+C2015-23_R13,Employee M,Renewable,1,0.0,75.0
+C2015-23_R14,Employee N,Renewable,1,0.0,75.0
+C2015-23_R15,Employee O,Renewable,1,0.0,75.0
+C2015-23_R16,Employee P,Renewable,1,0.0,75.0

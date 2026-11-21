@@ -1,0 +1,4 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Project Manager,renewable,1,0,100,,
+4,2,technicien,renewable,4,0,100,,
+5,3,engineer,renewable,2,0,100,,

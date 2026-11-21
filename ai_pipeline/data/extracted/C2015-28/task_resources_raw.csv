@@ -1,0 +1,22 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,developer,developer,1.0,,Labour
+6,2,project manager,project manager,1.0,,Labour
+8,3,senior consultant,senior consultant,1.0,,Labour
+9,4,senior consultant,senior consultant,1.0,,Labour
+10,5,senior consultant,senior consultant,1.0,,Labour
+13,7,senior developer,senior developer,1.0,,Labour
+15,8,developer,developer,1.0,,Labour
+15,8,extra developer,extra developer,1.0,,Labour
+17,9,developer,developer,1.0,,Labour
+18,10,developer,developer,1.0,,Labour
+19,11,developer,developer,1.0,,Labour
+20,12,developer,developer,1.0,,Labour
+22,14,senior developer,senior developer,1.0,,Labour
+26,17,senior developer,senior developer,1.0,,Labour
+27,18,developer,developer,1.0,,Labour
+28,19,developer,developer,1.0,,Labour
+31,21,developer,developer,1.0,,Labour
+32,22,senior developer,senior developer,1.0,,Labour
+34,24,senior developer,senior developer,1.0,,Labour
+35,25,senior developer,senior developer,1.0,,Labour
+36,26,developer,developer,1.0,,Labour

@@ -1,0 +1,44 @@
+task_id,resource_name,quantity
+C2019-21_1.1.1,Engineers,2.00 #8
+C2019-21_1.2.1,Engineers,2.00 #8
+C2019-21_1.2.2,Engineers,4.00 #8
+C2019-21_1.2.3,Engineers,3.00 #8
+C2019-21_1.2.4,Engineers,2.00 #8
+C2019-21_1.2.5,Engineers,2.00 #8
+C2019-21_1.2.5,Workers,10.00 #58
+C2019-21_1.2.6,Engineers,
+C2019-21_1.3,Engineers,3.00 #8
+C2019-21_1.4.1,Purchasepeople,
+C2019-21_1.4.2,Purchasepeople,
+C2019-21_1.4.3,Purchasepeople,
+C2019-21_1.4.4,Purchasepeople,
+C2019-21_1.4.5,Purchasepeople,
+C2019-21_1.4.6,Purchasepeople,
+C2019-21_1.4.7,Purchasepeople,
+C2019-21_1.4.8,Purchasepeople,
+C2019-21_1.5,Workers,15.00 #58
+C2019-21_1.6.1,Engineers,2.00 #8
+C2019-21_1.6.1,Workers,25.00 #58
+C2019-21_1.6.2,Engineers,4.00 #8
+C2019-21_1.6.2,Workers,35.00 #58
+C2019-21_1.6.3,Workers,5.00 #58
+C2019-21_1.6.4,Workers,5.00 #58
+C2019-21_1.6.5,Engineers,
+C2019-21_1.6.5,Workers,7.00 #58
+C2019-21_1.6.6,Engineers,2.00 #8
+C2019-21_1.6.6,Workers,13.00 #58
+C2019-21_1.6.7,Workers,15.00 #58
+C2019-21_1.6.8,Engineers,
+C2019-21_1.6.8,Workers,15.00 #58
+C2019-21_1.7,Engineers,5.00 #8
+C2019-21_1.7,Workers,15.00 #58
+C2019-21_1.8.1,Engineers,5.00 #8
+C2019-21_1.8.1,Workers,42.00 #58
+C2019-21_1.9.1,Engineers,2.00 #8
+C2019-21_1.9.1,Workers,10.00 #58
+C2019-21_1.9.2,Engineers,2.00 #8
+C2019-21_1.9.2,Workers,10.00 #58
+C2019-21_1.9.3,Engineers,3.00 #8
+C2019-21_1.9.3,Workers,12.00 #58
+C2019-21_1.10,Engineers,
+C2019-21_1.10,Workers,22.00 #58

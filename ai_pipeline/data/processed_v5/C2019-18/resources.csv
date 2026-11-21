@@ -1,0 +1,7 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2019-18_R1,Personnel,Renewable,6 persons,0.0,39.43,6.0
+C2019-18_R2,Pile machine,Renewable,2 Pile M,0.0,613.37,2.0
+C2019-18_R3,Excavator,Renewable,1 Ex,0.0,210.4,1.0
+C2019-18_R4,Cranes,Renewable,3 Cranes,0.0,412.8,3.0
+C2019-18_R5,Scissor Lift,Renewable,3 Lifts,0.0,96.12,3.0
+C2019-18_R6,Ext. personnel,Renewable,25 Persons,0.0,71.12,25.0

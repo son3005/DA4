@@ -1,0 +1,182 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+11,9,KRAAN,KRAAN,1.0,,Equipment
+12,10,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+13,11,KRAAN,KRAAN,1.0,,Equipment
+14,12,KRAAN,KRAAN,1.0,,Equipment
+18,16,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+19,17,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+19,17,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+20,18,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+20,18,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+21,19,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+21,19,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+22,20,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+22,20,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+23,21,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+23,21,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+24,22,KRAAN,KRAAN,1.0,,Equipment
+24,22,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+25,23,KRAAN,KRAAN,1.0,,Equipment
+25,23,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+26,24,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+26,24,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+28,26,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+29,27,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+30,28,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+31,29,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+31,29,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+32,30,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+32,30,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+33,31,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+33,31,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+34,32,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+34,32,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+35,33,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+35,33,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+36,34,KRAAN,KRAAN,1.0,,Equipment
+36,34,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+37,35,KRAAN,KRAAN,1.0,,Equipment
+37,35,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+38,36,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+38,36,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+40,38,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+41,39,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+42,40,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+43,41,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+43,41,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+44,42,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+44,42,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+45,43,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+45,43,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+46,44,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+46,44,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+47,45,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+47,45,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+48,46,KRAAN,KRAAN,1.0,,Equipment
+48,46,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+49,47,KRAAN,KRAAN,1.0,,Equipment
+49,47,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+50,48,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+50,48,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+52,50,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+53,51,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+54,52,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+55,53,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+55,53,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+56,54,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+56,54,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+57,55,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+57,55,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+58,56,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+58,56,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+59,57,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+59,57,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+60,58,KRAAN,KRAAN,1.0,,Equipment
+60,58,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+61,59,KRAAN,KRAAN,1.0,,Equipment
+61,59,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+62,60,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+62,60,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+64,62,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+65,63,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+66,64,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+67,65,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+67,65,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+68,66,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+68,66,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+69,67,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+69,67,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+70,68,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+70,68,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+71,69,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+71,69,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+72,70,KRAAN,KRAAN,1.0,,Equipment
+72,70,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+73,71,KRAAN,KRAAN,1.0,,Equipment
+73,71,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+74,72,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+74,72,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+75,73,KRAAN[0.20 #2],KRAAN,0.2,2,Equipment
+75,73,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+76,74,KRAAN[0.05 #2],KRAAN,0.05,2,Equipment
+76,74,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+81,79,KRAAN,KRAAN,1.0,,Equipment
+82,80,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+83,81,KRAAN,KRAAN,1.0,,Equipment
+84,82,KRAAN,KRAAN,1.0,,Equipment
+88,86,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+89,87,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+89,87,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+90,88,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+90,88,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+91,89,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+91,89,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+92,90,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+92,90,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+93,91,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+93,91,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+94,92,KRAAN,KRAAN,1.0,,Equipment
+94,92,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+95,93,KRAAN,KRAAN,1.0,,Equipment
+95,93,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+96,94,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+96,94,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+98,96,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+99,97,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+100,98,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+101,99,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+101,99,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+102,100,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+102,100,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+103,101,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+103,101,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+104,102,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+104,102,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+105,103,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+105,103,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+106,104,KRAAN,KRAAN,1.0,,Equipment
+106,104,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+107,105,KRAAN,KRAAN,1.0,,Equipment
+107,105,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+108,106,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+108,106,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+110,108,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+111,109,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+112,110,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+113,111,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+113,111,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+114,112,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+114,112,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+115,113,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+115,113,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+116,114,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+116,114,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+117,115,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+117,115,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+118,116,KRAAN,KRAAN,1.0,,Equipment
+118,116,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+119,117,KRAAN,KRAAN,1.0,,Equipment
+119,117,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+120,118,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+120,118,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+122,120,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+123,121,Arbeiders[2.00 #8],Arbeiders,2.0,8,Labour
+124,122,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+125,123,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+125,123,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+126,124,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+126,124,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+127,125,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+127,125,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+128,126,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+128,126,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+129,127,KRAAN[0.50 #2],KRAAN,0.5,2,Equipment
+129,127,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+130,128,KRAAN,KRAAN,1.0,,Equipment
+130,128,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+131,129,KRAAN,KRAAN,1.0,,Equipment
+131,129,Arbeiders[4.00 #8],Arbeiders,4.0,8,Labour
+132,130,KRAAN[0.10 #2],KRAAN,0.1,2,Equipment
+132,130,Arbeiders[5.00 #8],Arbeiders,5.0,8,Labour
+133,131,KRAAN[0.20 #2],KRAAN,0.2,2,Equipment
+134,132,KRAAN[0.05 #2],KRAAN,0.05,2,Equipment

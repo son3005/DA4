@@ -1,0 +1,4 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Chief Engineering Officer before,renewable,1,0,500,,
+4,2,Software developers,renewable,2,0,500,,
+5,3,Chief Engineering Officer after,renewable,1,0,500,,

@@ -1,0 +1,103 @@
+task_id,resource_name,quantity
+C2012-05_1.1,Compressors,4.00 #20
+C2012-05_1.1,Generators,16.00 #25
+C2012-05_1.2,Generators,5.00 #25
+C2012-05_1.2,Dump Scows,
+C2012-05_1.3,Barge Mounted 100 ton Crane,2.00 #8
+C2012-05_1.3,Compressors,10.00 #20
+C2012-05_1.3,Generators,15.00 #25
+C2012-05_1.3,Rock Socket Drilling Rig,2.00 #4
+C2012-05_1.3,Tug Boats,2.00 #18
+C2012-05_1.3,Hopper Scows,12.00 #40
+C2012-05_1.3,Dump Scows,
+C2012-05_1.3,Concrete Pumping Barges,4.00 #6
+C2012-05_1.4,Tug Boats,4.00 #18
+C2012-05_1.4,Dredges,2.00 #2
+C2012-05_1.4,Dump Scows,4.00 #6
+C2012-05_1.5,Tug Boats,4.00 #18
+C2012-05_1.5,Dredges,2.00 #2
+C2012-05_1.5,Dump Scows,4.00 #6
+C2012-05_1.6,Tug Boats,4.00 #18
+C2012-05_1.6,Dredges,2.00 #2
+C2012-05_1.6,Dump Scows,4.00 #6
+C2012-05_1.7,Tug Boats,8.00 #18
+C2012-05_1.7,Hopper Scows,12.00 #40
+C2012-05_1.7,Pile Delivery Barges,6.00 #8
+C2012-05_1.8,Barge Mounted 500 ton Crane,
+C2012-05_1.8,Barge Mounted 100 ton Crane,3.00 #8
+C2012-05_1.8,Pile Vibratory Hammer,4.00 #4
+C2012-05_1.8,Generators,10.00 #25
+C2012-05_1.8,Tug Boats,2.00 #18
+C2012-05_1.8,Hopper Scows,20.00 #40
+C2012-05_1.8,Jacking T Cranes (pylons),2.00 #10
+C2012-05_1.8,Temporary Cable Stayed Pylon,6.00 #8
+C2012-05_1.9,Sheetpile Vibratory Hammer,2.00 #3
+C2012-05_1.9,Compressors,15.00 #20
+C2012-05_1.9,Generators,15.00 #25
+C2012-05_1.9,Water Pumps,20.00 #25
+C2012-05_1.9,Rock Socket Drilling Rig,2.00 #4
+C2012-05_1.9,Tug Boats,4.00 #18
+C2012-05_1.9,Hopper Scows,8.00 #40
+C2012-05_1.9,Dump Scows,
+C2012-05_1.9,Concrete Pumping Barges,5.00 #6
+C2012-05_1.10,Sheetpile Vibratory Hammer,2.00 #3
+C2012-05_1.10,Compressors,15.00 #20
+C2012-05_1.10,Generators,15.00 #25
+C2012-05_1.10,Water Pumps,20.00 #25
+C2012-05_1.10,Rock Socket Drilling Rig,2.00 #4
+C2012-05_1.10,Tug Boats,4.00 #18
+C2012-05_1.10,Hopper Scows,8.00 #40
+C2012-05_1.10,Dump Scows,
+C2012-05_1.10,Concrete Pumping Barges,5.00 #6
+C2012-05_1.11,Barge Mounted 100 ton Crane,2.00 #8
+C2012-05_1.11,Pile Vibratory Hammer,2.00 #4
+C2012-05_1.11,Generators,10.00 #25
+C2012-05_1.11,Water Pumps,5.00 #25
+C2012-05_1.11,Tug Boats,4.00 #18
+C2012-05_1.11,Hopper Scows,12.00 #40
+C2012-05_1.11,Dump Scows,
+C2012-05_1.11,Pile Delivery Barges,2.00 #8
+C2012-05_1.11,Truss Delivery Barges,2.00 #2
+C2012-05_1.11,Truss Lifting Winches,
+C2012-05_1.11,Jacking T Cranes (pylons),
+C2012-05_1.11,Temporary Cable Stayed Pylon,2.00 #8
+C2012-05_1.12,Barge Mounted 100 ton Crane,2.00 #8
+C2012-05_1.12,Pile Vibratory Hammer,2.00 #4
+C2012-05_1.12,Generators,10.00 #25
+C2012-05_1.12,Water Pumps,5.00 #25
+C2012-05_1.12,Tug Boats,4.00 #18
+C2012-05_1.12,Hopper Scows,12.00 #40
+C2012-05_1.12,Dump Scows,
+C2012-05_1.12,Pile Delivery Barges,2.00 #8
+C2012-05_1.12,Truss Delivery Barges,2.00 #2
+C2012-05_1.12,Truss Lifting Winches,
+C2012-05_1.12,Jacking T Cranes (pylons),
+C2012-05_1.12,Temporary Cable Stayed Pylon,2.00 #8
+C2012-05_1.13,Sheetpile Vibratory Hammer,
+C2012-05_1.13,Barge Mounted 100 ton Crane,
+C2012-05_1.13,Compressors,15.00 #20
+C2012-05_1.13,Generators,15.00 #25
+C2012-05_1.13,Water Pumps,15.00 #25
+C2012-05_1.13,Tug Boats,2.00 #18
+C2012-05_1.13,Hopper Scows,10.00 #40
+C2012-05_1.13,Dump Scows,2.00 #6
+C2012-05_1.13,Concrete Pumping Barges,2.00 #6
+C2012-05_1.14,Compressors,5.00 #20
+C2012-05_1.14,Generators,10.00 #25
+C2012-05_1.14,Dump Scows,2.00 #6
+C2012-05_1.15,Generators,5.00 #25
+C2012-05_1.15,Water Pumps,5.00 #25
+C2012-05_1.16,Sheetpile Vibratory Hammer,
+C2012-05_1.16,Barge Mounted 100 ton Crane,
+C2012-05_1.16,Compressors,15.00 #20
+C2012-05_1.16,Generators,15.00 #25
+C2012-05_1.16,Water Pumps,15.00 #25
+C2012-05_1.16,Tug Boats,2.00 #18
+C2012-05_1.16,Hopper Scows,10.00 #40
+C2012-05_1.16,Dump Scows,
+C2012-05_1.16,Concrete Pumping Barges,2.00 #6
+C2012-05_1.17,Compressors,5.00 #20
+C2012-05_1.17,Generators,10.00 #25
+C2012-05_1.17,Dump Scows,2.00 #6
+C2012-05_1.18,Generators,5.00 #25
+C2012-05_1.18,Water Pumps,5.00 #25

@@ -1,0 +1,25 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2012-02_R1,Herassen,0.0,0.0,100.0,0.0,1.0,16.0
+C2012-02_R2,Vergaderkeet,0.0,0.0,1.0,0.0,1.0,16.0
+C2012-02_R3,Graafkraan + bestuurder,150.0,0.0,1.0,1.0,1.5,4.0
+C2012-02_R4,Vrachtwagen,150.0,0.0,1.0,0.0,1.0,16.0
+C2012-02_R5,Paalboorinstallatie + bestuurder,350.0,0.0,1.0,1.0,1.5,4.0
+C2012-02_R6,Arbeider,40.0,0.0,20.0,1.0,1.5,4.0
+C2012-02_R7,Montagekraan + bestuurder,250.0,0.0,1.0,1.0,1.5,4.0
+C2012-02_R8,Betonpomp + bediener,75.0,0.0,1.0,1.0,1.5,4.0
+C2012-02_R9,Vlindertoestel,10.0,0.0,2.0,0.0,1.0,16.0
+C2012-02_R10,Metser,40.0,0.0,1.0,1.0,1.5,4.0
+C2012-02_R11,Hoogtewerker,40.0,0.0,12.0,0.0,1.0,16.0
+C2012-02_R12,Verreiker + bestuurder,150.0,0.0,4.0,1.0,1.5,4.0
+C2012-02_R13,Dakwerkers,40.0,0.0,3.0,1.0,1.5,4.0
+C2012-02_R14,Veiligheidsinstallateur,60.0,0.0,1.0,1.0,1.5,4.0
+C2012-02_R15,Staalmonteur,40.0,0.0,4.0,1.0,1.5,4.0
+C2012-02_R16,Elektricien,40.0,0.0,3.0,1.0,1.5,4.0
+C2012-02_R17,Stukadoor,40.0,0.0,1.0,1.0,1.5,4.0
+C2012-02_R18,Schilder,40.0,0.0,1.0,1.0,1.5,4.0
+C2012-02_R19,Loodgieter,40.0,0.0,5.0,1.0,1.5,4.0
+C2012-02_R20,Techniekers Nut Mixing Station,40.0,0.0,9.0,1.0,1.5,4.0
+C2012-02_R21,Technieker Automatisering,40.0,0.0,2.0,1.0,1.5,4.0
+C2012-02_R22,Brandtechnicus,40.0,0.0,2.0,1.0,1.5,4.0
+C2012-02_R23,Pneumatische drilhamer,15.0,0.0,2.0,0.0,1.0,16.0
+C2012-02_R24,Chauffagist,40.0,0.0,2.0,1.0,1.5,4.0

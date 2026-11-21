@@ -1,0 +1,16 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2011-06_R1,Previous Exposition Commission,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R2,Core Staff,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R3,Main Officer,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R4,Conference Supervisor,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R5,Catalogue Supervisor,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R6,Catering Supervisor,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R7,Finance Manager,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R8,Translator,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R9,Layouter,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R10,Exhibition Company,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R11,Public Relations,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R12,Treasurer,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R13,Webmaster,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R14,Printing Company,0.0,0.0,1.0,1.0,1.5,4.0
+C2011-06_R15,Bar Supervisor,0.0,0.0,1.0,1.0,1.5,4.0

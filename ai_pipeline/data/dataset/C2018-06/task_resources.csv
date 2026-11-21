@@ -1,0 +1,18 @@
+task_id,resource_name,quantity
+C2018-06_1.1,Resource1,3.00 #5
+C2018-06_1.2,Resource1,5.00 #5
+C2018-06_1.3,Resource1,5.00 #5
+C2018-06_1.4,Resource 2,2.00 #4
+C2018-06_1.5,Resource 2,2.00 #4
+C2018-06_1.6,Resource 2,2.00 #4
+C2018-06_1.7,Resource 2,2.00 #4
+C2018-06_1.8,Resource 2,3.00 #4
+C2018-06_1.9,Resource 2,2.00 #4
+C2018-06_1.10,Resource 2,2.00 #4
+C2018-06_1.11,Resource 2,
+C2018-06_1.12,Resource 2,2.00 #4
+C2018-06_1.13,Resource 2,2.00 #4
+C2018-06_1.14,Resource 2,2.00 #4
+C2018-06_1.15,Resource 2,
+C2018-06_1.16,Resource 2,
+C2018-06_1.16,Resource1,

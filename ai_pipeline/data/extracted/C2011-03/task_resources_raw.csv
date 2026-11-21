@@ -1,0 +1,23 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Full-Time[2.00 #2],Full-Time,2.0,2,Labour
+5,2,Employees[2.00 #3],Employees,2.0,3,Labour
+6,3,Employees,Employees,1.0,,Labour
+7,4,Employees,Employees,1.0,,Labour
+8,5,Employees,Employees,1.0,,Labour
+9,6,Employees,Employees,1.0,,Labour
+10,7,Employees[2.00 #3],Employees,2.0,3,Labour
+11,8,Employees,Employees,1.0,,Labour
+12,9,Employees[2.00 #3],Employees,2.0,3,Labour
+13,10,Employees[2.00 #3],Employees,2.0,3,Labour
+14,11,Employees,Employees,1.0,,Labour
+15,12,Employees,Employees,1.0,,Labour
+16,13,Employees,Employees,1.0,,Labour
+17,14,Employees,Employees,1.0,,Labour
+18,15,Employees,Employees,1.0,,Labour
+19,16,Employees,Employees,1.0,,Labour
+20,17,Employees[2.00 #3],Employees,2.0,3,Labour
+21,18,Employees,Employees,1.0,,Labour
+22,19,Employees,Employees,1.0,,Labour
+23,20,Employees,Employees,1.0,,Labour
+24,22,Employees,Employees,1.0,,Labour
+25,21,Full-Time[2.00 #2],Full-Time,2.0,2,Labour

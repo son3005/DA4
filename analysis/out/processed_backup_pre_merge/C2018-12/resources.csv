@@ -1,0 +1,3 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2018-12_R1,Engineer,200.0,200.0,4.0,1.0,1.5,4.0
+C2018-12_R2,Operator,150.0,150.0,3.0,1.0,1.5,4.0

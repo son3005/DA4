@@ -1,0 +1,9 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2012-14_R1,Manpower,40.0,0.0,100.0,1.0,1.5,4.0
+C2012-14_R2,Electric engineer designer,80.0,0.0,2.0,1.0,1.5,4.0
+C2012-14_R3,Crane,60.0,0.0,4.0,0.0,1.0,16.0
+C2012-14_R4,Truck driver,60.0,0.0,4.0,1.0,1.5,4.0
+C2012-14_R5,Electrician,70.0,0.0,10.0,1.0,1.5,4.0
+C2012-14_R6,Road workers,60.0,0.0,20.0,1.0,1.5,4.0
+C2012-14_R7,Construction Engineer,100.0,0.0,4.0,1.0,1.5,4.0
+C2012-14_R8,Tunnel drill,0.0,0.0,1.0,0.0,1.0,16.0

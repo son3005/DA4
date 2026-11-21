@@ -1,0 +1,34 @@
+task_id,resource_name,quantity
+C2017-06_1.1.1,Consultant,
+C2017-06_1.2.1,Consultant,
+C2017-06_1.2.1,Engineers,
+C2017-06_1.2.2,Consultant,
+C2017-06_1.2.2,Engineers,
+C2017-06_1.2.3,Engineers,
+C2017-06_1.2.4,Consultant,
+C2017-06_1.2.4,Engineers,
+C2017-06_1.2.5,Consultant,
+C2017-06_1.2.5,Engineers,
+C2017-06_1.3.1,Consultant,
+C2017-06_1.3.2,Consultant,
+C2017-06_1.3.3,Consultant,
+C2017-06_1.4.1,Engineers,
+C2017-06_1.4.1,Workers,
+C2017-06_1.4.2,Engineers,
+C2017-06_1.4.2,Workers,0.40 #1
+C2017-06_1.4.3,Engineers,
+C2017-06_1.4.3,Workers,0.40 #1
+C2017-06_1.4.4,Workers,0.20 #1
+C2017-06_1.4.4,Consultant,
+C2017-06_1.5.1,Workers,0.20 #1
+C2017-06_1.5.1,The Graduates,
+C2017-06_1.5.2,Workers,0.60 #1
+C2017-06_1.5.3,Workers,0.40 #1
+C2017-06_1.5.3,The Graduates,
+C2017-06_1.6.1,Consultant,
+C2017-06_1.6.1,Workers,0.40 #1
+C2017-06_1.6.2,Engineers,
+C2017-06_1.6.2,Workers,0.60 #1
+C2017-06_1.6.3,Workers,
+C2017-06_1.6.4,Workers,
+C2017-06_1.6.4,The Graduates,

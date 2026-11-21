@@ -1,0 +1,213 @@
+task_id,resource_name,quantity
+C2012-04_1.1.1,Labourers,2.00 #10
+C2012-04_1.1.1,Truck IVECO Trakker,
+C2012-04_1.1.2,Labourers,4.00 #10
+C2012-04_1.1.2,Truck IVECO Trakker,3.00 #6
+C2012-04_1.1.2,Wheel Loader,
+C2012-04_1.1.3,Labourers,3.00 #10
+C2012-04_1.1.3,Bulldozer D8T,
+C2012-04_1.1.3,Wheel Loader,
+C2012-04_1.1.3,Truck IVECO Trakker,
+C2012-04_1.1.4,Labourers,2.00 #10
+C2012-04_1.1.4,Truck IVECO Trakker,
+C2012-04_1.1.4,Crane,
+C2012-04_1.1.5,Labourers,3.00 #10
+C2012-04_1.1.5,Truck IVECO Trakker,
+C2012-04_1.1.6,Labourers,2.00 #10
+C2012-04_1.1.6,Truck IVECO Trakker,
+C2012-04_1.1.7,Labourers,7.00 #10
+C2012-04_1.1.7,Truck IVECO Trakker,5.00 #6
+C2012-04_1.1.7,Wheel Loader,2.00 #2
+C2012-04_1.1.7,Sheepfoot rolles,
+C2012-04_1.1.7,Concrete Mixer Truck,
+C2012-04_1.2.1,Labourers,4.00 #10
+C2012-04_1.2.1,Truck IVECO Trakker,2.00 #6
+C2012-04_1.2.1,Crawler Excavator,
+C2012-04_1.2.1,Paler,
+C2012-04_1.2.2,Labourers,3.00 #10
+C2012-04_1.2.2,Truck IVECO Trakker,
+C2012-04_1.2.2,Bulldozer D8T,
+C2012-04_1.2.2,Wheel Loader,
+C2012-04_1.2.3.1,Labourers,3.00 #10
+C2012-04_1.2.3.1,Truck IVECO Trakker,
+C2012-04_1.2.3.1,Crane,
+C2012-04_1.2.3.2.1,Labourers,4.00 #10
+C2012-04_1.2.3.2.1,Truck IVECO Trakker,
+C2012-04_1.2.3.2.1,Concrete Mixer Truck,
+C2012-04_1.2.3.2.1,Crane,
+C2012-04_1.2.4.1,Labourers,10.00 #10
+C2012-04_1.2.4.1,Truck IVECO Trakker,6.00 #6
+C2012-04_1.2.4.1,Wheel Loader,2.00 #2
+C2012-04_1.2.4.1,Sheepfoot rolles,
+C2012-04_1.2.4.1,Concrete Mixer Truck,
+C2012-04_1.2.4.2,Labourers,4.00 #10
+C2012-04_1.2.4.2,Truck IVECO Trakker,
+C2012-04_1.2.4.2,Crane,
+C2012-04_1.2.4.3.1,Labourers,9.00 #10
+C2012-04_1.2.4.3.1,Crawler Excavator,2.00 #2
+C2012-04_1.2.4.3.1,Truck IVECO Trakker,6.00 #6
+C2012-04_1.2.4.3.1,Sheepfoot rolles,
+C2012-04_1.2.5.1,Labourers,4.00 #10
+C2012-04_1.2.5.1,Truck IVECO Trakker,
+C2012-04_1.2.5.1,Crane,
+C2012-04_1.2.5.1,Crawler Excavator,
+C2012-04_1.3.1,Labourers,4.00 #10
+C2012-04_1.3.1,Truck IVECO Trakker,3.00 #6
+C2012-04_1.3.1,Crawler Excavator,
+C2012-04_1.3.2,Labourers,6.00 #10
+C2012-04_1.3.2,Truck IVECO Trakker,
+C2012-04_1.3.2,Drilling Rid,
+C2012-04_1.3.2,Crane,
+C2012-04_1.3.2,Wheel Loader,
+C2012-04_1.3.2,Concrete Mixer Truck,
+C2012-04_1.3.4,Labourers,4.00 #10
+C2012-04_1.3.4,Truck IVECO Trakker,
+C2012-04_1.3.4,Concrete Mixer Truck,
+C2012-04_1.3.4,Crane,
+C2012-04_1.3.6,Labourers,4.00 #10
+C2012-04_1.3.6,Truck IVECO Trakker,
+C2012-04_1.3.6,Concrete Mixer Truck,
+C2012-04_1.3.6,Crane,
+C2012-04_1.3.8,Labourers,4.00 #10
+C2012-04_1.3.8,Truck IVECO Trakker,
+C2012-04_1.3.8,Concrete Mixer Truck,
+C2012-04_1.3.8,Crane,
+C2012-04_1.3.10,Labourers,4.00 #10
+C2012-04_1.3.10,Truck IVECO Trakker,
+C2012-04_1.3.10,Crane,
+C2012-04_1.3.11,Labourers,5.00 #10
+C2012-04_1.3.11,Truck IVECO Trakker,
+C2012-04_1.3.11,Concrete Mixer Truck,
+C2012-04_1.3.11,Crane,
+C2012-04_1.3.13,Labourers,5.00 #10
+C2012-04_1.3.13,Truck IVECO Trakker,3.00 #6
+C2012-04_1.3.13,Wheel Loader,
+C2012-04_1.3.13,Sheepfoot rolles,
+C2012-04_1.4.1,Labourers,3.00 #10
+C2012-04_1.4.1,Truck IVECO Trakker,2.00 #6
+C2012-04_1.4.1,Cold Milling Machine,
+C2012-04_1.4.2,Labourers,3.00 #10
+C2012-04_1.4.2,Truck IVECO Trakker,
+C2012-04_1.4.2,Wheel Loader,
+C2012-04_1.4.2,Bulldozer D8T,
+C2012-04_1.4.3.1,Labourers,10.00 #10
+C2012-04_1.4.3.1,Truck IVECO Trakker,6.00 #6
+C2012-04_1.4.3.1,Wheel Loader,2.00 #2
+C2012-04_1.4.3.1,Sheepfoot rolles,
+C2012-04_1.4.3.1,Concrete Mixer Truck,
+C2012-04_1.4.3.2,Labourers,4.00 #10
+C2012-04_1.4.3.2,Truck IVECO Trakker,
+C2012-04_1.4.3.2,Crane,
+C2012-04_1.4.4.1,Labourers,2.00 #10
+C2012-04_1.4.4.1,Truck IVECO Trakker,
+C2012-04_1.4.4.1,Crane,
+C2012-04_1.4.5.1,Labourers,4.00 #10
+C2012-04_1.4.5.1,Truck IVECO Trakker,2.00 #6
+C2012-04_1.4.5.1,Crawler Excavator,
+C2012-04_1.4.5.1,Crane,
+C2012-04_1.5.1,Labourers,5.00 #10
+C2012-04_1.5.1,Crane,
+C2012-04_1.5.1,Truck IVECO Trakker,
+C2012-04_1.5.1,Concrete Mixer Truck,
+C2012-04_1.5.3,Labourers,4.00 #10
+C2012-04_1.5.3,Truck IVECO Trakker,
+C2012-04_1.5.3,Crane,
+C2012-04_1.5.4,Labourers,5.00 #10
+C2012-04_1.5.4,Truck IVECO Trakker,
+C2012-04_1.5.4,Crane,
+C2012-04_1.6.1,Labourers,3.00 #10
+C2012-04_1.6.1,Truck IVECO Trakker,2.00 #6
+C2012-04_1.6.1,Cold Milling Machine,
+C2012-04_1.6.2,Labourers,4.00 #10
+C2012-04_1.6.2,Truck IVECO Trakker,2.00 #6
+C2012-04_1.6.2,Bulldozer D8T,
+C2012-04_1.6.2,Wheel Loader,
+C2012-04_1.6.3.1,Labourers,10.00 #10
+C2012-04_1.6.3.1,Truck IVECO Trakker,6.00 #6
+C2012-04_1.6.3.1,Wheel Loader,2.00 #2
+C2012-04_1.6.3.1,Sheepfoot rolles,
+C2012-04_1.6.3.1,Tank Truck,
+C2012-04_1.6.3.2.1,Labourers,3.00 #10
+C2012-04_1.6.3.2.1,Crawler Excavator,
+C2012-04_1.6.3.2.1,Sheepfoot rolles,
+C2012-04_1.6.3.2.1,Tank Truck,
+C2012-04_1.6.3.2.2,Labourers,10.00 #10
+C2012-04_1.6.3.2.2,Truck IVECO Trakker,6.00 #6
+C2012-04_1.6.3.2.2,Wheel Loader,2.00 #2
+C2012-04_1.6.3.2.2,Sheepfoot rolles,
+C2012-04_1.6.3.2.2,Tank Truck,
+C2012-04_1.6.4.1,Labourers,3.00 #10
+C2012-04_1.6.4.1,Crane,
+C2012-04_1.6.4.1,Truck IVECO Trakker,
+C2012-04_1.6.5.1,Labourers,4.00 #10
+C2012-04_1.6.5.1,Truck IVECO Trakker,2.00 #6
+C2012-04_1.6.5.1,Crawler Excavator,
+C2012-04_1.6.5.1,Crane,
+C2012-04_1.6.5.2,Labourers,3.00 #10
+C2012-04_1.6.5.2,Truck IVECO Trakker,
+C2012-04_1.6.5.2,Crawler Excavator,
+C2012-04_1.6.5.2,Crane,
+C2012-04_1.7.1,Labourers,3.00 #10
+C2012-04_1.7.1,Truck IVECO Trakker,2.00 #6
+C2012-04_1.7.1,Cold Milling Machine,
+C2012-04_1.7.2,Labourers,3.00 #10
+C2012-04_1.7.2,Truck IVECO Trakker,
+C2012-04_1.7.2,Wheel Loader,
+C2012-04_1.7.2,Bulldozer D8T,
+C2012-04_1.7.3.1,Labourers,10.00 #10
+C2012-04_1.7.3.1,Truck IVECO Trakker,6.00 #6
+C2012-04_1.7.3.1,Wheel Loader,2.00 #2
+C2012-04_1.7.3.1,Sheepfoot rolles,
+C2012-04_1.7.3.1,Tank Truck,
+C2012-04_1.7.4.1,Labourers,4.00 #10
+C2012-04_1.7.4.1,Truck IVECO Trakker,2.00 #6
+C2012-04_1.7.4.1,Crawler Excavator,
+C2012-04_1.7.4.1,Crane,
+C2012-04_1.8.1,Labourers,3.00 #10
+C2012-04_1.8.1,Truck IVECO Trakker,2.00 #6
+C2012-04_1.8.1,Cold Milling Machine,
+C2012-04_1.8.2,Labourers,4.00 #10
+C2012-04_1.8.2,Bulldozer D8T,
+C2012-04_1.8.2,Truck IVECO Trakker,2.00 #6
+C2012-04_1.8.2,Wheel Loader,
+C2012-04_1.8.3.1.1,Labourers,3.00 #10
+C2012-04_1.8.3.1.1,Crawler Excavator,
+C2012-04_1.8.3.1.1,Sheepfoot rolles,
+C2012-04_1.8.3.1.1,Tank Truck,
+C2012-04_1.8.3.1.2,Labourers,8.00 #10
+C2012-04_1.8.3.1.2,Truck IVECO Trakker,6.00 #6
+C2012-04_1.8.3.1.2,Crawler Excavator,2.00 #2
+C2012-04_1.8.4.1,Labourers,3.00 #10
+C2012-04_1.8.4.1,Crawler Excavator,
+C2012-04_1.8.4.1,Truck IVECO Trakker,
+C2012-04_1.8.4.1,Crane,
+C2012-04_1.8.4.2,Labourers,4.00 #10
+C2012-04_1.8.4.2,Truck IVECO Trakker,2.00 #6
+C2012-04_1.8.4.2,Crawler Excavator,
+C2012-04_1.8.4.2,Crane,
+C2012-04_1.9,Labourers,7.00 #10
+C2012-04_1.9,Truck IVECO Trakker,5.00 #6
+C2012-04_1.9,Paler,
+C2012-04_1.9,Smooth Roller,
+C2012-04_1.10.1,Labourers,4.00 #10
+C2012-04_1.10.1,Truck IVECO Trakker,
+C2012-04_1.10.1,Pile Driver,
+C2012-04_1.10.2,Labourers,5.00 #10
+C2012-04_1.10.2,Truck IVECO Trakker,2.00 #6
+C2012-04_1.10.2,Wheel Loader,2.00 #2
+C2012-04_1.10.2,Pruning Machine,
+C2012-04_1.10.3,Labourers,3.00 #10
+C2012-04_1.10.3,Truck IVECO Trakker,
+C2012-04_1.10.4,Labourers,2.00 #10
+C2012-04_1.10.4,Truck IVECO Trakker,
+C2012-04_1.10.4,Line Striper Machine,
+C2012-04_1.11.1,Labourers,2.00 #10
+C2012-04_1.11.1,Truck IVECO Trakker,
+C2012-04_1.11.2,Labourers,2.00 #10
+C2012-04_1.11.2,Truck IVECO Trakker,
+C2012-04_1.11.2,Crane,
+C2012-04_1.11.3,Labourers,2.00 #10
+C2012-04_1.11.3,Truck IVECO Trakker,
+C2012-04_1.11.3,Wheel Loader,
+C2012-04_1.11.4,Labourers,2.00 #10
+C2012-04_1.11.4,Truck IVECO Trakker,

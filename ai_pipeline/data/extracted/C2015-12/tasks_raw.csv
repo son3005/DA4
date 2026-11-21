@@ -1,0 +1,43 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+5,1,project management,1.1.1,,FS55,2014-01-28 08:00:00,2014-01-28 08:00:00,dd/mm/yyyy H:MM,value,32d 7h,Employee A,0,0,80,100,120,FF9BBB59,FF9BBB59,1,23670,0,23670
+6,2,validation and support,1.1.2,,FS55,2014-02-10 08:00:00,2014-02-10 08:00:00,dd/mm/yyyy H:MM,value,11d 2h,Employee C,0,0,80,100,120,FF9BBB59,FF9BBB59,1,6750,0,6750
+7,3,validation and support,1.1.3,,FS55,2014-02-10 08:00:00,2014-02-10 08:00:00,dd/mm/yyyy H:MM,value,7d 4h,Employee G,0,0,80,100,120,FF9BBB59,FF9BBB59,1,4500,0,4500
+8,4,validation and support,1.1.4,,FS55,2014-02-10 08:00:00,2014-02-10 08:00:00,dd/mm/yyyy H:MM,value,6h,Employee H,0,0,80,100,120,FF9BBB59,FF9BBB59,1,450,0,450
+9,5,validation and support,1.1.5,,FS55,2014-02-10 08:00:00,2014-02-10 08:00:00,dd/mm/yyyy H:MM,value,2d 7h,Employee I,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1725,0,1725
+10,6,validation and support,1.1.6,,FS55,2014-02-10 08:00:00,2014-02-10 08:00:00,dd/mm/yyyy H:MM,value,5d 3h,Employee J,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3225,0,3225
+11,7,validation and support,1.1.7,,FS55,2014-02-10 08:00:00,2014-02-10 08:00:00,dd/mm/yyyy H:MM,value,6d 2h,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3750,0,3750
+12,8,validation and support,1.1.8,,FS55,2014-02-10 08:00:00,2014-02-10 08:00:00,dd/mm/yyyy H:MM,value,1h,Employee B,0,0,80,100,120,FF9BBB59,FF9BBB59,1,75,0,75
+14,9,analysis - aanpassing aanbieding,1.2.1,,FS16,2014-02-11 08:00:00,2014-02-11 08:00:00,dd/mm/yyyy H:MM,value,9d 6h,Employee G,0,0,80,100,120,FF9BBB59,FF9BBB59,1,5850,0,5850
+15,10,analysis - boeking teruggave,1.2.2,,FS16,2014-02-17 08:00:00,2014-02-17 08:00:00,dd/mm/yyyy H:MM,value,4d 1h,Employee C,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2475,0,2475
+16,11,analysis - convertie teruggaves,1.2.3,,FS16,2014-02-17 08:00:00,2014-02-17 08:00:00,dd/mm/yyyy H:MM,value,6d 5h,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3975,0,3975
+17,14,analysis - lay-out brief,1.2.4,,FS16,2014-02-17 08:00:00,2014-02-17 08:00:00,dd/mm/yyyy H:MM,value,9d,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,5400,0,5400
+18,15,analysis - methode fractioneren,1.2.5,,FS16,2014-02-11 08:00:00,2014-02-11 08:00:00,dd/mm/yyyy H:MM,value,1d 6h,Employee G,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1050,0,1050
+19,16,analysis - proces opzetten,1.2.6,9FS;10FS;11FS;14FS;15FS,FS17,2014-03-10 08:00:00,2014-03-10 08:00:00,dd/mm/yyyy H:MM,value,1d,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,600,0,600
+20,17,analysis - stopzetten afbetalingsplan,1.2.7,16FS,FS18,2014-03-24 08:00:00,2014-03-24 08:00:00,dd/mm/yyyy H:MM,value,4d 6h,Employee K,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2850,0,2850
+21,18,analysis validated,1.2.8,17FS,FS55,2014-04-25 17:00:00,2014-04-25 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+23,19,design - aanleveren input,1.3.1,21FS,FS28,2014-03-17 08:00:00,2014-03-17 08:00:00,dd/mm/yyyy H:MM,value,7d 4h,Employee I,0,0,80,100,120,FF9BBB59,FF9BBB59,1,4500,0,4500
+24,20,design - aanpassingen aanbieding,1.3.2,21FS,FS28,2014-03-17 08:00:00,2014-03-17 08:00:00,dd/mm/yyyy H:MM,value,6d 5h,Employee E,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3975,0,3975
+25,21,design - boeking teruggave,1.3.3,29FS,FS19;FS20;FS25,2014-03-10 08:00:00,2014-03-10 08:00:00,dd/mm/yyyy H:MM,value,4d 6h,Employee E,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2850,0,2850
+26,22,design - convertie teruggaves,1.3.4,28FS,FS30,2014-05-05 08:00:00,2014-05-05 08:00:00,dd/mm/yyyy H:MM,value,3d 6h,Employee E,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2250,0,2250
+27,23,design - creatie artikels,1.3.5,29FS,,2014-03-10 08:00:00,2014-03-10 08:00:00,dd/mm/yyyy H:MM,value,1d,Employee L,0,0,80,100,120,FF9BBB59,FF9BBB59,1,600,0,600
+28,24,design - impact op andere progs,1.3.6,,FS29,2014-02-10 08:00:00,2014-02-10 08:00:00,dd/mm/yyyy H:MM,value,5d 4h,Employee L,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3300,0,3300
+29,25,design - lay-out brief,1.3.7,21FS,FS28,2014-03-17 08:00:00,2014-03-17 08:00:00,dd/mm/yyyy H:MM,value,4d 6h,Employee M,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2850,0,2850
+30,26,design - mailoptie,1.3.8,28FS,FS30,2014-05-12 08:00:00,2014-05-12 08:00:00,dd/mm/yyyy H:MM,value,1d 7h,Employee I,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1125,0,1125
+31,27,design - methode fractioneren,1.3.9,,FS29,2014-02-11 08:00:00,2014-02-11 08:00:00,dd/mm/yyyy H:MM,value,3d 4h,Employee E,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2100,0,2100
+32,28,design - opzet OMS,1.3.10,19FS;20FS;25FS,FS22;FS26,2014-04-07 08:00:00,2014-04-07 08:00:00,dd/mm/yyyy H:MM,value,1d 7h,Employee M,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1125,0,1125
+33,29,design - proces opzetten,1.3.11,27FS;24FS,FS23;FS21,2014-03-06 08:00:00,2014-03-06 08:00:00,dd/mm/yyyy H:MM,value,1d 2h,Employee I,0,0,80,100,120,FF9BBB59,FF9BBB59,1,750,0,750
+34,30,design - stopzetting afbetalingsplan,1.3.12,22FS;26FS,FS31,2014-05-21 08:00:00,2014-05-21 08:00:00,dd/mm/yyyy H:MM,value,6d 2h,Employee E,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3750,0,3750
+35,31,design validated,1.3.13,30FS,FS55,2014-05-29 17:00:00,2014-05-29 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+37,33,development - boeking teruggave,1.4.1,40FS,FS37,2014-04-07 08:00:00,2014-04-07 08:00:00,dd/mm/yyyy H:MM,value,6d 5h,Employee L,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3975,0,3975
+38,35,development - impact op andere progs,1.4.2,,FS38,2014-02-11 08:00:00,2014-02-11 08:00:00,dd/mm/yyyy H:MM,value,14d 3h,Employee N,0,0,80,100,120,FF9BBB59,FF9BBB59,1,8625,0,8625
+39,36,development - landscape document voorzien,1.4.3,,FS38,2014-02-11 08:00:00,2014-02-11 08:00:00,dd/mm/yyyy H:MM,value,4d 7h,Employee O,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2925,0,2925
+40,37,development - lay-out brief,1.4.4,33FS,,2014-04-28 08:00:00,2014-04-28 08:00:00,dd/mm/yyyy H:MM,value,4d 6h,Employee M,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2850,0,2850
+41,38,development - methode fractioneren,1.4.5,35FS;36FS,FS40,2014-03-10 08:00:00,2014-03-10 08:00:00,dd/mm/yyyy H:MM,value,6d 5h,Employee L,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3975,0,3975
+42,40,development - proces opzetten,1.4.6,38FS,FS33,2014-03-31 08:00:00,2014-03-31 08:00:00,dd/mm/yyyy H:MM,value,2d 7h,Employee Q,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1725,0,1725
+43,42,development - impact op andere progs,1.4.7,,,2014-07-07 08:00:00,2014-07-07 08:00:00,dd/mm/yyyy H:MM,value,2d 7h,Employee M,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1725,0,1725
+44,46,development completed,1.4.8,,FS55,2014-09-26 17:00:00,2014-09-26 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+46,49,test ict - preparation,1.5.1,,,2014-06-02 08:00:00,2014-06-02 08:00:00,dd/mm/yyyy H:MM,value,18d 6h,Employee E,0,0,80,100,120,FF9BBB59,FF9BBB59,1,11250,0,11250
+47,50,ict test completed,1.5.2,,FS55,2014-08-29 17:00:00,2014-08-29 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+49,51,uat,1.6.1,,FS55,2014-07-01 17:00:00,2014-07-01 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+50,52,code freeze,1.6.2,,FS55,2014-09-26 17:00:00,2014-09-26 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+51,55,go live,1.6.3,1FS;2FS;3FS;4FS;5FS;6FS;7FS;8FS;18FS;31FS;46FS;50FS;51FS;52FS,,2014-10-10 17:00:00,2014-10-10 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0

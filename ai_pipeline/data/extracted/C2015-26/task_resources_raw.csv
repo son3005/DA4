@@ -1,0 +1,241 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,1,Employee A,Employee A,1.0,,Labour
+7,2,Employee A,Employee A,1.0,,Labour
+7,2,Employee B,Employee B,1.0,,Labour
+8,3,Employee B,Employee B,1.0,,Labour
+10,4,Employee B,Employee B,1.0,,Labour
+10,4,Employee C,Employee C,1.0,,Labour
+11,5,Employee B,Employee B,1.0,,Labour
+11,5,Employee D,Employee D,1.0,,Labour
+12,6,Employee B,Employee B,1.0,,Labour
+13,7,Employee A,Employee A,1.0,,Labour
+17,10,Employee G,Employee G,1.0,,Labour
+18,11,Employee H,Employee H,1.0,,Labour
+19,12,Employee F,Employee F,1.0,,Labour
+19,12,Employee I,Employee I,1.0,,Labour
+20,13,Employee E,Employee E,1.0,,Labour
+21,14,Employee B,Employee B,1.0,,Labour
+23,16,Employee G,Employee G,1.0,,Labour
+23,16,Employee F,Employee F,1.0,,Labour
+24,17,Employee H,Employee H,1.0,,Labour
+25,18,Employee B,Employee B,1.0,,Labour
+26,19,Employee A,Employee A,1.0,,Labour
+30,23,Employee G[0.60 #1],Employee G,0.6,1,Labour
+31,24,ABAP,ABAP,1.0,,Labour
+32,25,Employee G,Employee G,1.0,,Labour
+33,26,Employee G,Employee G,1.0,,Labour
+34,27,Employee H,Employee H,1.0,,Labour
+35,28,Employee G,Employee G,1.0,,Labour
+36,29,Employee M,Employee M,1.0,,Labour
+37,30,Employee H,Employee H,1.0,,Labour
+38,31,Employee G,Employee G,1.0,,Labour
+40,33,Employee G,Employee G,1.0,,Labour
+41,34,ABAP[0.80 #1],ABAP,0.8,1,Labour
+42,35,Employee G[0.40 #1],Employee G,0.4,1,Labour
+43,36,Employee M,Employee M,1.0,,Labour
+44,37,Employee G,Employee G,1.0,,Labour
+46,38,Java,Java,1.0,,Labour
+47,39,Employee F,Employee F,1.0,,Labour
+48,40,ABAP,ABAP,1.0,,Labour
+49,41,Employee F,Employee F,1.0,,Labour
+50,42,Employee F,Employee F,1.0,,Labour
+51,43,ABAP,ABAP,1.0,,Labour
+52,44,Employee F,Employee F,1.0,,Labour
+53,45,Java,Java,1.0,,Labour
+54,46,EAI,EAI,1.0,,Labour
+56,47,Employee I[0.07 #1],Employee I,0.07,1,Labour
+57,48,EAI,EAI,1.0,,Labour
+58,49,EAI,EAI,1.0,,Labour
+59,50,EAI,EAI,1.0,,Labour
+60,51,EAI,EAI,1.0,,Labour
+61,52,EAI,EAI,1.0,,Labour
+62,53,EAI,EAI,1.0,,Labour
+63,54,EAI,EAI,1.0,,Labour
+64,55,EAI,EAI,1.0,,Labour
+65,56,EAI,EAI,1.0,,Labour
+66,57,EAI,EAI,1.0,,Labour
+67,58,EAI,EAI,1.0,,Labour
+68,59,EAI,EAI,1.0,,Labour
+70,60,Employee I,Employee I,1.0,,Labour
+71,61,Java,Java,1.0,,Labour
+72,62,Employee I,Employee I,1.0,,Labour
+74,63,Employee I,Employee I,1.0,,Labour
+75,64,Java,Java,1.0,,Labour
+76,65,Employee I,Employee I,1.0,,Labour
+77,66,Employee N,Employee N,1.0,,Labour
+79,67,Employee I,Employee I,1.0,,Labour
+81,68,Employee F[0.50 #1],Employee F,0.5,1,Labour
+81,68,Employee L[0.50 #1],Employee L,0.5,1,Labour
+82,69,ABAP,ABAP,1.0,,Labour
+83,70,Employee F,Employee F,1.0,,Labour
+83,70,Employee L,Employee L,1.0,,Labour
+84,71,Employee F,Employee F,1.0,,Labour
+85,72,ABAP,ABAP,1.0,,Labour
+86,73,Employee F,Employee F,1.0,,Labour
+87,74,Employee F,Employee F,1.0,,Labour
+88,75,ABAP,ABAP,1.0,,Labour
+89,76,Employee F,Employee F,1.0,,Labour
+90,77,Employee F,Employee F,1.0,,Labour
+92,78,Employee H,Employee H,1.0,,Labour
+93,79,ABAP,ABAP,1.0,,Labour
+94,80,Employee H,Employee H,1.0,,Labour
+94,80,ABAP,ABAP,1.0,,Labour
+95,81,Employee K,Employee K,1.0,,Labour
+97,89,Employee G,Employee G,1.0,,Labour
+98,90,ABAP,ABAP,1.0,,Labour
+99,91,Employee G,Employee G,1.0,,Labour
+100,92,Employee G,Employee G,1.0,,Labour
+101,93,Employee D,Employee D,1.0,,Labour
+103,94,Employee G,Employee G,1.0,,Labour
+104,95,Employee D,Employee D,1.0,,Labour
+106,96,Employee G,Employee G,1.0,,Labour
+107,97,ABAP,ABAP,1.0,,Labour
+108,98,Employee G,Employee G,1.0,,Labour
+110,99,Employee H,Employee H,1.0,,Labour
+111,100,ABAP,ABAP,1.0,,Labour
+112,101,Employee H,Employee H,1.0,,Labour
+114,102,Java,Java,1.0,,Labour
+114,102,Employee I,Employee I,1.0,,Labour
+115,103,Java,Java,1.0,,Labour
+116,104,Java,Java,1.0,,Labour
+117,105,Java,Java,1.0,,Labour
+119,106,Employee G,Employee G,1.0,,Labour
+120,107,ABAP,ABAP,1.0,,Labour
+121,108,Employee G,Employee G,1.0,,Labour
+122,109,Employee H,Employee H,1.0,,Labour
+123,110,ABAP,ABAP,1.0,,Labour
+124,111,Employee H,Employee H,1.0,,Labour
+125,112,Employee G,Employee G,1.0,,Labour
+126,113,ABAP,ABAP,1.0,,Labour
+127,114,Employee G,Employee G,1.0,,Labour
+128,115,Employee H,Employee H,1.0,,Labour
+129,116,ABAP,ABAP,1.0,,Labour
+130,117,Employee H,Employee H,1.0,,Labour
+131,118,Employee G,Employee G,1.0,,Labour
+132,119,ABAP,ABAP,1.0,,Labour
+133,120,Employee G,Employee G,1.0,,Labour
+134,121,Employee H,Employee H,1.0,,Labour
+135,122,ABAP,ABAP,1.0,,Labour
+136,123,Employee H,Employee H,1.0,,Labour
+137,124,Employee G,Employee G,1.0,,Labour
+138,125,ABAP,ABAP,1.0,,Labour
+139,126,Employee G,Employee G,1.0,,Labour
+140,127,Employee G,Employee G,1.0,,Labour
+141,128,ABAP,ABAP,1.0,,Labour
+142,129,Employee G,Employee G,1.0,,Labour
+143,130,Employee G,Employee G,1.0,,Labour
+144,131,ABAP,ABAP,1.0,,Labour
+145,132,Employee G,Employee G,1.0,,Labour
+146,133,Employee H,Employee H,1.0,,Labour
+147,134,ABAP,ABAP,1.0,,Labour
+148,135,Employee H,Employee H,1.0,,Labour
+149,136,Java,Java,1.0,,Labour
+150,137,Employee F[0.50 #1],Employee F,0.5,1,Labour
+151,138,ABAP,ABAP,1.0,,Labour
+152,139,Employee F[0.50 #1],Employee F,0.5,1,Labour
+153,140,Employee F[0.50 #1],Employee F,0.5,1,Labour
+154,141,ABAP,ABAP,1.0,,Labour
+155,142,Employee F[0.50 #1],Employee F,0.5,1,Labour
+156,143,Employee F[0.50 #1],Employee F,0.5,1,Labour
+157,144,ABAP,ABAP,1.0,,Labour
+158,145,Employee F[0.50 #1],Employee F,0.5,1,Labour
+159,146,Employee F[0.50 #1],Employee F,0.5,1,Labour
+160,147,ABAP,ABAP,1.0,,Labour
+161,148,Employee F[0.50 #1],Employee F,0.5,1,Labour
+162,149,Employee G,Employee G,1.0,,Labour
+163,150,Employee G,Employee G,1.0,,Labour
+164,151,Employee G,Employee G,1.0,,Labour
+165,152,Employee G,Employee G,1.0,,Labour
+166,153,Employee G,Employee G,1.0,,Labour
+167,154,Employee G,Employee G,1.0,,Labour
+168,155,Employee I,Employee I,1.0,,Labour
+169,156,Java,Java,1.0,,Labour
+170,157,Employee F[0.50 #1],Employee F,0.5,1,Labour
+172,158,Employee H,Employee H,1.0,,Labour
+173,159,EAI,EAI,1.0,,Labour
+174,160,Employee H,Employee H,1.0,,Labour
+176,161,Employee G,Employee G,1.0,,Labour
+177,162,Employee H,Employee H,1.0,,Labour
+178,163,Employee F,Employee F,1.0,,Labour
+179,164,Employee H,Employee H,1.0,,Labour
+180,165,Employee F,Employee F,1.0,,Labour
+182,166,Employee B,Employee B,1.0,,Labour
+183,167,Employee B,Employee B,1.0,,Labour
+184,168,Employee B,Employee B,1.0,,Labour
+186,169,Employee B,Employee B,1.0,,Labour
+187,170,Employee B,Employee B,1.0,,Labour
+188,171,Employee B,Employee B,1.0,,Labour
+192,185,Employee D,Employee D,1.0,,Labour
+193,186,Employee D,Employee D,1.0,,Labour
+195,187,Employee H,Employee H,1.0,,Labour
+196,188,Employee H,Employee H,1.0,,Labour
+196,188,Employee K,Employee K,1.0,,Labour
+197,189,Employee H,Employee H,1.0,,Labour
+198,190,Employee K,Employee K,1.0,,Labour
+199,191,Employee G,Employee G,1.0,,Labour
+200,192,Employee G,Employee G,1.0,,Labour
+201,193,Employee F,Employee F,1.0,,Labour
+202,194,Employee F,Employee F,1.0,,Labour
+203,195,Employee F,Employee F,1.0,,Labour
+204,196,Employee G,Employee G,1.0,,Labour
+205,197,Employee G,Employee G,1.0,,Labour
+206,198,Employee F,Employee F,1.0,,Labour
+207,199,Employee H,Employee H,1.0,,Labour
+208,200,Employee K,Employee K,1.0,,Labour
+210,201,Employee F[0.50 #1],Employee F,0.5,1,Labour
+211,202,Employee H[0.50 #1],Employee H,0.5,1,Labour
+212,203,Employee G[0.50 #1],Employee G,0.5,1,Labour
+213,204,Employee G[0.50 #1],Employee G,0.5,1,Labour
+214,205,Employee I,Employee I,1.0,,Labour
+215,206,Employee G,Employee G,1.0,,Labour
+216,207,Employee F,Employee F,1.0,,Labour
+217,208,Employee H,Employee H,1.0,,Labour
+218,209,Employee I,Employee I,1.0,,Labour
+220,210,Employee G,Employee G,1.0,,Labour
+221,211,Employee G,Employee G,1.0,,Labour
+222,212,Employee F,Employee F,1.0,,Labour
+222,212,EAI,EAI,1.0,,Labour
+223,213,Employee F,Employee F,1.0,,Labour
+223,213,EAI,EAI,1.0,,Labour
+224,214,Employee F,Employee F,1.0,,Labour
+224,214,EAI,EAI,1.0,,Labour
+225,215,Employee F,Employee F,1.0,,Labour
+225,215,EAI,EAI,1.0,,Labour
+227,216,Employee M,Employee M,1.0,,Labour
+228,217,Employee N,Employee N,1.0,,Labour
+229,218,Employee P,Employee P,1.0,,Labour
+231,219,Employee N,Employee N,1.0,,Labour
+232,220,Employee N,Employee N,1.0,,Labour
+233,221,Employee N,Employee N,1.0,,Labour
+233,221,Employee O,Employee O,1.0,,Labour
+235,227,Employee B,Employee B,1.0,,Labour
+235,227,Employee C,Employee C,1.0,,Labour
+236,228,Employee B,Employee B,1.0,,Labour
+236,228,Employee C,Employee C,1.0,,Labour
+237,229,Employee D,Employee D,1.0,,Labour
+238,230,Employee B,Employee B,1.0,,Labour
+238,230,Employee C,Employee C,1.0,,Labour
+239,231,Employee B,Employee B,1.0,,Labour
+240,232,Employee A,Employee A,1.0,,Labour
+242,233,Employee A,Employee A,1.0,,Labour
+242,233,Employee B,Employee B,1.0,,Labour
+245,235,Employee B,Employee B,1.0,,Labour
+246,236,Employee A,Employee A,1.0,,Labour
+248,237,Employee A,Employee A,1.0,,Labour
+248,237,Employee B,Employee B,1.0,,Labour
+252,239,Employee A,Employee A,1.0,,Labour
+252,239,Employee B,Employee B,1.0,,Labour
+253,240,Employee A,Employee A,1.0,,Labour
+253,240,Employee J,Employee J,1.0,,Labour
+253,240,Employee M,Employee M,1.0,,Labour
+253,240,Employee N,Employee N,1.0,,Labour
+254,241,Employee F,Employee F,1.0,,Labour
+254,241,Employee G,Employee G,1.0,,Labour
+254,241,Employee H,Employee H,1.0,,Labour
+256,242,Employee B,Employee B,1.0,,Labour
+257,243,Employee C,Employee C,1.0,,Labour
+258,244,Employee B,Employee B,1.0,,Labour
+260,245,Employee B,Employee B,1.0,,Labour
+261,246,Employee B,Employee B,1.0,,Labour
+262,247,Employee B,Employee B,1.0,,Labour
+264,248,Employee B,Employee B,1.0,,Labour

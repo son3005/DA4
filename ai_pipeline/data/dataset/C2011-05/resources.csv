@@ -1,0 +1,7 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2011-05_R1,project leader,Renewable,1 #persons,0.0,100.0
+C2011-05_R2,procurement manager,Renewable,1 #persons,0.0,55.0
+C2011-05_R3,technician,Renewable,3 #persons,0.0,46.0
+C2011-05_R4,programmer,Renewable,1 #persons,0.0,80.0
+C2011-05_R5,steeplejack,Renewable,1 #persons,200.0,0.0
+C2011-05_R6,subcontracted technicians,Renewable,9 #persons,0.0,55.2

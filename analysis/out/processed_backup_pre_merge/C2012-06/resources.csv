@@ -1,0 +1,6 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2012-06_R1,Arbeider,0.0,0.0,4.0,1.0,1.5,4.0
+C2012-06_R2,Schrijnwerker,0.0,0.0,1.0,1.0,1.5,4.0
+C2012-06_R3,Stukadoor,0.0,0.0,2.0,1.0,1.5,4.0
+C2012-06_R4,Chauffagist,0.0,0.0,1.0,1.0,1.5,4.0
+C2012-06_R5,Electricien,0.0,0.0,1.0,1.0,1.5,4.0

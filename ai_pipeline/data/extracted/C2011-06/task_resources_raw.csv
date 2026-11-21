@@ -1,0 +1,140 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,2,Previous Exposition Commission,Previous Exposition Commission,1.0,,Labour
+6,3,Core Staff,Core Staff,1.0,,Labour
+7,4,Previous Exposition Commission,Previous Exposition Commission,1.0,,Labour
+7,4,Main Officer,Main Officer,1.0,,Labour
+8,5,Conference Supervisor,Conference Supervisor,1.0,,Labour
+9,6,Exhibition Company,Exhibition Company,1.0,,Labour
+9,6,Main Officer,Main Officer,1.0,,Labour
+10,7,Main Officer,Main Officer,1.0,,Labour
+10,7,Catering Supervisor,Catering Supervisor,1.0,,Labour
+11,8,Catering Supervisor,Catering Supervisor,1.0,,Labour
+12,9,Finance Manager,Finance Manager,1.0,,Labour
+13,10,Main Officer,Main Officer,1.0,,Labour
+13,10,Bar Supervisor,Bar Supervisor,1.0,,Labour
+13,10,Public Relations,Public Relations,1.0,,Labour
+13,10,Catering Supervisor,Catering Supervisor,1.0,,Labour
+13,10,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+13,10,Finance Manager,Finance Manager,1.0,,Labour
+13,10,Conference Supervisor,Conference Supervisor,1.0,,Labour
+16,13,Previous Exposition Commission,Previous Exposition Commission,1.0,,Labour
+17,14,Previous Exposition Commission,Previous Exposition Commission,1.0,,Labour
+18,15,Translator,Translator,1.0,,Labour
+19,16,Layouter,Layouter,1.0,,Labour
+20,17,Previous Exposition Commission,Previous Exposition Commission,1.0,,Labour
+23,20,Main Officer,Main Officer,1.0,,Labour
+24,21,Main Officer,Main Officer,1.0,,Labour
+25,22,Exhibition Company,Exhibition Company,1.0,,Labour
+26,23,Public Relations,Public Relations,1.0,,Labour
+27,24,Public Relations,Public Relations,1.0,,Labour
+30,27,Finance Manager,Finance Manager,1.0,,Labour
+31,28,Main Officer,Main Officer,1.0,,Labour
+31,28,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+32,29,Main Officer,Main Officer,1.0,,Labour
+33,30,Main Officer,Main Officer,1.0,,Labour
+34,31,Conference Supervisor,Conference Supervisor,1.0,,Labour
+35,32,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+36,33,Main Officer,Main Officer,1.0,,Labour
+36,33,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+37,34,Translator,Translator,1.0,,Labour
+38,35,Layouter,Layouter,1.0,,Labour
+39,36,Layouter,Layouter,1.0,,Labour
+40,37,Printing Company,Printing Company,1.0,,Labour
+41,38,Main Officer,Main Officer,1.0,,Labour
+41,38,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+42,39,Printing Company,Printing Company,1.0,,Labour
+42,39,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+43,40,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+46,43,Webmaster,Webmaster,1.0,,Labour
+46,43,Translator,Translator,1.0,,Labour
+46,43,Finance Manager,Finance Manager,1.0,,Labour
+47,44,Main Officer,Main Officer,1.0,,Labour
+48,45,Main Officer,Main Officer,1.0,,Labour
+49,46,Bar Supervisor,Bar Supervisor,1.0,,Labour
+50,47,Catering Supervisor,Catering Supervisor,1.0,,Labour
+51,48,Finance Manager,Finance Manager,1.0,,Labour
+52,49,Finance Manager,Finance Manager,1.0,,Labour
+53,50,Main Officer,Main Officer,1.0,,Labour
+54,51,Layouter,Layouter,1.0,,Labour
+55,52,Printing Company,Printing Company,1.0,,Labour
+56,53,Main Officer,Main Officer,1.0,,Labour
+56,53,Catering Supervisor,Catering Supervisor,1.0,,Labour
+56,53,Bar Supervisor,Bar Supervisor,1.0,,Labour
+56,53,Conference Supervisor,Conference Supervisor,1.0,,Labour
+56,53,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+56,53,Public Relations,Public Relations,1.0,,Labour
+56,53,Finance Manager,Finance Manager,1.0,,Labour
+57,54,Public Relations,Public Relations,1.0,,Labour
+58,55,Public Relations,Public Relations,1.0,,Labour
+59,56,Public Relations,Public Relations,1.0,,Labour
+60,57,Public Relations,Public Relations,1.0,,Labour
+61,58,Public Relations,Public Relations,1.0,,Labour
+62,59,Public Relations,Public Relations,1.0,,Labour
+63,60,Main Officer,Main Officer,1.0,,Labour
+63,60,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+63,60,Bar Supervisor,Bar Supervisor,1.0,,Labour
+64,61,Main Officer,Main Officer,1.0,,Labour
+65,62,Main Officer,Main Officer,1.0,,Labour
+65,62,Bar Supervisor,Bar Supervisor,1.0,,Labour
+65,62,Catering Supervisor,Catering Supervisor,1.0,,Labour
+66,63,Translator,Translator,1.0,,Labour
+66,63,Main Officer,Main Officer,1.0,,Labour
+67,64,Exhibition Company,Exhibition Company,1.0,,Labour
+67,64,Main Officer,Main Officer,1.0,,Labour
+68,65,Translator,Translator,1.0,,Labour
+68,65,Main Officer,Main Officer,1.0,,Labour
+71,68,Bar Supervisor,Bar Supervisor,1.0,,Labour
+71,68,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+71,68,Conference Supervisor,Conference Supervisor,1.0,,Labour
+71,68,Catering Supervisor,Catering Supervisor,1.0,,Labour
+71,68,Main Officer,Main Officer,1.0,,Labour
+71,68,Finance Manager,Finance Manager,1.0,,Labour
+71,68,Public Relations,Public Relations,1.0,,Labour
+71,68,Exhibition Company,Exhibition Company,1.0,,Labour
+71,68,Core Staff,Core Staff,1.0,,Labour
+71,68,Treasurer,Treasurer,1.0,,Labour
+72,69,Bar Supervisor,Bar Supervisor,1.0,,Labour
+72,69,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+72,69,Conference Supervisor,Conference Supervisor,1.0,,Labour
+72,69,Catering Supervisor,Catering Supervisor,1.0,,Labour
+72,69,Main Officer,Main Officer,1.0,,Labour
+72,69,Finance Manager,Finance Manager,1.0,,Labour
+72,69,Public Relations,Public Relations,1.0,,Labour
+72,69,Exhibition Company,Exhibition Company,1.0,,Labour
+72,69,Core Staff,Core Staff,1.0,,Labour
+72,69,Treasurer,Treasurer,1.0,,Labour
+73,70,Bar Supervisor,Bar Supervisor,1.0,,Labour
+73,70,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+73,70,Conference Supervisor,Conference Supervisor,1.0,,Labour
+73,70,Catering Supervisor,Catering Supervisor,1.0,,Labour
+73,70,Main Officer,Main Officer,1.0,,Labour
+73,70,Finance Manager,Finance Manager,1.0,,Labour
+73,70,Public Relations,Public Relations,1.0,,Labour
+73,70,Core Staff,Core Staff,1.0,,Labour
+73,70,Treasurer,Treasurer,1.0,,Labour
+76,72,Treasurer,Treasurer,1.0,,Labour
+77,73,Finance Manager,Finance Manager,1.0,,Labour
+78,74,Finance Manager,Finance Manager,1.0,,Labour
+79,75,Bar Supervisor,Bar Supervisor,1.0,,Labour
+79,75,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+79,75,Conference Supervisor,Conference Supervisor,1.0,,Labour
+79,75,Catering Supervisor,Catering Supervisor,1.0,,Labour
+79,75,Main Officer,Main Officer,1.0,,Labour
+79,75,Finance Manager,Finance Manager,1.0,,Labour
+79,75,Public Relations,Public Relations,1.0,,Labour
+80,76,Bar Supervisor,Bar Supervisor,1.0,,Labour
+80,76,Catalogue Supervisor,Catalogue Supervisor,1.0,,Labour
+80,76,Conference Supervisor,Conference Supervisor,1.0,,Labour
+80,76,Catering Supervisor,Catering Supervisor,1.0,,Labour
+80,76,Main Officer,Main Officer,1.0,,Labour
+80,76,Finance Manager,Finance Manager,1.0,,Labour
+80,76,Public Relations,Public Relations,1.0,,Labour
+80,76,Core Staff,Core Staff,1.0,,Labour
+80,76,Treasurer,Treasurer,1.0,,Labour
+81,77,Main Officer,Main Officer,1.0,,Labour
+81,77,Finance Manager,Finance Manager,1.0,,Labour
+81,77,Treasurer,Treasurer,1.0,,Labour
+82,78,Treasurer,Treasurer,1.0,,Labour
+83,79,Main Officer,Main Officer,1.0,,Labour
+83,79,Finance Manager,Finance Manager,1.0,,Labour
+84,84,Finance Manager,Finance Manager,1.0,,Labour

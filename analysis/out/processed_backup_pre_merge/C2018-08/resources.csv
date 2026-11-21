@@ -1,0 +1,4 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2018-08_R1,Marketing Expert,11.93,0.0,2.0,1.0,1.5,4.0
+C2018-08_R2,Business engineer,14.2,0.0,3.0,1.0,1.5,4.0
+C2018-08_R3,Software engineer,15.34,0.0,1.0,1.0,1.5,4.0

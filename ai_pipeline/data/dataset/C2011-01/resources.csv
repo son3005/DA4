@@ -1,0 +1,13 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2011-01_R1,Handlanger,Renewable,20,0.0,30.0
+C2011-01_R2,Grondwerker,Renewable,3,0.0,30.0
+C2011-01_R3,Bekister,Renewable,10,0.0,30.0
+C2011-01_R4,Ijzervlechter,Renewable,10,0.0,30.0
+C2011-01_R5,Betoneerder,Renewable,4,0.0,30.0
+C2011-01_R6,Monteerder,Renewable,4,0.0,30.0
+C2011-01_R7,Metser,Renewable,10,0.0,30.0
+C2011-01_R8,Betonpomp,Renewable,2,0.0,53.25
+C2011-01_R9,Bronbemaling,Renewable,2,0.0,125.0
+C2011-01_R10,Hydraulische Graafkraan,Renewable,2,0.0,83.8
+C2011-01_R11,Torenkraan,Renewable,2,0.0,70.8
+C2011-01_R12,Wals,Renewable,2,0.0,31.25

@@ -1,0 +1,7 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2025-20_R1,electrician,Renewable,5 people,0.0,28.0,5.0
+C2025-20_R2,team subcontractor,Renewable,7 people,0.0,26.0,7.0
+C2025-20_R3,mason,Renewable,2 people,0.0,38.0,2.0
+C2025-20_R4,carpenter,Renewable,3 people,0.0,26.8,3.0
+C2025-20_R5,painter,Renewable,6 people,0.0,29.0,6.0
+C2025-20_R6,plasterer,Renewable,2 people,0.0,39.0,2.0

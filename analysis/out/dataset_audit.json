@@ -1,0 +1,1096 @@
+{
+  "n_projects": 88,
+  "per_project": {
+    "C2011-01": {
+      "tasks": 153,
+      "resources": 12,
+      "task_resources": 200,
+      "logic": 223
+    },
+    "C2011-02": {
+      "tasks": 113,
+      "resources": 2,
+      "task_resources": 181,
+      "logic": 134
+    },
+    "C2011-03": {
+      "tasks": 22,
+      "resources": 2,
+      "task_resources": 22,
+      "logic": 30
+    },
+    "C2011-04": {
+      "tasks": 18,
+      "resources": 2,
+      "task_resources": 26,
+      "logic": 32
+    },
+    "C2011-05": {
+      "tasks": 21,
+      "resources": 6,
+      "task_resources": 24,
+      "logic": 27
+    },
+    "C2011-06": {
+      "tasks": 75,
+      "resources": 15,
+      "task_resources": 139,
+      "logic": 111
+    },
+    "C2011-07": {
+      "tasks": 49,
+      "resources": 5,
+      "task_resources": 76,
+      "logic": 56
+    },
+    "C2011-08": {
+      "tasks": 26,
+      "resources": 1,
+      "task_resources": 26,
+      "logic": 33
+    },
+    "C2011-09": {
+      "tasks": 41,
+      "resources": 8,
+      "task_resources": 47,
+      "logic": 51
+    },
+    "C2011-10": {
+      "tasks": 34,
+      "resources": 1,
+      "task_resources": 32,
+      "logic": 49
+    },
+    "C2011-11": {
+      "tasks": 24,
+      "resources": 2,
+      "task_resources": 24,
+      "logic": 35
+    },
+    "C2011-12": {
+      "tasks": 49,
+      "resources": 12,
+      "task_resources": 34,
+      "logic": 67
+    },
+    "C2012-01": {
+      "tasks": 30,
+      "resources": 5,
+      "task_resources": 51,
+      "logic": 34
+    },
+    "C2012-02": {
+      "tasks": 47,
+      "resources": 24,
+      "task_resources": 95,
+      "logic": 40
+    },
+    "C2012-04": {
+      "tasks": 67,
+      "resources": 18,
+      "task_resources": 212,
+      "logic": 84
+    },
+    "C2012-05": {
+      "tasks": 19,
+      "resources": 20,
+      "task_resources": 102,
+      "logic": 29
+    },
+    "C2012-06": {
+      "tasks": 46,
+      "resources": 5,
+      "task_resources": 49,
+      "logic": 56
+    },
+    "C2012-08": {
+      "tasks": 437,
+      "resources": 27,
+      "task_resources": 1212,
+      "logic": 673
+    },
+    "C2012-09": {
+      "tasks": 279,
+      "resources": 1,
+      "task_resources": 264,
+      "logic": 219
+    },
+    "C2012-10": {
+      "tasks": 18,
+      "resources": 9,
+      "task_resources": 21,
+      "logic": 20
+    },
+    "C2012-11": {
+      "tasks": 24,
+      "resources": 2,
+      "task_resources": 22,
+      "logic": 56
+    },
+    "C2012-13": {
+      "tasks": 74,
+      "resources": 2,
+      "task_resources": 74,
+      "logic": 84
+    },
+    "C2012-14": {
+      "tasks": 49,
+      "resources": 8,
+      "task_resources": 70,
+      "logic": 63
+    },
+    "C2012-15": {
+      "tasks": 134,
+      "resources": 3,
+      "task_resources": 202,
+      "logic": 74
+    },
+    "C2012-16": {
+      "tasks": 86,
+      "resources": 10,
+      "task_resources": 225,
+      "logic": 119
+    },
+    "C2012-17": {
+      "tasks": 33,
+      "resources": 10,
+      "task_resources": 48,
+      "logic": 48
+    },
+    "C2014-03": {
+      "tasks": 112,
+      "resources": 1,
+      "task_resources": 112,
+      "logic": 97
+    },
+    "C2015-10": {
+      "tasks": 20,
+      "resources": 10,
+      "task_resources": 15,
+      "logic": 16
+    },
+    "C2015-11": {
+      "tasks": 13,
+      "resources": 5,
+      "task_resources": 7,
+      "logic": 12
+    },
+    "C2015-12": {
+      "tasks": 42,
+      "resources": 17,
+      "task_resources": 35,
+      "logic": 41
+    },
+    "C2015-13": {
+      "tasks": 22,
+      "resources": 7,
+      "task_resources": 16,
+      "logic": 23
+    },
+    "C2015-14": {
+      "tasks": 24,
+      "resources": 13,
+      "task_resources": 17,
+      "logic": 23
+    },
+    "C2015-15": {
+      "tasks": 19,
+      "resources": 12,
+      "task_resources": 13,
+      "logic": 18
+    },
+    "C2015-16": {
+      "tasks": 30,
+      "resources": 13,
+      "task_resources": 22,
+      "logic": 45
+    },
+    "C2015-17": {
+      "tasks": 91,
+      "resources": 24,
+      "task_resources": 86,
+      "logic": 97
+    },
+    "C2015-18": {
+      "tasks": 21,
+      "resources": 6,
+      "task_resources": 15,
+      "logic": 19
+    },
+    "C2015-19": {
+      "tasks": 24,
+      "resources": 12,
+      "task_resources": 20,
+      "logic": 31
+    },
+    "C2015-20": {
+      "tasks": 11,
+      "resources": 6,
+      "task_resources": 6,
+      "logic": 10
+    },
+    "C2015-21": {
+      "tasks": 17,
+      "resources": 8,
+      "task_resources": 12,
+      "logic": 16
+    },
+    "C2015-22": {
+      "tasks": 31,
+      "resources": 9,
+      "task_resources": 22,
+      "logic": 38
+    },
+    "C2015-23": {
+      "tasks": 40,
+      "resources": 16,
+      "task_resources": 33,
+      "logic": 46
+    },
+    "C2015-24": {
+      "tasks": 29,
+      "resources": 12,
+      "task_resources": 21,
+      "logic": 25
+    },
+    "C2015-25": {
+      "tasks": 26,
+      "resources": 4,
+      "task_resources": 20,
+      "logic": 36
+    },
+    "C2015-26": {
+      "tasks": 220,
+      "resources": 19,
+      "task_resources": 240,
+      "logic": 213
+    },
+    "C2015-27": {
+      "tasks": 18,
+      "resources": 11,
+      "task_resources": 26,
+      "logic": 15
+    },
+    "C2015-28": {
+      "tasks": 27,
+      "resources": 5,
+      "task_resources": 21,
+      "logic": 13
+    },
+    "C2016-38": {
+      "tasks": 29,
+      "resources": 9,
+      "task_resources": 29,
+      "logic": 49
+    },
+    "C2016-40": {
+      "tasks": 100,
+      "resources": 1,
+      "task_resources": 82,
+      "logic": 121
+    },
+    "C2016-41": {
+      "tasks": 100,
+      "resources": 1,
+      "task_resources": 82,
+      "logic": 121
+    },
+    "C2016-42": {
+      "tasks": 32,
+      "resources": 8,
+      "task_resources": 22,
+      "logic": 33
+    },
+    "C2017-04": {
+      "tasks": 46,
+      "resources": 1,
+      "task_resources": 44,
+      "logic": 50
+    },
+    "C2017-05": {
+      "tasks": 25,
+      "resources": 6,
+      "task_resources": 25,
+      "logic": 26
+    },
+    "C2017-06": {
+      "tasks": 21,
+      "resources": 4,
+      "task_resources": 33,
+      "logic": 25
+    },
+    "C2018-02": {
+      "tasks": 19,
+      "resources": 5,
+      "task_resources": 24,
+      "logic": 23
+    },
+    "C2018-03": {
+      "tasks": 20,
+      "resources": 8,
+      "task_resources": 20,
+      "logic": 24
+    },
+    "C2018-06": {
+      "tasks": 16,
+      "resources": 2,
+      "task_resources": 17,
+      "logic": 18
+    },
+    "C2018-07": {
+      "tasks": 10,
+      "resources": 6,
+      "task_resources": 0,
+      "logic": 5
+    },
+    "C2018-08": {
+      "tasks": 23,
+      "resources": 3,
+      "task_resources": 26,
+      "logic": 28
+    },
+    "C2018-09": {
+      "tasks": 37,
+      "resources": 5,
+      "task_resources": 25,
+      "logic": 48
+    },
+    "C2018-10": {
+      "tasks": 42,
+      "resources": 1,
+      "task_resources": 38,
+      "logic": 54
+    },
+    "C2018-12": {
+      "tasks": 18,
+      "resources": 2,
+      "task_resources": 12,
+      "logic": 19
+    },
+    "C2018-13": {
+      "tasks": 33,
+      "resources": 2,
+      "task_resources": 31,
+      "logic": 45
+    },
+    "C2019-11": {
+      "tasks": 30,
+      "resources": 1,
+      "task_resources": 28,
+      "logic": 43
+    },
+    "C2019-12": {
+      "tasks": 52,
+      "resources": 1,
+      "task_resources": 52,
+      "logic": 67
+    },
+    "C2019-13": {
+      "tasks": 19,
+      "resources": 3,
+      "task_resources": 57,
+      "logic": 22
+    },
+    "C2019-14": {
+      "tasks": 24,
+      "resources": 1,
+      "task_resources": 22,
+      "logic": 31
+    },
+    "C2019-15": {
+      "tasks": 30,
+      "resources": 2,
+      "task_resources": 36,
+      "logic": 39
+    },
+    "C2019-16": {
+      "tasks": 32,
+      "resources": 1,
+      "task_resources": 29,
+      "logic": 43
+    },
+    "C2019-18": {
+      "tasks": 23,
+      "resources": 6,
+      "task_resources": 44,
+      "logic": 29
+    },
+    "C2019-19": {
+      "tasks": 25,
+      "resources": 6,
+      "task_resources": 71,
+      "logic": 32
+    },
+    "C2019-21": {
+      "tasks": 31,
+      "resources": 3,
+      "task_resources": 43,
+      "logic": 83
+    },
+    "C2023-01": {
+      "tasks": 29,
+      "resources": 1,
+      "task_resources": 28,
+      "logic": 49
+    },
+    "C2023-02": {
+      "tasks": 55,
+      "resources": 3,
+      "task_resources": 53,
+      "logic": 99
+    },
+    "C2023-03": {
+      "tasks": 85,
+      "resources": 43,
+      "task_resources": 402,
+      "logic": 72
+    },
+    "C2023-05": {
+      "tasks": 63,
+      "resources": 3,
+      "task_resources": 0,
+      "logic": 69
+    },
+    "C2024-01": {
+      "tasks": 67,
+      "resources": 6,
+      "task_resources": 47,
+      "logic": 66
+    },
+    "C2025-01": {
+      "tasks": 45,
+      "resources": 5,
+      "task_resources": 45,
+      "logic": 45
+    },
+    "C2025-02": {
+      "tasks": 100,
+      "resources": 6,
+      "task_resources": 87,
+      "logic": 101
+    },
+    "C2025-08": {
+      "tasks": 75,
+      "resources": 6,
+      "task_resources": 75,
+      "logic": 74
+    },
+    "C2025-10": {
+      "tasks": 114,
+      "resources": 7,
+      "task_resources": 114,
+      "logic": 112
+    },
+    "C2025-11": {
+      "tasks": 33,
+      "resources": 6,
+      "task_resources": 33,
+      "logic": 49
+    },
+    "C2025-12": {
+      "tasks": 75,
+      "resources": 9,
+      "task_resources": 75,
+      "logic": 87
+    },
+    "C2025-14": {
+      "tasks": 121,
+      "resources": 6,
+      "task_resources": 82,
+      "logic": 82
+    },
+    "C2025-16": {
+      "tasks": 45,
+      "resources": 6,
+      "task_resources": 45,
+      "logic": 39
+    },
+    "C2025-20": {
+      "tasks": 31,
+      "resources": 6,
+      "task_resources": 30,
+      "logic": 27
+    },
+    "C2025-22": {
+      "tasks": 2,
+      "resources": 7,
+      "task_resources": 2,
+      "logic": 0
+    },
+    "C2025-24": {
+      "tasks": 77,
+      "resources": 6,
+      "task_resources": 77,
+      "logic": 76
+    },
+    "C2025-25": {
+      "tasks": 73,
+      "resources": 6,
+      "task_resources": 73,
+      "logic": 73
+    }
+  },
+  "totals": {
+    "tasks": 4732,
+    "resources": 642,
+    "task_resources": 6397,
+    "logic": 5479,
+    "labels": 4732
+  },
+  "columns": {
+    "tasks": [
+      "task_id",
+      "task_name",
+      "wbs",
+      "baseline_start",
+      "baseline_end",
+      "duration_hours",
+      "optimistic_duration",
+      "most_probable_duration",
+      "pessimistic_duration",
+      "pert_mean",
+      "pert_std",
+      "labor_cost",
+      "equipment_cost",
+      "fixed_cost",
+      "total_direct_cost",
+      "in_degree",
+      "out_degree",
+      "topological_depth",
+      "num_resources_required",
+      "total_resource_quantity",
+      "avg_resource_scarcity",
+      "uncertainty_ratio",
+      "cost_rate_per_hour",
+      "cost_source",
+      "cost_is_capped"
+    ],
+    "resources": [
+      "resource_id",
+      "resource_name",
+      "unit_cost",
+      "cost_use",
+      "capacity",
+      "is_human",
+      "ot_multi",
+      "max_ot_day",
+      "rate_source",
+      "capacity_source"
+    ],
+    "task_resources": [
+      "task_id",
+      "resource_id",
+      "request_quantity"
+    ],
+    "logic": [
+      "predecessor_id",
+      "successor_id",
+      "dependency_type",
+      "lag_hours"
+    ],
+    "labels": [
+      "task_id",
+      "duration_factor",
+      "expected_delay",
+      "uncertainty_sigma",
+      "label_source"
+    ]
+  },
+  "missing_files": [],
+  "nulls": {
+    "tasks": {
+      "task_id": 0,
+      "task_name": 0,
+      "wbs": 0,
+      "baseline_start": 39,
+      "baseline_end": 891,
+      "duration_hours": 0,
+      "optimistic_duration": 0,
+      "most_probable_duration": 0,
+      "pessimistic_duration": 0,
+      "pert_mean": 0,
+      "pert_std": 0,
+      "labor_cost": 0,
+      "equipment_cost": 0,
+      "fixed_cost": 0,
+      "total_direct_cost": 0,
+      "in_degree": 0,
+      "out_degree": 0,
+      "topological_depth": 0,
+      "num_resources_required": 0,
+      "total_resource_quantity": 0,
+      "avg_resource_scarcity": 0,
+      "uncertainty_ratio": 0,
+      "cost_rate_per_hour": 0,
+      "cost_source": 0,
+      "cost_is_capped": 0
+    },
+    "resources": {
+      "resource_id": 0,
+      "resource_name": 0,
+      "unit_cost": 0,
+      "cost_use": 0,
+      "capacity": 0,
+      "is_human": 0,
+      "ot_multi": 0,
+      "max_ot_day": 0,
+      "rate_source": 0,
+      "capacity_source": 0
+    }
+  },
+  "zeros": {
+    "tasks": {
+      "duration_hours": 0,
+      "optimistic_duration": 0,
+      "most_probable_duration": 0,
+      "pessimistic_duration": 0,
+      "pert_mean": 0,
+      "pert_std": 42,
+      "labor_cost": 696,
+      "equipment_cost": 4101,
+      "fixed_cost": 2838,
+      "total_direct_cost": 410,
+      "in_degree": 667,
+      "out_degree": 862,
+      "topological_depth": 836,
+      "num_resources_required": 640,
+      "total_resource_quantity": 642,
+      "avg_resource_scarcity": 642,
+      "uncertainty_ratio": 42,
+      "cost_rate_per_hour": 411,
+      "cost_is_capped": 4643,
+      "wbs": 0,
+      "baseline_end": 0
+    },
+    "resources": {
+      "unit_cost": 0,
+      "cost_use": 633,
+      "capacity": 0,
+      "is_human": 96,
+      "ot_multi": 0,
+      "max_ot_day": 0
+    }
+  },
+  "negatives": {
+    "tasks": {
+      "duration_hours": 0,
+      "optimistic_duration": 0,
+      "most_probable_duration": 0,
+      "pessimistic_duration": 0,
+      "pert_mean": 0,
+      "pert_std": 0,
+      "labor_cost": 0,
+      "equipment_cost": 0,
+      "fixed_cost": 0,
+      "total_direct_cost": 0,
+      "in_degree": 0,
+      "out_degree": 0,
+      "topological_depth": 0,
+      "num_resources_required": 0,
+      "total_resource_quantity": 0,
+      "avg_resource_scarcity": 0,
+      "uncertainty_ratio": 0,
+      "cost_rate_per_hour": 0,
+      "cost_is_capped": 0,
+      "wbs": 0,
+      "baseline_end": 0
+    },
+    "resources": {
+      "unit_cost": 0,
+      "cost_use": 0,
+      "capacity": 0,
+      "is_human": 0,
+      "ot_multi": 0,
+      "max_ot_day": 0
+    }
+  },
+  "integrity": {
+    "tasks_duplicate_task_id": 0,
+    "resources_duplicate": 0,
+    "task_res_orphan_task": 0,
+    "task_res_orphan_resource": 0,
+    "logic_orphan_pred": 0,
+    "logic_orphan_succ": 0,
+    "logic_self_loop": 2,
+    "logic_duplicate_edge": 26,
+    "projects_with_cycle": 3,
+    "cost_mismatch_gt_1": 89,
+    "pert_order_violations": 0
+  },
+  "cost_mismatch": [
+    {
+      "__project": "C2011-07",
+      "task_id": "C2011-07_1.7.1",
+      "labor_cost": 373.52,
+      "equipment_cost": 0.0,
+      "fixed_cost": 55000.0,
+      "total_direct_cost": 18113.11
+    },
+    {
+      "__project": "C2011-12",
+      "task_id": "C2011-12_1.2.5",
+      "labor_cost": 1542.4,
+      "equipment_cost": 0.0,
+      "fixed_cost": 234819.4375,
+      "total_direct_cost": 27205.43
+    },
+    {
+      "__project": "C2012-02",
+      "task_id": "C2012-02_1.2.1",
+      "labor_cost": 4960.0,
+      "equipment_cost": 0.0,
+      "fixed_cost": 192520.0,
+      "total_direct_cost": 37046.2
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.1",
+      "labor_cost": 0.0,
+      "equipment_cost": 27800000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 9137500.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.3",
+      "labor_cost": 0.0,
+      "equipment_cost": 58506000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 4386000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.4",
+      "labor_cost": 0.0,
+      "equipment_cost": 14822500.0,
+      "fixed_cost": 20000000.0,
+      "total_direct_cost": 4020500.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.5",
+      "labor_cost": 0.0,
+      "equipment_cost": 14822500.0,
+      "fixed_cost": 20000000.0,
+      "total_direct_cost": 4020500.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.6",
+      "labor_cost": 0.0,
+      "equipment_cost": 14822500.0,
+      "fixed_cost": 20000000.0,
+      "total_direct_cost": 4020500.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.7",
+      "labor_cost": 0.0,
+      "equipment_cost": 27104000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 2924000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.8",
+      "labor_cost": 0.0,
+      "equipment_cost": 142812500.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 9137500.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.9",
+      "labor_cost": 0.0,
+      "equipment_cost": 52368000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 2924000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.10",
+      "labor_cost": 0.0,
+      "equipment_cost": 52368000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 2924000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.11",
+      "labor_cost": 0.0,
+      "equipment_cost": 58731000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 4386000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.12",
+      "labor_cost": 0.0,
+      "equipment_cost": 58731000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 4386000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.13",
+      "labor_cost": 0.0,
+      "equipment_cost": 82950000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 5482500.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.14",
+      "labor_cost": 0.0,
+      "equipment_cost": 11210000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 3655000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.15",
+      "labor_cost": 0.0,
+      "equipment_cost": 12500000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 7310000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.16",
+      "labor_cost": 0.0,
+      "equipment_cost": 81217500.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 5482500.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.17",
+      "labor_cost": 0.0,
+      "equipment_cost": 11210000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 3655000.0
+    },
+    {
+      "__project": "C2012-05",
+      "task_id": "C2012-05_1.18",
+      "labor_cost": 0.0,
+      "equipment_cost": 12500000.0,
+      "fixed_cost": 0.0,
+      "total_direct_cost": 7310000.0
+    }
+  ],
+  "pert_mismatch": [],
+  "label_stats": {
+    "duration_factor": {
+      "n": 4732,
+      "min": 0.1683,
+      "p50": 1.0,
+      "p95": 1.16248,
+      "max": 7.6743,
+      "mean": 1.0230201817413358,
+      "sd": 0.26578714108756324
+    },
+    "expected_delay": {
+      "n": 4732,
+      "min": 0.0,
+      "p50": 3.0814000000000004,
+      "p95": 39.046274999999966,
+      "max": 354.5105,
+      "mean": 11.703741293322064,
+      "sd": 36.12382478378633
+    },
+    "uncertainty_sigma": {
+      "n": 4732,
+      "min": 0.0001,
+      "p50": 4.00725,
+      "p95": 43.52794999999999,
+      "max": 148.3302,
+      "mean": 10.663394336432798,
+      "sd": 17.426391336467077
+    },
+    "label_source": {
+      "simulated_hybrid_v3": 4732
+    }
+  },
+  "label_missing": [],
+  "schedule": {
+    "null_start": 39,
+    "hour_counts": {
+      "08:00": 2479,
+      "13:00": 175,
+      "10:00": 222,
+      "11:00": 97,
+      "16:00": 152,
+      "15:00": 170,
+      "09:00": 151,
+      "14:00": 145,
+      "17:00": 146,
+      "07:00": 210,
+      "06:00": 338,
+      "18:00": 13,
+      "12:00": 15,
+      "19:00": 4,
+      "20:00": 21,
+      "23:00": 2,
+      "04:00": 1,
+      "00:00": 352
+    },
+    "midnight": 352,
+    "project_midnight": {
+      "C2024-01": 67,
+      "C2025-08": 1,
+      "C2025-11": 33,
+      "C2025-12": 49,
+      "C2025-14": 82,
+      "C2025-16": 45,
+      "C2025-22": 2,
+      "C2025-25": 73
+    }
+  },
+  "task_count_dist": {
+    "min": 2,
+    "max": 437,
+    "median": 32.0
+  },
+  "duration": {
+    "min": 0.1,
+    "p50": 16.0,
+    "p95": 224.44999999999982,
+    "max": 3840.0,
+    "mean": 63.95069737954352,
+    "sum": 302614.69999999995
+  },
+  "edges": [],
+  "dist": {
+    "duration_hours": {
+      "min": 0.1,
+      "p50": 16.0,
+      "p95": 224.44999999999982,
+      "max": 3840.0,
+      "mean": 63.95069737954352,
+      "sum": 302614.69999999995
+    },
+    "total_direct_cost": {
+      "min": 0.0,
+      "p50": 1927.2,
+      "p95": 163200.0,
+      "max": 22464000.0,
+      "mean": 91854.41755283179,
+      "sum": 434655103.86
+    },
+    "labor_cost": {
+      "min": 0.0,
+      "p50": 800.0,
+      "p95": 59686.91999999981,
+      "max": 4984400.0,
+      "mean": 21920.741141166527,
+      "sum": 103728947.08000001
+    },
+    "equipment_cost": {
+      "min": 0.0,
+      "p50": 0.0,
+      "p95": 42080.0,
+      "max": 142812500.0,
+      "mean": 163330.667180896,
+      "sum": 772880717.0999999
+    },
+    "fixed_cost": {
+      "min": 0.0,
+      "p50": 0.0,
+      "p95": 54779.99999999993,
+      "max": 93000000.0,
+      "mean": 144417.58001231312,
+      "sum": 683383988.6182656
+    }
+  },
+  "label_coverage": {
+    "C2011-01": 153,
+    "C2011-02": 113,
+    "C2011-03": 22,
+    "C2011-04": 18,
+    "C2011-05": 21,
+    "C2011-06": 75,
+    "C2011-07": 49,
+    "C2011-08": 26,
+    "C2011-09": 41,
+    "C2011-10": 34,
+    "C2011-11": 24,
+    "C2011-12": 49,
+    "C2012-01": 30,
+    "C2012-02": 47,
+    "C2012-04": 67,
+    "C2012-05": 19,
+    "C2012-06": 46,
+    "C2012-08": 437,
+    "C2012-09": 279,
+    "C2012-10": 18,
+    "C2012-11": 24,
+    "C2012-13": 74,
+    "C2012-14": 49,
+    "C2012-15": 134,
+    "C2012-16": 86,
+    "C2012-17": 33,
+    "C2014-03": 112,
+    "C2015-10": 20,
+    "C2015-11": 13,
+    "C2015-12": 42,
+    "C2015-13": 22,
+    "C2015-14": 24,
+    "C2015-15": 19,
+    "C2015-16": 30,
+    "C2015-17": 91,
+    "C2015-18": 21,
+    "C2015-19": 24,
+    "C2015-20": 11,
+    "C2015-21": 17,
+    "C2015-22": 31,
+    "C2015-23": 40,
+    "C2015-24": 29,
+    "C2015-25": 26,
+    "C2015-26": 220,
+    "C2015-27": 18,
+    "C2015-28": 27,
+    "C2016-38": 29,
+    "C2016-40": 100,
+    "C2016-41": 100,
+    "C2016-42": 32,
+    "C2017-04": 46,
+    "C2017-05": 25,
+    "C2017-06": 21,
+    "C2018-02": 19,
+    "C2018-03": 20,
+    "C2018-06": 16,
+    "C2018-07": 10,
+    "C2018-08": 23,
+    "C2018-09": 37,
+    "C2018-10": 42,
+    "C2018-12": 18,
+    "C2018-13": 33,
+    "C2019-11": 30,
+    "C2019-12": 52,
+    "C2019-13": 19,
+    "C2019-14": 24,
+    "C2019-15": 30,
+    "C2019-16": 32,
+    "C2019-18": 23,
+    "C2019-19": 25,
+    "C2019-21": 31,
+    "C2023-01": 29,
+    "C2023-02": 55,
+    "C2023-03": 85,
+    "C2023-05": 63,
+    "C2024-01": 67,
+    "C2025-01": 45,
+    "C2025-02": 100,
+    "C2025-08": 75,
+    "C2025-10": 114,
+    "C2025-11": 33,
+    "C2025-12": 75,
+    "C2025-14": 121,
+    "C2025-16": 45,
+    "C2025-20": 31,
+    "C2025-22": 2,
+    "C2025-24": 77,
+    "C2025-25": 73
+  }
+}

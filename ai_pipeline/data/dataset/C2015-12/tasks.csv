@@ -1,0 +1,43 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2015-12_1.1.1,project management,1.1.1,,2014-01-28 08:00:00,32d 7h,32.875,Employee A,23670.0,0.0,0.0,80,100,120
+C2015-12_1.1.2,validation and support,1.1.2,,2014-02-10 08:00:00,11d 2h,11.25,Employee C,6750.0,0.0,0.0,80,100,120
+C2015-12_1.1.3,validation and support,1.1.3,,2014-02-10 08:00:00,7d 4h,7.5,Employee G,4500.0,0.0,0.0,80,100,120
+C2015-12_1.1.4,validation and support,1.1.4,,2014-02-10 08:00:00,6h,0.75,Employee H,450.0,0.0,0.0,80,100,120
+C2015-12_1.1.5,validation and support,1.1.5,,2014-02-10 08:00:00,2d 7h,2.875,Employee I,1725.0,0.0,0.0,80,100,120
+C2015-12_1.1.6,validation and support,1.1.6,,2014-02-10 08:00:00,5d 3h,5.375,Employee J,3225.0,0.0,0.0,80,100,120
+C2015-12_1.1.7,validation and support,1.1.7,,2014-02-10 08:00:00,6d 2h,6.25,Employee K,3750.0,0.0,0.0,80,100,120
+C2015-12_1.1.8,validation and support,1.1.8,,2014-02-10 08:00:00,1h,0.125,Employee B,75.0,0.0,0.0,80,100,120
+C2015-12_1.2.1,analysis - aanpassing aanbieding,1.2.1,,2014-02-11 08:00:00,9d 6h,9.75,Employee G,5850.0,0.0,0.0,80,100,120
+C2015-12_1.2.2,analysis - boeking teruggave,1.2.2,,2014-02-17 08:00:00,4d 1h,4.125,Employee C,2475.0,0.0,0.0,80,100,120
+C2015-12_1.2.3,analysis - convertie teruggaves,1.2.3,,2014-02-17 08:00:00,6d 5h,6.625,Employee K,3975.0,0.0,0.0,80,100,120
+C2015-12_1.2.4,analysis - lay-out brief,1.2.4,,2014-02-17 08:00:00,9d,9.0,Employee K,5400.0,0.0,0.0,80,100,120
+C2015-12_1.2.5,analysis - methode fractioneren,1.2.5,,2014-02-11 08:00:00,1d 6h,1.75,Employee G,1050.0,0.0,0.0,80,100,120
+C2015-12_1.2.6,analysis - proces opzetten,1.2.6,9FS;10FS;11FS;14FS;15FS,2014-03-10 08:00:00,1d,1.0,Employee K,600.0,0.0,0.0,80,100,120
+C2015-12_1.2.7,analysis - stopzetten afbetalingsplan,1.2.7,16FS,2014-03-24 08:00:00,4d 6h,4.75,Employee K,2850.0,0.0,0.0,80,100,120
+C2015-12_1.2.8,analysis validated,1.2.8,17FS,2014-04-28 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-12_1.3.1,design - aanleveren input,1.3.1,21FS,2014-03-17 08:00:00,7d 4h,7.5,Employee I,4500.0,0.0,0.0,80,100,120
+C2015-12_1.3.2,design - aanpassingen aanbieding,1.3.2,21FS,2014-03-17 08:00:00,6d 5h,6.625,Employee E,3975.0,0.0,0.0,80,100,120
+C2015-12_1.3.3,design - boeking teruggave,1.3.3,29FS,2014-03-10 08:00:00,4d 6h,4.75,Employee E,2850.0,0.0,0.0,80,100,120
+C2015-12_1.3.4,design - convertie teruggaves,1.3.4,28FS,2014-05-05 08:00:00,3d 6h,3.75,Employee E,2250.0,0.0,0.0,80,100,120
+C2015-12_1.3.5,design - creatie artikels,1.3.5,29FS,2014-03-10 08:00:00,1d,1.0,Employee L,600.0,0.0,0.0,80,100,120
+C2015-12_1.3.6,design - impact op andere progs,1.3.6,,2014-02-10 08:00:00,5d 4h,5.5,Employee L,3300.0,0.0,0.0,80,100,120
+C2015-12_1.3.7,design - lay-out brief,1.3.7,21FS,2014-03-17 08:00:00,4d 6h,4.75,Employee M,2850.0,0.0,0.0,80,100,120
+C2015-12_1.3.8,design - mailoptie,1.3.8,28FS,2014-05-12 08:00:00,1d 7h,1.875,Employee I,1125.0,0.0,0.0,80,100,120
+C2015-12_1.3.9,design - methode fractioneren,1.3.9,,2014-02-11 08:00:00,3d 4h,3.5,Employee E,2100.0,0.0,0.0,80,100,120
+C2015-12_1.3.10,design - opzet OMS,1.3.10,19FS;20FS;25FS,2014-04-07 08:00:00,1d 7h,1.875,Employee M,1125.0,0.0,0.0,80,100,120
+C2015-12_1.3.11,design - proces opzetten,1.3.11,27FS;24FS,2014-03-06 08:00:00,1d 2h,1.25,Employee I,750.0,0.0,0.0,80,100,120
+C2015-12_1.3.12,design - stopzetting afbetalingsplan,1.3.12,22FS;26FS,2014-05-21 08:00:00,6d 2h,6.25,Employee E,3750.0,0.0,0.0,80,100,120
+C2015-12_1.3.13,design validated,1.3.13,30FS,2014-05-30 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-12_1.4.1,development - boeking teruggave,1.4.1,40FS,2014-04-07 08:00:00,6d 5h,6.625,Employee L,3975.0,0.0,0.0,80,100,120
+C2015-12_1.4.2,development - impact op andere progs,1.4.2,,2014-02-11 08:00:00,14d 3h,14.375,Employee N,8625.0,0.0,0.0,80,100,120
+C2015-12_1.4.3,development - landscape document voorzien,1.4.3,,2014-02-11 08:00:00,4d 7h,4.875,Employee O,2925.0,0.0,0.0,80,100,120
+C2015-12_1.4.4,development - lay-out brief,1.4.4,33FS,2014-04-28 08:00:00,4d 6h,4.75,Employee M,2850.0,0.0,0.0,80,100,120
+C2015-12_1.4.5,development - methode fractioneren,1.4.5,35FS;36FS,2014-03-10 08:00:00,6d 5h,6.625,Employee L,3975.0,0.0,0.0,80,100,120
+C2015-12_1.4.6,development - proces opzetten,1.4.6,38FS,2014-03-31 08:00:00,2d 7h,2.875,Employee Q,1725.0,0.0,0.0,80,100,120
+C2015-12_1.4.7,development - impact op andere progs,1.4.7,,2014-07-07 08:00:00,2d 7h,2.875,Employee M,1725.0,0.0,0.0,80,100,120
+C2015-12_1.4.8,development completed,1.4.8,,2014-09-29 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-12_1.5.1,test ict - preparation,1.5.1,,2014-06-02 08:00:00,18d 6h,18.75,Employee E,11250.0,0.0,0.0,80,100,120
+C2015-12_1.5.2,ict test completed,1.5.2,,2014-09-01 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-12_1.6.1,uat,1.6.1,,2014-07-02 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-12_1.6.2,code freeze,1.6.2,,2014-09-29 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120
+C2015-12_1.6.3,go live,1.6.3,1FS;2FS;3FS;4FS;5FS;6FS;7FS;8FS;18FS;31FS;46FS;50FS;51FS;52FS,2014-10-13 08:00:00,0,0.0,,0.0,0.0,0.0,80,100,120

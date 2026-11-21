@@ -1,0 +1,35 @@
+task_id,resource_name,quantity
+C2011-12_1.1.6,team VDW,4.00 #8
+C2011-12_1.2.1,team VDW,
+C2011-12_1.2.2,team VDW,
+C2011-12_1.2.3,team VDW,3.00 #8
+C2011-12_1.2.4,team VDW,3.00 #8
+C2011-12_1.2.5,team VDW,5.00 #8
+C2011-12_1.3.1,team VDW,4.00 #8
+C2011-12_1.3.2,team VDW,4.00 #8
+C2011-12_1.3.3,team VDW,3.00 #8
+C2011-12_1.3.4,team VDW,4.00 #8
+C2011-12_1.4.1,team VDW,2.00 #8
+C2011-12_1.4.2,windows,3.00 #3
+C2011-12_1.4.3,roofing,4.00 #4
+C2011-12_1.5.1,team VDW,5.00 #8
+C2011-12_1.5.2,plumber,
+C2011-12_1.5.3,mason,
+C2011-12_1.5.4,heating,
+C2011-12_1.5.5,electrician,
+C2011-12_1.5.6,flooring,
+C2011-12_1.7.1,plumber,
+C2011-12_1.7.2,mason,
+C2011-12_1.7.3,chapen,2.00 #3
+C2011-12_1.7.4,heating,
+C2011-12_1.7.5,electrician,
+C2011-12_1.7.7,flooring,
+C2011-12_1.8.1,plumber,
+C2011-12_1.8.2,mason,
+C2011-12_1.8.3,chapen,
+C2011-12_1.8.4,electrician,
+C2011-12_1.8.5,electrician,
+C2011-12_1.8.7,flooring,
+C2011-12_1.9.1,stucco,3.00 #4
+C2011-12_1.9.9,painter,4.00 #6
+C2011-12_1.9.10,furniture,5.00 #5

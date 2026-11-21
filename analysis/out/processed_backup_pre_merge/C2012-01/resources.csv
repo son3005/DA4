@@ -1,0 +1,6 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2012-01_R1,Dirk Pilu,72.8,0.0,1.0,1.0,1.5,4.0
+C2012-01_R2,Geert Engelrest,61.35,0.0,1.0,1.0,1.5,4.0
+C2012-01_R3,Hubert Lutters,50.45,0.0,1.0,1.0,1.5,4.0
+C2012-01_R4,Kristof Himpens,50.45,0.0,1.0,1.0,1.5,4.0
+C2012-01_R5,Youri Deweerdt,61.35,0.0,1.0,1.0,1.5,4.0

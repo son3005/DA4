@@ -1,0 +1,217 @@
+% --- 1. KHAI BÁO LỚP VĂN BẢN (Sử dụng extreport để hỗ trợ size 13pt) ---
+\documentclass[13pt,a4paper,oneside]{extreport}
+
+% --- 2. THÔNG TIN CHUNG ĐỀ TÀI (Sửa tập trung tại đây) ---
+\newcommand{\tenhocphan}{ĐỒ ÁN 4} % Đổi thành ĐỒ ÁN TỐT NGHIỆP khi làm ĐATN
+\newcommand{\tendetai}{ĐÁNH GIÁ VÀ CẢI THIỆN KHẢ NĂNG KHÁI QUÁT HÓA CỦA MÔ HÌNH HỌC ĐỒ THỊ TRONG DỰ BÁO RỦI RO TIẾN ĐỘ DỰ ÁN}
+\newcommand{\thoigiannop}{Cần Thơ, ngày 22 tháng 11 năm 2026}
+
+% --- 3. TIẾNG VIỆT VÀ FONT CHỮ (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage[vietnamese]{babel}
+\setmainfont{Times New Roman}
+
+% --- CÁC GÓI HỖ TRỢ ---
+\usepackage{tikz}
+\usetikzlibrary{calc, positioning, arrows.meta, shapes.geometric, matrix}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+% --- 4. CẤU HÌNH LỀ TRANG (Mục 1.2.1.2: Trái 3cm; Phải, Trên, Dưới 2cm; Header/Footer 1cm) ---
+\usepackage[top=2cm, bottom=2cm, left=3cm, right=2cm,
+            headheight=14pt, headsep=1cm, footskip=1cm]{geometry}
+
+% --- 5. GIÃN DÒNG VÀ CÁCH ĐOẠN (Mục 1.2.1.1: 13pt, giãn dòng 1.2, cách đoạn 6pt, lùi 1cm) ---
+\usepackage{setspace}
+\setstretch{1.2}
+\usepackage{indentfirst}
+\setlength{\parindent}{1cm}
+\setlength{\parskip}{6pt}
+
+% --- 6. ĐÁNH SỐ TRANG Ở GIỮA, PHÍA TRÊN (Mục 1.2.1.3) ---
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyhead[C]{\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+
+% --- 7. CẤU HÌNH ĐỀ MỤC (Mục 1.2.2 & Bảng 1.1) ---
+\usepackage{titlesec}
+\usepackage{needspace}
+\setcounter{secnumdepth}{3}
+
+% Cách đánh số: 1., 1.1., 1.1.1.
+\renewcommand{\thesection}{\arabic{section}.}
+\renewcommand{\thesubsection}{\thesection\arabic{subsection}.}
+\renewcommand{\thesubsubsection}{\thesubsection\arabic{subsubsection}.}
+
+% TÊN CHƯƠNG: 14pt, CHỮ IN HOA, ĐẬM, Giữa
+\titleformat{\chapter}[display]
+  {\normalfont\fontsize{14}{16}\bfseries\centering\selectfont}
+  {\MakeUppercase{\chaptertitlename\ \thechapter}}
+  {0pt}{\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-20pt}{20pt}
+
+% TIỂU MỤC CẤP 1: 13pt, CHỮ IN HOA, ĐẬM, Đều
+\titleformat{\section}
+  {\needspace{5\baselineskip}\normalfont\fontsize{13}{15}\bfseries\selectfont}
+  {\thesection}{1em}{\MakeUppercase}
+
+% Tiểu mục cấp 2: 13pt, Chữ thường, đậm, Đều
+\titleformat{\subsection}
+  {\needspace{4\baselineskip}\normalfont\fontsize{13}{15}\bfseries\selectfont}
+  {\thesubsection}{1em}{}
+
+% Tiểu mục cấp 3: 13pt, Chữ thường, đậm, nghiêng, Đều
+\titleformat{\subsubsection}
+  {\needspace{3\baselineskip}\normalfont\fontsize{13}{15}\bfseries\itshape\selectfont}
+  {\thesubsubsection}{1em}{}
+
+% --- 8. CẤU HÌNH BẢNG BIỂU & HÌNH VẼ (Bảng 1.1 & Mục 1.2.3) ---
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+
+\DeclareCaptionFont{cap13}{\fontsize{13}{15}\selectfont}
+% Tên Bảng: 13pt, Đậm, Trái, Trên
+\captionsetup[table]{
+    labelfont={bf,cap13},
+    textfont={bf,cap13},
+    font={cap13},
+    labelsep=period,
+    justification=raggedright,
+    singlelinecheck=false,
+    skip=5pt,
+    name=Bảng
+}
+
+% Tên Hình: 13pt, Đậm, Giữa, Dưới
+\captionsetup[figure]{
+    labelfont={bf,cap13},
+    textfont={bf,cap13},
+    font={cap13},
+    labelsep=period,
+    justification=centering,
+    skip=5pt,
+    name=Hình
+}
+
+% Chú thích bảng/hình: 11pt, Nghiêng
+\newcommand{\note}[1]{{\fontsize{11}{13}\selectfont\textit{#1}}}
+
+% --- 9. TRÍCH DẪN VANCOUVER [19],[25] & LÙI DÒNG 1CM (Mục 1.3.2 & 1.3.3) ---
+\usepackage[noadjust]{cite}
+\renewcommand{\citepunct}{],[}
+\renewcommand{\citedash}{]-[}
+\makeatletter
+\renewenvironment{thebibliography}[1]
+     {\chapter*{\bibname}%
+      \list{\@biblabel{\@arabic\c@enumiv}}%
+           {\settowidth\labelwidth{\@biblabel{#1}}%
+            \leftmargin 1cm
+            \itemindent -1cm
+            \@openbib@code
+            \usecounter{enumiv}%
+            \let\p@enumiv\@empty
+            \renewcommand\theenumiv{\@arabic\c@enumiv}}%
+      \sloppy\clubpenalty4000\widowpenalty4000\sfcode`\.\@m}
+     {\def\@noitemerr{\@latex@warning{Empty `thebibliography' environment}}%
+      \endlist}
+\makeatother
+
+% --- 10. HÌNH ẢNH ---
+\usepackage{graphicx}
+\graphicspath{{image/}}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage[section]{placeins}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+% --- 11. LIÊN KẾT PDF ---
+\usepackage[unicode]{hyperref}
+\usepackage{bookmark}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue,
+    unicode=true,
+    bookmarksnumbered=true
+}
+
+% --- BẮT ĐẦU TÀI LIỆU ---
+\begin{document}
+
+% --- TRANG BÌA (Không đánh số trang) ---
+\include{trang_bia}       % BM 2.1: Bìa chính (in bìa cứng xanh dương)
+\include{bia_phu}         % BM 2.2: Bìa phụ (in giấy trắng)
+
+% --- PHẦN MỞ ĐẦU (Số La Mã i, ii, iii... ở giữa, phía trên) ---
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+\include{trang_xac_nhan}  % BM 2.3: Trang xác nhận của CBHD và Ban chấm
+\include{loi_cam_doan}
+\include{loi_cam_on}
+% \include{phieu_danh_gia_dn} % Bỏ chú thích nếu có Phiếu đánh giá của cơ quan/doanh nghiệp
+\include{tom_tat}
+\include{abstract}
+
+\tableofcontents
+
+% --- DANH MỤC TỪ VIẾT TẮT (xếp ABC) ---
+\cleardoublepage
+\phantomsection
+\include{tu_ngu_thuat_ngu}
+
+% --- DANH MỤC HÌNH VẼ ---
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{DANH MỤC HÌNH VẼ}
+\listoffigures
+
+% --- DANH MỤC BẢNG BIỂU ---
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{DANH MỤC BẢNG BIỂU}
+\listoftables
+
+\newpage
+
+% --- PHẦN NỘI DUNG CHÍNH (Số Ả Rập 1, 2, 3... tối thiểu 40 trang) ---
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\include{loi_mo_dau}
+\include{chuong1}
+\include{chuong2}
+\include{chuong3}
+\include{chuong4}
+
+% --- TÀI LIỆU THAM KHẢO (Hệ thống Vancouver) ---
+\newpage
+\phantomsection
+\addcontentsline{toc}{chapter}{TÀI LIỆU THAM KHẢO}
+\renewcommand{\bibname}{TÀI LIỆU THAM KHẢO}
+\bibliographystyle{vancouver}
+\begin{spacing}{1.0}
+    \bibliography{tailieu}
+\end{spacing}
+
+% --- PHỤ LỤC (Số La Mã theo Mục 1.2.1.3) ---
+\cleardoublepage
+\pagenumbering{roman}
+\include{phu_luc}
+
+\end{document}

@@ -1,0 +1,3 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2011-03_R1,Employees,Renewable,3,0.0,4.0,3.0
+C2011-03_R2,Full-Time,Renewable,2,0.0,12.0,2.0

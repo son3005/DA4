@@ -1,0 +1,25 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,project leader,project leader,1.0,,Labour
+5,2,project leader,project leader,1.0,,Labour
+6,3,procurement manager,procurement manager,1.0,,Labour
+7,4,project leader,project leader,1.0,,Labour
+8,5,project leader,project leader,1.0,,Labour
+10,7,technician[2.00 #3],technician,2.0,3,Labour
+11,8,technician[3.00 #3],technician,3.0,3,Labour
+12,9,technician[3.00 #3],technician,3.0,3,Labour
+13,10,subcontracted technicians[3.00 #9],subcontracted technicians,3.0,9,Labour
+14,11,subcontracted technicians[3.00 #9],subcontracted technicians,3.0,9,Labour
+15,12,steeplejack,steeplejack,1.0,,Labour
+15,12,technician[3.00 #3],technician,3.0,3,Labour
+16,13,programmer,programmer,1.0,,Labour
+17,14,subcontracted technicians[3.00 #9],subcontracted technicians,3.0,9,Labour
+18,15,subcontracted technicians[3.00 #9],subcontracted technicians,3.0,9,Labour
+19,16,subcontracted technicians[3.00 #9],subcontracted technicians,3.0,9,Labour
+20,17,programmer,programmer,1.0,,Labour
+20,17,technician[3.00 #3],technician,3.0,3,Labour
+21,18,programmer,programmer,1.0,,Labour
+21,18,technician,technician,1.0,,Labour
+22,19,programmer,programmer,1.0,,Labour
+23,20,project leader,project leader,1.0,,Labour
+23,20,technician,technician,1.0,,Labour
+24,21,project leader,project leader,1.0,,Labour

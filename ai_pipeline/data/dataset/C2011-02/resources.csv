@@ -1,0 +1,3 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2011-02_R1,KRAAN,Renewable,2 kranen,0.0,21.875
+C2011-02_R2,Arbeiders,Renewable,8 arbeiders,0.0,32.0

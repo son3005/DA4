@@ -1,0 +1,3 @@
+row_no,task_id_raw,wbs,predecessors_raw,successors_raw,pred_id,pred_type,pred_lag_raw,succ_id,succ_type,succ_lag_raw
+5,3,1.1.1,,FS4,,,,4,FS,
+20,18,1.4.2,22FS,,22,FS,FS,,,

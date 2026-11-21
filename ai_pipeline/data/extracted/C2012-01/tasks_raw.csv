@@ -1,0 +1,31 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+6,3,Kick-Off meeting & brainstorming,1.1.1.1,,FS4,2012-06-04 08:00:00,2012-06-04 08:00:00,dd/mm/yyyy H:MM,value,2h,Dirk Pilu;Geert Engelrest,0,0,80,100,120,FF9BBB59,FF9BBB59,1,268.3,0,268.3
+7,4,Project team definition,1.1.1.2,3FS,FS5,2012-06-04 10:00:00,2012-06-04 10:00:00,dd/mm/yyyy H:MM,value,2h,Dirk Pilu;Geert Engelrest,0,0,80,100,120,FF9BBB59,FF9BBB59,1,268.3,0,268.3
+8,5,Project Objectives,1.1.1.3,4FS,FS6,2012-06-04 13:00:00,2012-06-04 13:00:00,dd/mm/yyyy H:MM,value,2h,Dirk Pilu;Geert Engelrest,0,0,80,100,120,FF9BBB59,FF9BBB59,1,268.3,0,268.3
+9,6,Signed Project Charter,1.1.1.4,5FS,FS8,2012-06-04 15:00:00,2012-06-04 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0
+11,8,Define calculation model,1.1.2.1,6FS,FS9,2012-06-04 15:00:00,2012-06-04 15:00:00,dd/mm/yyyy H:MM,value,4d 4h,Dirk Pilu;Geert Engelrest;Hubert Lutters;Kristof Himpens;Youri Deweerdt,0,0,80,100,120,FF9BBB59,FF9BBB59,1,10670.4,0,10670.4
+12,9,Define dBase structure,1.1.2.2,8FS,FS10,2012-06-11 10:00:00,2012-06-11 10:00:00,dd/mm/yyyy H:MM,value,4d,Dirk Pilu;Geert Engelrest;Hubert Lutters;Kristof Himpens;Youri Deweerdt,0,0,80,100,120,FF9BBB59,FF9BBB59,1,9484.8,0,9484.8
+13,10,Define Graphical User Interface,1.1.2.3,9FS,FS11,2012-06-15 10:00:00,2012-06-15 10:00:00,dd/mm/yyyy H:MM,value,2d,Dirk Pilu;Geert Engelrest;Hubert Lutters;Kristof Himpens;Youri Deweerdt,0,0,80,100,120,FF9BBB59,FF9BBB59,1,4742.4,0,4742.4
+14,11,Review spec's,1.1.2.4,10FS,FS12,2012-06-19 10:00:00,2012-06-19 10:00:00,dd/mm/yyyy H:MM,value,1d,Dirk Pilu;Geert Engelrest;Hubert Lutters;Kristof Himpens;Youri Deweerdt,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2371.2,0,2371.2
+15,12,Update specifications,1.1.2.5,11FS,FS13,2012-06-20 10:00:00,2012-06-20 10:00:00,dd/mm/yyyy H:MM,value,1d 4h,Dirk Pilu;Geert Engelrest;Hubert Lutters;Kristof Himpens;Youri Deweerdt,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3556.8,0,3556.8
+16,13,Spec's frozen,1.1.2.6,12FS,FS16;FS20,2012-06-21 15:00:00,2012-06-21 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0
+19,16,HWL - spares,1.1.3.1.1,13FS,FS17;FS18,2012-06-21 15:00:00,2012-06-21 15:00:00,dd/mm/yyyy H:MM,value,2d,Hubert Lutters,0,0,80,100,120,FF9BBB59,FF9BBB59,1,807.2,0,807.2
+20,17,TMS - Hours,1.1.3.1.2,16FS,FS18,2012-06-25 15:00:00,2012-06-25 15:00:00,dd/mm/yyyy H:MM,value,3d,Hubert Lutters,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1210.8,0,1210.8
+21,18,Maintenance cost,1.1.3.1.3,17FS;16FS,FS30;FS32,2012-06-28 15:00:00,2012-06-28 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0
+23,20,SPAR - spares,1.1.3.2.1,13FS,FS21,2012-06-21 15:00:00,2012-06-21 15:00:00,dd/mm/yyyy H:MM,value,2d,Kristof Himpens,0,0,80,100,120,FF9BBB59,FF9BBB59,1,807.2,0,807.2
+24,21,SPAR - Hours toolshop,1.1.3.2.2,20FS,FS22,2012-06-25 15:00:00,2012-06-25 15:00:00,dd/mm/yyyy H:MM,value,2d,Kristof Himpens,0,0,80,100,120,FF9BBB59,FF9BBB59,1,807.2,0,807.2
+25,22,SPAR - Hours design,1.1.3.2.3,21FS,FS23,2012-06-27 15:00:00,2012-06-27 15:00:00,dd/mm/yyyy H:MM,value,2d,Kristof Himpens,0,0,80,100,120,FF9BBB59,FF9BBB59,1,807.2,0,807.2
+26,23,Improvement cost,1.1.3.2.4,22FS,FS25;FS32,2012-06-29 15:00:00,2012-06-29 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0
+28,25,Production scrap (confirmed / unconfirmed),1.1.3.3.1,23FS,FS26,2012-06-29 15:00:00,2012-06-29 15:00:00,dd/mm/yyyy H:MM,value,3d,Kristof Himpens,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1210.8,0,1210.8
+29,26,Inventory scrap,1.1.3.3.2,25FS,FS27,2012-07-04 15:00:00,2012-07-04 15:00:00,dd/mm/yyyy H:MM,value,2d,Kristof Himpens,0,0,80,100,120,FF9BBB59,FF9BBB59,1,807.2,0,807.2
+30,27,Sorting (intern / extern),1.1.3.3.3,26FS,FS28,2012-07-06 15:00:00,2012-07-06 15:00:00,dd/mm/yyyy H:MM,value,2d,Kristof Himpens,0,0,80,100,120,FF9BBB59,FF9BBB59,1,807.2,0,807.2
+31,28,COPQ,1.1.3.3.4,27FS,FS32,2012-07-10 15:00:00,2012-07-10 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0
+33,30,"Support hours, Lost capacity",1.1.3.4.1,18FS,FS31,2012-06-28 15:00:00,2012-06-28 15:00:00,dd/mm/yyyy H:MM,value,5d,Hubert Lutters,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2018.0,0,2018.0
+34,31,Operational losses,1.1.3.4.2,30FS,FS32,2012-07-05 15:00:00,2012-07-05 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0
+35,32,dBase frozen,1.1.3.5,18FS;23FS;28FS;31FS,FS34;FS35,2012-07-10 15:00:00,2012-07-10 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0
+37,34,Calculation function,1.1.4.1,32FS,FS36,2012-07-10 15:00:00,2012-07-10 15:00:00,dd/mm/yyyy H:MM,value,5d,Hubert Lutters;Kristof Himpens,0,0,80,100,120,FF9BBB59,FF9BBB59,1,4036.0,0,4036.0
+38,35,Analyze / export function,1.1.4.2,32FS,FS36,2012-07-10 15:00:00,2012-07-10 15:00:00,dd/mm/yyyy H:MM,value,5d,Hubert Lutters;Kristof Himpens,0,0,80,100,120,FF9BBB59,FF9BBB59,1,4036.0,0,4036.0
+39,36,Functionality implemented,1.1.4.3,35FS;34FS,FS38,2012-07-24 15:00:00,2012-07-24 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0
+41,38,Calculation-Analyze verification,1.1.5.1,36FS,FS39,2012-07-24 15:00:00,2012-07-24 15:00:00,dd/mm/yyyy H:MM,value,4d,Dirk Pilu;Geert Engelrest;Hubert Lutters;Kristof Himpens;Youri Deweerdt,0,0,80,100,120,FF9BBB59,FF9BBB59,1,9484.8,0,9484.8
+42,39,Update,1.1.5.2,38FS,FS40,2012-07-30 15:00:00,2012-07-30 15:00:00,dd/mm/yyyy H:MM,value,4d,Kristof Himpens;Hubert Lutters,0,0,80,100,120,FF9BBB59,FF9BBB59,1,3228.8,0,3228.8
+43,40,Release,1.1.5.3,39FS,,2012-08-03 15:00:00,2012-08-03 15:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0.0,0,0.0

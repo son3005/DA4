@@ -1,0 +1,36 @@
+{
+  "project_id": "C2012-15",
+  "working_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "daily_shifts": [
+    {
+      "shift": 1,
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "start_h": 8.0,
+      "end_h": 13.0,
+      "hours": 5.0
+    },
+    {
+      "shift": 2,
+      "start_time": "14:00",
+      "end_time": "20:00",
+      "start_h": 14.0,
+      "end_h": 20.0,
+      "hours": 6.0
+    }
+  ],
+  "holidays": [
+    "2012-11-01",
+    "2012-11-15",
+    "2012-12-25",
+    "2012-11-02"
+  ],
+  "hours_per_day": 11.0,
+  "hours_per_week": 55.0
+}

@@ -1,0 +1,48 @@
+task_id,resource_name,quantity
+C2024-01_1.1.2.1,team subcontractor,
+C2024-01_1.1.2.2,team subcontractor,
+C2024-01_1.1.3.1,team subcontractor,2.00 #8
+C2024-01_1.1.3.2,team subcontractor,2.00 #8
+C2024-01_1.1.3.3,team subcontractor,2.00 #8
+C2024-01_1.1.3.4,team subcontractor,2.00 #8
+C2024-01_1.1.3.5,team subcontractor,2.00 #8
+C2024-01_1.1.3.6,team subcontractor,2.00 #8
+C2024-01_1.1.3.7,team subcontractor,3.00 #8
+C2024-01_1.1.4.1.1,mason,
+C2024-01_1.1.4.2.1,mason,
+C2024-01_1.1.4.3.1,mason,
+C2024-01_1.1.4.3.2,carpenter,
+C2024-01_1.1.4.4.1,mason,
+C2024-01_1.1.4.4.2,carpenter,
+C2024-01_1.1.4.4.3,mason,
+C2024-01_1.1.5.1.1,mason,
+C2024-01_1.1.5.1.2,mason,
+C2024-01_1.1.5.1.3,mason,
+C2024-01_1.1.5.2.1,mason,
+C2024-01_1.1.5.2.2,carpenter,
+C2024-01_1.1.5.2.3,mason,
+C2024-01_1.2.1.1,mason,
+C2024-01_1.2.1.2,plasterer,
+C2024-01_1.2.2.1,painter,
+C2024-01_1.2.2.2,painter,
+C2024-01_1.2.2.3,painter,
+C2024-01_1.2.3.1,team subcontractor,4.00 #8
+C2024-01_1.2.3.2,team subcontractor,4.00 #8
+C2024-01_1.2.3.3,team subcontractor,4.00 #8
+C2024-01_1.2.4.1,painter,
+C2024-01_1.2.4.2,painter,
+C2024-01_1.2.5.1,mason,
+C2024-01_1.2.5.2,mason,
+C2024-01_1.2.5.3,mason,
+C2024-01_1.2.6.2,painter,
+C2024-01_1.3.1.1,electrician,
+C2024-01_1.3.1.2,electrician,
+C2024-01_1.3.2.1,electrician,
+C2024-01_1.3.2.2,electrician,
+C2024-01_1.3.2.3,electrician,
+C2024-01_1.3.2.4,electrician,
+C2024-01_1.3.3.1,electrician,
+C2024-01_1.3.6.1,electrician,
+C2024-01_1.3.6.2,electrician,
+C2024-01_1.3.6.3,electrician,
+C2024-01_1.3.6.4,electrician,

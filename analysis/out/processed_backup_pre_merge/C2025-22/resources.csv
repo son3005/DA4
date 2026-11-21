@@ -1,0 +1,8 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2025-22_R1,electrician,28.0,0.0,5.0,1.0,1.5,4.0
+C2025-22_R2,team subcontractor,26.0,0.0,7.0,1.0,1.5,4.0
+C2025-22_R3,mason,38.0,0.0,2.0,1.0,1.5,4.0
+C2025-22_R4,carpenter,26.8,0.0,3.0,1.0,1.5,4.0
+C2025-22_R5,painter,29.0,0.0,6.0,1.0,1.5,4.0
+C2025-22_R6,plumber,39.0,0.0,2.0,1.0,1.5,4.0
+C2025-22_R7,steel worker,36.0,0.0,3.0,1.0,1.5,4.0

@@ -1,0 +1,21 @@
+{
+  "project_id": "C2019-13",
+  "working_days": [
+    "Monday",
+    "Saturday",
+    "Sunday"
+  ],
+  "daily_shifts": [
+    {
+      "shift": 1,
+      "start_time": "00:00",
+      "end_time": "00:00",
+      "start_h": 0.0,
+      "end_h": 0.0,
+      "hours": 0.0
+    }
+  ],
+  "holidays": [],
+  "hours_per_day": 8.0,
+  "hours_per_week": 40.0
+}

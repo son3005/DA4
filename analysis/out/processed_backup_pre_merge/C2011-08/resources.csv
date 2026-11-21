@@ -1,0 +1,2 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2011-08_R1,#People,12.5,0.0,10.0,1.0,1.5,4.0

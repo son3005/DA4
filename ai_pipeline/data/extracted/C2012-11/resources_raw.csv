@@ -1,0 +1,3 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Labourer,Renewable,7 h,0,20,2[2.00 Labourer];3[0.88 Labourer];4[3.00 Labourer];5[1.60 Labourer];6[4.09 Labourer];7[0.88 Labourer];8[3.00 Labourer];10[7.00 Labourer];11[4.00 Labourer];16[1.50 Labourer];17;18[3.00 Labourer];19[0.50 Labourer];20[4.00 Labourer];,5940
+4,2,informatician,Renewable,1 h,0,24,13[0.83 informatician];14;23;24;25;27[0.62 informatician];28[0.80 informatician];29;,1104

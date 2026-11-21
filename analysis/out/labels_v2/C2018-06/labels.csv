@@ -1,0 +1,17 @@
+﻿task_id,duration_factor,expected_delay,uncertainty_sigma,label_source
+C2018-06_1.1,0.9837,0.0,0.6485,simulated_draw
+C2018-06_1.10,0.9364,0.0,1.4332,simulated_draw
+C2018-06_1.11,0.9578,0.0,1.5058,simulated_draw
+C2018-06_1.12,1.0022,0.0,1.7775,simulated_draw
+C2018-06_1.13,0.9946,0.0,1.8776,simulated_draw
+C2018-06_1.14,1.125,0.2295,2.3777,simulated_draw
+C2018-06_1.15,1.0025,0.2692,2.4928,simulated_draw
+C2018-06_1.16,1.0538,1.1302,2.5767,simulated_draw
+C2018-06_1.2,0.8817,0.0,0.6904,simulated_draw
+C2018-06_1.3,0.9049,0.0,1.3292,simulated_draw
+C2018-06_1.4,1.014,0.0,1.7321,simulated_draw
+C2018-06_1.5,1.0751,0.0,1.8705,simulated_draw
+C2018-06_1.6,0.9824,0.0,2.3103,simulated_draw
+C2018-06_1.7,1.0257,0.0,1.3607,simulated_draw
+C2018-06_1.8,1.0445,0.0,1.5568,simulated_draw
+C2018-06_1.9,0.9351,0.0,1.3831,simulated_draw

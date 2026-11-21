@@ -1,0 +1,49 @@
+task_id,resource_name,quantity
+C2012-17_1.3,Cement Mason,
+C2012-17_1.3,Labourer,3.00 #3
+C2012-17_1.3,Digger,
+C2012-17_1.4,Concrete Mixer,0.67 #1
+C2012-17_1.4,Cement Mason,0.67 #2
+C2012-17_1.4,Labourer,2.00 #3
+C2012-17_1.4,Digger,0.67 #1
+C2012-17_1.5,Cement Mason,
+C2012-17_1.5,Labourer,3.00 #3
+C2012-17_1.5,Crane,
+C2012-17_1.5,Digger,
+C2012-17_1.6,Concrete Mixer,
+C2012-17_1.6,Cement Mason,2.00 #2
+C2012-17_1.6,Labourer,3.00 #3
+C2012-17_1.6,Crane,
+C2012-17_1.7,Concrete Mixer,
+C2012-17_1.7,Cement Mason,2.00 #2
+C2012-17_1.7,Labourer,3.00 #3
+C2012-17_1.7,Crane,
+C2012-17_1.8,Cement Mason,1.33 #2
+C2012-17_1.9,Cement Mason,2.00 #2
+C2012-17_1.10,Concrete Mixer,0.80 #1
+C2012-17_1.10,Cement Mason,1.60 #2
+C2012-17_1.10,Labourer,0.80 #3
+C2012-17_1.11,Labourer,1.60 #3
+C2012-17_1.12,Labourer,0.67 #3
+C2012-17_1.12,Roofer,1.33 #2
+C2012-17_1.13,Labourer,
+C2012-17_1.13,Crane,
+C2012-17_1.13,Roofer,2.00 #2
+C2012-17_1.14,Electrician,1.60 #2
+C2012-17_1.15,Plumber,2.00 #2
+C2012-17_1.16,Labourer,2.40 #3
+C2012-17_1.17,Labourer,0.57 #3
+C2012-17_1.17,Plumber,0.57 #2
+C2012-17_1.18,Concrete Mixer,0.67 #1
+C2012-17_1.18,Cement Mason,0.67 #2
+C2012-17_1.18,Labourer,2.00 #3
+C2012-17_1.19,Plumber,0.67 #2
+C2012-17_1.20,Labourer,2.00 #3
+C2012-17_1.21,Labourer,2.00 #3
+C2012-17_1.22,Carpenter,1.60 #2
+C2012-17_1.23,Painter,2.00 #2
+C2012-17_1.24,Labourer,2.00 #3
+C2012-17_1.24,Carpenter,2.00 #2
+C2012-17_1.24,Plumber,2.00 #2
+C2012-17_1.24,Electrician,2.00 #2
+C2012-17_1.27,Labourer,1.71 #3

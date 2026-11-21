@@ -1,0 +1,305 @@
+\chapter{PHƯƠNG TIỆN NGHIÊN CỨU - PHƯƠNG PHÁP NGHIÊN CỨU}
+\label{ch:chuong2}
+
+Chương này trình bày chi tiết dữ liệu thực nghiệm, phương pháp xây dựng đồ thị dị thể và các kỹ thuật cải thiện khả năng khái quát hóa cho mô hình HGT. Tiếp đó, luồng tích hợp khép kín từ dự báo học sâu sang mô phỏng Monte Carlo và lập lịch tối ưu CP-SAT cùng kiến trúc phần mềm thử nghiệm được mô tả làm cơ sở cho các thực nghiệm ở Chương 3.
+
+% ==========================================
+% 1. DỮ LIỆU NGHIÊN CỨU VÀ QUY TRÌNH TIỀN XỬ LÝ
+% ==========================================
+\section{Dữ liệu nghiên cứu và quy trình tiền xử lý}
+\label{sec:2.1_du_lieu}
+
+\subsection{Nguồn dữ liệu thực địa đa lĩnh vực và quy trình lọc 87 dự án}
+\label{sec:2.1.1_loc_du_lieu}
+
+% Câu dẫn -> Nội dung -> Câu kết (Diễn dịch)
+Để đánh giá trung thực khả năng khái quát hóa xuyên dự án, nghiên cứu sử dụng dữ liệu dự án thực tế thay vì các mạng công việc sinh tổng hợp như PSPLIB \cite{kolisch1997psplib}. Xuất phát từ kho dữ liệu thực nghiệm đa lĩnh vực OR\&S (DSLIB) do Batselier và Vanhoucke \cite{batselier2015database} công bố, nguồn dữ liệu thô ban đầu gồm 232 tệp bảng tính nằm rải rác ở nhiều định dạng khác nhau, trong đó có 88 bảng tính dự án chứa đầy đủ cấu trúc công việc, tài nguyên, phụ thuộc và lịch làm việc. Do dữ liệu thô vẫn tiềm ẩn thiếu hụt thông tin thời gian hoặc lỗi kết nối mạng, một quy trình lọc và chuẩn hóa tự động gồm ba bước nối tiếp đã được xây dựng:
+\begin{itemize}
+    \item \textbf{Bước 1 -- Trích xuất cấu trúc chuẩn:} Hệ thống sử dụng bộ trích xuất chuẩn hóa để bóc tách năm thành phần cốt lõi của 88 dự án gồm bảng công việc, danh mục tài nguyên, phân bổ nguồn lực, quan hệ phụ thuộc và lịch làm việc.
+    \item \textbf{Bước 2 -- Kiểm tra tính toàn vẹn lịch và đồ thị:} Ở bước kiểm tra hợp lệ, mỗi dự án được rà soát điều kiện đủ mốc thời gian khởi công và tính chất đồ thị có hướng không chu trình (loại bỏ cạnh tự lặp và cạnh trùng). Qua kiểm toán, dự án \texttt{C2025-14} (121 công việc) bị loại bỏ vì có 39 công việc thiếu hoàn toàn mốc bắt đầu kế hoạch, không thể quy đổi về lịch làm việc chuẩn.
+    \item \textbf{Bước 3 -- Đối khớp nhãn và đóng gói tập chuẩn:} Cuối cùng, tập nhãn được đối khớp theo từng mã công việc, thu được bộ dữ liệu chuẩn gồm \textbf{87 dự án thực địa} với tổng cộng \textbf{4.612 công việc}.
+\end{itemize}
+Quy trình lọc ba bước này bảo đảm toàn bộ 87 đồ thị dự án đầu vào đều sạch chu trình, đủ nhãn và nhất quán về cấu trúc trước khi đưa vào huấn luyện mô hình.
+
+% Câu dẫn -> Nội dung -> Câu kết (Phân loại S/M/L/XL)
+Trên tập 87 dự án đã lọc, mức độ chênh lệch quy mô giữa các dự án là rất lớn (chỉ số chi phí chênh lệch giữa phân vị thứ 90 và phân vị thứ 10 lên tới 1.888 lần, còn số công việc trải rộng từ 2 đến 437). Nếu đánh giá gộp chung mà không phân tầng, một vài dự án có giá trị hoặc thời lượng quá lớn sẽ chi phối toàn bộ sai số trung bình. Vì vậy, nghiên cứu áp dụng tiêu chí phân nhóm quy mô theo hai điều kiện đồng thời gồm tổng chi phí trực tiếp của dự án và số lượng công việc:
+\begin{itemize}
+    \item \textbf{Nhóm nhỏ (S):} Tổng chi phí dưới 1 triệu đơn vị tiền tệ \textbf{và} dưới 40 công việc (gồm 42 dự án, 1.001 công việc, chiếm 0,1\% tổng chi phí toàn tập).
+    \item \textbf{Nhóm trung bình (M):} Tổng chi phí từ 1 đến dưới 10 triệu \textbf{hoặc} có từ 40 đến dưới 100 công việc (gồm 30 dự án, 1.629 công việc, chiếm 0,5\% tổng chi phí).
+    \item \textbf{Nhóm lớn (L):} Tổng chi phí từ 10 đến dưới 100 triệu \textbf{hoặc} có từ 100 đến dưới 200 công việc (gồm 10 dự án, 978 công việc, chiếm 0,5\% tổng chi phí).
+    \item \textbf{Nhóm rất lớn (XL):} Tổng chi phí từ 100 triệu trở lên \textbf{hoặc} có từ 200 công việc trở lên (gồm 5 dự án, 1.004 công việc, chiếm tới 98,9\% tổng chi phí).
+\end{itemize}
+Phân bố số lượng dự án và công việc qua bốn nhóm được tổng hợp trong Bảng~\ref{tab:ch2_dataset_scale} và minh họa tại Hình~\ref{fig:ch2_3_buckets}. Việc tách riêng 5 dự án nhóm rất lớn (XL) khi tổng hợp kết quả từ nhóm chính S+M+L (82 dự án, 3.608 công việc) giúp phản ánh công bằng khả năng khái quát hóa của mô hình trên từng phân khúc quy mô.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch2_3_buckets.pdf}
+    \caption{Phân bố 87 dự án thực địa theo bốn nhóm quy mô S, M, L và XL}
+    \label{fig:ch2_3_buckets}
+\end{figure}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Thống kê bộ dữ liệu thực nghiệm 87 dự án theo tiêu chí phân nhóm quy mô}
+    \label{tab:ch2_dataset_scale}
+    \begin{tabular}{llrrr}
+        \toprule
+        \textbf{Nhóm đánh giá} & \textbf{Tiêu chí phân tầng} & \textbf{Số dự án} & \textbf{Số công việc} & \textbf{Tỷ trọng chi phí} \\
+        \midrule
+        Nhóm nhỏ (S) & Dưới 1 triệu và dưới 40 công việc & 42 & 1.001 & 0,1\% \\
+        Nhóm trung bình (M) & 1--10 triệu hoặc 40--99 công việc & 30 & 1.629 & 0,5\% \\
+        Nhóm lớn (L) & 10--100 triệu hoặc 100--199 công việc & 10 & 978 & 0,5\% \\
+        \midrule
+        Nhóm rất lớn (XL) & Từ 100 triệu trở lên hoặc từ 200 công việc & 5 & 1.004 & 98,9\% \\
+        \midrule
+        \textbf{Tổng hợp toàn tập} & \textbf{Nhóm chính S+M+L (82) + XL (5)} & \textbf{87} & \textbf{4.612} & \textbf{100,0\%} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Chuẩn hóa lịch làm việc và trích xuất 21 đặc trưng công việc}
+\label{sec:2.1.2_chuan_hoa_dac_trung}
+
+% Câu dẫn -> Nội dung -> Câu kết (Chuẩn hóa lịch làm việc)
+Trong các bảng tính dự án thực tế, thông số thời gian thường được lưu dưới nhiều dạng không đồng nhất như ngày dương lịch, giờ tích lũy hoặc khung ca làm việc khác nhau giữa các ngày trong tuần. Nếu giữ nguyên dữ liệu thô, việc tính toán thời lượng thực thi và khoảng thời gian dự trữ sẽ sai lệch khi chuyển sang mô phỏng và tối ưu hóa. Do đó, mô-đun chuẩn hóa lịch làm việc thực hiện đồng bộ thời gian theo ba quy tắc chặt chẽ (xem Hình~\ref{fig:ch2_4_baseline_timeline}):
+\begin{itemize}
+    \item \textbf{Trích xuất khung ca và ngày nghỉ thực tế:} Hệ thống đọc trực tiếp cấu hình 24 giờ trong ngày, 7 ngày làm việc trong tuần và danh sách ngày nghỉ lễ riêng của từng dự án, bao gồm cả các lịch đặc thù như làm việc liên tục 24 giờ mỗi ngày hoặc ca qua đêm.
+    \item \textbf{Quy đổi mốc bắt đầu kế hoạch theo thứ tự ưu tiên:} Mốc khởi công của mỗi công việc được xác định theo thứ tự từ giá trị ngày giờ hợp lệ trong ô dữ liệu, sang chuỗi định dạng hiển thị, rồi đến giờ mở ca đầu tiên của lịch làm việc; nếu ngày rơi vào ngày nghỉ thì tự động tịnh tiến sang ngày làm việc hợp lệ gần nhất.
+    \item \textbf{Đưa toàn bộ mốc ngoài ca vào khung giờ hợp lệ:} Mọi thời điểm nằm ngoài giờ làm việc (kể cả các cột mốc có thời lượng bằng không) đều được ánh xạ vào ranh giới ca làm việc tương ứng, bảo đảm tổng thời lượng quy đổi sang giờ làm việc khớp với tiến độ thực tế.
+\end{itemize}
+Nhờ cơ chế chuẩn hóa này, cả ba phân hệ gồm đồ thị học sâu, mô phỏng Monte Carlo và bộ giải lập trình ràng buộc cùng vận hành trên một trục thời gian thống nhất.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch2_4_baseline_timeline.pdf}
+    \caption{Quy trình chuẩn hóa mốc thời gian công việc theo lịch ca làm việc}
+    \label{fig:ch2_4_baseline_timeline}
+\end{figure}
+
+% Câu dẫn -> Nội dung -> Câu kết (21 đặc trưng)
+Trên nền trục thời gian đã chuẩn hóa, hệ thống tiến hành trích xuất bộ vector \textbf{21 đặc trưng đầu vào} cho mỗi nút công việc nhằm cung cấp đầy đủ thông tin cho mô hình học đồ thị (xem Hình~\ref{fig:ch2_5_features}). So với bộ 18 đặc trưng cục bộ trước đây (chỉ mô tả thời lượng, chi phí trực tiếp, bậc vào/ra, độ sâu topo và mức độ khan hiếm tài nguyên của riêng công việc), bộ 21 đặc trưng bổ sung thêm 3 đặc trưng phản ánh bối cảnh tổng thể của dự án như quy mô mạng và mật độ liên kết. Nhờ sự bổ sung này, mô hình học đồ thị có thể phân biệt được một công việc nằm trong dự án nhỏ đơn giản với một công việc có thông số tương tự nhưng thuộc dự án phức tạp nhiều ràng buộc.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch2_5_features.pdf}
+    \caption{Hệ thống 21 đặc trưng đầu vào của nút công việc trong mô hình}
+    \label{fig:ch2_5_features}
+\end{figure}
+
+\subsection{Quy trình tạo và kiểm chứng bộ nhãn mục tiêu}
+\label{sec:2.1.3_tao_nhan}
+
+% Câu dẫn -> Nội dung -> Câu kết
+Mặc dù bộ dữ liệu thực địa lưu trữ đầy đủ mạng phụ thuộc, định mức tài nguyên và ba mốc ước lượng thời lượng (lạc quan, khả dĩ nhất và bi quan), nhật ký thực thi chi tiết ở từng công việc đơn lẻ thường không đồng nhất giữa các dự án. Để thiết lập bộ nhãn giám sát nhất quán và không rò rỉ thông tin, nghiên cứu sử dụng phương pháp mô phỏng xuôi trên mạng công việc thực tế theo phân phối Beta-PERT ($\lambda = 4{,}0$) với $N_{\text{sim}} = 500$ kịch bản cho mỗi dự án. Toàn bộ quá trình lấy mẫu được sắp xếp theo thứ tự mã công việc cố định cùng hạt giống ngẫu nhiên xác định, bảo đảm kết quả tạo nhãn có thể tái lập chính xác tuyệt đối giữa các lần chạy.
+
+Từ 500 kịch bản mô phỏng trên cấu trúc mạng không chu trình của từng dự án, ba nhãn mục tiêu cho mỗi công việc $i$ được tính như sau:
+\begin{equation}
+    \alpha_i = \frac{1}{N_{\text{sim}}} \sum_{s=1}^{N_{\text{sim}}} \frac{d_{i,s}^{\text{sim}}}{\max(d_i^{\text{base}}, \, 0{,}1)}, \qquad
+    \delta_i = \frac{1}{N_{\text{sim}}} \sum_{s=1}^{N_{\text{sim}}} \max\!\left(0, \; EF_{i,s}^{\text{sim}} - EF_i^{\text{base}}\right),
+\end{equation}
+\begin{equation}
+    \sigma_i = \sqrt{\frac{1}{N_{\text{sim}}} \sum_{s=1}^{N_{\text{sim}}} \left(\Delta_{i,s} - \delta_i\right)^2} + 10^{-4},
+\end{equation}
+trong đó $\alpha_i$ (không thứ nguyên) là hệ số co giãn thời lượng biểu thị tỷ lệ giữa thời lượng mô phỏng $d_{i,s}^{\text{sim}}$ và thời lượng kế hoạch cơ sở $d_i^{\text{base}}$ (giới hạn mẫu số tối thiểu 0,1 giờ để tránh chia cho không); $\delta_i$ (giờ) là độ trễ kỳ vọng tính từ phần chênh lệch dương $\Delta_{i,s} = \max(0, EF_{i,s}^{\text{sim}} - EF_i^{\text{base}})$ giữa thời điểm kết thúc sớm mô phỏng và kết thúc sớm cơ sở; còn $\sigma_i$ (giờ) là độ lệch chuẩn thực nghiệm của phân phối độ trễ, cộng thêm hằng số điều chuẩn $10^{-4}$ để bảo đảm giá trị dương chặt cho hàm mất mát xác suất. Nhờ kết hợp cấu trúc mạng thực địa với mô phỏng lan truyền trễ, bộ 4.612 nhãn thu được phản ánh trung thực rủi ro dây chuyền của từng công việc trong bối cảnh toàn dự án.
+
+% ==========================================
+% 2. PHƯƠNG PHÁP XÂY DỰNG ĐỒ THỊ DỊ THỂ VÀ CẢI THIỆN KHÁI QUÁT HÓA HGT
+% ==========================================
+\section{Phương pháp xây dựng đồ thị dị thể và cải thiện khái quát hóa HGT}
+\label{sec:2.2_mo_hinh_hgt}
+
+\subsection{Thiết kế đồ thị dị thể ba loại nút và năm loại cạnh}
+\label{sec:2.2.1_thiet_ke_do_thi}
+
+Để bảo toàn đồng thời ràng buộc thứ tự công việc và xung đột nguồn lực, mỗi dự án được chuyển đổi thành đồ thị dị thể $\mathcal{G} = (\mathcal{V}, \mathcal{E}, \mathcal{T}_v, \mathcal{T}_e)$ gồm ba loại nút: \textbf{Công việc} (21 đặc trưng), \textbf{Tài nguyên} (loại nguồn lực, công suất tối đa, đơn giá) và \textbf{Ca làm việc} (số giờ làm việc trong ngày, khung giờ ca). Các nút được liên kết qua năm loại cạnh quan hệ có hướng, bao gồm quan hệ phụ thuộc giữa công việc với công việc, quan hệ sử dụng tài nguyên, quan hệ ràng buộc theo ca và hai cạnh nghịch đảo tương ứng (xem Hình~\ref{fig:ch2_2_erd}). Việc bổ sung hai cạnh nghịch đảo giải quyết tình trạng nút ngõ cụt thông tin, cho phép tín hiệu giới hạn công suất từ tài nguyên và ca làm việc truyền ngược trở lại nút công việc trong quá trình lan truyền thông điệp.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch2_2_erd.pdf}
+    \caption{Lược đồ thực thể và quan hệ của đồ thị dị thể ba loại nút}
+    \label{fig:ch2_2_erd}
+\end{figure}
+
+\subsection{Tiền huấn luyện tự giám sát và chuẩn hóa nhất quán}
+\label{sec:2.2.2_pretrain_norm}
+
+% Câu dẫn -> Nội dung -> Câu kết (GraphMAE + Chuẩn hóa + Cân bằng)
+Khi huấn luyện trực tiếp mô hình HGT trên 87 dự án thực địa có số lượng công việc chênh lệch lớn, hai hiện tượng dễ làm suy giảm khả năng khái quát hóa là học quá khớp vào các đồ thị nhiều công việc và sai lệch thang đo khi chuẩn hóa riêng lẻ từng dự án lúc suy luận. Để khắc phục, quy trình huấn luyện được thiết kế thành hai pha nối tiếp gồm tiền huấn luyện tự giám sát và tinh chỉnh có giám sát (xem Hình~\ref{fig:ch2_7_pretrain_finetune}).
+
+Ở pha tiền huấn luyện, bộ khung HGT (gồm 3 lớp biến đổi dị thể, chiều biểu diễn ẩn $d_h = 128$ và 8 \textit{attention heads}) được học tự giám sát trong 80 \textit{epochs} theo cơ chế bộ tự mã hóa che giấu trên đồ thị (GraphMAE) \cite{hou2022graphmae}. Cụ thể, hệ thống che ngẫu nhiên một tỷ lệ đặc trưng đầu vào của các nút Công việc nhưng giữ nguyên thông tin của nút Tài nguyên và nút Ca làm việc làm ngữ cảnh dẫn truyền, buộc mô hình phải học mối liên hệ cấu trúc giữa công việc và nguồn lực để tái tạo lại đặc trưng bị che. Nhờ không phụ thuộc vào nhãn độ trễ ở pha đầu, các trọng số khởi tạo nắm bắt được quy luật topo tổng quát của mạng dự án trước khi bước vào tinh chỉnh.
+
+Sang pha tinh chỉnh có giám sát (tối đa 120 \textit{epochs} với cơ chế dừng sớm \textit{early stopping}, \textit{patience} = 30), mô hình dự báo đồng thời ba đầu ra gồm hệ số thời lượng $\hat{\alpha}_i$, độ trễ kỳ vọng $\hat{\delta}_i$ (giờ) và độ bất định $\hat{\sigma}_i$ (giờ). Để triệt tiêu sai lệch thang đo khi suy luận sang dự án mới, toàn bộ đặc trưng thô đầu vào đều được chuẩn hóa theo đúng giá trị trung bình và độ lệch chuẩn lưu cố định từ tập huấn luyện của từng lượt. Đồng thời, hàm mất mát được gán trọng số cân bằng theo kích thước dự án theo tỷ lệ $1/\sqrt{n_{\text{tasks}}}$ nhằm ngăn các dự án hàng trăm công việc lấn át tín hiệu học từ các dự án vừa và nhỏ.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.66\textwidth]{fig_ch2_7_pretrain_finetune.pdf}
+    \caption{Quy trình hai pha gồm tiền huấn luyện GraphMAE và tinh chỉnh HGT}
+    \label{fig:ch2_7_pretrain_finetune}
+\end{figure}
+
+\subsection{Chiến lược kiểm thử chéo loại trừ theo dự án (10-Fold LOPO CV)}
+\label{sec:2.2.3_lopo_cv}
+
+% Câu dẫn -> Nội dung -> Câu kết (LOPO CV)
+Cách chia dữ liệu ngẫu nhiên ở mức từng công việc dễ tạo ra rò rỉ thông tin cấu trúc vì các công việc trong cùng một dự án chia sẻ chung tài nguyên, lịch ca làm việc và nền thời gian, dẫn đến kết quả đánh giá cao giả tạo. Để đo lường trung thực khả năng khái quát hóa khi gặp một dự án hoàn toàn mới, nghiên cứu áp dụng chiến lược kiểm thử chéo loại trừ theo dự án qua 10 nhóm (10-Fold LOPO CV), minh họa tại Hình~\ref{fig:ch2_6_folds}.
+
+Theo chiến lược này, toàn bộ 87 dự án được phân tầng theo bốn nhóm quy mô S, M, L, XL rồi chia cố định vào 10 nhóm kiểm định sao cho mọi công việc của một dự án luôn nằm trọn trong đúng một nhóm. Tại mỗi lượt đánh giá, 9 nhóm được dùng để huấn luyện (bao gồm chạy tiền huấn luyện GraphMAE và tính thống kê chuẩn hóa hoàn toàn độc lập trong phạm vi 9 nhóm đó), còn 1 nhóm giữ vai trò tập kiểm định chưa từng xuất hiện. Quy trình lặp lại đủ 10 lượt giúp thu được dự báo ngoài mẫu cho toàn bộ 4.612 công việc của cả 87 dự án mà không phát sinh bất kỳ rò rỉ dữ liệu nào.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.66\textwidth]{fig_ch2_6_folds.pdf}
+    \caption{Chiến lược phân chia 10-Fold LOPO CV loại trừ hoàn toàn dự án kiểm định}
+    \label{fig:ch2_6_folds}
+\end{figure}
+
+% ==========================================
+% 3. QUY TRÌNH TÍCH HỢP AI -- MONTE CARLO CPM -- CP-SAT
+% ==========================================
+\section{Quy trình tích hợp AI -- Monte Carlo CPM -- CP-SAT}
+\label{sec:2.3_tich_hop_pipeline}
+
+\subsection{Luồng xử lý tổng thể và cơ chế truyền thông tin kép}
+\label{sec:2.3.1_workflow}
+
+% Câu dẫn -> Nội dung -> Câu kết (Diễn dịch)
+Các mô hình dự báo rủi ro truyền thống thường dừng lại ở việc xuất điểm số rời rạc cho từng công việc, khiến nhà quản lý khó chuyển hóa trực tiếp kết quả dự báo thành lịch thi công khả thi. Để khắc phục khoảng cách này, nghiên cứu thiết kế một quy trình xử lý khép kín gồm bốn công đoạn nối tiếp: xây dựng đồ thị dị thể, suy luận bằng mạng HGT, mô phỏng đường găng ngẫu nhiên Monte Carlo và lập lịch tối ưu đa mục tiêu bằng CP-SAT (xem Hình~\ref{fig:ai_pipeline_workflow}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{fig_ai_pipeline_workflow.pdf}
+    \caption{Sơ đồ luồng xử lý tổng thể từ đồ thị dị thể đến biên tối ưu Pareto}
+    \label{fig:ai_pipeline_workflow}
+\end{figure}
+
+Điểm cốt lõi tạo nên tính liên kết chặt chẽ của kiến trúc là cơ chế truyền thông tin theo hai kênh song song từ phân hệ học sâu sang phân hệ tối ưu hóa. Ở kênh thứ nhất, ba đầu ra dự báo sau khi giải chuẩn hóa (hệ số thời lượng, độ trễ kỳ vọng và độ bất định) được truyền sang mô phỏng Monte Carlo để lượng hóa xác suất trễ hạn và mức độ nhạy cảm của từng công việc trên đường găng. Ở kênh truyền thẳng thứ hai, ma trận tương đồng giữa biểu diễn ẩn của công việc và tài nguyên (tính theo độ đo cosin từ lớp chú ý cuối của HGT) được đưa trực tiếp sang bộ giải CP-SAT cùng với các ràng buộc về lịch ca làm việc và giới hạn nguồn lực. Nhờ cơ chế truyền tin kép này, toàn bộ thông tin cấu trúc từ học sâu và thông tin rủi ro xác suất đều được khai thác thống nhất trong khâu ra quyết định lập lịch.
+
+\subsection{Mô phỏng Monte Carlo CPM và tính chỉ số găng}
+\label{sec:2.3.2_mc_cpm}
+
+% Câu dẫn -> Nội dung -> Câu kết
+Thời lượng công việc trong thực tế luôn mang tính ngẫu nhiên chứ không cố định theo một con số kế hoạch duy nhất. Do đó, sau bước suy luận HGT và quy đổi kết quả từ thang chuẩn hóa về lại đơn vị thực tế (giờ và tỷ lệ), bộ ba tham số dự báo của mỗi công việc $i$ gồm hệ số thời lượng $\hat{\alpha}_i$, độ trễ kỳ vọng $\hat{\delta}_i$ (giờ) và độ bất định $\hat{\sigma}_i$ (giờ) được dùng để hiệu chuẩn phân phối lấy mẫu thời lượng thực tế $d_i^{(k)}$ trong bộ mô phỏng Monte Carlo CPM \cite{vanslyke1963montecarlo}. Tại mỗi kịch bản mô phỏng thứ $k \in \{1, \dots, N\}$, hệ thống thực hiện duyệt xuôi và duyệt ngược trên mạng phụ thuộc công việc kết hợp với khung lịch ca làm việc thực tế để xác định tổng thời gian hoàn thành dự án $T^{(k)}$ và dự trữ toàn phần $TF_i^{(k)}$ của từng công việc.
+
+Từ tập mẫu gồm $N$ kịch bản hoàn thành, khâu tổng hợp thống kê tính ra các mốc phân vị rủi ro đặc trưng ($P_{50}$, $P_{80}$ và $P_{95}$) phản ánh mức thời gian hoàn thành ứng với độ tin cậy 50\%, 80\% và 95\%. Song song với phân phối tổng thể, mức độ trọng yếu của từng công việc $i$ được định lượng thông qua \textbf{chỉ số găng} $CI_i \in [0, 1]$, tính bằng tần suất công việc đó rơi vào đường găng qua $N$ vòng chạy:
+\begin{equation}
+    CI_i = \frac{1}{N} \sum_{k=1}^{N} \mathbb{I}\!\left(TF_i^{(k)} = 0\right),
+\end{equation}
+trong đó $\mathbb{I}(\cdot)$ là hàm chỉ thị nhận giá trị $1$ khi $TF_i^{(k)} = 0$ ở kịch bản thứ $k$ và bằng $0$ trong trường hợp ngược lại. Như vậy, chỉ số găng đóng vai trò thước đo chuyển tiếp giúp nhận diện chính xác những công việc có xác suất gây trễ dây chuyền cao nhất để ưu tiên xử lý ở bước tối ưu hóa.
+
+\subsection{Mô hình hóa các chế độ tăng tốc (Overtime, AddRes và Hybrid)}
+\label{sec:2.3.3_che_do_tang_toc}
+
+% Câu dẫn -> Nội dung -> Câu kết
+Để bộ giải tối ưu có thể rút ngắn tiến độ một cách linh hoạt, mỗi công việc $i$ với thời lượng cơ sở $d_0$ (giờ), chi phí cơ sở $C_0$ và đội nhân lực gốc $w_0$ được xây dựng tối đa bốn chế độ thực hiện (ngoài khả năng giữ nguyên chế độ chuẩn nhưng dịch thời điểm bắt đầu trong khung rảnh mà không tốn thêm chi phí):
+\begin{itemize}
+    \item \textbf{Chế độ Tăng ca (Overtime):} Khi lịch nguồn lực cho phép làm thêm tối đa $H_{\text{OT}}$ giờ mỗi ngày bên cạnh ca tiêu chuẩn $H_{\text{day}}$ giờ, tổng thời gian thực hiện rút ngắn tỷ lệ thuận với số giờ làm việc tăng thêm trong ngày. Tổng giờ tăng ca $T_{\text{OT}} = (d_0 / H_{\text{day}}) \cdot H_{\text{OT}}$ phát sinh phụ trội lương theo bậc thang ($1{,}25$ lần nếu $\le 2$ giờ/ngày; $1{,}50$ lần từ 2--4 giờ/ngày; $2{,}00$ lần nếu $> 4$ giờ/ngày) cho nhân lực và đơn giá vận hành cho máy móc:
+    \begin{equation}
+        d_{\text{OT}} = \max\!\left(1, \; \text{round}\!\left(d_0 \cdot \frac{H_{\text{day}}}{H_{\text{day}} + H_{\text{OT}}}\right)\right), \qquad
+        C_{\text{OT}} = C_0 + T_{\text{OT}} \cdot \Delta c_{\text{OT}},
+    \end{equation}
+    trong đó $\Delta c_{\text{OT}}$ là tổng đơn giá phụ trội tăng ca theo giờ của toàn bộ nhân lực và thiết bị tham gia công việc.
+
+    \item \textbf{Chế độ Bổ sung nhân lực (AddRes):} Dựa trên ma trận điểm chú ý từ mạng HGT, hệ thống ưu tiên huy động thêm $\Delta w$ nhân sự từ các nhóm nguồn lực còn dư công suất. Nhằm phản ánh quy luật hiệu suất giảm dần do chi phí phối hợp nhóm khi tăng quân số, mỗi nhân sự bổ sung đóng góp theo hệ số hiệu quả $\eta \in (0, 1]$ do người dùng cấu hình (tương tự tham số phạt -- thưởng, giá trị mặc định thường chọn là $\eta = 0{,}7$), tạo ra nhân lực hiệu dụng $w_{\text{eff}} = w_0 + \eta \cdot \Delta w$. Thời lượng mới và tổng chi phí sau khi cộng thêm tiền công giờ mới, chi phí huy động ban đầu ($\Delta C_{\text{res}}$) cùng 10\% phụ phí điều phối và quản lý phát sinh được xác định như sau:
+    \begin{equation}
+        d_{\text{AddRes}} = \max\!\left(1, \; \text{round}\!\left(d_0 \cdot \frac{w_0}{w_0 + \eta \cdot \Delta w}\right)\right), \qquad
+        C_{\text{AddRes}} = C_0 + 1{,}1 \cdot \Delta C_{\text{res}}.
+    \end{equation}
+    Việc giữ nguyên phần chi phí gốc $C_0$ và cộng phần tăng thêm (bao gồm 10\% phụ phí điều phối) bảo đảm bất biến kinh tế rằng ép tiến độ luôn đi kèm tăng chi phí ($C_{\text{AddRes}} > C_0$).
+
+    \item \textbf{Chế độ Kết hợp (Hybrid):} Chế độ này áp dụng đồng thời cả bổ sung nhân lực lẫn tăng ca trên đội hình mới để đạt mức nén tiến độ sâu nhất. Thời lượng thi công được rút ngắn nối tiếp từ $d_{\text{AddRes}}$:
+    \begin{equation}
+        d_{\text{Hybrid}} = \max\!\left(1, \; \text{round}\!\left(d_{\text{AddRes}} \cdot \frac{H_{\text{day}}}{H_{\text{day}} + H_{\text{OT}}}\right)\right),
+    \end{equation}
+    đồng thời tổng chi phí cộng gộp chi phí bổ sung nhân lực và phụ trội tăng ca tính trên cả nhóm nhân sự gốc lẫn nhân sự tăng cường theo số giờ tăng ca mới $T'_{\text{OT}} = (d_{\text{AddRes}} / H_{\text{day}}) \cdot H_{\text{OT}}$.
+\end{itemize}
+Bên cạnh thời lượng và chi phí, mức độ phơi nhiễm rủi ro của từng chế độ được gán hệ số suy giảm tương ứng (1,00 cho chế độ chuẩn; 0,75 cho tăng ca; 0,85 cho bổ sung nhân lực; và 0,90 cho kết hợp do hiệu ứng chồng lấn khi ép kép) nhân với chỉ số găng $CI_i$, làm đầu vào trực tiếp cho bộ giải tối ưu ở bước tiếp theo.
+
+\subsection{Mô hình tối ưu hóa CP-SAT và sinh biên Pareto}
+\label{sec:2.3.4_cpsat_pareto}
+
+% Câu dẫn -> Nội dung -> Câu kết
+Trên không gian các chế độ thực hiện vừa xây dựng, bài toán lập lịch được chuyển sang bộ giải tối ưu lập trình ràng buộc CP-SAT (\textit{OR-Tools}, kết hợp cơ chế học xung đột \textit{Lazy Clause Generation}) \cite{schutt2013lcg},\cite{lan2025pyjobshop} nhằm tìm tập phương án cân bằng giữa thời gian hoàn thành và tổng chi phí. Trong mô hình này, mỗi công việc được biểu diễn bằng một biến khoảng thời gian và các biến nhị phân lựa chọn giữa các chế độ (bao gồm cả khả năng giữ nguyên chế độ chuẩn nhưng dịch lịch trong khung rảnh không tốn thêm chi phí).
+
+Để bảo đảm mọi lịch trình sinh ra đều khả thi ngoài thực địa, bộ giải áp đặt đồng thời năm tầng ràng buộc gồm: (1) ràng buộc thứ tự phụ thuộc bốn loại (FS, SS, FF, SF) kèm độ trễ chuyển tiếp; (2) ràng buộc khung giờ ca làm việc và ngày nghỉ theo lịch dự án; (3) ràng buộc giới hạn tổng số lượng sử dụng đồng thời của từng tài nguyên (nhân lực, máy móc) không vượt quá công suất tối đa tại mọi thời điểm; (4) giới hạn số giờ tăng ca tối đa theo ngày cho nhân lực và máy móc; và (5) hàm mục tiêu tối ưu hóa chi phí tổng hợp gồm chi phí thực hiện, phạt trễ hạn, thưởng hoàn thành sớm cùng đại lượng chi phí rủi ro dẫn đường:
+\begin{equation}
+    \min \; J = C_{\text{mode}} + P \cdot \max(0, T - D) - B \cdot \max(0, D - T) + \kappa \cdot P \cdot \sum_{i} CI_i \cdot d_i,
+\end{equation}
+trong đó $C_{\text{mode}}$ (đơn vị tiền) là tổng chi phí trực tiếp theo chế độ được chọn, $T$ và $D$ (giờ) lần lượt là thời gian hoàn thành và hạn chót mục tiêu, $P$ và $B$ (đơn vị tiền/giờ) là đơn giá phạt trễ và thưởng sớm. Thành phần cuối cùng $\kappa \cdot P \cdot \sum_{i} CI_i \cdot d_i$ (với $\kappa$ là hệ số ngại rủi ro) đóng vai trò trọng số dẫn đường cho bộ giải: khi hai phương án rút ngắn có chi phí trực tiếp ngang nhau, bộ giải sẽ ưu tiên rút ngắn thời lượng $d_i$ của những công việc có chỉ số găng $CI_i$ cao hơn để giảm nguy cơ trễ dây chuyền cho toàn dự án.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.66\textwidth]{fig_ch2_10_pareto_flow.pdf}
+    \caption{Quy trình quét ngưỡng $\varepsilon_k$ sinh tập phương án biên Pareto trong CP-SAT}
+    \label{fig:ch2_10_pareto_flow}
+\end{figure}
+
+Nhằm tạo ra nhiều lựa chọn đánh đổi thay vì chỉ một nghiệm đơn lẻ, bộ giải sử dụng phương pháp quét ngưỡng $\varepsilon$-constraint (xem Hình~\ref{fig:ch2_10_pareto_flow}). Trước hết, hệ thống tìm hai điểm neo gồm phương án cơ sở có chi phí tối thiểu ($T_{\max}$) và phương án ép tiến độ tối đa ($T_{\min}$), sau đó chia đều các ngưỡng $\varepsilon_k \in [T_{\min}, T_{\max}]$ kèm ràng buộc $T \le \varepsilon_k$ để thu về tập từ 5 đến 20 phương án không bị trội trên biên Pareto. Cuối cùng, với mỗi phương án có độ nén tiến độ $\Delta T = T_{\max} - T$, xác suất trễ hạn được ước lượng bằng tỷ lệ kịch bản Monte Carlo bị dịch chuyển vẫn vượt quá hạn chót $D$; qua đó lý giải vì sao phương án cơ sở ($\Delta T = 0$, không có vùng đệm) luôn có rủi ro trễ cao hơn các phương án đã chủ động rút ngắn thời gian.
+
+% ==========================================
+% 4. THIẾT KẾ KIẾN TRÚC PHẦN MỀM VÀ CÔNG CỤ THỰC NGHIỆM
+% ==========================================
+\section{Thiết kế kiến trúc phần mềm và công cụ thực nghiệm}
+\label{sec:2.4_kien_truc_cong_cu}
+
+\subsection{Kiến trúc bốn tầng và luồng tương tác thời gian thực}
+\label{sec:2.4.1_kien_truc_web}
+
+% Câu dẫn -> Nội dung -> Câu kết (Kiến trúc 4 tầng)
+Để đưa mô hình dự báo và bộ giải tối ưu hóa vào vận hành thực tế thay vì chỉ dừng ở các kịch bản chạy rời rạc, toàn bộ hệ thống được thiết kế theo kiến trúc phần mềm bốn tầng tách biệt nhằm bảo đảm tính mô-đun và khả năng mở rộng (xem Hình~\ref{fig:ch2_8_architecture}). Mỗi tầng đảm nhiệm một vai trò chuyên biệt:
+\begin{itemize}
+    \item \textbf{Tầng giao diện người dùng (React + Vite):} Cung cấp không gian làm việc tương tác cho phép nhập dữ liệu dự án, cấu hình tham số kinh tế (đơn giá phạt trễ, thưởng sớm, hệ số hiệu quả $\eta$, số phương án Pareto) và trực quan hóa kết quả qua biểu đồ Gantt cùng đường biên đánh đổi Pareto.
+    \item \textbf{Tầng cổng dịch vụ API (FastAPI):} Đóng vai trò điều phối trung tâm, tiếp nhận yêu cầu từ trình duyệt, kiểm tra tính hợp lệ của dữ liệu đầu vào và quản lý tiến trình chạy bất đồng bộ.
+    \item \textbf{Tầng dịch vụ AI và tối ưu hóa (PyTorch + OR-Tools):} Thực thi khép kín quy trình từ dựng đồ thị dị thể, suy luận mạng HGT, mô phỏng Monte Carlo CPM đến giải biên Pareto bằng CP-SAT trong tiến trình tính toán tách riêng.
+    \item \textbf{Tầng lưu trữ bền vững (PostgreSQL):} Lưu trữ có cấu trúc thông tin dự án, công việc, tài nguyên, lịch ca làm việc và tập phương án tối ưu phục vụ truy xuất nhanh và đối chiếu lịch sử.
+\end{itemize}
+Cách tổ chức phân tầng rõ ràng này cho phép nâng cấp độc lập lõi mô hình học đồ thị hoặc bộ giải tối ưu trong giai đoạn Đồ án tốt nghiệp mà không làm thay đổi cấu trúc giao diện hay cơ sở dữ liệu.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.66\textwidth]{fig_ch2_8_architecture.pdf}
+    \caption{Kiến trúc phần mềm bốn tầng triển khai hệ thống dự báo và tối ưu hóa}
+    \label{fig:ch2_8_architecture}
+\end{figure}
+
+% Câu dẫn -> Nội dung -> Câu kết (Luồng tuần tự SSE)
+Về cơ chế phối hợp khi thực thi một phiên lập lịch tối ưu, các thành phần tương tác theo chu trình sáu bước bất đồng bộ nhằm tránh tình trạng treo giao diện đối với các dự án quy mô lớn (xem Hình~\ref{fig:ch2_9_sequence}). Trước hết, giao diện gửi yêu cầu tối ưu hóa kèm các tham số cấu hình tới cổng dịch vụ API; cổng API truy vấn dữ liệu công việc, tài nguyên và lịch ca từ cơ sở dữ liệu rồi kích hoạt bộ xử lý AI -- CP-SAT. Trong suốt quá trình mô phỏng Monte Carlo và quét từng ngưỡng thời gian $\varepsilon_k$, bộ xử lý liên tục phát thông điệp tiến độ theo thời gian thực qua kênh truyền sự kiện máy chủ (SSE) để giao diện hiển thị trạng thái trực tiếp. Khi quá trình tìm nghiệm kết thúc, tập phương án Pareto được lưu bền vững vào cơ sở dữ liệu và trả về giao diện để người quản lý lựa chọn phương án phù hợp.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.66\textwidth]{fig_ch2_9_sequence.pdf}
+    \caption{Biểu đồ tuần tự luồng xử lý tối ưu hóa và cập nhật tiến độ thời gian thực}
+    \label{fig:ch2_9_sequence}
+\end{figure}
+
+\subsection{Môi trường thực nghiệm và hệ thống chỉ số đánh giá}
+\label{sec:2.4.2_moi_truong_chi_so}
+
+% Câu dẫn -> Nội dung -> Câu kết (Môi trường & Thư viện)
+Để bảo đảm tính tái lập của toàn bộ kết quả thực nghiệm trình bày ở Chương 3, hệ thống được triển khai và kiểm thử trong một môi trường phần mềm đồng nhất. Cụ thể, phân hệ học sâu đồ thị sử dụng thư viện PyTorch kết hợp PyTorch Geometric để cài đặt mạng HGT và cơ chế tiền huấn luyện GraphMAE; phân hệ mô phỏng và lập lịch sử dụng bộ giải mã nguồn mở Google OR-Tools CP-SAT; các phép đo thống kê và đối chứng được thực hiện bằng Scikit-learn \cite{pedregosa2011sklearn}; còn hệ thống web vận hành trên nền tảng FastAPI, React và PostgreSQL (xem Bảng~\ref{tab:ch2_tools}).
+
+\begin{table}[htbp]
+    \centering
+    \caption{Tổng hợp công nghệ và thư viện sử dụng trong thực nghiệm hệ thống}
+    \label{tab:ch2_tools}
+    \begin{tabular}{ll}
+        \toprule
+        \textbf{Phân hệ} & \textbf{Công nghệ và thư viện cốt lõi} \\
+        \midrule
+        Tiền xử lý và kiểm toán dữ liệu & Python, Pandas, NumPy, OpenPyXL, NetworkX \\
+        Học sâu đồ thị dị thể & PyTorch, PyTorch Geometric (HGT, GraphMAE) \\
+        Mô phỏng và tối ưu hóa tổ hợp & Monte Carlo CPM, Google OR-Tools CP-SAT \\
+        Đánh giá và trực quan hóa & Scikit-learn, Matplotlib \\
+        Ứng dụng web và lưu trữ & FastAPI, React, Vite, PostgreSQL \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% Câu dẫn -> Nội dung -> Câu kết (Hệ thống chỉ số đánh giá)
+Do dữ liệu độ trễ thực tế có phân phối lệch phải mạnh và độ chênh lệch quy mô giữa các dự án rất lớn, việc chỉ dùng một thước đo trung bình duy nhất dễ che lấp bản chất sai số. Vì vậy, nghiên cứu sử dụng đồng thời bốn nhóm chỉ số đánh giá bổ trợ nhau \cite{chai2014rmse}:
+\begin{equation}
+    \text{MAE} = \frac{1}{n}\sum_{i=1}^{n} |y_i - \hat{y}_i|, \qquad
+    \text{Pinball}_{\tau}(y_i, \hat{y}_i) = \max\!\left(\tau(y_i - \hat{y}_i), \; (\tau - 1)(y_i - \hat{y}_i)\right),
+\end{equation}
+\begin{equation}
+    \text{MAE}_{\text{norm}} = \frac{1}{|P|}\sum_{p \in P} \frac{\text{MAE}_p}{\text{median}(d_p)},
+\end{equation}
+trong đó $y_i$ và $\hat{y}_i$ (giờ) lần lượt là độ trễ thực tế và độ trễ dự báo của công việc thứ $i$; sai số tuyệt đối trung bình ($\text{MAE}$, giờ) và sai số trung vị tuyệt đối ($\text{Median AE}$, giờ) đo độ chính xác điểm trước tác động của các giá trị ngoại lệ; hàm mất mát $\text{Pinball}_{\tau}$ (tại phân vị $\tau \in \{0{,}5; 0{,}9\}$) đánh giá mức độ bao phủ vùng rủi ro đuôi; hệ số xác định $R^2$ và tương quan hạng Spearman ($\rho$) kiểm tra khả năng giải thích phương sai và xếp hạng đúng thứ tự công việc rủi ro trong cùng dự án; còn sai số chuẩn hóa theo trung vị thời lượng dự án ($\text{MAE}_{\text{norm}}$, không thứ nguyên) giúp đối chiếu công bằng hiệu năng giữa các dự án nhỏ và rất lớn. Hệ thống chỉ số đa chiều này là thước đo chuẩn xuyên suốt toàn bộ phần phân tích kết quả ở Chương 3.

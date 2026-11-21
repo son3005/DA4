@@ -1,0 +1,9 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2018-03_R1,Labour,15.54,0.0,10.0,1.0,1.5,4.0
+C2018-03_R2,Scissor lift,0.0,0.0,1.0,0.0,1.0,16.0
+C2018-03_R3,Telehandler,0.0,0.0,1.0,0.0,1.0,16.0
+C2018-03_R4,Pole machine,0.0,0.0,1.0,0.0,1.0,16.0
+C2018-03_R5,X-crane,0.0,0.0,1.0,0.0,1.0,16.0
+C2018-03_R6,Assembly crane,0.0,0.0,1.0,0.0,1.0,16.0
+C2018-03_R7,Concrete pump and mixer,0.0,0.0,1.0,0.0,1.0,16.0
+C2018-03_R8,Other labour,0.0,0.0,8.0,1.0,1.5,4.0

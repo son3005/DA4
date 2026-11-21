@@ -1,0 +1,2 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2019-12_R1,Workers on site,0.0,0.0,6.0,1.0,1.5,4.0

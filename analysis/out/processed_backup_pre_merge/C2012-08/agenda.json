@@ -1,0 +1,25 @@
+{
+  "project_id": "C2012-08",
+  "working_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
+  "daily_shifts": [
+    {
+      "shift": 1,
+      "start_time": "06:00",
+      "end_time": "22:00",
+      "start_h": 6.0,
+      "end_h": 22.0,
+      "hours": 16.0
+    }
+  ],
+  "holidays": [],
+  "hours_per_day": 16.0,
+  "hours_per_week": 112.0
+}

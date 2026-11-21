@@ -1,0 +1,6 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Project Coordinator,Renewable,1 #persons,0,31.28,1;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;27;28;31;32;33;34;35;36;37;38;39;40;41;42;43;44;47;48;49;,16953.765625
+4,2,Headnurses,Renewable,65 #persons,0,31.28,2[65.00 Headnurses];28[65.00 Headnurses];40[17.00 Headnurses];41[16.00 Headnurses];42[16.00 Headnurses];43[16.00 Headnurses];48[65.00 Headnurses];,48796.80078125
+5,3,ICT committee,Renewable,5 #persons,0,27.62,4[5.00 ICT committee];6;10;13[5.00 ICT committee];20[5.00 ICT committee];24[5.00 ICT committee];27[5.00 ICT committee];29[2.00 ICT committee];30[2.00 ICT committee];35;45[5.00 ICT committee];,12097.5595703125
+6,4,Board of directors,Renewable,7 #persons,0,62.1,4[7.00 Board of directors];10[7.00 Board of directors];13[7.00 Board of directors];17[7.00 Board of directors];19;23[7.00 Board of directors];26;27[7.00 Board of directors];47[7.00 Board of directors];,11799.001953125
+7,5,Stretcher-bearer/logisticians,Renewable,24 #persons,0,22.31,2[24.00 Stretcher-bearer/logisticians];28[24.00 Stretcher-bearer/logisticians];34[24.00 Stretcher-bearer/logisticians];38[12.00 Stretcher-bearer/logisticians];39[12.00 Stretcher-bearer/logisticians];,14992.3203125

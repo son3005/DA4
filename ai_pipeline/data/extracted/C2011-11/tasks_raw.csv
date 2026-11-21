@@ -1,0 +1,25 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+5,1,Determine the location (A),1.1.1,,FS23,2011-08-27 08:00:00,2011-08-27 08:00:00,dd/mm/yyyy H:MM,value,1d,Team[5.00 #5],0,0,80,100,120,FF9BBB59,FF9BBB59,1,400,0,400
+6,23,Hand in document for using Grand Place (W),1.1.2,1FS,FS2+25w 5d;FS3+25w 5d;FS8+25w 5d;FS9+25w 5d;FS13+25w 5d,2011-08-28 08:00:00,2011-08-28 08:00:00,dd/mm/yyyy H:MM,value,1d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,80,0,80
+7,13,Look for a big enough car park (M),1.1.3,23FS+25w 5d,FS11,2012-04-04 11:00:00,2012-04-04 11:00:00,dd/mm/yyyy H:MM,value,1d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,80,0,80
+8,2,Make a map of the Grand Place (B),1.1.4,23FS+25w 5d,FS5;FS22;FS11,2012-04-02 11:00:00,2012-04-02 11:00:00,dd/mm/yyyy H:MM,value,2d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,160
+10,3,Look for potential exhibitors (C),1.2.1,23FS+25w 5d,FS4,2012-02-25 08:00:00,2012-02-25 08:00:00,dd/mm/yyyy H:MM,value,7d,Team[5.00 #5],0,0,80,100,120,FF9BBB59,FF9BBB59,1,2800,0,2800
+11,4,Contacting chefs (D),1.2.2,3FS,FS14;FS11,2012-03-03 08:00:00,2012-03-03 08:00:00,dd/mm/yyyy H:MM,value,50d,Team[4.00 #5],0,0,80,100,120,FF9BBB59,FF9BBB59,1,16000,0,16000
+13,22,Look for some safety guards (V),1.3.1,2FS,FS24,2012-04-25 15:00:00,2012-04-25 15:00:00,dd/mm/yyyy H:MM,value,7d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,560,0,560
+14,5,Make a blueprint of the safety plan (E),1.3.2,2FS,FS6,2012-04-22 15:00:00,2012-04-22 15:00:00,dd/mm/yyyy H:MM,value,1d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,80,0,80
+15,6,"Make appointment with city council, police and fire brigade (F)",1.3.3,5FS,FS7,2012-04-23 15:00:00,2012-04-23 15:00:00,dd/mm/yyyy H:MM,value,1d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,80,0,80
+16,7,"Draft a safety plan, get it approved from city (G)",1.3.4,6FS,FS14;FS15;FS16;FS17;FS18;FS21,2012-04-24 15:00:00,2012-04-24 15:00:00,dd/mm/yyyy H:MM,value,1d,Team[2.00 #5],0,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,160
+18,8,Get licenses of SABAM and ‘Billijke vergoeding' (H),1.4.1,23FS+25w 5d,FS24,2012-04-25 15:00:00,2012-04-25 15:00:00,dd/mm/yyyy H:MM,value,1d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,80,0,80
+20,14,Look for food and drink stands (N),1.5.1,4FS;7FS,FS24,2012-05-31 08:00:00,2012-05-31 08:00:00,dd/mm/yyyy H:MM,value,7d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,560,0,560
+21,15,Contact a brewer for drinks and refrigerators (O),1.5.2,7FS,FS24,2012-05-31 08:00:00,2012-05-31 08:00:00,dd/mm/yyyy H:MM,value,5d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,400,0,400
+22,16,Reserve two generators (P),1.5.3,7FS,FS24,2012-05-06 08:00:00,2012-05-06 08:00:00,dd/mm/yyyy H:MM,value,3d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,240,0,240
+23,17,Looking for the tableware (Q),1.5.4,7FS,FS24,2012-05-06 08:00:00,2012-05-06 08:00:00,dd/mm/yyyy H:MM,value,6d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,480,0,480
+24,18,The search for the restrooms (R),1.5.5,7FS,FS24,2012-05-06 08:00:00,2012-05-06 08:00:00,dd/mm/yyyy H:MM,value,3d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,240,0,240
+25,21,Look for appropriate decoration (U),1.5.6,7FS,FS24,2012-05-06 08:00:00,2012-05-06 08:00:00,dd/mm/yyyy H:MM,value,25d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2000,0,2000
+27,10,Think about sponsor deals (J),1.6.1,,FS9,2012-02-23 15:00:00,2012-02-23 15:00:00,dd/mm/yyyy H:MM,value,1d,Team[5.00 #5],0,0,80,100,120,FF9BBB59,FF9BBB59,1,400,0,400
+28,9,Recruitment of sponsors (I),1.6.2,10FS;23FS+25w 5d,FS11,2012-03-03 08:00:00,2012-03-03 08:00:00,dd/mm/yyyy H:MM,value,28d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2240,0,2240
+30,11,"Design a flyer, a poster, an event guide and website (K)",1.7.1,2FS;13FS;9FS;4FS,FS12,2012-04-22 08:00:00,2012-04-22 08:00:00,dd/mm/yyyy H:MM,value,14d,Team[2.00 #5],0,0,80,100,120,FF9BBB59,FF9BBB59,1,2240,0,2240
+31,12,Send our designs to the printing house (L),1.7.2,11FS,FS19,2012-05-06 08:00:00,2012-05-06 08:00:00,dd/mm/yyyy H:MM,value,21d,Team,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1680,0,1680
+32,19,Distribute posters and flyers (S),1.7.3,20FS;12FS,FS24,2012-05-27 08:00:00,2012-05-27 08:00:00,dd/mm/yyyy H:MM,value,25d,volunteers[20.00 #20];Team[3.00 #5],0,0,80,100,120,FF9BBB59,FF9BBB59,1,6000,0,6000
+33,20,Search volunteers (T),1.8,,FS19,2012-02-21 15:00:00,2012-02-21 15:00:00,dd/mm/yyyy H:MM,value,2d,Team[5.00 #5],0,0,80,100,120,FF9BBB59,FF9BBB59,1,800,0,800
+34,24,End,1.9,15FS;16FS;17FS;18FS;21FS;14FS;8FS;19FS;22FS,,2012-06-21 08:00:00,2012-06-21 08:00:00,dd/mm/yyyy H:MM,value,2h,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0

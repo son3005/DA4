@@ -1,0 +1,31 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+4,1,Survey development,1.1,,FS2,2019-11-25 08:00:00,2019-11-25 08:00:00,dd/mm/yyyy H:MM,value,2d 4h,Marketing resource[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+5,2,Survey distribution,1.2,1FS,FS3,2019-11-27 13:00:00,2019-11-27 13:00:00,dd/mm/yyyy H:MM,value,20d,Marketing resource[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+6,3,Surve analysis,1.3,2FS,FS4;FS5;FS6;FS7,2019-12-25 13:00:00,2019-12-25 13:00:00,dd/mm/yyyy H:MM,value,5d,Marketing resource[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+7,4,Financial scheduling,1.4,3FS,FS9;FS25,2020-01-01 13:00:00,2020-01-01 13:00:00,dd/mm/yyyy H:MM,value,5d,Marketing resource;Technical resource,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+8,5,Business plan,1.5,3FS,FS9,2020-01-08 13:00:00,2020-01-08 13:00:00,dd/mm/yyyy H:MM,value,15d,Marketing resource[2.00 #2];Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+9,6,Search for ecological partners,1.6,3FS,FS8;FS15;FS9,2020-01-29 13:00:00,2020-01-29 13:00:00,dd/mm/yyyy H:MM,value,10d,Marketing resource[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+10,7,Market strategy,1.7,3FS,FS8;FS24,2020-06-24 13:00:00,2020-06-24 13:00:00,dd/mm/yyyy H:MM,value,5d,Marketing resource[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+11,8,Approval government,1.8,7FS;6FS,FS22,2020-07-01 13:00:00,2020-07-01 13:00:00,dd/mm/yyyy H:MM,value,55d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+12,9,Sponsoring,1.9,5FS;4FS;6FS,FS10;FS13,2020-02-12 13:00:00,2020-02-12 13:00:00,dd/mm/yyyy H:MM,value,25d,Marketing resource[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+13,10,Software research,1.10,9FS,FS11,2020-03-18 13:00:00,2020-03-18 13:00:00,dd/mm/yyyy H:MM,value,15d,Marketing resource;Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+14,11,Development software,1.11,10FS,FS12,2020-04-08 13:00:00,2020-04-08 13:00:00,dd/mm/yyyy H:MM,value,25d,Technical resource[3.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+15,12,Software testing,1.12,11FS,FS17,2020-05-13 13:00:00,2020-05-13 13:00:00,dd/mm/yyyy H:MM,value,10d,Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+16,13,Tendering,1.13,9FS,FS14,2020-04-08 13:00:00,2020-04-08 13:00:00,dd/mm/yyyy H:MM,value,45d,Marketing resource[2.00 #2];Technical resource,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+17,14,Comparing offers,1.14,13FS,FS17;FS18,2020-06-10 13:00:00,2020-06-10 13:00:00,dd/mm/yyyy H:MM,value,10d,Marketing resource[2.00 #2];Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+18,15,Collect aluminium from partner,1.15,6FS,FS16,2020-02-12 13:00:00,2020-02-12 13:00:00,dd/mm/yyyy H:MM,value,5d,Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+19,16,Recycle aluminium,1.16,15FS,FS17,2020-02-19 13:00:00,2020-02-19 13:00:00,dd/mm/yyyy H:MM,value,10d,Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+20,17,Manufacturing steps,1.17,12FS;14FS;16FS,FS21,2020-06-24 13:00:00,2020-06-24 13:00:00,dd/mm/yyyy H:MM,value,50d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+21,18,Manufacturing charging stations,1.18,14FS,FS19,2020-06-24 13:00:00,2020-06-24 13:00:00,dd/mm/yyyy H:MM,value,60d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+22,19,Installation charging stations,1.19,18FS,FS20,2020-09-16 13:00:00,2020-09-16 13:00:00,dd/mm/yyyy H:MM,value,15d,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+23,20,Placing solar panels,1.20,19FS,FS21,2020-10-07 13:00:00,2020-10-07 13:00:00,dd/mm/yyyy H:MM,value,10d,Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+24,21,Calculate total emission of project,1.21,20FS;17FS,FS22,2020-10-21 13:00:00,2020-10-21 13:00:00,dd/mm/yyyy H:MM,value,2d 4h,Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+25,22,Compensate total emission,1.22,21FS;8FS,FS23,2020-10-28 13:00:00,2020-10-28 13:00:00,dd/mm/yyyy H:MM,value,15d,Marketing resource[2.00 #2];Technical resource,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+26,23,Request CO2 neutral label,1.23,22FS,FS24;FS28,2020-11-18 13:00:00,2020-11-18 13:00:00,dd/mm/yyyy H:MM,value,20d,Marketing resource,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+27,24,Development marketing campaign,1.24,23FS;7FS,FS27,2020-12-16 13:00:00,2020-12-16 13:00:00,dd/mm/yyyy H:MM,value,25d,Marketing resource[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+28,25,Search office,1.25,4FS,FS26,2020-07-01 13:00:00,2020-07-01 13:00:00,dd/mm/yyyy H:MM,value,60d,Marketing resource;Technical resource,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+29,26,Customer helpdesk,1.26,25FS,FS28,2020-09-23 13:00:00,2020-09-23 13:00:00,dd/mm/yyyy H:MM,value,25d,Marketing resource[2.00 #2];Technical resource,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+30,27,Marketing campaign,1.27,24FS,FS28,2021-01-20 13:00:00,2021-01-20 13:00:00,dd/mm/yyyy H:MM,value,25d,Marketing resource[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+31,28,Initial launch,1.28,27FS;26FS;23FS,FS29,2021-02-24 13:00:00,2021-02-24 13:00:00,dd/mm/yyyy H:MM,value,50d,Marketing resource;Technical resource[2.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+32,29,Adjustments,1.29,28FS,FS30,2021-05-05 13:00:00,2021-05-05 13:00:00,dd/mm/yyyy H:MM,value,20d,Technical resource[3.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+33,30,Official launch,1.30,29FS,,2021-06-02 13:00:00,2021-06-02 13:00:00,dd/mm/yyyy H:MM,value,2d 4h,Marketing resource[2.00 #2];Technical resource[4.00 #4],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0

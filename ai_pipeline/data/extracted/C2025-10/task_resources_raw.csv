@@ -1,0 +1,115 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,3,carpenter,carpenter,1.0,,Labour
+6,4,steel worker,steel worker,1.0,,Labour
+7,5,team subcontractor,team subcontractor,1.0,,Labour
+8,6,team subcontractor,team subcontractor,1.0,,Labour
+10,8,team subcontractor,team subcontractor,1.0,,Labour
+11,9,plumber,plumber,1.0,,Labour
+12,10,team subcontractor,team subcontractor,1.0,,Labour
+14,12,plumber,plumber,1.0,,Labour
+15,13,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+16,14,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+18,16,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+19,17,carpenter,carpenter,1.0,,Labour
+20,18,team subcontractor[3.00 #7],team subcontractor,3.0,7,Labour
+22,20,team subcontractor[3.00 #7],team subcontractor,3.0,7,Labour
+23,21,mason,mason,1.0,,Labour
+24,22,steel worker,steel worker,1.0,,Labour
+25,23,painter,painter,1.0,,Labour
+29,27,team subcontractor[3.00 #7],team subcontractor,3.0,7,Labour
+30,28,mason,mason,1.0,,Labour
+32,30,mason,mason,1.0,,Labour
+33,31,carpenter,carpenter,1.0,,Labour
+35,33,team subcontractor[4.00 #7],team subcontractor,4.0,7,Labour
+37,35,mason,mason,1.0,,Labour
+38,36,mason,mason,1.0,,Labour
+40,38,carpenter,carpenter,1.0,,Labour
+41,39,steel worker,steel worker,1.0,,Labour
+44,42,steel worker,steel worker,1.0,,Labour
+46,44,mason,mason,1.0,,Labour
+48,46,steel worker,steel worker,1.0,,Labour
+49,47,steel worker,steel worker,1.0,,Labour
+52,50,team subcontractor[4.00 #7],team subcontractor,4.0,7,Labour
+53,51,team subcontractor[4.00 #7],team subcontractor,4.0,7,Labour
+55,53,painter,painter,1.0,,Labour
+56,54,steel worker,steel worker,1.0,,Labour
+57,55,mason,mason,1.0,,Labour
+59,57,mason,mason,1.0,,Labour
+60,58,steel worker,steel worker,1.0,,Labour
+61,59,mason,mason,1.0,,Labour
+63,61,painter,painter,1.0,,Labour
+64,62,mason,mason,1.0,,Labour
+65,63,steel worker,steel worker,1.0,,Labour
+68,66,mason,mason,1.0,,Labour
+69,67,steel worker,steel worker,1.0,,Labour
+70,68,electrician,electrician,1.0,,Labour
+72,70,steel worker,steel worker,1.0,,Labour
+73,71,painter,painter,1.0,,Labour
+75,73,electrician,electrician,1.0,,Labour
+76,74,mason,mason,1.0,,Labour
+77,75,electrician,electrician,1.0,,Labour
+80,78,painter,painter,1.0,,Labour
+81,79,mason[2.00 #2],mason,2.0,2,Labour
+82,80,steel worker,steel worker,1.0,,Labour
+84,82,painter,painter,1.0,,Labour
+86,84,painter,painter,1.0,,Labour
+88,86,electrician,electrician,1.0,,Labour
+89,87,electrician,electrician,1.0,,Labour
+91,89,electrician,electrician,1.0,,Labour
+92,90,mason,mason,1.0,,Labour
+95,93,painter,painter,1.0,,Labour
+96,94,mason[2.00 #2],mason,2.0,2,Labour
+97,95,steel worker,steel worker,1.0,,Labour
+99,97,steel worker,steel worker,1.0,,Labour
+100,98,mason,mason,1.0,,Labour
+101,99,mason[2.00 #2],mason,2.0,2,Labour
+102,100,painter,painter,1.0,,Labour
+103,101,mason,mason,1.0,,Labour
+104,102,mason[2.00 #2],mason,2.0,2,Labour
+107,105,plumber,plumber,1.0,,Labour
+108,106,mason,mason,1.0,,Labour
+110,108,steel worker,steel worker,1.0,,Labour
+112,110,carpenter,carpenter,1.0,,Labour
+114,112,painter,painter,1.0,,Labour
+117,115,painter,painter,1.0,,Labour
+119,117,carpenter,carpenter,1.0,,Labour
+120,118,mason,mason,1.0,,Labour
+122,120,plumber,plumber,1.0,,Labour
+124,122,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+125,123,carpenter,carpenter,1.0,,Labour
+126,124,mason,mason,1.0,,Labour
+127,125,carpenter,carpenter,1.0,,Labour
+128,126,carpenter,carpenter,1.0,,Labour
+129,127,mason,mason,1.0,,Labour
+130,128,mason,mason,1.0,,Labour
+132,130,carpenter,carpenter,1.0,,Labour
+133,131,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+134,132,plumber,plumber,1.0,,Labour
+135,133,mason,mason,1.0,,Labour
+136,134,carpenter,carpenter,1.0,,Labour
+137,135,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+138,136,carpenter,carpenter,1.0,,Labour
+139,137,carpenter,carpenter,1.0,,Labour
+140,138,mason,mason,1.0,,Labour
+141,139,plumber,plumber,1.0,,Labour
+142,140,mason,mason,1.0,,Labour
+144,142,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+146,144,carpenter,carpenter,1.0,,Labour
+147,145,mason,mason,1.0,,Labour
+148,146,carpenter,carpenter,1.0,,Labour
+150,148,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+151,149,carpenter,carpenter,1.0,,Labour
+152,150,plumber,plumber,1.0,,Labour
+153,151,mason,mason,1.0,,Labour
+154,152,plumber,plumber,1.0,,Labour
+155,153,mason,mason,1.0,,Labour
+157,155,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+158,156,carpenter,carpenter,1.0,,Labour
+159,157,mason,mason,1.0,,Labour
+160,158,carpenter,carpenter,1.0,,Labour
+161,159,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+162,160,mason,mason,1.0,,Labour
+163,161,carpenter,carpenter,1.0,,Labour
+164,162,mason,mason,1.0,,Labour
+165,163,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+167,165,mason,mason,1.0,,Labour

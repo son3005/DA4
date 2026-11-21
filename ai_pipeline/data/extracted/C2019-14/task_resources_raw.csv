@@ -1,0 +1,23 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+6,1,Organizer[4.00 #10],Organizer,4.0,10,Labour
+7,2,Organizer[3.00 #10],Organizer,3.0,10,Labour
+8,3,Organizer[2.00 #10],Organizer,2.0,10,Labour
+9,4,Organizer[2.00 #10],Organizer,2.0,10,Labour
+10,5,Organizer,Organizer,1.0,,Labour
+12,6,Organizer[4.00 #10],Organizer,4.0,10,Labour
+13,7,Organizer[3.00 #10],Organizer,3.0,10,Labour
+14,8,Organizer[2.00 #10],Organizer,2.0,10,Labour
+15,9,Organizer[2.00 #10],Organizer,2.0,10,Labour
+16,10,Organizer,Organizer,1.0,,Labour
+18,11,Organizer[6.00 #10],Organizer,6.0,10,Labour
+19,12,Organizer[4.00 #10],Organizer,4.0,10,Labour
+20,13,Organizer[2.00 #10],Organizer,2.0,10,Labour
+22,14,Organizer[6.00 #10],Organizer,6.0,10,Labour
+24,15,Organizer[5.00 #10],Organizer,5.0,10,Labour
+25,16,Organizer[2.00 #10],Organizer,2.0,10,Labour
+26,17,Organizer[2.00 #10],Organizer,2.0,10,Labour
+28,18,Organizer[4.00 #10],Organizer,4.0,10,Labour
+29,19,Organizer,Organizer,1.0,,Labour
+30,20,Organizer[2.00 #10],Organizer,2.0,10,Labour
+32,21,Organizer[2.00 #10],Organizer,2.0,10,Labour
+33,22,Organizer[4.00 #10],Organizer,4.0,10,Labour

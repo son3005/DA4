@@ -1,0 +1,14 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+5,1,project management,1.1.1,,FS2;FS3,2014-02-26 08:00:00,2014-02-26 08:00:00,dd/mm/yyyy H:MM,value,2d 4h,Employee A,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1800,0,1800
+6,2,validation and support,1.1.2,1FS,,2014-04-14 08:00:00,2014-04-14 08:00:00,dd/mm/yyyy H:MM,value,1h,Employee B,0,0,80,100,120,FF9BBB59,FF9BBB59,1,75,0,75
+7,3,validation and support,1.1.3,1FS,,2014-04-14 08:00:00,2014-04-14 08:00:00,dd/mm/yyyy H:MM,value,2d 6h,Employee C,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1650,0,1650
+9,4,requirements,1.2.1,,FS5,2014-02-24 08:00:00,2014-02-24 08:00:00,dd/mm/yyyy H:MM,value,2d 1h,Employee D,0,0,80,100,120,FF9BBB59,FF9BBB59,1,1275,0,1275
+10,5,requirements validated,1.2.2,4FS,FS13,2014-02-28 17:00:00,2014-02-28 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+12,6,analysis - business analysis,1.3.1,,FS7,2014-02-25 08:00:00,2014-02-25 08:00:00,dd/mm/yyyy H:MM,value,6d 2h,Employee A,0,0,80,100,120,FF9BBB59,FF9BBB59,1,4500,0,4500
+13,7,analysis validated,1.3.2,6FS,FS13,2014-03-19 17:00:00,2014-03-19 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+15,8,development - coding,1.4.1,,FS10;FS9,2014-03-03 08:00:00,2014-03-03 08:00:00,dd/mm/yyyy H:MM,value,3d 6h,Employee D,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2250,0,2250
+16,9,development - bugfixing and support,1.4.2,8FS,FS10,2014-03-17 08:00:00,2014-03-17 08:00:00,dd/mm/yyyy H:MM,value,4d 6h,Employee D,0,0,80,100,120,FF9BBB59,FF9BBB59,1,2850,0,2850
+17,10,development completed,1.4.3,8FS;9FS,FS13,2014-03-31 17:00:00,2014-03-31 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+19,11,release handover,1.5.1,,FS13,2014-03-21 17:00:00,2014-03-21 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+20,12,code freeze,1.5.2,,FS13,2014-04-25 17:00:00,2014-04-25 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+21,13,go live,1.5.3,5FS;7FS;10FS;12FS;11FS,,2014-05-09 17:00:00,2014-05-09 17:00:00,dd/mm/yyyy H:MM,value,0,,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0

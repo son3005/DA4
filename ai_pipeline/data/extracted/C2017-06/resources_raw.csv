@@ -1,0 +1,5 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Consultant,Renewable,1,5000,5000,1;3;4;6;7;9;10;11;16;22;,7650000
+4,2,Engineers,Renewable,1,7500,1500,3;4;5;6;7;13;14;15;23;,1627500
+5,3,Workers,Renewable,1,10000,1000,13;14[0.40 Workers];15[0.40 Workers];16[0.20 Workers];18[0.20 Workers];19[0.60 Workers];20[0.40 Workers];22[0.40 Workers];23[0.60 Workers];24;25;,1270000
+6,4,The Graduates,Renewable,1,5000,2500,18;20;25;,1015000

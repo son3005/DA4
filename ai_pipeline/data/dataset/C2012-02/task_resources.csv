@@ -1,0 +1,96 @@
+task_id,resource_name,quantity
+C2012-02_1.1.1,Vergaderkeet,
+C2012-02_1.1.1,Herassen,50.00 #100
+C2012-02_1.1.2.1,Graafkraan + bestuurder,
+C2012-02_1.1.2.1,Vrachtwagen,
+C2012-02_1.1.2.1,Arbeider,
+C2012-02_1.1.2.2,Paalboorinstallatie + bestuurder,
+C2012-02_1.1.2.2,Arbeider,2.00 #20
+C2012-02_1.1.2.3,Graafkraan + bestuurder,
+C2012-02_1.1.2.3,Arbeider,3.00 #20
+C2012-02_1.1.2.5,Pneumatische drilhamer,
+C2012-02_1.1.2.5,Arbeider,4.00 #20
+C2012-02_1.1.2.6,Arbeider,2.00 #20
+C2012-02_1.1.3.1,Montagekraan + bestuurder,
+C2012-02_1.1.3.1,Arbeider,3.00 #20
+C2012-02_1.1.3.1,Hoogtewerker,2.00 #12
+C2012-02_1.1.3.2,Montagekraan + bestuurder,
+C2012-02_1.1.3.2,Arbeider,3.00 #20
+C2012-02_1.1.3.2,Hoogtewerker,2.00 #12
+C2012-02_1.1.3.3,Montagekraan + bestuurder,
+C2012-02_1.1.3.3,Arbeider,3.00 #20
+C2012-02_1.1.3.3,Hoogtewerker,2.00 #12
+C2012-02_1.1.4.1,Arbeider,2.00 #20
+C2012-02_1.1.4.1,Betonpomp + bediener,
+C2012-02_1.1.4.1,Vlindertoestel,
+C2012-02_1.1.4.2,Arbeider,2.00 #20
+C2012-02_1.1.4.3,Verreiker + bestuurder,
+C2012-02_1.1.4.3,Arbeider,
+C2012-02_1.1.4.4,Graafkraan + bestuurder,
+C2012-02_1.1.4.4,Arbeider,
+C2012-02_1.1.4.5,Arbeider,4.00 #20
+C2012-02_1.1.4.6,Betonpomp + bediener,
+C2012-02_1.1.4.6,Arbeider,4.00 #20
+C2012-02_1.1.4.6,Vlindertoestel,2.00 #2
+C2012-02_1.1.4.7,Arbeider,2.00 #20
+C2012-02_1.1.4.8,Arbeider,
+C2012-02_1.1.4.8,Metser,
+C2012-02_1.1.4.9,Verreiker + bestuurder,
+C2012-02_1.1.4.9,Arbeider,2.00 #20
+C2012-02_1.1.4.10,Arbeider,2.00 #20
+C2012-02_1.1.4.11,Verreiker + bestuurder,
+C2012-02_1.1.4.11,Arbeider,2.00 #20
+C2012-02_1.1.5.1,Arbeider,2.00 #20
+C2012-02_1.1.5.2,Dakwerkers,3.00 #3
+C2012-02_1.1.5.3,Dakwerkers,3.00 #3
+C2012-02_1.1.5.4,Veiligheidsinstallateur,
+C2012-02_1.1.6.1,Staalmonteur,2.00 #4
+C2012-02_1.1.6.2,Staalmonteur,4.00 #4
+C2012-02_1.1.6.2,Hoogtewerker,2.00 #12
+C2012-02_1.1.6.2,Montagekraan + bestuurder,
+C2012-02_1.1.6.3,Verreiker + bestuurder,
+C2012-02_1.1.6.3,Staalmonteur,2.00 #4
+C2012-02_1.1.6.3,Hoogtewerker,2.00 #12
+C2012-02_1.1.6.4,Verreiker + bestuurder,
+C2012-02_1.1.6.4,Hoogtewerker,
+C2012-02_1.1.6.4,Staalmonteur,2.00 #4
+C2012-02_1.1.6.5,Verreiker + bestuurder,
+C2012-02_1.1.6.5,Hoogtewerker,
+C2012-02_1.1.6.5,Staalmonteur,2.00 #4
+C2012-02_1.1.7.1,Elektricien,3.00 #3
+C2012-02_1.1.7.1,Hoogtewerker,
+C2012-02_1.1.7.2,Hoogtewerker,
+C2012-02_1.1.7.2,Loodgieter,3.00 #5
+C2012-02_1.1.7.3,Loodgieter,2.00 #5
+C2012-02_1.1.7.3,Hoogtewerker,
+C2012-02_1.1.8.1,Verreiker + bestuurder,
+C2012-02_1.1.8.1,Hoogtewerker,
+C2012-02_1.1.8.1,Arbeider,2.00 #20
+C2012-02_1.1.9.1,Stukadoor,
+C2012-02_1.1.9.1,Schilder,
+C2012-02_1.1.9.1,Arbeider,2.00 #20
+C2012-02_1.1.9.2,Arbeider,4.00 #20
+C2012-02_1.2.1,Arbeider,3.00 #20
+C2012-02_1.2.1,Verreiker + bestuurder,
+C2012-02_1.2.1,Paalboorinstallatie + bestuurder,
+C2012-02_1.2.2,Verreiker + bestuurder,
+C2012-02_1.2.2,Techniekers Nut Mixing Station,3.00 #9
+C2012-02_1.2.2,Hoogtewerker,2.00 #12
+C2012-02_1.2.3,Verreiker + bestuurder,
+C2012-02_1.2.3,Techniekers Nut Mixing Station,3.00 #9
+C2012-02_1.2.4,Hoogtewerker,
+C2012-02_1.2.4,Techniekers Nut Mixing Station,2.00 #9
+C2012-02_1.2.5,Verreiker + bestuurder,
+C2012-02_1.2.5,Techniekers Nut Mixing Station,2.00 #9
+C2012-02_1.2.6,Techniekers Nut Mixing Station,2.00 #9
+C2012-02_1.2.6,Hoogtewerker,
+C2012-02_1.2.7,Chauffagist,2.00 #2
+C2012-02_1.2.7,Hoogtewerker,
+C2012-02_1.2.8,Techniekers Nut Mixing Station,2.00 #9
+C2012-02_1.2.8,Hoogtewerker,
+C2012-02_1.2.9,Hoogtewerker,
+C2012-02_1.2.9,Arbeider,2.00 #20
+C2012-02_1.2.10,Technieker Automatisering,
+C2012-02_1.2.10,Hoogtewerker,
+C2012-02_1.2.11,Hoogtewerker,
+C2012-02_1.2.11,Brandtechnicus,2.00 #2

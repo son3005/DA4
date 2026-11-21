@@ -1,0 +1,45 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Personnel[3.00 #6],Personnel,3.0,6,Labour
+4,1,Pile machine,Pile machine,1.0,,Equipment
+5,2,Personnel[3.00 #6],Personnel,3.0,6,Labour
+5,2,Pile machine,Pile machine,1.0,,Equipment
+6,3,Personnel[3.00 #6],Personnel,3.0,6,Labour
+6,3,Excavator,Excavator,1.0,,Equipment
+7,4,Ext. personnel,Ext. personnel,1.0,,Labour
+8,5,Ext. personnel[3.00 #25],Ext. personnel,3.0,25,Labour
+9,6,Personnel[3.00 #6],Personnel,3.0,6,Labour
+9,6,Cranes[2.00 #3],Cranes,2.0,3,Equipment
+9,6,Scissor Lift,Scissor Lift,1.0,,Equipment
+10,7,Personnel[2.00 #6],Personnel,2.0,6,Labour
+10,7,Cranes,Cranes,1.0,,Equipment
+10,7,Scissor Lift,Scissor Lift,1.0,,Equipment
+11,8,Personnel[3.00 #6],Personnel,3.0,6,Labour
+11,8,Scissor Lift,Scissor Lift,1.0,,Equipment
+12,9,Personnel[3.00 #6],Personnel,3.0,6,Labour
+12,9,Scissor Lift,Scissor Lift,1.0,,Equipment
+13,10,Personnel[3.00 #6],Personnel,3.0,6,Labour
+13,10,Cranes[2.00 #3],Cranes,2.0,3,Equipment
+13,10,Scissor Lift,Scissor Lift,1.0,,Equipment
+14,11,Personnel[2.00 #6],Personnel,2.0,6,Labour
+14,11,Cranes,Cranes,1.0,,Equipment
+14,11,Scissor Lift,Scissor Lift,1.0,,Equipment
+15,12,Personnel[3.00 #6],Personnel,3.0,6,Labour
+15,12,Cranes[2.00 #3],Cranes,2.0,3,Equipment
+15,12,Scissor Lift,Scissor Lift,1.0,,Equipment
+16,13,Personnel[2.00 #6],Personnel,2.0,6,Labour
+16,13,Cranes,Cranes,1.0,,Equipment
+16,13,Scissor Lift,Scissor Lift,1.0,,Equipment
+17,14,Personnel[2.00 #6],Personnel,2.0,6,Labour
+17,14,Excavator,Excavator,1.0,,Equipment
+18,15,Personnel[3.00 #6],Personnel,3.0,6,Labour
+18,15,Scissor Lift,Scissor Lift,1.0,,Equipment
+19,16,Ext. personnel[25.00 #25],Ext. personnel,25.0,25,Labour
+21,18,Personnel[2.00 #6],Personnel,2.0,6,Labour
+21,18,Scissor Lift,Scissor Lift,1.0,,Equipment
+22,19,Personnel[4.00 #6],Personnel,4.0,6,Labour
+22,19,Scissor Lift,Scissor Lift,1.0,,Equipment
+23,20,Personnel[2.00 #6],Personnel,2.0,6,Labour
+23,20,Scissor Lift,Scissor Lift,1.0,,Equipment
+24,21,Personnel[2.00 #6],Personnel,2.0,6,Labour
+25,22,Personnel[3.00 #6],Personnel,3.0,6,Labour
+25,22,Scissor Lift,Scissor Lift,1.0,,Equipment

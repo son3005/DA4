@@ -1,0 +1,4 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2023-05_R1,Chief Engineering Officer before,500.0,0.0,1.0,1.0,1.5,4.0
+C2023-05_R2,Software developers,500.0,0.0,2.0,1.0,1.5,4.0
+C2023-05_R3,Chief Engineering Officer after,500.0,0.0,1.0,1.0,1.5,4.0

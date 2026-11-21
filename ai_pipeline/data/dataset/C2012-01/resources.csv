@@ -1,0 +1,6 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2012-01_R1,Dirk Pilu,Renewable,1,0.0,72.8
+C2012-01_R2,Geert Engelrest,Renewable,1,0.0,61.35
+C2012-01_R3,Hubert Lutters,Renewable,1,0.0,50.45
+C2012-01_R4,Kristof Himpens,Renewable,1,0.0,50.45
+C2012-01_R5,Youri Deweerdt,Renewable,1,0.0,61.35

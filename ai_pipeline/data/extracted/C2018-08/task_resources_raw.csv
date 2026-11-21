@@ -1,0 +1,27 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+6,1,Marketing Expert[2.00 #2],Marketing Expert,2.0,2,Labour
+7,2,Marketing Expert,Marketing Expert,1.0,,Labour
+7,2,Business engineer,Business engineer,1.0,,Labour
+8,3,Marketing Expert,Marketing Expert,1.0,,Labour
+8,3,Business engineer,Business engineer,1.0,,Labour
+10,4,Business engineer[3.00 #3],Business engineer,3.0,3,Labour
+11,5,Business engineer[3.00 #3],Business engineer,3.0,3,Labour
+12,36,Marketing Expert[2.00 #2],Marketing Expert,2.0,2,Labour
+13,6,Business engineer,Business engineer,1.0,,Labour
+16,7,Business engineer,Business engineer,1.0,,Labour
+16,7,Software engineer,Software engineer,1.0,,Labour
+17,8,Software engineer,Software engineer,1.0,,Labour
+19,9,Business engineer[2.00 #3],Business engineer,2.0,3,Labour
+21,11,Business engineer,Business engineer,1.0,,Labour
+24,12,Business engineer,Business engineer,1.0,,Labour
+25,35,Marketing Expert,Marketing Expert,1.0,,Labour
+27,13,Marketing Expert[2.00 #2],Marketing Expert,2.0,2,Labour
+30,14,Software engineer,Software engineer,1.0,,Labour
+33,16,Business engineer,Business engineer,1.0,,Labour
+34,17,Business engineer,Business engineer,1.0,,Labour
+35,18,Business engineer,Business engineer,1.0,,Labour
+35,18,Software engineer,Software engineer,1.0,,Labour
+37,19,Marketing Expert[2.00 #2],Marketing Expert,2.0,2,Labour
+39,32,Marketing Expert[2.00 #2],Marketing Expert,2.0,2,Labour
+39,32,Business engineer[3.00 #3],Business engineer,3.0,3,Labour
+39,32,Software engineer,Software engineer,1.0,,Labour

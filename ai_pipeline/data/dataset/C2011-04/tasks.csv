@@ -1,0 +1,19 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2011-04_1.1,inrichten werf,1.1,,2011-01-26 08:00:00,7d,7.0,werkkracht[0.83 #1];kraan[0.25 #1],3045.361648,0.0,0.0,80,100,120
+C2011-04_1.2,verwijdering pui n en afval,1.2,1FS,2011-02-24 08:00:00,2d,2.0,werkkracht;kraan[0.25 #1],1020.16,0.0,0.0,80,100,120
+C2011-04_1.3,opbraak blauwe hardsteen,1.3,1FS,2011-02-24 08:00:00,6d,6.0,werkkracht[0.50 #1];kraan[0.75 #1],2430.24,0.0,0.0,80,100,120
+C2011-04_1.4,opbraak metselwerk,1.4,1FS,2011-02-24 08:00:00,6d,6.0,werkkracht[0.83 #1];kraan[0.50 #1],2961.3984,0.0,0.0,80,100,120
+C2011-04_1.5,structuur gewapend beton,1.5,2FS;3FS;4FS,2011-03-04 08:00:00,20d,20.0,werkkracht[0.83 #1];kraan[0.50 #1],9871.328,0.0,0.0,80,100,120
+C2011-04_1.6,baksteen metselwerk,1.6,5FS,2011-04-04 08:00:00,66d,66.0,werkkracht[0.50 #1];kraan[0.25 #1],18812.64,0.0,0.0,80,100,120
+C2011-04_1.7,levering blauwe hardsteen,1.7,3FS,2011-03-04 08:00:00,3d,3.0,werkkracht[0.50 #1],675.12,0.0,0.0,80,100,120
+C2011-04_1.8,restauratie blauwe hardteen,1.8,3FS,2011-03-04 08:00:00,4d,4.0,werkkracht[0.33 #1],599.866624,0.0,0.0,80,100,120
+C2011-04_1.9,plaatsen blauwe hardteen,1.9,5FS;7FS;8FS,2011-04-04 08:00:00,24d,24.0,werkkracht[0.50 #1];kraan[0.75 #1],9720.96,0.0,0.0,80,100,120
+C2011-04_1.10,decoratieve elementen,1.10,2FS;3FS;4FS,2011-03-04 08:00:00,2d,2.0,werkkracht[0.50 #1],450.08,0.0,0.0,80,100,120
+C2011-04_1.11,buitenschrijnwerk aluminium,1.11,2FS;3FS;4FS,2011-03-04 08:00:00,5d,5.0,werkkracht[0.50 #1],1125.2,0.0,0.0,80,100,120
+C2011-04_1.12,zandstralen trappen en steunmuren,1.12,6FS;9FS,2011-08-16 08:00:00,4d,4.0,werkkracht[0.50 #1],900.16,0.0,0.0,80,100,120
+C2011-04_1.13,zandstralen kopmuur,1.13,2FS;3FS;4FS,2011-03-04 08:00:00,2d,2.0,werkkracht[0.83 #1],747.1328,0.0,0.0,80,100,120
+C2011-04_1.14,herstelling gereinigde elementen natuursteen,1.14,12FS,2011-08-24 08:00:00,4d,4.0,werkkracht[0.50 #1],900.16,0.0,0.0,80,100,120
+C2011-04_1.15,anti-graffiti behandeling,1.15,10FS;11FS;14FS;17FS,2011-09-09 08:00:00,6d,6.0,werkkracht[0.50 #1],1350.24,0.0,0.0,80,100,120
+C2011-04_1.16,herstelling metselwerk,1.16,12FS,2011-08-24 08:00:00,4d,4.0,werkkracht[0.50 #1],900.16,0.0,0.0,80,100,120
+C2011-04_1.17,heropvoeging metselwerk,1.17,16FS,2011-08-31 08:00:00,6d,6.0,werkkracht[0.33 #1],900.069984,0.0,0.0,80,100,120
+C2011-04_1.18,opkuis werf,1.18,13FS;15FS,2011-09-19 08:00:00,6d,6.0,werkkracht;kraan[0.50 #1],3420.48,0.0,0.0,80,100,120

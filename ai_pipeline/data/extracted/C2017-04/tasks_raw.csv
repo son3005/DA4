@@ -1,0 +1,47 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+4,49,Market research,1.1,,FS26,2018-02-01 12:00:00,2018-02-01 12:00:00,dd/mm/yyyy\ h:mm,value,8d,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+5,26,Proof of knowledge,1.2,49FS,FS27,2018-02-12 17:00:00,2018-02-12 17:00:00,dd/mm/yyyy\ h:mm,value,0,,0,0,99,100,101,FF9BBB59,FF9BBB59,1,0,0,0
+6,27,Opening a banking account,1.3,26FS,FS28,2018-02-13 12:00:00,2018-02-13 12:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+7,28,Raise €6000,1.4,27FS,FS4;FS5;FS29,2018-02-14 15:00:00,2018-02-14 15:00:00,dd/mm/yyyy\ h:mm,value,0,,0,0,99,100,101,FF9BBB59,FF9BBB59,1,0,0,0
+8,29,Writing the statutes,1.5,28FS,FS6,2018-02-14 15:00:00,2018-02-14 15:00:00,dd/mm/yyyy\ h:mm,value,4d 4h,Laura & Domien[0.50 #1],0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+9,4,Document of bank deposit,1.6,28FS,FS6,2018-02-14 15:00:00,2018-02-14 15:00:00,dd/mm/yyyy\ h:mm,value,2d,Laura & Domien[0.50 #1],0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+10,5,Financial and business plan,1.7,28FS,FS6,2018-02-21 14:00:00,2018-02-21 14:00:00,dd/mm/yyyy\ h:mm,value,10d 2h,Laura & Domien,0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+11,6,Writing the deed,1.8,4FS;5FS;29FS,FS7;FS8;FS9,2018-03-07 16:00:00,2018-03-07 16:00:00,dd/mm/yyyy\ h:mm,value,4d 4h,Laura & Domien,0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+12,7,Making the deed public,1.9,6FS,FS10,2018-03-14 15:00:00,2018-03-14 15:00:00,dd/mm/yyyy\ h:mm,value,12d 1h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+13,8,E-depot,1.10,6FS,FS10,2018-03-30 16:00:00,2018-03-30 16:00:00,dd/mm/yyyy\ h:mm,value,3d 3h,Laura & Domien,350,0,80,110,120,FF9BBB59,FF9BBB59,1,0,0,350
+14,9,Registering the company,1.11,6FS,FS10,2018-04-05 14:00:00,2018-04-05 14:00:00,dd/mm/yyyy\ h:mm,value,3d,Laura & Domien,6000,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,6000
+15,10,Enterprise number,1.12,9FS;8FS;7FS,FS11;FS19;FS25,2018-04-10 14:00:00,2018-04-10 14:00:00,dd/mm/yyyy\ h:mm,value,1d 4h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+16,11,Contacting the schools,1.13,10FS,FS12,2018-04-12 13:00:00,2018-04-12 13:00:00,dd/mm/yyyy\ h:mm,value,3d,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+17,12,Preparing the pitch,1.14,11FS,FS13,2018-04-17 13:00:00,2018-04-17 13:00:00,dd/mm/yyyy\ h:mm,value,4d 4h,Laura & Domien,0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+18,13,First school meeting,1.15,12FS,FS14,2018-05-08 14:00:00,2018-05-08 14:00:00,dd/mm/yyyy\ h:mm,value,3d 3h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+19,14,Delivering boxes,1.16,13FS,FS15,2018-05-29 13:00:00,2018-05-29 13:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+20,15,Intermediate feedback session,1.17,14FS,FS16,2018-06-01 14:00:00,2018-06-01 14:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+21,16,Picking up boxes,1.18,15FS,FS17;FS18,2018-06-06 15:00:00,2018-06-06 15:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+22,17,Delivering the cell-phones,1.19,16FS,FS32;FS46,2018-06-08 13:00:00,2018-06-08 13:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+23,18,Follow up and analyze,1.20,16FS,FS31,2018-07-24 14:00:00,2018-07-24 14:00:00,dd/mm/yyyy\ h:mm,value,8d,Laura & Domien,0,0,80,110,120,FF9BBB59,FF9BBB59,1,0,0,0
+24,19,Contacting logistic companies,1.21,10FS,SF20,2018-04-24 16:00:00,2018-04-24 16:00:00,dd/mm/yyyy\ h:mm,value,2d 2h,Laura & Domien[0.50 #1],0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+25,20,Cost analysis,1.22,19SF,FS21;FS22,2018-04-24 16:00:00,2018-04-24 16:00:00,dd/mm/yyyy\ h:mm,value,4d 3h,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+26,21,Hire a driver,1.23,20FS,FS23,2018-05-01 14:00:00,2018-05-01 14:00:00,dd/mm/yyyy\ h:mm,value,4h,Laura & Domien[0.50 #1],0,0,80,110,120,FF9BBB59,FF9BBB59,1,0,0,0
+27,22,Buying a van,1.24,20FS,FS24,2018-05-01 14:00:00,2018-05-01 14:00:00,dd/mm/yyyy\ h:mm,value,1d 2h,Laura & Domien[0.50 #1],15000,0,80,110,120,FF9BBB59,FF9BBB59,1,0,0,15000
+28,23,Signing the contract,1.25,21FS,,2018-05-08 12:00:00,2018-05-08 12:00:00,dd/mm/yyyy\ h:mm,value,2h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+29,24,Van administration,1.26,22FS,,2018-05-04 14:00:00,2018-05-04 14:00:00,dd/mm/yyyy\ h:mm,value,1d 1h,Laura & Domien[0.50 #1],0,0,80,110,120,FF9BBB59,FF9BBB59,1,0,0,0
+30,25,Research on regulations,1.27,10FS,FS30,2018-05-02 16:00:00,2018-05-02 16:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+31,30,OVAM registration,1.28,25FS,,2018-05-04 14:00:00,2018-05-04 14:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+32,31,Raising money from FFF's,1.29,18FS,FS33,2018-08-03 14:00:00,2018-08-03 14:00:00,dd/mm/yyyy\ h:mm,value,3d 2h,Laura & Domien,0,0,80,110,120,FF9BBB59,FF9BBB59,1,0,0,0
+33,32,Talking to business angels,1.30,17FS,FS34,2018-06-11 16:00:00,2018-06-11 16:00:00,dd/mm/yyyy\ h:mm,value,1d 4h,Laura & Domien,0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+34,33,Taking a loan,1.31,31FS,FS34,2018-08-08 16:00:00,2018-08-08 16:00:00,dd/mm/yyyy\ h:mm,value,6d 1h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+35,34,First face to face dialogue,1.32,33FS;32FS,FS35,2018-08-17 12:00:00,2018-08-17 12:00:00,dd/mm/yyyy\ h:mm,value,1d,Laura & Domien,2000,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,2000
+36,35,Second face to face dialogue,1.33,34FS,FS36,2018-08-20 12:00:00,2018-08-20 12:00:00,dd/mm/yyyy\ h:mm,value,1d,Laura & Domien,2000,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,2000
+37,36,Customize proposals,1.34,35FS,FS37,2018-08-21 12:00:00,2018-08-21 12:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+38,37,Final face to face dialogue,1.35,36FS,FS38;FS39,2018-08-22 15:00:00,2018-08-22 15:00:00,dd/mm/yyyy\ h:mm,value,4h,Laura & Domien,6000,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,6000
+39,38,Create social media accounts,1.36,37FS,,2018-08-27 12:00:00,2018-08-27 12:00:00,dd/mm/yyyy\ h:mm,value,4h,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+40,39,Intellectual property protection,1.37,37FS,,2018-08-23 14:00:00,2018-08-23 14:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+41,40,Face to face dialogue with school teachers,1.38,48FS,FS41,2018-06-21 13:00:00,2018-06-21 13:00:00,dd/mm/yyyy\ h:mm,value,3d 3h,Laura & Domien,0,0,80,110,120,FF9BBB59,FF9BBB59,1,0,0,0
+42,41,Create didactic material,1.39,40FS,FS42,2018-06-26 16:00:00,2018-06-26 16:00:00,dd/mm/yyyy\ h:mm,value,8d 2h,Laura & Domien,47000,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,47000
+43,42,Contacting schools,1.40,41FS,FS43,2018-07-09 13:00:00,2018-07-09 13:00:00,dd/mm/yyyy\ h:mm,value,3d,Laura & Domien[0.50 #1],0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+44,43,Meetings preparation,1.41,42FS,FS44,2018-07-12 13:00:00,2018-07-12 13:00:00,dd/mm/yyyy\ h:mm,value,4d 3h,Laura & Domien,0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+45,44,Meetings,1.42,43FS,FS45,2018-07-18 16:00:00,2018-07-18 16:00:00,dd/mm/yyyy\ h:mm,value,3d 3h,Laura & Domien,0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0
+46,45,Deliver didactic material,1.43,44FS,,2018-08-23 14:00:00,2018-08-23 14:00:00,dd/mm/yyyy\ h:mm,value,3d,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+47,46,Contacting government,1.44,17FS,FS47,2018-06-13 15:00:00,2018-06-13 15:00:00,dd/mm/yyyy\ h:mm,value,1d 3h,Laura & Domien[0.50 #1],0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+48,47,Government meeting,1.45,46FS,FS48,2018-06-15 13:00:00,2018-06-15 13:00:00,dd/mm/yyyy\ h:mm,value,4h,Laura & Domien,0,0,80,100,120,FF9BBB59,FF9BBB59,1,0,0,0
+49,48,Government follow-up,1.46,47FS,FS40,2018-06-18 12:00:00,2018-06-18 12:00:00,dd/mm/yyyy\ h:mm,value,3d 1h,Laura & Domien,0,0,80,110,120,FF9BBB59,FF9BBB59,1,0,0,0

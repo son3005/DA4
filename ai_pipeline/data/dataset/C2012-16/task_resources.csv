@@ -1,0 +1,226 @@
+task_id,resource_name,quantity
+C2012-16_1.8,4 Telescope lifting platform,0.50 #1
+C2012-16_1.9,4 Telescope lifting platform,0.50 #1
+C2012-16_1.10,4 Telescope lifting platform,
+C2012-16_1.11,Construction,2.00 #8
+C2012-16_1.12,Construction,2.00 #8
+C2012-16_1.13,Construction,2.00 #8
+C2012-16_1.14,Construction,2.00 #8
+C2012-16_1.15,Construction,2.00 #8
+C2012-16_1.22,Construction,4.00 #8
+C2012-16_1.22,1 Manitu 6t,
+C2012-16_1.22,3 Fork lift 6t,0.50 #1
+C2012-16_1.22,4 Telescope lifting platform,0.25 #1
+C2012-16_1.23,Construction,4.00 #8
+C2012-16_1.23,1 Manitu 6t,
+C2012-16_1.23,4 Telescope lifting platform,0.50 #1
+C2012-16_1.24,Construction,4.00 #8
+C2012-16_1.24,1 Manitu 6t,
+C2012-16_1.24,4 Telescope lifting platform,0.50 #1
+C2012-16_1.25,Construction,4.00 #8
+C2012-16_1.25,1 Manitu 6t,
+C2012-16_1.25,4 Telescope lifting platform,0.50 #1
+C2012-16_1.26,Construction,3.00 #8
+C2012-16_1.26,1 Manitu 6t,0.50 #2
+C2012-16_1.26,2 Hand lift truck,
+C2012-16_1.26,3 Fork lift 6t,0.25 #1
+C2012-16_1.26,4 Telescope lifting platform,0.25 #1
+C2012-16_1.26,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.27,Construction,3.00 #8
+C2012-16_1.27,1 Manitu 6t,0.50 #2
+C2012-16_1.27,2 Hand lift truck,
+C2012-16_1.27,3 Fork lift 6t,0.25 #1
+C2012-16_1.27,4 Telescope lifting platform,0.25 #1
+C2012-16_1.27,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.28,Construction,3.00 #8
+C2012-16_1.28,1 Manitu 6t,0.50 #2
+C2012-16_1.28,2 Hand lift truck,
+C2012-16_1.28,3 Fork lift 6t,0.25 #1
+C2012-16_1.28,4 Telescope lifting platform,0.25 #1
+C2012-16_1.28,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.29,Construction,3.00 #8
+C2012-16_1.29,1 Manitu 6t,0.50 #2
+C2012-16_1.29,2 Hand lift truck,
+C2012-16_1.29,3 Fork lift 6t,0.25 #1
+C2012-16_1.29,4 Telescope lifting platform,0.25 #1
+C2012-16_1.29,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.30,Construction,3.00 #8
+C2012-16_1.30,1 Manitu 6t,0.50 #2
+C2012-16_1.30,2 Hand lift truck,
+C2012-16_1.30,3 Fork lift 6t,0.25 #1
+C2012-16_1.30,4 Telescope lifting platform,0.25 #1
+C2012-16_1.30,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.31,Construction,3.00 #8
+C2012-16_1.31,1 Manitu 6t,0.50 #2
+C2012-16_1.31,2 Hand lift truck,
+C2012-16_1.31,3 Fork lift 6t,0.25 #1
+C2012-16_1.31,4 Telescope lifting platform,0.25 #1
+C2012-16_1.31,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.32,Construction,3.00 #8
+C2012-16_1.32,1 Manitu 6t,0.50 #2
+C2012-16_1.32,2 Hand lift truck,
+C2012-16_1.32,3 Fork lift 6t,0.25 #1
+C2012-16_1.32,4 Telescope lifting platform,0.25 #1
+C2012-16_1.32,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.33,Construction,2.00 #8
+C2012-16_1.33,4 Telescope lifting platform,0.25 #1
+C2012-16_1.34,Construction,3.00 #8
+C2012-16_1.34,1 Manitu 6t,0.50 #2
+C2012-16_1.34,2 Hand lift truck,
+C2012-16_1.34,3 Fork lift 6t,0.25 #1
+C2012-16_1.34,4 Telescope lifting platform,0.25 #1
+C2012-16_1.34,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.35,Construction,2.00 #8
+C2012-16_1.35,1 Manitu 6t,0.50 #2
+C2012-16_1.35,3 Fork lift 6t,0.25 #1
+C2012-16_1.35,4 Telescope lifting platform,0.25 #1
+C2012-16_1.36,Construction,2.00 #8
+C2012-16_1.36,1 Manitu 6t,0.50 #2
+C2012-16_1.36,3 Fork lift 6t,0.25 #1
+C2012-16_1.36,4 Telescope lifting platform,0.50 #1
+C2012-16_1.37,Construction,2.00 #8
+C2012-16_1.37,1 Manitu 6t,0.50 #2
+C2012-16_1.37,3 Fork lift 6t,0.25 #1
+C2012-16_1.37,4 Telescope lifting platform,0.50 #1
+C2012-16_1.38,Construction,3.00 #8
+C2012-16_1.38,1 Manitu 6t,
+C2012-16_1.38,3 Fork lift 6t,0.50 #1
+C2012-16_1.38,4 Telescope lifting platform,0.50 #1
+C2012-16_1.39,Construction,3.00 #8
+C2012-16_1.39,1 Manitu 6t,
+C2012-16_1.39,3 Fork lift 6t,0.50 #1
+C2012-16_1.39,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.40,Construction,2.00 #8
+C2012-16_1.40,1 Manitu 6t,
+C2012-16_1.40,2 Hand lift truck,
+C2012-16_1.40,3 Fork lift 6t,0.50 #1
+C2012-16_1.40,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.41,Construction,2.00 #8
+C2012-16_1.41,1 Manitu 6t,0.50 #2
+C2012-16_1.41,3 Fork lift 6t,0.25 #1
+C2012-16_1.41,4 Telescope lifting platform,0.50 #1
+C2012-16_1.42,Construction,2.00 #8
+C2012-16_1.42,1 Manitu 6t,0.50 #2
+C2012-16_1.42,3 Fork lift 6t,0.25 #1
+C2012-16_1.42,4 Telescope lifting platform,0.50 #1
+C2012-16_1.43,Construction,2.00 #8
+C2012-16_1.43,1 Manitu 6t,0.50 #2
+C2012-16_1.43,3 Fork lift 6t,0.25 #1
+C2012-16_1.43,4 Telescope lifting platform,0.50 #1
+C2012-16_1.44,Construction,2.00 #8
+C2012-16_1.44,1 Manitu 6t,0.50 #2
+C2012-16_1.44,3 Fork lift 6t,0.25 #1
+C2012-16_1.44,4 Telescope lifting platform,0.50 #1
+C2012-16_1.45,Construction,2.00 #8
+C2012-16_1.45,1 Manitu 6t,0.50 #2
+C2012-16_1.45,3 Fork lift 6t,0.25 #1
+C2012-16_1.45,4 Telescope lifting platform,0.50 #1
+C2012-16_1.46,Construction,2.00 #8
+C2012-16_1.46,1 Manitu 6t,0.50 #2
+C2012-16_1.46,3 Fork lift 6t,0.25 #1
+C2012-16_1.46,4 Telescope lifting platform,0.25 #1
+C2012-16_1.47,Construction,2.00 #8
+C2012-16_1.47,1 Manitu 6t,0.50 #2
+C2012-16_1.47,3 Fork lift 6t,0.25 #1
+C2012-16_1.47,4 Telescope lifting platform,0.25 #1
+C2012-16_1.48,Construction,2.00 #8
+C2012-16_1.48,1 Manitu 6t,0.50 #2
+C2012-16_1.48,3 Fork lift 6t,0.25 #1
+C2012-16_1.48,4 Telescope lifting platform,0.25 #1
+C2012-16_1.49,Construction,3.00 #8
+C2012-16_1.49,1 Manitu 6t,
+C2012-16_1.49,3 Fork lift 6t,0.50 #1
+C2012-16_1.49,4 Telescope lifting platform,0.50 #1
+C2012-16_1.50,Construction,2.00 #8
+C2012-16_1.50,1 Manitu 6t,0.50 #2
+C2012-16_1.50,3 Fork lift 6t,0.25 #1
+C2012-16_1.50,4 Telescope lifting platform,0.25 #1
+C2012-16_1.51,Construction,2.00 #8
+C2012-16_1.51,1 Manitu 6t,0.50 #2
+C2012-16_1.51,3 Fork lift 6t,0.25 #1
+C2012-16_1.51,4 Telescope lifting platform,0.50 #1
+C2012-16_1.52,Construction,3.00 #8
+C2012-16_1.52,1 Manitu 6t,0.50 #2
+C2012-16_1.52,3 Fork lift 6t,0.25 #1
+C2012-16_1.52,4 Telescope lifting platform,0.50 #1
+C2012-16_1.53,Construction,2.00 #8
+C2012-16_1.53,1 Manitu 6t,
+C2012-16_1.53,3 Fork lift 6t,0.50 #1
+C2012-16_1.53,4 Telescope lifting platform,0.50 #1
+C2012-16_1.54,Construction,3.00 #8
+C2012-16_1.54,1 Manitu 6t,
+C2012-16_1.54,3 Fork lift 6t,0.50 #1
+C2012-16_1.54,4 Telescope lifting platform,0.50 #1
+C2012-16_1.55,Construction,2.00 #8
+C2012-16_1.55,1 Manitu 6t,0.50 #2
+C2012-16_1.55,3 Fork lift 6t,0.25 #1
+C2012-16_1.55,4 Telescope lifting platform,0.25 #1
+C2012-16_1.56,Construction,2.00 #8
+C2012-16_1.56,1 Manitu 6t,0.50 #2
+C2012-16_1.56,3 Fork lift 6t,0.25 #1
+C2012-16_1.56,4 Telescope lifting platform,0.25 #1
+C2012-16_1.57,Construction,2.00 #8
+C2012-16_1.57,1 Manitu 6t,0.50 #2
+C2012-16_1.57,3 Fork lift 6t,0.25 #1
+C2012-16_1.57,4 Telescope lifting platform,0.25 #1
+C2012-16_1.58,Construction,2.00 #8
+C2012-16_1.58,1 Manitu 6t,0.50 #2
+C2012-16_1.58,3 Fork lift 6t,0.25 #1
+C2012-16_1.58,4 Telescope lifting platform,0.25 #1
+C2012-16_1.59,Construction,2.00 #8
+C2012-16_1.59,1 Manitu 6t,0.50 #2
+C2012-16_1.59,3 Fork lift 6t,0.25 #1
+C2012-16_1.59,4 Telescope lifting platform,0.25 #1
+C2012-16_1.60,Construction,2.00 #8
+C2012-16_1.60,1 Manitu 6t,0.50 #2
+C2012-16_1.60,3 Fork lift 6t,0.25 #1
+C2012-16_1.60,4 Telescope lifting platform,0.25 #1
+C2012-16_1.61,Construction,2.00 #8
+C2012-16_1.61,1 Manitu 6t,0.50 #2
+C2012-16_1.61,3 Fork lift 6t,0.25 #1
+C2012-16_1.61,4 Telescope lifting platform,0.25 #1
+C2012-16_1.62,Construction,3.00 #8
+C2012-16_1.62,1 Manitu 6t,
+C2012-16_1.62,4 Telescope lifting platform,0.50 #1
+C2012-16_1.63,Construction,3.00 #8
+C2012-16_1.63,1 Manitu 6t,
+C2012-16_1.63,4 Telescope lifting platform,0.50 #1
+C2012-16_1.64,Construction,3.00 #8
+C2012-16_1.64,1 Manitu 6t,
+C2012-16_1.64,3 Fork lift 6t,0.50 #1
+C2012-16_1.64,4 Telescope lifting platform,0.50 #1
+C2012-16_1.64,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.65,Construction,2.00 #8
+C2012-16_1.65,1 Manitu 6t,
+C2012-16_1.65,4 Telescope lifting platform,0.50 #1
+C2012-16_1.66,Construction,
+C2012-16_1.66,1 Manitu 6t,
+C2012-16_1.66,4 Telescope lifting platform,0.50 #1
+C2012-16_1.67,1 Manitu 6t,0.50 #2
+C2012-16_1.67,3 Fork lift 6t,0.25 #1
+C2012-16_1.67,4 Telescope lifting platform,0.25 #1
+C2012-16_1.68,1 Manitu 6t,
+C2012-16_1.68,3 Fork lift 6t,0.50 #1
+C2012-16_1.68,4 Telescope lifting platform,0.50 #1
+C2012-16_1.68,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.69,1 Manitu 6t,0.50 #2
+C2012-16_1.69,3 Fork lift 6t,0.25 #1
+C2012-16_1.69,4 Telescope lifting platform,0.25 #1
+C2012-16_1.71,1 Manitu 6t,
+C2012-16_1.71,2 Hand lift truck,
+C2012-16_1.71,3 Fork lift 6t,0.50 #1
+C2012-16_1.71,4 Telescope lifting platform,0.25 #1
+C2012-16_1.71,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.72,1 Manitu 6t,0.50 #2
+C2012-16_1.73,1 Manitu 6t,0.50 #2
+C2012-16_1.73,3 Fork lift 6t,0.25 #1
+C2012-16_1.73,4 Telescope lifting platform,0.25 #1
+C2012-16_1.74,1 Manitu 6t,0.50 #2
+C2012-16_1.74,3 Fork lift 6t,0.25 #1
+C2012-16_1.74,4 Telescope lifting platform,0.25 #1
+C2012-16_1.78,4 Telescope lifting platform,0.50 #1
+C2012-16_1.78,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.79,4 Telescope lifting platform,0.50 #1
+C2012-16_1.79,5 Scherenhubbuhne,0.50 #1
+C2012-16_1.80,4 Telescope lifting platform,0.50 #1
+C2012-16_1.80,5 Scherenhubbuhne,0.50 #1

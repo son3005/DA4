@@ -1,0 +1,7 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2018-07_R1,S&M,Renewable,1 300%,0.0,442.0
+C2018-07_R2,Cosu,Renewable,1 300%,0.0,442.0
+C2018-07_R3,Finance,Renewable,1 200%,0.0,442.0
+C2018-07_R4,BD,Renewable,1 100%,0.0,442.0
+C2018-07_R5,Marketing,Renewable,1 200%,0.0,0.0
+C2018-07_R6,IT,Renewable,1 300%,0.0,800.0

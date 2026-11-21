@@ -1,0 +1,4 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2018-08_R1,Marketing Expert,Renewable,2 #people,0.0,11.93
+C2018-08_R2,Business engineer,Renewable,3 #people,0.0,14.2
+C2018-08_R3,Software engineer,Renewable,1 #people,0.0,15.34

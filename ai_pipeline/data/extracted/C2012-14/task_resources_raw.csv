@@ -1,0 +1,71 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+6,2,Electrician[6.00 #10],Electrician,6.0,10,Labour
+7,3,Manpower[10.00 #100],Manpower,10.0,100,Labour
+8,4,Manpower[10.00 #100],Manpower,10.0,100,Labour
+9,5,Electric engineer designer[2.00 #2],Electric engineer designer,2.0,2,Labour
+13,8,Construction Engineer[2.00 #4],Construction Engineer,2.0,4,Labour
+13,8,Electric engineer designer[2.00 #2],Electric engineer designer,2.0,2,Labour
+15,9,Construction Engineer[2.00 #4],Construction Engineer,2.0,4,Labour
+20,13,Manpower[20.00 #100],Manpower,20.0,100,Labour
+20,13,Truck driver[4.00 #4],Truck driver,4.0,4,Labour
+21,14,Manpower[60.00 #100],Manpower,60.0,100,Labour
+21,14,Road workers[20.00 #20],Road workers,20.0,20,Labour
+21,14,Construction Engineer[4.00 #4],Construction Engineer,4.0,4,Labour
+21,14,Crane[2.00 #4],Crane,2.0,4,Equipment
+22,15,Manpower[50.00 #100],Manpower,50.0,100,Labour
+22,15,Road workers[20.00 #20],Road workers,20.0,20,Labour
+22,15,Construction Engineer[4.00 #4],Construction Engineer,4.0,4,Labour
+22,15,Crane[2.00 #4],Crane,2.0,4,Equipment
+23,16,Manpower[100.00 #100],Manpower,100.0,100,Labour
+23,16,Construction Engineer[2.00 #4],Construction Engineer,2.0,4,Labour
+23,16,Crane[4.00 #4],Crane,4.0,4,Equipment
+24,17,Manpower[100.00 #100],Manpower,100.0,100,Labour
+24,17,Construction Engineer[2.00 #4],Construction Engineer,2.0,4,Labour
+24,17,Crane[4.00 #4],Crane,4.0,4,Equipment
+25,18,Electrician[10.00 #10],Electrician,10.0,10,Labour
+26,19,Electrician[10.00 #10],Electrician,10.0,10,Labour
+27,20,Manpower[20.00 #100],Manpower,20.0,100,Labour
+27,20,Truck driver[4.00 #4],Truck driver,4.0,4,Labour
+29,21,Manpower[20.00 #100],Manpower,20.0,100,Labour
+29,21,Truck driver[4.00 #4],Truck driver,4.0,4,Labour
+30,22,Construction Engineer[4.00 #4],Construction Engineer,4.0,4,Labour
+31,23,Construction Engineer[4.00 #4],Construction Engineer,4.0,4,Labour
+32,24,Manpower[50.00 #100],Manpower,50.0,100,Labour
+34,26,Manpower[20.00 #100],Manpower,20.0,100,Labour
+36,27,Manpower[20.00 #100],Manpower,20.0,100,Labour
+37,28,Manpower[80.00 #100],Manpower,80.0,100,Labour
+37,28,Tunnel drill,Tunnel drill,1.0,,Equipment
+38,29,Manpower[50.00 #100],Manpower,50.0,100,Labour
+38,29,Electrician[10.00 #10],Electrician,10.0,10,Labour
+39,30,Manpower[20.00 #100],Manpower,20.0,100,Labour
+40,31,Manpower[80.00 #100],Manpower,80.0,100,Labour
+40,31,Tunnel drill,Tunnel drill,1.0,,Equipment
+41,32,Manpower[50.00 #100],Manpower,50.0,100,Labour
+41,32,Electrician[10.00 #10],Electrician,10.0,10,Labour
+42,33,Manpower[20.00 #100],Manpower,20.0,100,Labour
+42,33,Truck driver[4.00 #4],Truck driver,4.0,4,Labour
+44,34,Truck driver[4.00 #4],Truck driver,4.0,4,Labour
+45,35,Road workers[20.00 #20],Road workers,20.0,20,Labour
+45,35,Construction Engineer[4.00 #4],Construction Engineer,4.0,4,Labour
+45,35,Crane[2.00 #4],Crane,2.0,4,Equipment
+46,36,Road workers[10.00 #20],Road workers,10.0,20,Labour
+46,36,Construction Engineer[4.00 #4],Construction Engineer,4.0,4,Labour
+46,36,Crane[2.00 #4],Crane,2.0,4,Equipment
+47,37,Road workers[10.00 #20],Road workers,10.0,20,Labour
+48,38,Road workers[10.00 #20],Road workers,10.0,20,Labour
+49,39,Road workers[10.00 #20],Road workers,10.0,20,Labour
+50,40,Road workers[10.00 #20],Road workers,10.0,20,Labour
+51,41,Truck driver[4.00 #4],Truck driver,4.0,4,Labour
+53,42,Manpower[10.00 #100],Manpower,10.0,100,Labour
+53,42,Truck driver[2.00 #4],Truck driver,2.0,4,Labour
+54,43,Electrician[2.00 #10],Electrician,2.0,10,Labour
+54,43,Electric engineer designer[2.00 #2],Electric engineer designer,2.0,2,Labour
+55,44,Electrician[2.00 #10],Electrician,2.0,10,Labour
+55,44,Electric engineer designer[2.00 #2],Electric engineer designer,2.0,2,Labour
+56,45,Electrician[2.00 #10],Electrician,2.0,10,Labour
+57,46,Electrician[2.00 #10],Electrician,2.0,10,Labour
+58,47,Electrician[2.00 #10],Electrician,2.0,10,Labour
+58,47,Construction Engineer[2.00 #4],Construction Engineer,2.0,4,Labour
+58,47,Electric engineer designer[2.00 #2],Electric engineer designer,2.0,2,Labour
+59,48,Manpower[10.00 #100],Manpower,10.0,100,Labour
+59,48,Truck driver[2.00 #4],Truck driver,2.0,4,Labour

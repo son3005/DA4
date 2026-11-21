@@ -1,0 +1,54 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+6,2,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+7,3,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+8,4,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+9,5,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+10,6,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+11,7,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+13,9,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+14,10,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+15,11,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+16,12,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+17,13,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+18,14,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+19,15,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+20,16,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+22,18,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+23,19,"technicien[2,00 #4]",technicien,2.0,4,Labour
+24,20,"technicien[4,00 #4]",technicien,4.0,4,Labour
+25,21,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+26,22,"technicien[2,00 #4]",technicien,2.0,4,Labour
+27,23,"technicien[1,00 #1]",technicien,1.0,1,Labour
+28,24,"technicien[1,00 #1]",technicien,1.0,1,Labour
+30,26,"technicien[1,00 #1]",technicien,1.0,1,Labour
+31,27,"technicien[2,00 #4]",technicien,2.0,4,Labour
+32,28,"technicien[1,00 #1]",technicien,1.0,1,Labour
+34,30,"technicien[2,00 #4]",technicien,2.0,4,Labour
+35,31,"technicien[2,00 #4]",technicien,2.0,4,Labour
+36,32,"technicien[2,00 #4]",technicien,2.0,4,Labour
+37,33,"technicien[1,00 #1]",technicien,1.0,1,Labour
+39,35,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+41,37,"engineer[1,00 #1]",engineer,1.0,1,Labour
+42,38,"engineer[2,00 #4]",engineer,2.0,4,Labour
+44,40,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+45,41,"technicien[4,00 #4]",technicien,4.0,4,Labour
+46,42,"engineer[2,00 #4]",engineer,2.0,4,Labour
+47,43,"engineer[1,00 #1]",engineer,1.0,1,Labour
+48,44,"engineer[2,00 #4]",engineer,2.0,4,Labour
+50,46,"technicien[1,00 #1]",technicien,1.0,1,Labour
+51,47,"engineer[1,00 #1]",engineer,1.0,1,Labour
+53,49,"technicien[2,00 #4]",technicien,2.0,4,Labour
+54,50,"engineer[1,00 #1]",engineer,1.0,1,Labour
+56,52,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+57,53,"technicien[2,00 #4]",technicien,2.0,4,Labour
+58,54,"technicien[2,00 #4]",technicien,2.0,4,Labour
+59,55,"technicien[2,00 #4]",technicien,2.0,4,Labour
+60,56,"engineer[2,00 #4]",engineer,2.0,4,Labour
+61,57,"engineer[1,00 #1]",engineer,1.0,1,Labour
+62,58,"engineer[1,00 #1]",engineer,1.0,1,Labour
+63,59,"technicien[1,00 #1]",technicien,1.0,1,Labour
+65,61,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+66,62,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+68,64,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+69,65,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour
+70,66,"Project Manager[1,00 #1]",Project Manager,1.0,1,Labour

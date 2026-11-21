@@ -1,0 +1,8 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2015-13_R1,Employee A,Renewable,1,0.0,90.0
+C2015-13_R2,Employee B,Renewable,1,0.0,75.0
+C2015-13_R3,Employee C,Renewable,1,0.0,75.0
+C2015-13_R4,Employee D,Renewable,1,0.0,75.0
+C2015-13_R5,Employee E,Renewable,1,0.0,75.0
+C2015-13_R6,Employee F,Renewable,1,0.0,75.0
+C2015-13_R7,Employee G,Renewable,1,0.0,75.0

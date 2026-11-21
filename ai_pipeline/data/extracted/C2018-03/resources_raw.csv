@@ -1,0 +1,9 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Labour,Renewable,10 persons,0,15.54,9[4.00 Labour];10[5.00 Labour];11[10.00 Labour];12[6.00 Labour];13[8.00 Labour];14[10.00 Labour];15[4.00 Labour];16[6.00 Labour];17[6.00 Labour];18[4.00 Labour];,93442.015625
+4,2,Scissor lift,Renewable,1 lift,0,0.0,13;15;17;,0.0
+5,3,Telehandler,Renewable,1 telehandler,0,0.0,14;16;,0.0
+6,4,Pole machine,Renewable,1 polemachine,0,0.0,9;,0.0
+7,5,X-crane,Renewable,1 X-crane,0,0.0,10;,0.0
+8,6,Assembly crane,Renewable,1 assembly crane,0,0.0,11;,0.0
+9,7,Concrete pump and mixer,Renewable,1 pump and mixer,0,0.0,14;,0.0
+10,8,Other labour,Renewable,8 Persons,0,0.0,19[8.00 Other labour];,0.0

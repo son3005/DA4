@@ -1,0 +1,4 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Workers,Renewable,58 W,0,125.0,8[10.00 Workers];17[15.00 Workers];18[25.00 Workers];19[35.00 Workers];20[5.00 Workers];21[5.00 Workers];22[7.00 Workers];23[13.00 Workers];25[15.00 Workers];24[15.00 Workers];26[15.00 Workers];27[42.00 Workers];29[10.00 Workers];30[10.00 Workers];31[12.00 Workers];28[22.00 Workers];,12551625.0
+4,2,Engineers,Renewable,8 E,0,31.25,1[2.00 Engineers];3[2.00 Engineers];4[4.00 Engineers];5[3.00 Engineers];6[2.00 Engineers];8[2.00 Engineers];7;2[3.00 Engineers];18[2.00 Engineers];19[4.00 Engineers];22;23[2.00 Engineers];24;26[5.00 Engineers];27[5.00 Engineers];29[2.00 Engineers];30[2.00 Engineers];31[3.00 Engineers];28;,435093.75
+5,3,Purchasepeople,Renewable,6 P,0,150.0,9;10;11;12;13;14;15;16;,826200.0

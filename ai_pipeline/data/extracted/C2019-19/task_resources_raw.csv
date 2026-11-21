@@ -1,0 +1,72 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,2,Calculator,Calculator,1.0,,Labour
+6,3,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+6,3,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+7,4,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+7,4,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+8,5,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+8,5,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+8,5,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+8,5,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+9,6,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+9,6,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+9,6,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+9,6,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+9,6,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+10,7,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+10,7,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+10,7,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+11,8,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+11,8,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+11,8,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+11,8,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+11,8,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+12,9,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+12,9,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+13,10,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+13,10,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+14,11,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+14,11,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+14,11,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+14,11,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+15,12,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+15,12,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+15,12,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+15,12,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+15,12,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+16,13,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+16,13,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+16,13,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+16,13,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+17,14,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+17,14,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+18,15,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+18,15,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+19,16,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+19,16,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+20,17,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+20,17,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+20,17,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+21,18,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+21,18,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+22,19,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+22,19,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+23,20,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+23,20,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+23,20,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+23,20,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+24,21,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+24,21,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+25,22,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+25,22,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+25,22,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+26,23,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+26,23,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+26,23,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour
+27,24,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+27,24,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+28,25,Arbeider 2 vaste ploeg,Arbeider 2 vaste ploeg,1.0,,Labour
+28,25,Arbeider 3 vaste ploeg,Arbeider 3 vaste ploeg,1.0,,Labour
+28,25,Arbeider 1 los,Arbeider 1 los,1.0,,Labour
+28,25,Arbeider 2 los,Arbeider 2 los,1.0,,Labour
+28,25,Arbeider 1 vaste ploeg,Arbeider 1 vaste ploeg,1.0,,Labour

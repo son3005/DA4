@@ -1,0 +1,169 @@
+\chapter{TỔNG QUAN LÝ THUYẾT VÀ CƠ SỞ NGHIÊN CỨU}
+\label{ch:chuong1}
+
+Chương này trình bày bối cảnh nghiên cứu trong và ngoài nước về bài toán dự báo rủi ro và lập lịch dự án, đồng thời hệ thống hóa hai nhóm cơ sở lý thuyết cốt lõi gồm quản lý tiến độ -- kinh tế dự án và học sâu trên đồ thị dị thể. Qua đó, khoảng trống nghiên cứu về khả năng khái quát hóa xuyên dự án được làm rõ làm nền tảng cho phương pháp đề xuất ở Chương 2.
+
+% ==========================================
+% 1. TỔNG QUAN TÌNH HÌNH NGHIÊN CỨU
+% ==========================================
+\section{Tổng quan tình hình nghiên cứu}
+\label{sec:1.1_tong_quan}
+
+\subsection{Nghiên cứu ngoài nước}
+\label{sec:1.1.1_ngoai_nuoc}
+
+Trong quản trị dự án thực tế trên nhiều lĩnh vực như xây dựng, sản xuất, công nghệ thông tin và dịch vụ, sai lệch tiến độ và đội chi phí là hiện tượng diễn ra thường xuyên. Khảo sát thực nghiệm trên quy mô lớn của Flyvbjerg và cộng sự \cite{flyvbjerg2002cost} chỉ ra rằng phần lớn các dự án đầu tư công đều phát sinh vượt chi phí và kéo dài thời gian so với kế hoạch gốc do đánh giá thấp mức độ bất định khi thực thi. Để mô hình hóa bài toán này, các nghiên cứu quốc tế tập trung vào bài toán lập lịch dự án hạn chế tài nguyên (RCPSP) cùng nhiều biến thể mở rộng về đa chế độ thực hiện, lịch làm việc theo ca và ràng buộc thời gian tổng quát \cite{hartmann2010survey}. Những phân tích này cho thấy một mô hình lập lịch đáng tin cậy cần phản ánh đồng thời cả cấu trúc phụ thuộc công việc lẫn giới hạn nguồn lực thực tế.
+
+Song hành với mô hình hóa toán học, chất lượng dữ liệu đánh giá là yếu tố quyết định tính ứng dụng của các thuật toán lập lịch và dự báo. Trong nhiều năm, bộ dữ liệu chuẩn PSPLIB do Kolisch và Sprecher \cite{kolisch1997psplib} xây dựng đóng vai trò thước đo phổ biến, nhưng các mạng công việc trong đó được sinh tổng hợp nên chưa phản ánh hết đặc trưng dị biệt của dự án ngoài thực tế. Khắc phục khoảng trống này, Batselier và Vanhoucke \cite{batselier2015database} đã thiết lập khung đánh giá và công bố kho dữ liệu dự án thực địa đa lĩnh vực (OR\&S / DSLIB), tạo nền tảng kiểm chứng khách quan cho các nghiên cứu lập lịch động. Nhờ đó, hướng nghiên cứu hiện đại có thể đánh giá thuật toán trên dữ liệu dự án thực thay vì chỉ dừng ở bài toán giả lập.
+
+Về mặt phương pháp giải và dự báo, xu hướng gần đây chuyển dịch mạnh từ các quy tắc kinh nghiệm rời rạc sang kết hợp học sâu đồ thị và tối ưu hóa ràng buộc. Hu và cộng sự \cite{hu2020hgt} đề xuất kiến trúc Bộ biến đổi đồ thị dị thể (HGT) cho phép lan truyền thông tin chú ý phân biệt theo từng loại nút và loại cạnh, trong khi Hou và cộng sự \cite{hou2022graphmae} phát triển phương pháp tiền huấn luyện tự giám sát che giấu (GraphMAE) giúp cải thiện biểu diễn khi dữ liệu có nhãn còn hạn chế. Ở nhánh ứng dụng trực tiếp vào RCPSP, Infantes và cộng sự \cite{infantes2025wheatley} cùng Bara \cite{bara2025dataless} khai thác mạng nơ-ron đồ thị để xử lý bất định thời lượng, còn Schutt và cộng sự \cite{schutt2013lcg} cùng Lan và Berkhout \cite{lan2025pyjobshop} chứng minh hiệu năng vượt trội của bộ giải lập trình ràng buộc kết hợp sinh mệnh đề lười (như OR-Tools CP-SAT). Các công trình này khẳng định tiềm năng lớn của hướng tiếp cận lai giữa học máy đồ thị và tối ưu hóa tổ hợp.
+
+\subsection{Nghiên cứu trong nước và khoảng trống nghiên cứu}
+\label{sec:1.1.2_trong_nuoc}
+
+Tại Việt Nam, các nghiên cứu và hệ thống quản lý dự án chủ yếu tiếp cận bài toán lập lịch theo hai hướng tách rời: hoặc sử dụng phần mềm quản lý dự án truyền thống dựa trên đường găng tĩnh, hoặc áp dụng thuật toán tiến hóa và meta-heuristic cho từng dự án đơn lẻ \cite{pmbok2017}. Cách tiếp cận tĩnh bỏ qua phân phối xác suất của độ trễ công việc, còn các thuật toán tối ưu độc lập lại thiếu cơ chế học kinh nghiệm từ dữ liệu lịch sử để nhận diện sớm các nút thắt tài nguyên. Do vậy, khi quy mô và tính phức tạp của dự án tăng lên, người quản lý vẫn thiếu công cụ liên kết chặt chẽ giữa khâu dự báo rủi ro và khâu ra quyết định điều chỉnh tiến độ.
+
+Tổng hợp từ các công trình trong và ngoài nước cho thấy ba khoảng trống nghiên cứu chính còn bỏ ngỏ:
+\begin{itemize}
+    \item \textbf{Thiếu đánh giá khả năng khái quát hóa xuyên dự án:} Nhiều mô hình học máy và học đồ thị hiện nay mới được kiểm thử theo kiểu chia ngẫu nhiên trong nội bộ từng dự án hoặc trên tập giả lập, dẫn đến kết quả lạc quan giả tạo và suy giảm mạnh khi áp dụng cho dự án mới có quy mô khác biệt \cite{batselier2015database}.
+    \item \textbf{Độ lệch phân phối và khan hiếm nhãn thực địa:} Số lượng dự án có nhật ký theo dõi hoàn chỉnh còn hạn chế, khiến mô hình học sâu dễ học thuộc đặc trưng riêng của tập huấn luyện nếu thiếu cơ chế tiền huấn luyện tự giám sát và chuẩn hóa nhất quán \cite{hou2022graphmae}.
+    \item \textbf{Thiếu đường ống nối liền dự báo với tối ưu hóa đa mục tiêu:} Các hệ thống thường dừng ở mức đưa ra điểm dự báo rủi ro rời rạc mà chưa truyền tham số bất định sang mô phỏng đường găng ngẫu nhiên và bộ giải tối ưu để xuất các phương án đánh đổi thời gian -- chi phí cụ thể \cite{vanhoucke2012dynamic}.
+\end{itemize}
+Chính ba khoảng trống này là động lực trực tiếp để nghiên cứu đánh giá và cải thiện khả năng khái quát hóa của mô hình học đồ thị, đồng thời tích hợp thành quy trình khép kín với mô phỏng rủi ro và lập lịch tối ưu.
+
+% ==========================================
+% 2. CƠ SỞ LÝ THUYẾT QUẢN LÝ TIẾN ĐỘ, LỊCH ĐỘNG VÀ KINH TẾ DỰ ÁN
+% ==========================================
+\section{Cơ sở lý thuyết quản lý tiến độ, lịch động và kinh tế dự án}
+\label{sec:1.2_co_so_tien_do}
+
+\subsection{Lịch tĩnh và Lịch động}
+\label{sec:1.2.1_lich_tinh_dong}
+
+Trong quản lý dự án, việc phân biệt giữa lập lịch tĩnh và lập lịch động quyết định khả năng thích ứng của kế hoạch trước biến động thực tế. \textbf{Lịch tĩnh} (kế hoạch cơ sở) giả định toàn bộ thông số về thời lượng công việc, mối quan hệ phụ thuộc và mức sẵn sàng tài nguyên đều xác định trước và không đổi suốt quá trình thực hiện \cite{herroelen2005uncertainty}. Ngược lại, \textbf{lịch động} nhìn nhận dự án như một quá trình chịu nhiễu liên tục, trong đó kế hoạch ban đầu cần gắn với phân tích rủi ro chủ động và cơ chế điều chỉnh phản ứng khi phát sinh sai lệch \cite{vanhoucke2012dynamic}. Như minh họa tại Hình~\ref{fig:ch1_1_dynamic_loop}, quy trình lập lịch động vận hành theo vòng lặp khép kín gồm lập lịch cơ sở, giám sát tiến độ thực tế và tái lập lịch khi độ lệch vượt ngưỡng cho phép.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_1_dynamic_loop.pdf}
+    \caption{Vòng lặp lập lịch động kết nối kế hoạch cơ sở, giám sát và điều chỉnh}
+    \label{fig:ch1_1_dynamic_loop}
+\end{figure}
+
+Để dung hòa giữa tính ổn định của kế hoạch và năng lực ứng phó sự cố, Herroelen và Leus \cite{herroelen2005uncertainty} cùng Van de Vonder \cite{vandevonder2006proactive} hệ thống hóa khung \textbf{lập lịch chủ động -- phản ứng} (\textit{Proactive--Reactive Scheduling}). Pha chủ động xây dựng lịch cơ sở có cài đặt khoảng đệm thời gian tại các công việc nhạy cảm rủi ro nhằm hấp thụ nhiễu nhỏ; khi biến động vượt khả năng hấp thụ của khoảng đệm, pha phản ứng kích hoạt tái lập lịch có kiểm soát để hạn chế xáo trộn dây chuyền \cite{proactive2024cp},\cite{rollinghorizon2021carrier}. Sự khác biệt giữa kế hoạch tĩnh giữ nguyên và cơ chế tái lập lịch thích ứng theo tiến trình thời gian được thể hiện trực quan tại Hình~\ref{fig:ch1_2_rescheduling}. Như vậy, dự báo chính xác độ trễ và độ bất định ngay từ pha đầu là điều kiện tiên quyết để cả hai pha của lịch động phát huy hiệu quả.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_2_rescheduling.pdf}
+    \caption{So sánh kế hoạch tĩnh và tái lập lịch thích ứng khi phát sinh biến động}
+    \label{fig:ch1_2_rescheduling}
+\end{figure}
+
+\subsection{Mạng công việc AON, phương pháp đường găng và bài toán RCPSP}
+\label{sec:1.2.2_aon_cpm_rcpsp}
+
+Để phân tích cấu trúc thứ tự thực hiện của một dự án, các công việc và ràng buộc phụ thuộc được mô hình hóa bằng \textbf{mạng công việc đặt trên nút (AON)}. Trong mạng AON, mỗi nút biểu diễn một công việc $i \in V$ với thời lượng $d_i$ (giờ), còn mỗi cạnh có hướng $(i, j) \in E$ biểu thị quan hệ thứ tự kèm độ trễ chuyển tiếp $\text{lag}_{ij}$ thuộc bốn dạng phổ biến: Kết thúc -- Bắt đầu (FS), Bắt đầu -- Bắt đầu (SS), Kết thúc -- Kết thúc (FF) và Bắt đầu -- Kết thúc (SF), như trình bày tại Hình~\ref{fig:ch1_3_aon}. Mô hình AON phải bảo đảm tính chất đồ thị có hướng không chu trình (DAG) để mọi công việc đều có thứ tự khởi công hợp lệ.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_3_aon.pdf}
+    \caption{Biểu diễn mạng công việc AON với bốn loại quan hệ phụ thuộc}
+    \label{fig:ch1_3_aon}
+\end{figure}
+
+Trên nền mạng AON, \textbf{phương pháp đường găng (CPM)} tính thời điểm bắt đầu sớm nhất ($ES_i$), kết thúc sớm nhất ($EF_i$), bắt đầu muộn nhất ($LS_i$) và kết thúc muộn nhất ($LF_i$) thông qua hai lượt duyệt xuôi và duyệt ngược \cite{kelley1961cpm}:
+\begin{equation}
+    EF_i = ES_i + d_i, \qquad TF_i = LS_i - ES_i = LF_i - EF_i,
+\end{equation}
+trong đó $TF_i$ (giờ) là dự trữ toàn phần của công việc $i$. Tập hợp các công việc có $TF_i = 0$ tạo thành đường găng quyết định tổng thời gian hoàn thành dự án (Makespan), được minh họa tại Hình~\ref{fig:ch1_4_cpm}. Tuy nhiên, CPM thuần túy giả định nguồn lực là vô hạn, nên thường đưa ra mốc hoàn thành lạc quan hơn thực tế.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.90\textwidth]{fig_ch1_4_cpm.pdf}
+    \caption{Nguyên lý phương pháp đường găng (CPM) và dự trữ thời gian công việc}
+    \label{fig:ch1_4_cpm}
+\end{figure}
+
+Khi đưa giới hạn nguồn lực vào mô hình, bài toán trở thành \textbf{lập lịch dự án hạn chế tài nguyên (RCPSP)} \cite{hartmann2010survey}. Mỗi tài nguyên tái tạo $r \in R$ (nhân lực, máy móc) có công suất tối đa $C_r$ tại mọi thời điểm $t$, và mỗi công việc $i$ tiêu thụ lượng tài nguyên $q_{i,r}$ trong suốt thời gian thực hiện. Ràng buộc công suất tổng hợp đòi hỏi:
+\begin{equation}
+    \sum_{i \in A(t)} q_{i,r} \le C_r, \quad \forall r \in R, \; \forall t \ge 0,
+\end{equation}
+với $A(t)$ là tập các công việc đang diễn ra tại thời điểm $t$. Như thể hiện tại Hình~\ref{fig:ch1_5_rcpsp}, khi tổng nhu cầu vượt ngưỡng $C_r$, một số công việc không găng phải dịch chuyển thời điểm bắt đầu, làm thay đổi cấu trúc đường găng và kéo dài tổng thời gian dự án.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_5_rcpsp.pdf}
+    \caption{Xung đột tài nguyên và cơ chế dịch lịch trong bài toán RCPSP}
+    \label{fig:ch1_5_rcpsp}
+\end{figure}
+
+Bên cạnh bài toán tất định, thực tế thi công đòi hỏi đánh giá phân phối xác suất của tổng thời gian dự án bằng \textbf{mô phỏng Monte Carlo CPM} do Van Slyke đề xuất \cite{vanslyke1963montecarlo}. Thay vì gán một giá trị cố định cho $d_i$, thời lượng công việc được lấy mẫu ngẫu nhiên qua $N$ kịch bản dựa trên kỳ vọng và độ bất định. Từ $N$ kịch bản mô phỏng, hệ thống trích xuất được các mốc phân vị rủi ro ($P_{50}, P_{80}, P_{95}$) cùng \textbf{chỉ số găng ($CI_i \in [0, 1]$)} biểu thị tần suất công việc $i$ nằm trên đường găng, giúp định hướng chính xác những công việc cần ưu tiên kiểm soát.
+
+\subsection{Các khái niệm kinh tế dự án và đánh đổi Thời gian -- Chi phí}
+\label{sec:1.2.3_kinh_te_du_an}
+
+Trong thực tiễn quản trị, việc rút ngắn tiến độ dự án luôn gắn liền với bài toán kinh tế về chi phí và rủi ro tài chính. Theo mô hình toán học của Kelley \cite{kelley1961cpm} và De cùng cộng sự \cite{de1995dtctp}, mỗi công việc $i$ có thể thực hiện ở nhiều chế độ khác nhau (chế độ bình thường, bổ sung nhân lực, tăng ca hoặc kết hợp), tương ứng với thời lượng rút ngắn và chi phí tăng thêm. Tổng chi phí dự án $C_{\text{total}}$ không chỉ gồm chi phí trực tiếp $C_{\text{direct}}$ mà còn bao gồm chi phí gián tiếp theo thời gian, phụ phí tăng ca, tiền phạt trễ hạn và khoản thưởng hoàn thành sớm:
+\begin{equation}
+    C_{\text{total}} = C_{\text{direct}} + C_{\text{indirect}}(T) + C_{\text{OT}} + P \cdot \max(0, T - D) - B \cdot \max(0, D - T),
+\end{equation}
+trong đó $T$ (giờ) là tổng thời gian hoàn thành dự án, $D$ (giờ) là hạn chót hợp đồng, $P$ (đơn vị tiền/ngày) là mức phạt trễ hạn và $B$ (đơn vị tiền/ngày) là mức thưởng sớm. Cấu trúc các thành phần chi phí này được hệ thống hóa tại Hình~\ref{fig:ch1_7_cost_engine}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_7_cost_engine.pdf}
+    \caption{Cấu trúc các thành phần kinh tế trong bài toán tối ưu hóa tiến độ}
+    \label{fig:ch1_7_cost_engine}
+\end{figure}
+
+Vì hai mục tiêu giảm thời gian $T$ và giảm tổng chi phí $C_{\text{total}}$ thường xung đột trực tiếp, không tồn tại một nghiệm duy nhất tối ưu đồng thời cả hai tiêu chí. Thay vào đó, bài toán hướng đến tìm \textbf{tập phương án không bị trội (biên Pareto)}, nơi mọi nỗ lực rút ngắn thêm thời gian đều đòi hỏi tăng chi phí tương ứng (xem Hình~\ref{fig:ch1_6_pareto}). Đồng thời, dưới góc độ quản trị rủi ro tài chính, các thước đo rủi ro đuôi như giá trị có rủi ro có điều kiện ($\text{CVaR}$) do Rockafellar và Uryasev \cite{rockafellar2000cvar} đề xuất cho phép đánh giá tổn thất kỳ vọng trong nhóm kịch bản bất lợi nhất, bổ sung căn cứ kinh tế vững chắc cho quá trình lựa chọn phương án trên biên Pareto.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_6_pareto.pdf}
+    \caption{Đường biên Pareto minh họa sự đánh đổi giữa thời gian và chi phí}
+    \label{fig:ch1_6_pareto}
+\end{figure}
+
+% ==========================================
+% 3. CƠ SỞ LÝ THUYẾT HỌC SÂU ĐỒ THỊ DỊ THỂ
+% ==========================================
+\section{Cơ sở lý thuyết học sâu đồ thị dị thể}
+\label{sec:1.3_do_thi_di_the}
+
+\subsection{Đồ thị dị thể trong mô hình hóa dự án}
+\label{sec:1.3.1_heterograph}
+
+Các mạng nơ-ron đồ thị đồng nhất truyền thống như Mạng tích chập đồ thị (GCN) \cite{kipf2017gcn} giả định mọi nút và cạnh đều mang cùng một ý nghĩa ngữ nghĩa. Giả định này không phù hợp với dữ liệu dự án, nơi công việc, tài nguyên và ca làm việc có thuộc tính và vai trò hoàn toàn khác nhau. \textbf{Đồ thị dị thể} khắc phục hạn chế đó bằng cách định nghĩa đồ thị $\mathcal{G} = (\mathcal{V}, \mathcal{E}, \mathcal{T}_v, \mathcal{T}_e)$ với nhiều loại nút $\mathcal{T}_v$ và nhiều loại quan hệ $\mathcal{T}_e$, giúp bảo toàn trọn vẹn cấu trúc liên kết đa chiều của dự án như minh họa tại Hình~\ref{fig:ch1_9_heterograph}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_9_heterograph.pdf}
+    \caption{Mô hình hóa dự án thành đồ thị dị thể gồm ba loại nút và các quan hệ}
+    \label{fig:ch1_9_heterograph}
+\end{figure}
+
+Nhờ biểu diễn dị thể, mô hình học sâu có thể phân biệt trực tiếp tác động từ quan hệ phụ thuộc giữa các công việc với tác động từ việc chia sẻ cùng một tài nguyên hoặc cùng một ca làm việc. Hình~\ref{fig:ch1_10_taxonomy} đặt tiếp cận đồ thị dị thể trong bức tranh phân loại tổng thể các phương pháp dự báo và lập lịch hiện nay, cho thấy ưu thế của việc kết hợp thông tin cấu trúc mạng với ràng buộc nguồn lực. Đây là tiền đề dữ liệu quan trọng để các lớp chú ý dị thể trích xuất được đặc trưng tổng quát giữa nhiều dự án khác nhau.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_10_taxonomy.pdf}
+    \caption{Phân loại các nhóm phương pháp dự báo rủi ro và lập lịch dự án}
+    \label{fig:ch1_10_taxonomy}
+\end{figure}
+
+\subsection{Kiến trúc Heterogeneous Graph Transformer và cơ chế Attention}
+\label{sec:1.3.2_hgt}
+
+Để học trên đồ thị dị thể có kích thước và cấu trúc biến thiên giữa các dự án, kiến trúc \textbf{Bộ biến đổi đồ thị dị thể (HGT)} do Hu và cộng sự \cite{hu2020hgt} sử dụng các bộ tham số ánh xạ riêng biệt cho từng bộ ba quan hệ $\langle \tau(s), \phi(e), \tau(t) \rangle$, trong đó $s$ là nút nguồn, $t$ là nút đích và $e$ là cạnh nối. Cơ chế chú ý tương hỗ dị thể tính trọng số chú ý đa đầu bằng phép chiếu phụ thuộc loại nút và loại cạnh:
+\begin{equation}
+    \text{Attention}(s, e, t) = \underset{\forall s \in N(t)}{\text{Softmax}}\!\left(\mathbin{\Vert}_{i=1}^{h} \text{ATT-head}^i(s, e, t)\right),
+\end{equation}
+sau đó tổng hợp thông điệp từ các nút lân cận $N(t)$ theo từng loại quan hệ về biểu diễn ẩn của nút đích $t$ (xem Hình~\ref{fig:ch1_8_hgt}). Nhờ tham số hóa theo loại quan hệ thay vì phụ thuộc vào mã định danh dự án cố định, HGT có khả năng suy luận trên các đồ thị dự án chưa từng xuất hiện trong tập huấn luyện.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.68\textwidth]{fig_ch1_8_hgt.pdf}
+    \caption{Kiến trúc Bộ biến đổi đồ thị dị thể (HGT) với cơ chế chú ý theo loại cạnh}
+    \label{fig:ch1_8_hgt}
+\end{figure}
+
+Tuy nhiên, khi áp dụng HGT cho bài toán dự báo rủi ro xuyên dự án trên tập dữ liệu thực địa hạn chế nhãn, mô hình vẫn đối mặt với nguy cơ quá khớp theo quy mô dự án hoặc lệch thang đo đặc trưng \cite{ying2021graphormer}. Để tăng cường năng lực khái quát hóa, phương pháp \textbf{tiền huấn luyện tự giám sát che giấu trên đồ thị (GraphMAE)} \cite{hou2022graphmae} được tích hợp nhằm học biểu diễn cấu trúc chung của đồ thị dự án thông qua nhiệm vụ tái tạo đặc trưng bị che, trước khi tinh chỉnh có giám sát ở giai đoạn sau. Cách tiếp cận hai pha này tạo cầu nối trực tiếp sang phần thiết kế phương pháp nghiên cứu ở Chương 2.

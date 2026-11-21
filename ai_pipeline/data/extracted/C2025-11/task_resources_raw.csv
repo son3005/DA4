@@ -1,0 +1,34 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,3,mason,mason,1.0,,Labour
+6,4,carpenter,carpenter,1.0,,Labour
+7,5,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+10,8,mason,mason,1.0,,Labour
+11,9,team subcontractor,team subcontractor,1.0,,Labour
+12,10,carpenter,carpenter,1.0,,Labour
+13,11,plasterer,plasterer,1.0,,Labour
+14,12,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+15,13,electrician,electrician,1.0,,Labour
+17,15,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+18,16,team subcontractor[2.00 #7],team subcontractor,2.0,7,Labour
+19,17,electrician,electrician,1.0,,Labour
+20,18,team subcontractor[3.00 #7],team subcontractor,3.0,7,Labour
+21,19,electrician,electrician,1.0,,Labour
+22,20,team subcontractor[3.00 #7],team subcontractor,3.0,7,Labour
+23,21,mason,mason,1.0,,Labour
+26,24,electrician,electrician,1.0,,Labour
+27,25,mason,mason,1.0,,Labour
+28,26,carpenter,carpenter,1.0,,Labour
+29,27,mason,mason,1.0,,Labour
+30,28,electrician,electrician,1.0,,Labour
+31,29,carpenter,carpenter,1.0,,Labour
+32,30,mason,mason,1.0,,Labour
+33,31,mason,mason,1.0,,Labour
+35,33,mason,mason,1.0,,Labour
+36,34,carpenter,carpenter,1.0,,Labour
+37,35,painter,painter,1.0,,Labour
+38,36,plasterer,plasterer,1.0,,Labour
+39,37,mason,mason,1.0,,Labour
+40,38,electrician,electrician,1.0,,Labour
+41,39,mason,mason,1.0,,Labour
+42,40,mason,mason,1.0,,Labour
+44,42,mason,mason,1.0,,Labour

@@ -1,0 +1,39 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,people,people,1.0,,Labour
+8,5,people,people,1.0,,Labour
+9,6,people,people,1.0,,Labour
+11,8,people[2.00 #6],people,2.0,6,Labour
+12,9,people[2.00 #6],people,2.0,6,Labour
+13,10,people[2.00 #6],people,2.0,6,Labour
+14,11,people,people,1.0,,Labour
+15,12,people[2.00 #6],people,2.0,6,Labour
+16,13,people[3.00 #6],people,3.0,6,Labour
+17,14,people,people,1.0,,Labour
+18,15,people[5.00 #6],people,5.0,6,Labour
+19,16,people[3.00 #6],people,3.0,6,Labour
+20,17,people[2.00 #6],people,2.0,6,Labour
+21,18,people[3.00 #6],people,3.0,6,Labour
+22,19,people[2.00 #6],people,2.0,6,Labour
+23,20,people[4.00 #6],people,4.0,6,Labour
+24,21,people[4.00 #6],people,4.0,6,Labour
+25,22,people[4.00 #6],people,4.0,6,Labour
+26,23,people[2.00 #6],people,2.0,6,Labour
+27,24,people[6.00 #6],people,6.0,6,Labour
+28,25,people[2.00 #6],people,2.0,6,Labour
+29,26,people[2.00 #6],people,2.0,6,Labour
+30,27,people[2.00 #6],people,2.0,6,Labour
+31,28,people[3.00 #6],people,3.0,6,Labour
+32,29,people,people,1.0,,Labour
+33,30,people[0.00 #6],people,0.0,6,Labour
+34,31,people[2.00 #6],people,2.0,6,Labour
+35,32,people,people,1.0,,Labour
+36,33,people,people,1.0,,Labour
+37,34,people[2.00 #6],people,2.0,6,Labour
+38,35,people[3.00 #6],people,3.0,6,Labour
+39,36,people,people,1.0,,Labour
+40,37,people,people,1.0,,Labour
+41,38,people,people,1.0,,Labour
+42,39,people,people,1.0,,Labour
+43,40,people,people,1.0,,Labour
+44,41,people,people,1.0,,Labour
+45,42,people,people,1.0,,Labour

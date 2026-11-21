@@ -1,0 +1,7 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,Maria Cunha Patricija Oreski,Renewable,2 project managers,0,10.0,1;2;3;5;6;7;27;28;,4880
+4,2,Burak Simsek,Renewable,1 purchasing,0,7.5,24;25;26;29;,1680
+5,3,Madalena Malcata,Renewable,1 marketing,0,7.5,4;15;16;17;18;22;23;,6000
+6,4,Francisco Agostinho,Renewable,1 finance,0,10.0,8;12;14;,14720
+7,5,Kevin Vendelman,Renewable,1 it,0,15.0,21;,1800
+8,6,Pieter Claeys,Renewable,1 it,0,15.0,19;20;,5640

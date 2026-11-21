@@ -1,0 +1,7 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2017-05_R1,Maria Cunha Patricija Oreski,Renewable,2 project managers,0.0,10.0
+C2017-05_R2,Burak Simsek,Renewable,1 purchasing,0.0,7.5
+C2017-05_R3,Madalena Malcata,Renewable,1 marketing,0.0,7.5
+C2017-05_R4,Francisco Agostinho,Renewable,1 finance,0.0,10.0
+C2017-05_R5,Kevin Vendelman,Renewable,1 it,0.0,15.0
+C2017-05_R6,Pieter Claeys,Renewable,1 it,0.0,15.0

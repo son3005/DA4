@@ -1,0 +1,48 @@
+task_id,resource_name,quantity,resource_id
+C2011-09_1.4,Analyst programmer,1.0,C2011-09_R4
+C2011-09_1.4,IT Manager,0.2,C2011-09_R2
+C2011-09_1.5,Marketing manager,0.5,C2011-09_R6
+C2011-09_1.5,IT Manager,0.1,C2011-09_R2
+C2011-09_1.6,IT Manager,0.1,C2011-09_R2
+C2011-09_1.6,Marketing manager,0.5,C2011-09_R6
+C2011-09_1.7,Analyst programmer,1.0,C2011-09_R4
+C2011-09_1.8,Analyst programmer,1.0,C2011-09_R4
+C2011-09_1.9,Database administrator,1.0,C2011-09_R3
+C2011-09_1.10,Analyst programmer,0.5,C2011-09_R4
+C2011-09_1.10,Database administrator,0.5,C2011-09_R3
+C2011-09_1.11,Database administrator,1.0,C2011-09_R3
+C2011-09_1.12,Analyst programmer,0.3,C2011-09_R4
+C2011-09_1.13,Database administrator,1.0,C2011-09_R3
+C2011-09_1.14,Database administrator,1.0,C2011-09_R3
+C2011-09_1.15,Programmers,1.0,C2011-09_R1
+C2011-09_1.16,Programmers,1.5,C2011-09_R1
+C2011-09_1.19,Database administrator,0.4,C2011-09_R3
+C2011-09_1.20,Database administrator,0.6,C2011-09_R3
+C2011-09_1.21,Database administrator,0.4,C2011-09_R3
+C2011-09_1.22,Database administrator,0.6,C2011-09_R3
+C2011-09_1.23,Programmers,2.0,C2011-09_R1
+C2011-09_1.24,Programmers,2.5,C2011-09_R1
+C2011-09_1.25,Programmers,2.0,C2011-09_R1
+C2011-09_1.26,Programmers,3.0,C2011-09_R1
+C2011-09_1.27,Programmers,2.0,C2011-09_R1
+C2011-09_1.28,Programmers,3.0,C2011-09_R1
+C2011-09_1.29,Sales representatives,2.0,C2011-09_R7
+C2011-09_1.30,Secretary,1.0,C2011-09_R5
+C2011-09_1.30,Marketing manager,0.5,C2011-09_R6
+C2011-09_1.31,Secretary,1.0,C2011-09_R5
+C2011-09_1.31,Analyst programmer,0.3,C2011-09_R4
+C2011-09_1.32,IT Manager,1.0,C2011-09_R2
+C2011-09_1.32,Analyst programmer,1.0,C2011-09_R4
+C2011-09_1.33,IT Manager,0.5,C2011-09_R2
+C2011-09_1.34,Programmers,2.0,C2011-09_R1
+C2011-09_1.34,Database administrator,0.3,C2011-09_R3
+C2011-09_1.34,Analyst programmer,0.1,C2011-09_R4
+C2011-09_1.35,Programmers,1.0,C2011-09_R1
+C2011-09_1.36,Secretary,1.0,C2011-09_R5
+C2011-09_1.36,Analyst programmer,0.2,C2011-09_R4
+C2011-09_1.37,IT Manager,1.0,C2011-09_R2
+C2011-09_1.37,Analyst programmer,1.0,C2011-09_R4
+C2011-09_1.38,IT Manager,0.5,C2011-09_R2
+C2011-09_1.39,Technicians,3.0,C2011-09_R8
+C2011-09_1.40,Technicians,1.0,C2011-09_R8
+C2011-09_1.41,Technicians,1.0,C2011-09_R8

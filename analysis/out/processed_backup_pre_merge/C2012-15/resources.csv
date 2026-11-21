@@ -1,0 +1,4 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2012-15_R1,Ann-Sophie,0.0,0.0,1.0,1.0,1.5,4.0
+C2012-15_R2,Sanne,0.0,0.0,1.0,1.0,1.5,4.0
+C2012-15_R3,Eline,0.0,0.0,1.0,1.0,1.5,4.0

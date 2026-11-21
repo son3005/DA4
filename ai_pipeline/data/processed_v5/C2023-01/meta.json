@@ -1,0 +1,19 @@
+{
+  "project_id": "C2023-01",
+  "n_tasks": 30,
+  "n_resources": 1,
+  "n_logic": 40,
+  "n_task_resources": 29,
+  "total_cost": 779527.580651319,
+  "s_p": 55962.132620000004,
+  "median_duration": 80.0,
+  "bucket": "S",
+  "hours_per_day": 8.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 1,
+  "removed_orphan_edges": 0,
+  "removed_cycle_edges": 5,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

@@ -1,0 +1,48 @@
+task_id,resource_name,quantity
+C2011-09_1.4,Analyst programmer,
+C2011-09_1.4,IT Manager,0.20 #1
+C2011-09_1.5,Marketing manager,0.50 #1
+C2011-09_1.5,IT Manager,0.10 #1
+C2011-09_1.6,IT Manager,0.10 #1
+C2011-09_1.6,Marketing manager,0.50 #1
+C2011-09_1.7,Analyst programmer,
+C2011-09_1.8,Analyst programmer,
+C2011-09_1.9,Database administrator,
+C2011-09_1.10,Analyst programmer,0.50 #1
+C2011-09_1.10,Database administrator,0.50 #1
+C2011-09_1.11,Database administrator,
+C2011-09_1.12,Analyst programmer,0.30 #1
+C2011-09_1.13,Database administrator,
+C2011-09_1.14,Database administrator,
+C2011-09_1.15,Programmers,
+C2011-09_1.16,Programmers,1.50 #3
+C2011-09_1.19,Database administrator,0.40 #1
+C2011-09_1.20,Database administrator,0.60 #1
+C2011-09_1.21,Database administrator,0.40 #1
+C2011-09_1.22,Database administrator,0.60 #1
+C2011-09_1.23,Programmers,2.00 #3
+C2011-09_1.24,Programmers,2.50 #3
+C2011-09_1.25,Programmers,2.00 #3
+C2011-09_1.26,Programmers,3.00 #3
+C2011-09_1.27,Programmers,2.00 #3
+C2011-09_1.28,Programmers,3.00 #3
+C2011-09_1.29,Sales representatives,2.00 #2
+C2011-09_1.30,Secretary,
+C2011-09_1.30,Marketing manager,0.50 #1
+C2011-09_1.31,Secretary,
+C2011-09_1.31,Analyst programmer,0.30 #1
+C2011-09_1.32,IT Manager,
+C2011-09_1.32,Analyst programmer,
+C2011-09_1.33,IT Manager,0.50 #1
+C2011-09_1.34,Programmers,2.00 #3
+C2011-09_1.34,Database administrator,0.30 #1
+C2011-09_1.34,Analyst programmer,0.10 #1
+C2011-09_1.35,Programmers,
+C2011-09_1.36,Secretary,
+C2011-09_1.36,Analyst programmer,0.20 #1
+C2011-09_1.37,IT Manager,
+C2011-09_1.37,Analyst programmer,
+C2011-09_1.38,IT Manager,0.50 #1
+C2011-09_1.39,Technicians,3.00 #3
+C2011-09_1.40,Technicians,
+C2011-09_1.41,Technicians,

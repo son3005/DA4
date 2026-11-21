@@ -1,0 +1,7 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2017-05_R1,Maria Cunha Patricija Oreski,10.0,0.0,2.0,1.0,1.5,4.0
+C2017-05_R2,Burak Simsek,7.5,0.0,1.0,1.0,1.5,4.0
+C2017-05_R3,Madalena Malcata,7.5,0.0,1.0,1.0,1.5,4.0
+C2017-05_R4,Francisco Agostinho,10.0,0.0,1.0,1.0,1.5,4.0
+C2017-05_R5,Kevin Vendelman,15.0,0.0,1.0,1.0,1.5,4.0
+C2017-05_R6,Pieter Claeys,15.0,0.0,1.0,1.0,1.5,4.0

@@ -1,0 +1,13 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,5,Engineer[2.00 #4],Engineer,2.0,4,Labour
+7,7,Engineer[2.00 #4],Engineer,2.0,4,Labour
+8,8,Engineer[2.00 #4],Engineer,2.0,4,Labour
+10,12,Engineer[2.00 #4],Engineer,2.0,4,Labour
+12,14,Engineer[2.00 #4],Engineer,2.0,4,Labour
+13,15,Engineer[2.00 #4],Engineer,2.0,4,Labour
+15,22,Operator,Operator,1.0,,Labour
+16,23,Engineer[2.00 #4],Engineer,2.0,4,Labour
+17,24,Operator[3.00 #3],Operator,3.0,3,Labour
+18,25,Operator,Operator,1.0,,Labour
+20,29,Engineer,Engineer,1.0,,Labour
+21,30,Engineer,Engineer,1.0,,Labour

@@ -1,0 +1,103 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Compressors[4.00 #20],Compressors,4.0,20,Equipment
+4,1,Generators[16.00 #25],Generators,16.0,25,Equipment
+5,2,Generators[5.00 #25],Generators,5.0,25,Equipment
+5,2,Dump Scows,Dump Scows,1.0,,Equipment
+6,3,Barge Mounted 100 ton Crane[2.00 #8],Barge Mounted 100 ton Crane,2.0,8,Equipment
+6,3,Compressors[10.00 #20],Compressors,10.0,20,Equipment
+6,3,Generators[15.00 #25],Generators,15.0,25,Equipment
+6,3,Rock Socket Drilling Rig[2.00 #4],Rock Socket Drilling Rig,2.0,4,Equipment
+6,3,Tug Boats[2.00 #18],Tug Boats,2.0,18,Equipment
+6,3,Hopper Scows[12.00 #40],Hopper Scows,12.0,40,Equipment
+6,3,Dump Scows,Dump Scows,1.0,,Equipment
+6,3,Concrete Pumping Barges[4.00 #6],Concrete Pumping Barges,4.0,6,Equipment
+7,4,Tug Boats[4.00 #18],Tug Boats,4.0,18,Equipment
+7,4,Dredges[2.00 #2],Dredges,2.0,2,Equipment
+7,4,Dump Scows[4.00 #6],Dump Scows,4.0,6,Equipment
+8,5,Tug Boats[4.00 #18],Tug Boats,4.0,18,Equipment
+8,5,Dredges[2.00 #2],Dredges,2.0,2,Equipment
+8,5,Dump Scows[4.00 #6],Dump Scows,4.0,6,Equipment
+9,6,Tug Boats[4.00 #18],Tug Boats,4.0,18,Equipment
+9,6,Dredges[2.00 #2],Dredges,2.0,2,Equipment
+9,6,Dump Scows[4.00 #6],Dump Scows,4.0,6,Equipment
+10,7,Tug Boats[8.00 #18],Tug Boats,8.0,18,Equipment
+10,7,Hopper Scows[12.00 #40],Hopper Scows,12.0,40,Equipment
+10,7,Pile Delivery Barges[6.00 #8],Pile Delivery Barges,6.0,8,Equipment
+11,8,Barge Mounted 500 ton Crane,Barge Mounted 500 ton Crane,1.0,,Equipment
+11,8,Barge Mounted 100 ton Crane[3.00 #8],Barge Mounted 100 ton Crane,3.0,8,Equipment
+11,8,Pile Vibratory Hammer[4.00 #4],Pile Vibratory Hammer,4.0,4,Equipment
+11,8,Generators[10.00 #25],Generators,10.0,25,Equipment
+11,8,Tug Boats[2.00 #18],Tug Boats,2.0,18,Equipment
+11,8,Hopper Scows[20.00 #40],Hopper Scows,20.0,40,Equipment
+11,8,Jacking T Cranes (pylons)[2.00 #10],Jacking T Cranes (pylons),2.0,10,Equipment
+11,8,Temporary Cable Stayed Pylon[6.00 #8],Temporary Cable Stayed Pylon,6.0,8,Equipment
+12,9,Sheetpile Vibratory Hammer[2.00 #3],Sheetpile Vibratory Hammer,2.0,3,Equipment
+12,9,Compressors[15.00 #20],Compressors,15.0,20,Equipment
+12,9,Generators[15.00 #25],Generators,15.0,25,Equipment
+12,9,Water Pumps[20.00 #25],Water Pumps,20.0,25,Equipment
+12,9,Rock Socket Drilling Rig[2.00 #4],Rock Socket Drilling Rig,2.0,4,Equipment
+12,9,Tug Boats[4.00 #18],Tug Boats,4.0,18,Equipment
+12,9,Hopper Scows[8.00 #40],Hopper Scows,8.0,40,Equipment
+12,9,Dump Scows,Dump Scows,1.0,,Equipment
+12,9,Concrete Pumping Barges[5.00 #6],Concrete Pumping Barges,5.0,6,Equipment
+13,10,Sheetpile Vibratory Hammer[2.00 #3],Sheetpile Vibratory Hammer,2.0,3,Equipment
+13,10,Compressors[15.00 #20],Compressors,15.0,20,Equipment
+13,10,Generators[15.00 #25],Generators,15.0,25,Equipment
+13,10,Water Pumps[20.00 #25],Water Pumps,20.0,25,Equipment
+13,10,Rock Socket Drilling Rig[2.00 #4],Rock Socket Drilling Rig,2.0,4,Equipment
+13,10,Tug Boats[4.00 #18],Tug Boats,4.0,18,Equipment
+13,10,Hopper Scows[8.00 #40],Hopper Scows,8.0,40,Equipment
+13,10,Dump Scows,Dump Scows,1.0,,Equipment
+13,10,Concrete Pumping Barges[5.00 #6],Concrete Pumping Barges,5.0,6,Equipment
+14,11,Barge Mounted 100 ton Crane[2.00 #8],Barge Mounted 100 ton Crane,2.0,8,Equipment
+14,11,Pile Vibratory Hammer[2.00 #4],Pile Vibratory Hammer,2.0,4,Equipment
+14,11,Generators[10.00 #25],Generators,10.0,25,Equipment
+14,11,Water Pumps[5.00 #25],Water Pumps,5.0,25,Equipment
+14,11,Tug Boats[4.00 #18],Tug Boats,4.0,18,Equipment
+14,11,Hopper Scows[12.00 #40],Hopper Scows,12.0,40,Equipment
+14,11,Dump Scows,Dump Scows,1.0,,Equipment
+14,11,Pile Delivery Barges[2.00 #8],Pile Delivery Barges,2.0,8,Equipment
+14,11,Truss Delivery Barges[2.00 #2],Truss Delivery Barges,2.0,2,Equipment
+14,11,Truss Lifting Winches,Truss Lifting Winches,1.0,,Equipment
+14,11,Jacking T Cranes (pylons),Jacking T Cranes (pylons),1.0,,Equipment
+14,11,Temporary Cable Stayed Pylon[2.00 #8],Temporary Cable Stayed Pylon,2.0,8,Equipment
+15,12,Barge Mounted 100 ton Crane[2.00 #8],Barge Mounted 100 ton Crane,2.0,8,Equipment
+15,12,Pile Vibratory Hammer[2.00 #4],Pile Vibratory Hammer,2.0,4,Equipment
+15,12,Generators[10.00 #25],Generators,10.0,25,Equipment
+15,12,Water Pumps[5.00 #25],Water Pumps,5.0,25,Equipment
+15,12,Tug Boats[4.00 #18],Tug Boats,4.0,18,Equipment
+15,12,Hopper Scows[12.00 #40],Hopper Scows,12.0,40,Equipment
+15,12,Dump Scows,Dump Scows,1.0,,Equipment
+15,12,Pile Delivery Barges[2.00 #8],Pile Delivery Barges,2.0,8,Equipment
+15,12,Truss Delivery Barges[2.00 #2],Truss Delivery Barges,2.0,2,Equipment
+15,12,Truss Lifting Winches,Truss Lifting Winches,1.0,,Equipment
+15,12,Jacking T Cranes (pylons),Jacking T Cranes (pylons),1.0,,Equipment
+15,12,Temporary Cable Stayed Pylon[2.00 #8],Temporary Cable Stayed Pylon,2.0,8,Equipment
+16,13,Sheetpile Vibratory Hammer,Sheetpile Vibratory Hammer,1.0,,Equipment
+16,13,Barge Mounted 100 ton Crane,Barge Mounted 100 ton Crane,1.0,,Equipment
+16,13,Compressors[15.00 #20],Compressors,15.0,20,Equipment
+16,13,Generators[15.00 #25],Generators,15.0,25,Equipment
+16,13,Water Pumps[15.00 #25],Water Pumps,15.0,25,Equipment
+16,13,Tug Boats[2.00 #18],Tug Boats,2.0,18,Equipment
+16,13,Hopper Scows[10.00 #40],Hopper Scows,10.0,40,Equipment
+16,13,Dump Scows[2.00 #6],Dump Scows,2.0,6,Equipment
+16,13,Concrete Pumping Barges[2.00 #6],Concrete Pumping Barges,2.0,6,Equipment
+17,14,Compressors[5.00 #20],Compressors,5.0,20,Equipment
+17,14,Generators[10.00 #25],Generators,10.0,25,Equipment
+17,14,Dump Scows[2.00 #6],Dump Scows,2.0,6,Equipment
+18,15,Generators[5.00 #25],Generators,5.0,25,Equipment
+18,15,Water Pumps[5.00 #25],Water Pumps,5.0,25,Equipment
+19,16,Sheetpile Vibratory Hammer,Sheetpile Vibratory Hammer,1.0,,Equipment
+19,16,Barge Mounted 100 ton Crane,Barge Mounted 100 ton Crane,1.0,,Equipment
+19,16,Compressors[15.00 #20],Compressors,15.0,20,Equipment
+19,16,Generators[15.00 #25],Generators,15.0,25,Equipment
+19,16,Water Pumps[15.00 #25],Water Pumps,15.0,25,Equipment
+19,16,Tug Boats[2.00 #18],Tug Boats,2.0,18,Equipment
+19,16,Hopper Scows[10.00 #40],Hopper Scows,10.0,40,Equipment
+19,16,Dump Scows,Dump Scows,1.0,,Equipment
+19,16,Concrete Pumping Barges[2.00 #6],Concrete Pumping Barges,2.0,6,Equipment
+20,17,Compressors[5.00 #20],Compressors,5.0,20,Equipment
+20,17,Generators[10.00 #25],Generators,10.0,25,Equipment
+20,17,Dump Scows[2.00 #6],Dump Scows,2.0,6,Equipment
+21,18,Generators[5.00 #25],Generators,5.0,25,Equipment
+21,18,Water Pumps[5.00 #25],Water Pumps,5.0,25,Equipment

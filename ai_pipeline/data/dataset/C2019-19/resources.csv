@@ -1,0 +1,7 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2019-19_R1,Arbeider 1 vaste ploeg,Renewable,1,0.0,35.0
+C2019-19_R2,Calculator,Renewable,1,0.0,60.0
+C2019-19_R3,Arbeider 2 vaste ploeg,Renewable,1,0.0,35.0
+C2019-19_R4,Arbeider 3 vaste ploeg,Renewable,1,0.0,35.0
+C2019-19_R5,Arbeider 1 los,Renewable,1,0.0,35.0
+C2019-19_R6,Arbeider 2 los,Renewable,1,0.0,35.0

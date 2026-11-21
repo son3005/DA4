@@ -1,0 +1,6 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2018-02_R1,Founder,15.0,0.0,2.0,1.0,1.5,4.0
+C2018-02_R2,Consultant,100.0,0.0,2.0,1.0,1.5,4.0
+C2018-02_R3,Software Engineer,50.0,0.0,4.0,1.0,1.5,4.0
+C2018-02_R4,Legal Counselor,80.0,0.0,1.0,1.0,1.5,4.0
+C2018-02_R5,Technician,30.0,0.0,2.0,1.0,1.5,4.0

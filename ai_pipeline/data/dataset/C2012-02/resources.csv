@@ -1,0 +1,25 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit
+C2012-02_R1,Herassen,Renewable,100,0.0,0.0
+C2012-02_R2,Vergaderkeet,Renewable,1,0.0,0.0
+C2012-02_R3,Graafkraan + bestuurder,Renewable,1,0.0,150.0
+C2012-02_R4,Vrachtwagen,Renewable,1,0.0,150.0
+C2012-02_R5,Paalboorinstallatie + bestuurder,Renewable,1,0.0,350.0
+C2012-02_R6,Arbeider,Renewable,20,0.0,40.0
+C2012-02_R7,Montagekraan + bestuurder,Renewable,1,0.0,250.0
+C2012-02_R8,Betonpomp + bediener,Renewable,1,0.0,75.0
+C2012-02_R9,Vlindertoestel,Renewable,2,0.0,10.0
+C2012-02_R10,Metser,Renewable,1,0.0,40.0
+C2012-02_R11,Hoogtewerker,Renewable,12,0.0,40.0
+C2012-02_R12,Verreiker + bestuurder,Renewable,4,0.0,150.0
+C2012-02_R13,Dakwerkers,Renewable,3,0.0,40.0
+C2012-02_R14,Veiligheidsinstallateur,Renewable,1,0.0,60.0
+C2012-02_R15,Staalmonteur,Renewable,4,0.0,40.0
+C2012-02_R16,Elektricien,Renewable,3,0.0,40.0
+C2012-02_R17,Stukadoor,Renewable,1,0.0,40.0
+C2012-02_R18,Schilder,Renewable,1,0.0,40.0
+C2012-02_R19,Loodgieter,Renewable,5,0.0,40.0
+C2012-02_R20,Techniekers Nut Mixing Station,Renewable,9,0.0,40.0
+C2012-02_R21,Technieker Automatisering,Renewable,2,0.0,40.0
+C2012-02_R22,Brandtechnicus,Renewable,2,0.0,40.0
+C2012-02_R23,Pneumatische drilhamer,Renewable,2,0.0,15.0
+C2012-02_R24,Chauffagist,Renewable,2,0.0,40.0

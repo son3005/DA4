@@ -1,0 +1,19 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2012-04_R1,Labourers,60.0,0.0,10.0,1.0,1.5,4.0
+C2012-04_R2,Truck IVECO Trakker,70.0,0.0,6.0,0.0,1.0,16.0
+C2012-04_R3,Bulldozer D8T,75.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R4,Wheel Loader,60.0,0.0,2.0,0.0,1.0,16.0
+C2012-04_R5,Sheepfoot rolles,70.0,0.0,2.0,0.0,1.0,16.0
+C2012-04_R6,Smooth Roller,60.0,0.0,2.0,0.0,1.0,16.0
+C2012-04_R7,Crawler Excavator,98.0,0.0,2.0,0.0,1.0,16.0
+C2012-04_R8,Drilling Rid,75.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R9,Concrete Mixer Truck,95.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R10,Crane,105.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R11,Paler,65.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R12,Cold Milling Machine,230.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R13,Pile Driver,48.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R14,Pruning Machine,40.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R15,Tank Truck,78.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R16,Line Striper Machine,30.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R17,Materials,1.0,0.0,1.0,0.0,1.0,16.0
+C2012-04_R18,Paving Material,1.0,0.0,1.0,0.0,1.0,16.0

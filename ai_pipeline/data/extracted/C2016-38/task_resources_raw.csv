@@ -1,0 +1,30 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+4,1,Excavation/fundation crew[4.00 #4],Excavation/fundation crew,4.0,4,Labour
+5,2,Excavation/fundation crew[4.00 #4],Excavation/fundation crew,4.0,4,Labour
+6,3,Excavation/fundation crew[4.00 #4],Excavation/fundation crew,4.0,4,Labour
+7,4,Masonry[4.00 #4],Masonry,4.0,4,Labour
+8,5,Masonry[4.00 #4],Masonry,4.0,4,Labour
+9,6,Excavation/fundation crew[4.00 #4],Excavation/fundation crew,4.0,4,Labour
+10,7,Masonry[4.00 #4],Masonry,4.0,4,Labour
+11,8,Masonry[4.00 #4],Masonry,4.0,4,Labour
+12,9,Floor/Sills worker[2.00 #2],Floor/Sills worker,2.0,2,Labour
+13,10,Roof worker[3.00 #3],Roof worker,3.0,3,Labour
+14,11,Plumber,Plumber,1.0,,Labour
+15,12,Joiner (jointing/doors/windows)[2.00 #2],Joiner (jointing/doors/windows),2.0,2,Labour
+16,13,Plumber,Plumber,1.0,,Labour
+17,14,Plumber,Plumber,1.0,,Labour
+18,15,Electrician,Electrician,1.0,,Labour
+19,16,Joiner (jointing/doors/windows)[2.00 #2],Joiner (jointing/doors/windows),2.0,2,Labour
+20,17,Floor/Sills worker[2.00 #2],Floor/Sills worker,2.0,2,Labour
+21,18,Plastering[2.00 #2],Plastering,2.0,2,Labour
+22,19,Floor/Sills worker[2.00 #2],Floor/Sills worker,2.0,2,Labour
+23,20,Floor/Sills worker[2.00 #2],Floor/Sills worker,2.0,2,Labour
+24,21,Floor/Sills worker[2.00 #2],Floor/Sills worker,2.0,2,Labour
+25,22,Joiner (jointing/doors/windows)[2.00 #2],Joiner (jointing/doors/windows),2.0,2,Labour
+26,23,Joiner (jointing/doors/windows)[2.00 #2],Joiner (jointing/doors/windows),2.0,2,Labour
+27,24,Plumber,Plumber,1.0,,Labour
+28,25,Electrician,Electrician,1.0,,Labour
+29,26,Masonry[4.00 #4],Masonry,4.0,4,Labour
+30,27,Joiner (jointing/doors/windows)[2.00 #2],Joiner (jointing/doors/windows),2.0,2,Labour
+31,28,Bathroom/kitchen installer[2.00 #2],Bathroom/kitchen installer,2.0,2,Labour
+32,29,Bathroom/kitchen installer[2.00 #2],Bathroom/kitchen installer,2.0,2,Labour

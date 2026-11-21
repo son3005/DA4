@@ -1,0 +1,4 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2023-02_R1,Project Manager,100.0,0.0,1.0,1.0,1.5,4.0
+C2023-02_R2,technicien,100.0,0.0,4.0,1.0,1.5,4.0
+C2023-02_R3,engineer,100.0,0.0,2.0,1.0,1.5,4.0

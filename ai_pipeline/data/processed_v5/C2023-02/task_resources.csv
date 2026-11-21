@@ -1,0 +1,54 @@
+task_id,resource_name,quantity,resource_id
+C2023-02_2,Project Manager,1.0,C2023-02_R1
+C2023-02_3,Project Manager,1.0,C2023-02_R1
+C2023-02_4,Project Manager,1.0,C2023-02_R1
+C2023-02_5,Project Manager,1.0,C2023-02_R1
+C2023-02_6,Project Manager,1.0,C2023-02_R1
+C2023-02_7,Project Manager,1.0,C2023-02_R1
+C2023-02_9,Project Manager,1.0,C2023-02_R1
+C2023-02_10,Project Manager,1.0,C2023-02_R1
+C2023-02_11,Project Manager,1.0,C2023-02_R1
+C2023-02_12,Project Manager,1.0,C2023-02_R1
+C2023-02_13,Project Manager,1.0,C2023-02_R1
+C2023-02_14,Project Manager,1.0,C2023-02_R1
+C2023-02_15,Project Manager,1.0,C2023-02_R1
+C2023-02_16,Project Manager,1.0,C2023-02_R1
+C2023-02_18,Project Manager,1.0,C2023-02_R1
+C2023-02_19,technicien,2.0,C2023-02_R2
+C2023-02_20,technicien,4.0,C2023-02_R2
+C2023-02_21,Project Manager,1.0,C2023-02_R1
+C2023-02_22,technicien,2.0,C2023-02_R2
+C2023-02_23,technicien,1.0,C2023-02_R2
+C2023-02_24,technicien,1.0,C2023-02_R2
+C2023-02_26,technicien,1.0,C2023-02_R2
+C2023-02_27,technicien,2.0,C2023-02_R2
+C2023-02_28,technicien,1.0,C2023-02_R2
+C2023-02_30,technicien,2.0,C2023-02_R2
+C2023-02_31,technicien,2.0,C2023-02_R2
+C2023-02_32,technicien,2.0,C2023-02_R2
+C2023-02_33,technicien,1.0,C2023-02_R2
+C2023-02_35,Project Manager,1.0,C2023-02_R1
+C2023-02_37,engineer,1.0,C2023-02_R3
+C2023-02_38,engineer,2.0,C2023-02_R3
+C2023-02_40,Project Manager,1.0,C2023-02_R1
+C2023-02_41,technicien,4.0,C2023-02_R2
+C2023-02_42,engineer,2.0,C2023-02_R3
+C2023-02_43,engineer,1.0,C2023-02_R3
+C2023-02_44,engineer,2.0,C2023-02_R3
+C2023-02_46,technicien,1.0,C2023-02_R2
+C2023-02_47,engineer,1.0,C2023-02_R3
+C2023-02_49,technicien,2.0,C2023-02_R2
+C2023-02_50,engineer,1.0,C2023-02_R3
+C2023-02_52,Project Manager,1.0,C2023-02_R1
+C2023-02_53,technicien,2.0,C2023-02_R2
+C2023-02_54,technicien,2.0,C2023-02_R2
+C2023-02_55,technicien,2.0,C2023-02_R2
+C2023-02_56,engineer,2.0,C2023-02_R3
+C2023-02_57,engineer,1.0,C2023-02_R3
+C2023-02_58,engineer,1.0,C2023-02_R3
+C2023-02_59,technicien,1.0,C2023-02_R2
+C2023-02_61,Project Manager,1.0,C2023-02_R1
+C2023-02_62,Project Manager,1.0,C2023-02_R1
+C2023-02_64,Project Manager,1.0,C2023-02_R1
+C2023-02_65,Project Manager,1.0,C2023-02_R1
+C2023-02_66,Project Manager,1.0,C2023-02_R1

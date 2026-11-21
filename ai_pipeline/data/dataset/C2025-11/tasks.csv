@@ -1,0 +1,34 @@
+task_id,task_name,wbs,predecessors,baseline_start,duration,duration_days,resource_demand,resource_cost,fixed_cost,variable_cost,optimistic,most_probable,pessimistic
+C2025-11_1.1.1,Movilización de Equipos y herramientas,1.1.1,,2022-07-03 08:00:00,7d,7.0,mason,,1578.82,0.0,80,100,120
+C2025-11_1.1.2,"Trazo, Replanteo y Ubicación de Estructuras",1.1.2,3FS,2022-07-15 08:00:00,10d,10.0,carpenter,,5100.0,0.0,80,100,120
+C2025-11_1.1.3,"Obras Preliminares, Obtención del CIRA y Aprobacion del DIA",1.1.3,,2022-07-03 08:00:00,25d,25.0,team subcontractor[2.00 #7],,1780.7,0.0,99,100,101
+C2025-11_1.1.4.1.1,"Postes, crucetas, mensulas, medias lozas y aSSesorios de concreto",1.1.4.1.1,4FS,2022-07-29 08:00:00,30d,30.0,mason,,65.7,0.0,80,110,120
+C2025-11_1.1.4.1.2,"Conductores, cables y aSSesorios",1.1.4.1.2,4FS,2022-07-29 08:00:00,15d,15.0,team subcontractor,,65.7,0.0,99,100,101
+C2025-11_1.1.4.1.3,"Transformadores, tableros y sistema de proteSSion",1.1.4.1.3,4FS,2022-07-29 08:00:00,30d,30.0,carpenter,,1515.57,0.0,99,100,101
+C2025-11_1.1.4.1.4,Ferreterias y aSSesorios,1.1.4.1.4,4FS,2022-07-29 08:00:00,15d,15.0,plasterer,,1515.57,0.0,99,100,101
+C2025-11_1.1.4.1.5,Retenidas,1.1.4.1.5,4FS,2022-07-29 08:00:00,15d,15.0,team subcontractor[2.00 #7],,175.66,0.0,99,100,101
+C2025-11_1.1.4.1.6,Puestas a tierra,1.1.4.1.6,4FS,2022-07-29 08:00:00,15d,15.0,electrician,,233.49,0.0,99,100,101
+C2025-11_1.1.4.2.1,Instalación de Postes,1.1.4.2.1,5FS;8FS,2022-08-20 08:00:00,20d,20.0,team subcontractor[2.00 #7],,1486.91,0.0,99,100,101
+C2025-11_1.1.4.2.2,Instalación de Retenidas,1.1.4.2.2,5FS;12FS,2022-08-13 08:00:00,15d,15.0,team subcontractor[2.00 #7],,120.25,0.0,99,100,101
+C2025-11_1.1.4.2.3,Montaje de Armados,1.1.4.2.3,5FS;9FS;11FS,2022-08-13 08:00:00,15d,15.0,electrician,,390.29,0.0,99,100,101
+C2025-11_1.1.4.2.4,Montaje de Conductores,1.1.4.2.4,5FS;9FS,2022-08-13 08:00:00,15d,15.0,team subcontractor[3.00 #7],,292.87,0.0,99,100,101
+C2025-11_1.1.4.2.5,Instalación de Transformadores y Tableros,1.1.4.2.5,5FS;10FS,2022-09-09 08:00:00,15d,15.0,electrician,,292.87,0.0,99,100,101
+C2025-11_1.1.4.2.6,Instalación de Puesta a Tierra,1.1.4.2.6,5FS;13FS,2022-08-13 08:00:00,15d,15.0,team subcontractor[3.00 #7],,292.87,0.0,99,100,101
+C2025-11_1.1.4.2.7,Pruebas y Puesta en Servicio,1.1.4.2.7,15FS;19FS,2022-09-30 08:00:00,12d,12.0,mason,,101.7,0.0,99,100,101
+C2025-11_1.1.5.1.1,Postes Concreto Armado Centrifugado,1.1.5.1.1,4FS,2022-07-29 08:00:00,20d,20.0,electrician,,17.78,0.0,99,100,101
+C2025-11_1.1.5.1.2,Conductores,1.1.5.1.2,4FS,2022-07-29 08:00:00,15d,15.0,mason,,17.78,0.0,99,100,101
+C2025-11_1.1.5.1.3,Ferretería de Estructuras y ASSesorios de Cables Autoportantes,1.1.5.1.3,4FS,2022-07-29 08:00:00,15d,15.0,carpenter,,24.3,0.0,99,100,101
+C2025-11_1.1.5.1.4,Conexión de Caja de Derivación,1.1.5.1.4,4FS,2022-07-29 08:00:00,10d,10.0,mason,,17.78,0.0,99,100,101
+C2025-11_1.1.5.1.5,Retenidas,1.1.5.1.5,4FS,2022-07-29 08:00:00,15d,15.0,electrician,,1501.11,0.0,99,100,101
+C2025-11_1.1.5.1.6,Puesta a Tierra,1.1.5.1.6,4FS,2022-07-29 08:00:00,15d,15.0,carpenter,,133.08,0.0,99,100,101
+C2025-11_1.1.5.1.7,Equipos de Alumbrado Público,1.1.5.1.7,4FS,2022-07-29 08:00:00,15d,15.0,mason,,31.61,0.0,99,100,101
+C2025-11_1.1.5.1.8,Conexiones Domiciliarias,1.1.5.1.8,4FS,2022-07-29 08:00:00,15d,15.0,mason,,17.78,0.0,99,100,101
+C2025-11_1.1.5.2.1,Instalación de Postes,1.1.5.2.1,5FS;24FS,2022-08-26 08:00:00,20d,20.0,mason,,1085.29,0.0,99,100,101
+C2025-11_1.1.5.2.2,Instalación de Retenidas,1.1.5.2.2,5FS;28FS,2022-08-19 08:00:00,15d,15.0,carpenter,,1015.75,0.0,99,100,101
+C2025-11_1.1.5.2.3,Montaje de Armados,1.1.5.2.3,5FS;25FS;26FS,2022-08-19 08:00:00,20d,20.0,painter,,1371.25,0.0,99,100,101
+C2025-11_1.1.5.2.4,Montaje de Conductores,1.1.5.2.4,5FS;25FS,2022-08-19 08:00:00,15d,15.0,plasterer,,17.78,0.0,99,100,101
+C2025-11_1.1.5.2.5,Instalación de Puesta a Tierra,1.1.5.2.5,5FS;29FS,2022-08-19 08:00:00,15d,15.0,mason,,623.19,0.0,80,90,120
+C2025-11_1.1.5.2.6,Instalación de Equipos de Alumbrado Publico y acometidas,1.1.5.2.6,5FS;30FS,2022-08-19 08:00:00,15d,15.0,electrician,,423.95,0.0,80,90,120
+C2025-11_1.1.5.2.7,Conexiones Domiciliarias,1.1.5.2.7,5FS;31FS,2022-08-19 08:00:00,15d,15.0,mason,,398.09,0.0,80,110,120
+C2025-11_1.1.5.2.8,Pruebas y Puesta en Servicio,1.1.5.2.8,33FS;39FS,2022-09-23 08:00:00,10d,10.0,mason,,398.09,0.0,80,110,120
+C2025-11_1.1.6.1,Tramite Conformidad de obra ENSA,1.1.6.1,21FS;40FS,2022-10-15 08:00:00,15d,15.0,mason,,122.5,0.0,99,100,101

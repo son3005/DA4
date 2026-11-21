@@ -1,0 +1,6 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,senior consultant,Renewable,1,0,100.0,3;4;5;,42800
+4,2,senior developer,Renewable,1,0,93.75,7;14;17;22;24;25;,55125
+5,3,developer,Renewable,1,0,87.5,1;8;9;10;11;12;18;19;21;26;,58800
+6,4,project manager,Renewable,1,0,112.5,2;,31050
+7,5,extra developer,Renewable,1,0,87.5,8;,31500

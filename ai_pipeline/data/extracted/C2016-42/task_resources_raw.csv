@@ -1,0 +1,23 @@
+row_no,task_id_raw,resource_demand_raw,resource_name_raw,resource_qty_raw,resource_cap_raw,resource_kind
+5,2,Engineer[2.00 #2],Engineer,2.0,2,Labour
+6,3,Engineer,Engineer,1.0,,Labour
+7,4,Engineer,Engineer,1.0,,Labour
+8,5,Engineer,Engineer,1.0,,Labour
+9,6,Engineer,Engineer,1.0,,Labour
+10,7,Admin,Admin,1.0,,Labour
+14,11,Arb,Arb,1.0,,Labour
+16,13,Aankoop,Aankoop,1.0,,Labour
+18,15,Admin[0.50 #2],Admin,0.5,2,Labour
+19,16,Aankoop[0.50 #2],Aankoop,0.5,2,Labour
+20,17,Engineer[0.50 #2],Engineer,0.5,2,Labour
+20,17,Admin[0.50 #2],Admin,0.5,2,Labour
+23,20,Admin[0.50 #2],Admin,0.5,2,Labour
+23,20,Aankoop[0.50 #2],Aankoop,0.5,2,Labour
+23,20,Engineer[0.50 #5],Engineer,0.5,5,Labour
+29,26,Arb[4.00 #4],Arb,4.0,4,Labour
+35,32,Engineer[0.88 #2],Engineer,0.88,2,Labour
+35,32,Arb[2.00 #4],Arb,2.0,4,Labour
+36,33,Arb[4.00 #4],Arb,4.0,4,Labour
+37,34,Engineer,Engineer,1.0,,Labour
+37,34,Arb[2.00 #4],Arb,2.0,4,Labour
+42,39,Arb[4.00 #4],Arb,4.0,4,Labour

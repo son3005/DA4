@@ -1,0 +1,19 @@
+{
+  "project_id": "C2015-25",
+  "n_tasks": 26,
+  "n_resources": 4,
+  "n_logic": 36,
+  "n_task_resources": 20,
+  "total_cost": 1210.0,
+  "s_p": 155.0,
+  "median_duration": 0.9999990000000001,
+  "bucket": "S",
+  "hours_per_day": 13.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 0,
+  "removed_orphan_edges": 0,
+  "removed_cycle_edges": 0,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

@@ -1,0 +1,23 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+4,1,first appointment,1.1,,FS2,2012-06-01 08:00:00,2012-06-01 08:00:00,dd/mm/yyyy H:MM,value,1d,Full-Time[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,192,0,192
+5,2,register location,1.2,1FS,FS3;FS9;FS5;FS18;FS8,2012-06-04 10:00:00,2012-06-04 10:00:00,dd/mm/yyyy H:MM,value,20d,Employees[2.00 #3],5000,0,80,100,120,FF9BBB59,FF9BBB59,1,1280,0,6280
+6,3,discuss invitation,1.3,2FS,FS4,2012-07-23 10:00:00,2012-07-23 10:00:00,dd/mm/yyyy H:MM,value,10d,Employees,0,0,80,100,120,FF9BBB59,FF9BBB59,1,320,0,320
+7,4,print and send invitation,1.4,3FS,FS16,2012-08-06 10:00:00,2012-08-06 10:00:00,dd/mm/yyyy H:MM,value,5d,Employees,220,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,380
+8,5,order bar,1.5,2FS,FS17;FS6,2012-07-02 10:00:00,2012-07-02 10:00:00,dd/mm/yyyy H:MM,value,10d,Employees,1000,0,80,100,120,FF9BBB59,FF9BBB59,1,320,0,1320
+9,6,order bouncy castle,1.6,5FS,FS21;FS22,2012-07-16 10:00:00,2012-07-16 10:00:00,dd/mm/yyyy H:MM,value,5d,Employees,220,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,380
+10,7,map out the route,1.7,9FS,FS10,2012-07-30 10:00:00,2012-07-30 10:00:00,dd/mm/yyyy H:MM,value,10d,Employees[2.00 #3],0,0,80,100,120,FF9BBB59,FF9BBB59,1,640,0,640
+11,8,search and hire fotographer,1.8,2FS,FS21,2012-07-23 10:00:00,2012-07-23 10:00:00,dd/mm/yyyy H:MM,value,5d,Employees,800,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,960
+12,9,find stations,1.9,2FS,FS7,2012-07-02 10:00:00,2012-07-02 10:00:00,dd/mm/yyyy H:MM,value,15d,Employees[2.00 #3],300,0,80,100,120,FF9BBB59,FF9BBB59,1,960,0,1260
+13,10,find suitable activities for stations,1.10,7FS,FS11,2012-08-13 10:00:00,2012-08-13 10:00:00,dd/mm/yyyy H:MM,value,10d,Employees[2.00 #3],0,0,80,100,120,FF9BBB59,FF9BBB59,1,640,0,640
+14,11,plan activities,1.11,10FS,FS17;FS13;FS12,2012-08-27 10:00:00,2012-08-27 10:00:00,dd/mm/yyyy H:MM,value,10d,Employees,0,0,80,100,120,FF9BBB59,FF9BBB59,1,320,0,320
+15,12,make route description,1.12,11FS,FS21,2012-09-10 10:00:00,2012-09-10 10:00:00,dd/mm/yyyy H:MM,value,5d,Employees,100,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,260
+16,13,find volunteers/helpers,1.13,11FS,FS21,2012-09-17 10:00:00,2012-09-17 10:00:00,dd/mm/yyyy H:MM,value,15d,Employees,368,0,80,100,120,FF9BBB59,FF9BBB59,1,480,0,848
+17,14,discuss decoration,1.14,18FS,FS19,2012-09-10 10:00:00,2012-09-10 10:00:00,dd/mm/yyyy H:MM,value,5d,Employees,0,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,160
+18,15,discuss and order menu,1.15,20FS,FS21,2012-09-24 10:00:00,2012-09-24 10:00:00,dd/mm/yyyy H:MM,value,5d,Employees,12000,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,12160
+19,16,receiving rsvp's,1.16,4FS,FS20;FS17,2012-08-13 10:00:00,2012-08-13 10:00:00,dd/mm/yyyy H:MM,value,20d,Employees,0,0,80,100,120,FF9BBB59,FF9BBB59,1,640,0,640
+20,17,buy supplies afternoon,1.17,16FS;5FS;11FS,FS21,2012-10-01 10:00:00,2012-10-01 10:00:00,dd/mm/yyyy H:MM,value,10d,Employees[2.00 #3],850,0,80,100,120,FF9BBB59,FF9BBB59,1,640,0,1490
+21,18,search for dj and stereo,1.18,2FS,FS14,2012-08-27 10:00:00,2012-08-27 10:00:00,dd/mm/yyyy H:MM,value,10d,Employees,600,0,80,100,120,FF9BBB59,FF9BBB59,1,320,0,920
+22,19,buy decorations,1.19,14FS,FS21,2012-10-08 10:00:00,2012-10-08 10:00:00,dd/mm/yyyy H:MM,value,5d,Employees,200,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,360
+23,20,book caterer,1.20,16FS,FS15,2012-09-10 10:00:00,2012-09-10 10:00:00,dd/mm/yyyy H:MM,value,10d,Employees,0,0,80,100,120,FF9BBB59,FF9BBB59,1,320,0,320
+24,22,hire rain supplies,1.21,6FS,FS21,2012-09-19 08:00:00,2012-09-19 08:00:00,dd/mm/yyyy H:MM,value,5d,Employees,1473,0,80,100,120,FF9BBB59,FF9BBB59,1,160,0,1633
+25,21,family day,1.22,15FS;17FS;12FS;13FS;8FS;19FS;6FS;22FS,,2012-10-15 10:00:00,2012-10-15 10:00:00,dd/mm/yyyy H:MM,value,1d,Full-Time[2.00 #2],0,0,80,100,120,FF9BBB59,FF9BBB59,1,192,0,192

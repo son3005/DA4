@@ -1,0 +1,7 @@
+row_no,resource_id_raw,name_raw,type_raw,availability_raw,cost_use_raw,cost_unit_raw,assigned_to_raw,total_cost_raw
+3,1,S&M,Renewable,1 300%,0,442,,0
+4,2,Cosu,Renewable,1 300%,0,442,,0
+5,3,Finance,Renewable,1 200%,0,442,,0
+6,4,BD,Renewable,1 100%,0,442,,0
+7,5,Marketing,Renewable,1 200%,0,0,,0
+8,6,IT,Renewable,1 300%,0,800,,0

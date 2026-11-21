@@ -1,0 +1,2 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2023-01_R1,worker,0.0,0.0,8.0,1.0,1.5,4.0

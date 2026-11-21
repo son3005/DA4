@@ -1,0 +1,31 @@
+row_no,task_id_raw,name_raw,wbs_raw,predecessors_raw,successors_raw,baseline_start_raw,baseline_start_value,baseline_start_format,start_rule,duration_raw,resource_demand_raw,fixed_cost_raw,variable_cost_raw,optimistic_raw,most_probable_raw,pessimistic_raw,id_fill_colour,pred_fill_colour,is_leaf,resource_cost_raw,cost_per_hour_raw,total_cost_raw
+4,1,Start,1.1,,FS2,2019-12-09 09:00:00,2019-12-09 09:00:00,dd/mm/yyyy\ h:mm,value,0,,0.0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0.0
+5,2,Mowing and cleaning up cuttings,1.2,1FS,FS3;FS6;FS7;FS11;FS17;FS25;FS27,2019-12-09 09:00:00,2019-12-09 09:00:00,dd/mm/yyyy\ h:mm,value,3h,Volunteers[3.00 #15],931.5,0,80,90,120,FF9BBB59,FF9BBB59,1,36,0,967.5
+6,3,Drilling holes,1.3,2FS,FS4,2019-12-09 13:00:00,2019-12-09 13:00:00,dd/mm/yyyy\ h:mm,value,5d,Volunteers[6.00 #15],950.5,0,80,90,120,FF9BBB59,FF9BBB59,1,840,0,1790.5
+7,4,Placing poles,1.4,3FS,FS5,2019-12-14 13:00:00,2019-12-14 13:00:00,dd/mm/yyyy\ h:mm,value,2d 2h,Volunteers[10.00 #15],8819.0,0,80,90,120,FF9BBB59,FF9BBB59,1,640,0,9459.0
+8,5,Attaching ropes and nets to poles,1.5,4FS,FS8;FS9;FS10;FS15;FS18;FS26,2019-12-17 15:00:00,2019-12-17 15:00:00,dd/mm/yyyy\ h:mm,value,10d 2h,Volunteers[10.00 #15],3166.5,0,80,90,120,FF9BBB59,FF9BBB59,1,2880,0,6046.5
+9,6,Building material post,1.6,2FS,FS28,2019-12-31 14:00:00,2019-12-31 14:00:00,dd/mm/yyyy\ h:mm,value,2d,Volunteers[8.00 #15],1802.5,0,80,90,120,FF9BBB59,FF9BBB59,1,448,0,2250.5
+10,7,Building bridges and exits,1.7,2FS,FS30,2019-12-16 10:00:00,2019-12-16 10:00:00,dd/mm/yyyy\ h:mm,value,6d,Volunteers[4.00 #15],1970.5,0,80,90,120,FF9BBB59,FF9BBB59,1,672,0,2642.5
+11,8,Building plateau and staircase audience,1.8,5FS,FS30,2020-01-01 14:00:00,2020-01-01 14:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[4.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,112,0,714.5
+12,9,Building camera plateau,1.9,5FS,FS30,2019-12-30 14:00:00,2019-12-30 14:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[4.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,112,0,714.5
+13,10,Creating starting sections and finish line,1.10,5FS,FS19,2019-12-30 09:00:00,2019-12-30 09:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[2.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,56,0,658.5
+14,11,Installing bicycle storage,1.11,2FS,FS30,2019-12-14 10:00:00,2019-12-14 10:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[2.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,56,0,658.5
+15,13,Placing poles for banners and flags,1.12,17FS,FS14;FS16,2019-12-24 10:00:00,2019-12-24 10:00:00,dd/mm/yyyy\ h:mm,value,3h,Volunteers[2.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,24,0,626.5
+16,14,Hanging banners,1.13,13FS,FS30,2020-01-06 14:00:00,2020-01-06 14:00:00,dd/mm/yyyy\ h:mm,value,2d,Volunteers[12.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,672,0,1274.5
+17,15,Hanging track signs,1.14,5FS,FS30,2019-12-30 14:00:00,2019-12-30 14:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[4.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,112,0,714.5
+18,16,Placing flagpoles for homage,1.15,13FS,FS30,2019-12-28 10:00:00,2019-12-28 10:00:00,dd/mm/yyyy\ h:mm,value,3h,Volunteers[4.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,48,0,650.5
+19,17,Building podium,1.16,2FS,FS13,2019-12-23 10:00:00,2019-12-23 10:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[5.00 #15],3302.5,0,80,90,120,FF9BBB59,FF9BBB59,1,140,0,3442.5
+20,18,Placing traffic signs,1.17,5FS,FS30,2020-01-02 14:00:00,2020-01-02 14:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[4.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,112,0,714.5
+21,19,Placing crush barriers and banners,1.18,10FS,FS30,2020-01-03 14:00:00,2020-01-03 14:00:00,dd/mm/yyyy\ h:mm,value,2d,Volunteers[12.00 #15],2252.5,0,80,90,120,FF9BBB59,FF9BBB59,1,672,0,2924.5
+22,20,Constructing VIP tents,1.19,27FS,FS21;FS22;FS23,2019-12-25 10:00:00,2019-12-25 10:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[2.00 #15],28602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,56,0,28658.5
+23,21,Placing building fences for VIP tents,1.20,20FS,FS30,2019-12-31 14:00:00,2019-12-31 14:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[6.00 #15],3677.5,0,80,90,120,FF9BBB59,FF9BBB59,1,168,0,3845.5
+24,22,Installing drains for VIP tents,1.21,20FS,FS24,2019-12-26 10:00:00,2019-12-26 10:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[2.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,56,0,658.5
+25,23,Decorating VIP tents,1.22,20FS,FS30,2020-01-02 14:00:00,2020-01-02 14:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[8.00 #15],43602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,224,0,43826.5
+26,24,Placing toilets for VIP tents,1.23,22FS,FS30,2019-12-27 10:00:00,2019-12-27 10:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[2.00 #15],1577.5,0,80,90,120,FF9BBB59,FF9BBB59,1,56,0,1633.5
+27,25,Placing public toilets,1.24,2FS,FS30,2019-12-14 10:00:00,2019-12-14 10:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[2.00 #15],2524.5,0,80,90,120,FF9BBB59,FF9BBB59,1,56,0,2580.5
+28,26,Placing garbage bins,1.25,5FS,FS30,2019-12-30 14:00:00,2019-12-30 14:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[4.00 #15],3442.30004882813,0,80,90,120,FF9BBB59,FF9BBB59,1,112,0,3554.30004882813
+29,27,Placing and testing generator,1.26,2FS,FS20,2019-12-24 10:00:00,2019-12-24 10:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[2.00 #15],2972.5,0,80,90,120,FF9BBB59,FF9BBB59,1,56,0,3028.5
+30,28,Equipping material post,1.27,6FS,FS29,2020-01-02 14:00:00,2020-01-02 14:00:00,dd/mm/yyyy\ h:mm,value,1d,Volunteers[2.00 #15],1586.5,0,80,90,120,FF9BBB59,FF9BBB59,1,56,0,1642.5
+31,29,Testing high pressure cleaners,1.28,28FS,FS30,2020-01-03 14:00:00,2020-01-03 14:00:00,dd/mm/yyyy\ h:mm,value,3h,Volunteers[2.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,24,0,626.5
+32,30,Final check up,1.29,29FS;8FS;9FS;15FS;19FS;18FS;26FS;7FS;11FS;14FS;16FS;21FS;24FS;23FS;25FS,FS31,2020-01-08 14:00:00,2020-01-08 14:00:00,dd/mm/yyyy\ h:mm,value,6h,Volunteers[2.00 #15],602.5,0,80,90,120,FF9BBB59,FF9BBB59,1,48,0,650.5
+33,31,Finish,1.30,30FS,,2020-01-09 12:00:00,2020-01-09 12:00:00,dd/mm/yyyy\ h:mm,value,0,,0.0,0,80,90,120,FF9BBB59,FF9BBB59,1,0,0,0.0

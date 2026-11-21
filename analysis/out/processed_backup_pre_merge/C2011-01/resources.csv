@@ -1,0 +1,13 @@
+resource_id,resource_name,unit_cost,cost_use,capacity,is_human,ot_multi,max_ot_day
+C2011-01_R1,Handlanger,30.0,0.0,20.0,1.0,1.5,4.0
+C2011-01_R2,Grondwerker,30.0,0.0,3.0,1.0,1.5,4.0
+C2011-01_R3,Bekister,30.0,0.0,10.0,1.0,1.5,4.0
+C2011-01_R4,Ijzervlechter,30.0,0.0,10.0,1.0,1.5,4.0
+C2011-01_R5,Betoneerder,30.0,0.0,4.0,1.0,1.5,4.0
+C2011-01_R6,Monteerder,30.0,0.0,4.0,1.0,1.5,4.0
+C2011-01_R7,Metser,30.0,0.0,10.0,1.0,1.5,4.0
+C2011-01_R8,Betonpomp,53.25,0.0,2.0,0.0,1.0,16.0
+C2011-01_R9,Bronbemaling,125.0,0.0,2.0,0.0,1.0,16.0
+C2011-01_R10,Hydraulische Graafkraan,83.8,0.0,2.0,0.0,1.0,16.0
+C2011-01_R11,Torenkraan,70.8,0.0,2.0,0.0,1.0,16.0
+C2011-01_R12,Wals,31.25,0.0,2.0,0.0,1.0,16.0
