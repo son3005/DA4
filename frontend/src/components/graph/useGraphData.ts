@@ -68,7 +68,14 @@ export function useGraphData({
       }
 
       const duration = mode === 1 ? Math.round(baseTaskDuration / 1.5) : mode === 2 ? Math.round(baseTaskDuration / 2.0) : baseTaskDuration;
-      const baseTaskCost = Number(task.total_cost || task.normal_cost || 0);
+      const sumComponentCost =
+        Number(task.fixed_cost || 0) + Number(task.resource_cost || 0) + Number(task.variable_cost || 0);
+      const baseTaskCost = Number(
+        task.total_direct_cost ??
+          task.total_cost ??
+          task.normal_cost ??
+          (sumComponentCost > 0 ? sumComponentCost : 0),
+      );
       const cost = mode === 1 ? Number(task.crash_cost || baseTaskCost * 1.25) : mode === 2 ? Number(task.outsource_cost || baseTaskCost * 1.5) : baseTaskCost;
 
       const glpoDataRaw = selectedGlpoData
@@ -100,9 +107,9 @@ export function useGraphData({
           wbs,
           task_name: task.task_name || task.name || canonicalId,
           duration: computedDuration,
-          total_cost: activeData && activeData.total_cost ? Number(activeData.total_cost) : cost,
-          base_duration: activeData ? Number(activeData.old_duration) : baseTaskDuration,
-          base_cost: baseTaskCost,
+          total_cost: activeData && activeData.total_cost !== undefined ? Number(activeData.total_cost) : cost,
+          base_duration: activeData ? Number(activeData.old_duration ?? activeData.base_duration_hours ?? baseTaskDuration) : baseTaskDuration,
+          base_cost: activeData && activeData.base_cost !== undefined ? Number(activeData.base_cost) : baseTaskCost,
           is_ai_optimized: Boolean(
             task.is_ai_optimized ||
               appliedTaskIds.includes(canonicalId) ||

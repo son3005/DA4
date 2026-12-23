@@ -1,0 +1,297 @@
+{
+  "rc_mc_and_cvar80": [
+    {
+      "bucket": "S",
+      "project_id": "C2018-06",
+      "n_tasks": 16,
+      "cpsat_baseline_mk_h": 168.0,
+      "mc_cpm_p50_h": 186.66,
+      "mc_cpm_p80_h": 189.3,
+      "mc_cpm_cvar80_h": 191.2,
+      "rc_mc_p50_h": 186.66,
+      "rc_mc_p80_h": 189.3,
+      "rc_mc_cvar80_h": 191.2,
+      "mc_time_s": 0.082,
+      "rc_mc_time_s": 0.087,
+      "nominal_opt_mk_h": 168.0,
+      "nominal_opt_cost": 37980.0,
+      "cvar80_opt_mk_h": 152.0,
+      "cvar80_opt_cost": 38684.0
+    },
+    {
+      "bucket": "M",
+      "project_id": "C2011-07",
+      "n_tasks": 49,
+      "cpsat_baseline_mk_h": 3112.0,
+      "mc_cpm_p50_h": 3220.5,
+      "mc_cpm_p80_h": 3254.47,
+      "mc_cpm_cvar80_h": 3272.9,
+      "rc_mc_p50_h": 3234.13,
+      "rc_mc_p80_h": 3267.12,
+      "rc_mc_cvar80_h": 3285.12,
+      "mc_time_s": 0.168,
+      "rc_mc_time_s": 0.429,
+      "nominal_opt_mk_h": 3076.0,
+      "nominal_opt_cost": 181777.0,
+      "cvar80_opt_mk_h": 3019.0,
+      "cvar80_opt_cost": 183948.0
+    },
+    {
+      "bucket": "L",
+      "project_id": "C2025-10",
+      "n_tasks": 114,
+      "cpsat_baseline_mk_h": 896.0,
+      "mc_cpm_p50_h": 256.62,
+      "mc_cpm_p80_h": 259.01,
+      "mc_cpm_cvar80_h": 260.48,
+      "rc_mc_p50_h": 442.01,
+      "rc_mc_p80_h": 446.73,
+      "rc_mc_cvar80_h": 449.66,
+      "mc_time_s": 0.444,
+      "rc_mc_time_s": 1.144,
+      "nominal_opt_mk_h": 757.0,
+      "nominal_opt_cost": 385308.0,
+      "cvar80_opt_mk_h": 799.0,
+      "cvar80_opt_cost": 385893.0
+    },
+    {
+      "bucket": "XL",
+      "project_id": "C2012-14",
+      "n_tasks": 49,
+      "cpsat_baseline_mk_h": 7577.0,
+      "mc_cpm_p50_h": 8484.99,
+      "mc_cpm_p80_h": 8578.81,
+      "mc_cpm_cvar80_h": 8632.65,
+      "rc_mc_p50_h": 8484.99,
+      "rc_mc_p80_h": 8578.81,
+      "rc_mc_cvar80_h": 8632.65,
+      "mc_time_s": 0.154,
+      "rc_mc_time_s": 0.261,
+      "nominal_opt_mk_h": 7364.0,
+      "nominal_opt_cost": 528575620.0,
+      "cvar80_opt_mk_h": 7052.0,
+      "cvar80_opt_cost": 528590780.0
+    }
+  ],
+  "rolling_horizon_warmstart": [
+    {
+      "bucket": "S",
+      "project_id": "C2018-06",
+      "t_now_h": 59,
+      "cold_mk_h": 158,
+      "cold_cost": 38684.0,
+      "cold_dev_h": 4090,
+      "cold_time_s": 0.0432,
+      "warm_mk_h": 168,
+      "warm_cost": 38332.0,
+      "warm_dev_h": 10,
+      "warm_time_s": 0.0481
+    },
+    {
+      "bucket": "M",
+      "project_id": "C2011-07",
+      "t_now_h": 1089,
+      "cold_mk_h": 3062,
+      "cold_cost": 182469.22,
+      "cold_dev_h": 127403,
+      "cold_time_s": 6.0498,
+      "warm_mk_h": 3106,
+      "warm_cost": 180947.12,
+      "warm_dev_h": 12,
+      "warm_time_s": 1.2526
+    },
+    {
+      "bucket": "L",
+      "project_id": "C2025-10",
+      "t_now_h": 314,
+      "cold_mk_h": 766,
+      "cold_cost": 385281.18,
+      "cold_dev_h": 222246,
+      "cold_time_s": 6.0932,
+      "warm_mk_h": 872,
+      "warm_cost": 382778.38,
+      "warm_dev_h": 133,
+      "warm_time_s": 6.0876
+    },
+    {
+      "bucket": "XL",
+      "project_id": "C2012-14",
+      "t_now_h": 2652,
+      "cold_mk_h": 5675,
+      "cold_cost": 529093841.5,
+      "cold_dev_h": 683395,
+      "cold_time_s": 0.307,
+      "warm_mk_h": 7577,
+      "warm_cost": 528592668.0,
+      "warm_dev_h": 187,
+      "warm_time_s": 0.1571
+    }
+  ],
+  "lns_large_scale": {
+    "n_tasks": 684,
+    "n_edges": 747,
+    "sgs_mslk": {
+      "makespan_hours": 8393.0,
+      "total_cost": 1587508913.46,
+      "time_s": 32.986
+    },
+    "monolithic_cpsat": {
+      "feasible": true,
+      "makespan_hours": 8368.0,
+      "total_cost": 1587508911.0,
+      "time_s": 58.987
+    },
+    "lns_random_cpsat": {
+      "makespan_hours": 8938,
+      "total_cost": 1587508913.46,
+      "objective": 167689,
+      "time_s": 1.327,
+      "iters": 5
+    },
+    "lns_guided_cpsat": {
+      "makespan_hours": 8938,
+      "total_cost": 1587508913.46,
+      "objective": 167689,
+      "time_s": 1.335,
+      "iters": 5,
+      "history": [
+        {
+          "iter": 0,
+          "elapsed_sec": 0.867,
+          "makespan_hours": 8938,
+          "total_cost": 1587508913.46,
+          "objective": 167689
+        },
+        {
+          "iter": 1,
+          "elapsed_sec": 0.972,
+          "makespan_hours": 8938,
+          "total_cost": 1587508913.46,
+          "objective": 167689
+        },
+        {
+          "iter": 2,
+          "elapsed_sec": 1.059,
+          "makespan_hours": 8938,
+          "total_cost": 1587508913.46,
+          "objective": 167689
+        },
+        {
+          "iter": 3,
+          "elapsed_sec": 1.152,
+          "makespan_hours": 8938,
+          "total_cost": 1587508913.46,
+          "objective": 167689
+        },
+        {
+          "iter": 4,
+          "elapsed_sec": 1.244,
+          "makespan_hours": 8938,
+          "total_cost": 1587508913.46,
+          "objective": 167689
+        },
+        {
+          "iter": 5,
+          "elapsed_sec": 1.335,
+          "makespan_hours": 8938,
+          "total_cost": 1587508913.46,
+          "objective": 167689
+        }
+      ]
+    }
+  },
+  "event_driven_dynamic_3ev": [
+    {
+      "bucket": "S",
+      "project_id": "C2018-06",
+      "baseline_mk_h": 168.0,
+      "right_shift": {
+        "final_mk_h": 200,
+        "tardiness_h": 32.0,
+        "cum_dev_h": 224,
+        "time_s": 0.0003
+      },
+      "cold_start": {
+        "final_mk_h": 180,
+        "tardiness_h": 12.0,
+        "cum_dev_h": 7676,
+        "time_s": 0.0713
+      },
+      "rolling_horizon": {
+        "final_mk_h": 180,
+        "tardiness_h": 12.0,
+        "cum_dev_h": 124,
+        "time_s": 0.108
+      }
+    },
+    {
+      "bucket": "M",
+      "project_id": "C2011-07",
+      "baseline_mk_h": 3112.0,
+      "right_shift": {
+        "final_mk_h": 3127,
+        "tardiness_h": 15.0,
+        "cum_dev_h": 345,
+        "time_s": 0.0003
+      },
+      "cold_start": {
+        "final_mk_h": 3057,
+        "tardiness_h": 0.0,
+        "cum_dev_h": 155465,
+        "time_s": 3.0405
+      },
+      "rolling_horizon": {
+        "final_mk_h": 3115,
+        "tardiness_h": 3.0,
+        "cum_dev_h": 186,
+        "time_s": 3.0502
+      }
+    },
+    {
+      "bucket": "L",
+      "project_id": "C2025-10",
+      "baseline_mk_h": 896.0,
+      "right_shift": {
+        "final_mk_h": 951,
+        "tardiness_h": 55.0,
+        "cum_dev_h": 3486,
+        "time_s": 0.0019
+      },
+      "cold_start": {
+        "final_mk_h": 737,
+        "tardiness_h": 0.0,
+        "cum_dev_h": 237844,
+        "time_s": 3.0907
+      },
+      "rolling_horizon": {
+        "final_mk_h": 917,
+        "tardiness_h": 21.0,
+        "cum_dev_h": 2739,
+        "time_s": 3.2107
+      }
+    },
+    {
+      "bucket": "XL",
+      "project_id": "C2012-14",
+      "baseline_mk_h": 7577.0,
+      "right_shift": {
+        "final_mk_h": 7934,
+        "tardiness_h": 357.0,
+        "cum_dev_h": 8545,
+        "time_s": 0.0014
+      },
+      "cold_start": {
+        "final_mk_h": 5092,
+        "tardiness_h": 0.0,
+        "cum_dev_h": 738382,
+        "time_s": 0.8984
+      },
+      "rolling_horizon": {
+        "final_mk_h": 7864,
+        "tardiness_h": 287.0,
+        "cum_dev_h": 6301,
+        "time_s": 0.2577
+      }
+    }
+  ]
+}

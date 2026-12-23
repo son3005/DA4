@@ -1,0 +1,19 @@
+{
+  "project_id": "C2025-12",
+  "n_tasks": 75,
+  "n_resources": 9,
+  "n_logic": 70,
+  "n_task_resources": 75,
+  "total_cost": 128193.24199999998,
+  "s_p": 3881.9460000000063,
+  "median_duration": 16.0,
+  "bucket": "M",
+  "hours_per_day": 8.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 0,
+  "removed_orphan_edges": 4,
+  "removed_cycle_edges": 0,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

@@ -103,7 +103,7 @@ const TaskNode = ({ data }: any) => {
               <span className="mono">{data.duration}h</span>
             )}
           </div>
-          {costDiff > 0 && !isLocked && (strategyKey !== 'normal' || isAiOptimized) && (
+          {costDiff > 0.5 && !isLocked && (strategyKey !== 'normal' || isAiOptimized) ? (
              <div className="flex items-center gap-1 text-[10px] font-medium text-coral">
                <DollarSign size={10} />
                <div className="flex items-center gap-1 tnum">
@@ -111,7 +111,12 @@ const TaskNode = ({ data }: any) => {
                  <span className="font-bold">➔ ${Math.round(displayTotalCost).toLocaleString()}</span>
                </div>
              </div>
-          )}
+          ) : displayTotalCost > 0 ? (
+             <div className="flex items-center gap-1 text-[10px] font-medium text-ink/60 tnum">
+               <DollarSign size={10} className="text-ink/40" />
+               <span>${Math.round(displayTotalCost).toLocaleString()}</span>
+             </div>
+          ) : null}
           {data.extra_workers > 0 && (
             <div className="flex items-center gap-1 text-[10px] font-bold text-teal bg-teal/10 px-1 py-0.5 rounded-field w-fit">
               + {data.extra_workers} nhân sự

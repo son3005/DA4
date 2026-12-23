@@ -1,0 +1,46 @@
+task_id,resource_name,quantity,resource_id
+C2025-01_1.1.1,carpenter,1.0,C2025-01_R3
+C2025-01_1.1.2,mason,2.0,C2025-01_R2
+C2025-01_1.2.1.1,team subcontractor,2.0,C2025-01_R1
+C2025-01_1.2.2.1,mason,2.0,C2025-01_R2
+C2025-01_1.2.2.2,mason,3.0,C2025-01_R2
+C2025-01_1.2.2.3,mason,1.0,C2025-01_R2
+C2025-01_1.2.2.4,team subcontractor,3.0,C2025-01_R1
+C2025-01_1.2.3.1,carpenter,1.0,C2025-01_R3
+C2025-01_1.2.3.2,team subcontractor,2.0,C2025-01_R1
+C2025-01_1.2.3.3,mason,4.0,C2025-01_R2
+C2025-01_1.2.3.4,mason,2.0,C2025-01_R2
+C2025-01_1.2.3.5,steel worker,2.0,C2025-01_R5
+C2025-01_1.2.4.1,mason,1.0,C2025-01_R2
+C2025-01_1.2.5.1,mason,1.0,C2025-01_R2
+C2025-01_1.2.6.1,mason,1.0,C2025-01_R2
+C2025-01_1.2.7.1,steel worker,1.0,C2025-01_R5
+C2025-01_1.2.7.2,steel worker,2.0,C2025-01_R5
+C2025-01_1.3.1.1,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.3.2.1,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.3.2.2,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.3.2.3,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.3.3.1,carpenter,2.0,C2025-01_R3
+C2025-01_1.3.3.2,mason,2.0,C2025-01_R2
+C2025-01_1.3.3.3,mason,3.0,C2025-01_R2
+C2025-01_1.3.3.4,steel worker,2.0,C2025-01_R5
+C2025-01_1.3.4.1,mason,1.0,C2025-01_R2
+C2025-01_1.3.5.1,painter,1.0,C2025-01_R4
+C2025-01_1.3.6.1,painter,1.0,C2025-01_R4
+C2025-01_1.3.7.1,steel worker,2.0,C2025-01_R5
+C2025-01_1.4.1.1,mason,1.0,C2025-01_R2
+C2025-01_1.4.1.2,mason,1.0,C2025-01_R2
+C2025-01_1.4.2.1,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.4.2.2,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.4.2.3,mason,1.0,C2025-01_R2
+C2025-01_1.4.3.1,carpenter,1.0,C2025-01_R3
+C2025-01_1.4.3.2,mason,2.0,C2025-01_R2
+C2025-01_1.4.4.1,mason,2.0,C2025-01_R2
+C2025-01_1.4.5.1,painter,1.0,C2025-01_R4
+C2025-01_1.4.6.1,steel worker,2.0,C2025-01_R5
+C2025-01_1.4.7.1,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.4.7.2,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.4.8.1,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.4.8.2,team subcontractor,1.0,C2025-01_R1
+C2025-01_1.4.9.1,team subcontractor,2.0,C2025-01_R1
+C2025-01_1.4.9.2,team subcontractor,2.0,C2025-01_R1

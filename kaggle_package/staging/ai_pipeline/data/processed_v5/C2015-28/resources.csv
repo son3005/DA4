@@ -1,0 +1,6 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2015-28_R1,senior consultant,Renewable,1,0.0,100.0,1.0
+C2015-28_R2,senior developer,Renewable,1,0.0,93.75,1.0
+C2015-28_R3,developer,Renewable,1,0.0,87.5,1.0
+C2015-28_R4,project manager,Renewable,1,0.0,112.5,1.0
+C2015-28_R5,extra developer,Renewable,1,0.0,87.5,1.0

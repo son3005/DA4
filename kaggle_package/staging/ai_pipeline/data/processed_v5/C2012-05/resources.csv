@@ -1,0 +1,21 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2012-05_R1,Sheetpile Vibratory Hammer,Renewable,3,0.0,2000.0,3.0
+C2012-05_R2,Barge Mounted 500 ton Crane,Renewable,1,0.0,3500.0,1.0
+C2012-05_R3,Barge Mounted 100 ton Crane,Renewable,8,0.0,1500.0,8.0
+C2012-05_R4,Pile Vibratory Hammer,Renewable,4,0.0,2695.0,4.0
+C2012-05_R5,Compressors,Renewable,20,0.0,1560.0,20.0
+C2012-05_R6,Generators,Renewable,25,0.0,1000.0,25.0
+C2012-05_R7,Water Pumps,Renewable,25,0.0,1500.0,25.0
+C2012-05_R8,Rock Socket Drilling Rig,Renewable,4,0.0,3080.0,4.0
+C2012-05_R9,Tug Boats,Renewable,18,0.0,1540.0,18.0
+C2012-05_R10,Dredges,Renewable,2,0.0,5775.0,2.0
+C2012-05_R11,Hopper Scows,Renewable,40,0.0,3080.0,40.0
+C2012-05_R12,Dump Scows,Renewable,6,0.0,2310.0,6.0
+C2012-05_R13,Flat Deck Barges,Renewable,20,0.0,0.0,20.0
+C2012-05_R14,Concrete Delivery Barges,Renewable,20,0.0,3080.0,20.0
+C2012-05_R15,Concrete Pumping Barges,Renewable,6,0.0,3850.0,6.0
+C2012-05_R16,Pile Delivery Barges,Renewable,8,0.0,3080.0,8.0
+C2012-05_R17,Truss Delivery Barges,Renewable,2,0.0,4620.0,2.0
+C2012-05_R18,Truss Lifting Winches,Renewable,3,0.0,2695.0,3.0
+C2012-05_R19,Jacking T Cranes (pylons),Renewable,10,0.0,4620.0,10.0
+C2012-05_R20,Temporary Cable Stayed Pylon,Renewable,8,0.0,1925.0,8.0

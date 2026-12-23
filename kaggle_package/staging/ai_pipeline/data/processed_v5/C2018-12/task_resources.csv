@@ -1,0 +1,13 @@
+task_id,resource_name,quantity,resource_id
+C2018-12_1.2,Engineer,2.0,C2018-12_R1
+C2018-12_1.4,Engineer,2.0,C2018-12_R1
+C2018-12_1.5,Engineer,2.0,C2018-12_R1
+C2018-12_1.7,Engineer,2.0,C2018-12_R1
+C2018-12_1.9,Engineer,2.0,C2018-12_R1
+C2018-12_1.10,Engineer,2.0,C2018-12_R1
+C2018-12_1.12,Operator,1.0,C2018-12_R2
+C2018-12_1.13,Engineer,2.0,C2018-12_R1
+C2018-12_1.14,Operator,3.0,C2018-12_R2
+C2018-12_1.15,Operator,1.0,C2018-12_R2
+C2018-12_1.17,Engineer,1.0,C2018-12_R1
+C2018-12_1.18,Engineer,1.0,C2018-12_R1

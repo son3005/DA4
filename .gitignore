@@ -99,3 +99,7 @@ ai_pipeline/data/raw/BPI_Challenge_2019/BPI_Challenge_2019.xes
 # Diagnostic temp files
 docs/_diag/
 .codegraph/
+
+
+# DA3
+DA3/*

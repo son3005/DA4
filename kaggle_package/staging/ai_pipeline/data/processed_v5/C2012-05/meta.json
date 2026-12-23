@@ -1,0 +1,19 @@
+{
+  "project_id": "C2012-05",
+  "n_tasks": 19,
+  "n_resources": 20,
+  "n_logic": 29,
+  "n_task_resources": 102,
+  "total_cost": 4999958000.0,
+  "s_p": 610802499.9999998,
+  "median_duration": 600.0,
+  "bucket": "XL",
+  "hours_per_day": 10.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 0,
+  "removed_orphan_edges": 0,
+  "removed_cycle_edges": 0,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

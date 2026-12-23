@@ -1,0 +1,9 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2012-14_R1,Manpower,Renewable,100 MP,0.0,40.0,100.0
+C2012-14_R2,Electric engineer designer,Renewable,2 EED,0.0,80.0,2.0
+C2012-14_R3,Crane,Renewable,4 C,0.0,60.0,4.0
+C2012-14_R4,Truck driver,Renewable,4 TD,0.0,60.0,4.0
+C2012-14_R5,Electrician,Renewable,10 E,0.0,70.0,10.0
+C2012-14_R6,Road workers,Renewable,20 RW,0.0,60.0,20.0
+C2012-14_R7,Construction Engineer,Renewable,4 CE,0.0,100.0,4.0
+C2012-14_R8,Tunnel drill,Renewable,1 T,0.0,0.0,1.0

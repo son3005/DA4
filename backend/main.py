@@ -9,6 +9,12 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+# Nạp trước OR-Tools trên Windows để tránh xung đột DLL với PyTorch/Anaconda
+try:
+    from ortools.sat.python import cp_model as _preload_cp_model  # noqa: F401
+except ImportError:
+    pass
+
 from contextlib import asynccontextmanager
 from typing import AsyncGenerator, Dict
 

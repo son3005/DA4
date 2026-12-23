@@ -30,7 +30,9 @@ export function useGanttSchedule({
 
         const dur = Number(sData.duration_hours ?? t.duration_hours ?? 8);
         const start = Number(sData.start_hours ?? 0);
-        const end = Number(sData.finish_hours ?? sData.end_hours ?? start + dur);
+        const rawEnd = sData.finish_hours ?? sData.end_hours;
+        const end = rawEnd !== undefined && rawEnd !== null ? Number(rawEnd) : start + dur;
+        const barDuration = Math.max(0.5, end - start);
         const isCritical = Boolean(sData.is_critical);
         const strategy = String(sData.crashing_strategy || 'Normal');
         const extraWorkers = Number(sData.extra_workers ?? 0);
@@ -52,7 +54,7 @@ export function useGanttSchedule({
           name: t.task_name,
           start,
           end,
-          duration: dur,
+          duration: barDuration,
           isCritical,
           isOptimized,
           isCrashable: (t as any).is_crashable !== false,
@@ -117,7 +119,7 @@ export function useGanttSchedule({
   }, [tasks, currentOption, dependencies]);
 
   const maxEndHour = useMemo(() => {
-    return ganttData.reduce((max, t) => Math.max(max, t.end), 20);
+    return ganttData.reduce((max, t) => Math.max(max, t.end, t.start + t.duration), 20);
   }, [ganttData]);
 
   // Criticality indices — Sử dụng Monte Carlo CPM hoặc đường găng CP-SAT thật

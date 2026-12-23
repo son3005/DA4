@@ -1,0 +1,71 @@
+task_id,resource_name,quantity,resource_id
+C2012-14_1.1.2,Electrician,6.0,C2012-14_R5
+C2012-14_1.1.3,Manpower,10.0,C2012-14_R1
+C2012-14_1.1.4,Manpower,10.0,C2012-14_R1
+C2012-14_1.1.5,Electric engineer designer,2.0,C2012-14_R2
+C2012-14_1.2.3,Construction Engineer,2.0,C2012-14_R7
+C2012-14_1.2.3,Electric engineer designer,2.0,C2012-14_R2
+C2012-14_1.3.1,Construction Engineer,2.0,C2012-14_R7
+C2012-14_1.4.1,Manpower,20.0,C2012-14_R1
+C2012-14_1.4.1,Truck driver,4.0,C2012-14_R4
+C2012-14_1.4.2,Manpower,60.0,C2012-14_R1
+C2012-14_1.4.2,Road workers,20.0,C2012-14_R6
+C2012-14_1.4.2,Construction Engineer,4.0,C2012-14_R7
+C2012-14_1.4.2,Crane,2.0,C2012-14_R3
+C2012-14_1.4.3,Manpower,50.0,C2012-14_R1
+C2012-14_1.4.3,Road workers,20.0,C2012-14_R6
+C2012-14_1.4.3,Construction Engineer,4.0,C2012-14_R7
+C2012-14_1.4.3,Crane,2.0,C2012-14_R3
+C2012-14_1.4.4,Manpower,100.0,C2012-14_R1
+C2012-14_1.4.4,Construction Engineer,2.0,C2012-14_R7
+C2012-14_1.4.4,Crane,4.0,C2012-14_R3
+C2012-14_1.4.5,Manpower,100.0,C2012-14_R1
+C2012-14_1.4.5,Construction Engineer,2.0,C2012-14_R7
+C2012-14_1.4.5,Crane,4.0,C2012-14_R3
+C2012-14_1.4.6,Electrician,10.0,C2012-14_R5
+C2012-14_1.4.7,Electrician,10.0,C2012-14_R5
+C2012-14_1.4.8,Manpower,20.0,C2012-14_R1
+C2012-14_1.4.8,Truck driver,4.0,C2012-14_R4
+C2012-14_1.5.1,Manpower,20.0,C2012-14_R1
+C2012-14_1.5.1,Truck driver,4.0,C2012-14_R4
+C2012-14_1.5.2,Construction Engineer,4.0,C2012-14_R7
+C2012-14_1.5.3,Construction Engineer,4.0,C2012-14_R7
+C2012-14_1.5.4,Manpower,50.0,C2012-14_R1
+C2012-14_1.5.6,Manpower,20.0,C2012-14_R1
+C2012-14_1.6.1,Manpower,20.0,C2012-14_R1
+C2012-14_1.6.2,Manpower,80.0,C2012-14_R1
+C2012-14_1.6.2,Tunnel drill,1.0,C2012-14_R8
+C2012-14_1.6.3,Manpower,50.0,C2012-14_R1
+C2012-14_1.6.3,Electrician,10.0,C2012-14_R5
+C2012-14_1.6.4,Manpower,20.0,C2012-14_R1
+C2012-14_1.6.5,Manpower,80.0,C2012-14_R1
+C2012-14_1.6.5,Tunnel drill,1.0,C2012-14_R8
+C2012-14_1.6.6,Manpower,50.0,C2012-14_R1
+C2012-14_1.6.6,Electrician,10.0,C2012-14_R5
+C2012-14_1.6.7,Manpower,20.0,C2012-14_R1
+C2012-14_1.6.7,Truck driver,4.0,C2012-14_R4
+C2012-14_1.7.1,Truck driver,4.0,C2012-14_R4
+C2012-14_1.7.2,Road workers,20.0,C2012-14_R6
+C2012-14_1.7.2,Construction Engineer,4.0,C2012-14_R7
+C2012-14_1.7.2,Crane,2.0,C2012-14_R3
+C2012-14_1.7.3,Road workers,10.0,C2012-14_R6
+C2012-14_1.7.3,Construction Engineer,4.0,C2012-14_R7
+C2012-14_1.7.3,Crane,2.0,C2012-14_R3
+C2012-14_1.7.4,Road workers,10.0,C2012-14_R6
+C2012-14_1.7.5,Road workers,10.0,C2012-14_R6
+C2012-14_1.7.6,Road workers,10.0,C2012-14_R6
+C2012-14_1.7.7,Road workers,10.0,C2012-14_R6
+C2012-14_1.7.8,Truck driver,4.0,C2012-14_R4
+C2012-14_1.8.1,Manpower,10.0,C2012-14_R1
+C2012-14_1.8.1,Truck driver,2.0,C2012-14_R4
+C2012-14_1.8.2,Electrician,2.0,C2012-14_R5
+C2012-14_1.8.2,Electric engineer designer,2.0,C2012-14_R2
+C2012-14_1.8.3,Electrician,2.0,C2012-14_R5
+C2012-14_1.8.3,Electric engineer designer,2.0,C2012-14_R2
+C2012-14_1.8.4,Electrician,2.0,C2012-14_R5
+C2012-14_1.8.5,Electrician,2.0,C2012-14_R5
+C2012-14_1.8.6,Electrician,2.0,C2012-14_R5
+C2012-14_1.8.6,Construction Engineer,2.0,C2012-14_R7
+C2012-14_1.8.6,Electric engineer designer,2.0,C2012-14_R2
+C2012-14_1.8.7,Manpower,10.0,C2012-14_R1
+C2012-14_1.8.7,Truck driver,2.0,C2012-14_R4

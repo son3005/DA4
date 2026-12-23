@@ -1,0 +1,20 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2015-26_R1,Employee A,Renewable,1,0.0,69.82,1.0
+C2015-26_R2,Employee B,Renewable,1,0.0,120.45,1.0
+C2015-26_R3,Employee C,Renewable,1,0.0,120.45,1.0
+C2015-26_R4,Employee D,Renewable,1,0.0,120.45,1.0
+C2015-26_R5,Employee E,Renewable,1,0.0,120.45,1.0
+C2015-26_R6,Employee F,Renewable,1,0.0,75.28,1.0
+C2015-26_R7,Employee G,Renewable,1,0.0,75.28,1.0
+C2015-26_R8,Employee H,Renewable,1,0.0,75.28,1.0
+C2015-26_R9,Employee I,Renewable,1,0.0,75.28,1.0
+C2015-26_R10,Employee J,Renewable,1,0.0,114.98,1.0
+C2015-26_R11,ABAP,Renewable,1,0.0,93.75,1.0
+C2015-26_R12,Employee K,Renewable,1,0.0,120.45,1.0
+C2015-26_R13,Java,Renewable,1,0.0,93.75,1.0
+C2015-26_R14,EAI,Renewable,1,0.0,75.28,1.0
+C2015-26_R15,Employee L,Renewable,1,0.0,75.28,1.0
+C2015-26_R16,Employee M,Renewable,1,0.0,79.54,1.0
+C2015-26_R17,Employee N,Renewable,1,0.0,79.54,1.0
+C2015-26_R18,Employee O,Renewable,1,0.0,79.54,1.0
+C2015-26_R19,Employee P,Renewable,1,0.0,79.54,1.0

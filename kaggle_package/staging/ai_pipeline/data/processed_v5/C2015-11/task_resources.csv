@@ -1,0 +1,8 @@
+task_id,resource_name,quantity,resource_id
+C2015-11_1.1.1,Employee A,1.0,C2015-11_R1
+C2015-11_1.1.2,Employee B,1.0,C2015-11_R2
+C2015-11_1.1.3,Employee C,1.0,C2015-11_R3
+C2015-11_1.2.1,Employee D,1.0,C2015-11_R4
+C2015-11_1.3.1,Employee A,1.0,C2015-11_R1
+C2015-11_1.4.1,Employee D,1.0,C2015-11_R4
+C2015-11_1.4.2,Employee D,1.0,C2015-11_R4

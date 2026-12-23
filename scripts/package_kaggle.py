@@ -125,13 +125,19 @@ def main():
     dst_data = os.path.join(STAGE, "ai_pipeline", "data", "processed_v5")
     shutil.copytree(src_data, dst_data)
 
-    # 3. eval + partition
+    # 3. eval + partition + scripts (ablation & stats)
     os.makedirs(os.path.join(STAGE, "analysis", "out"), exist_ok=True)
     shutil.copy2(os.path.join(ROOT, "analysis", "evaluate_v2.py"),
                  os.path.join(STAGE, "analysis", "evaluate_v2.py"))
     part = os.path.join(ROOT, "analysis", "out", "fold_partition_v5.json")
     if os.path.exists(part):
         shutil.copy2(part, os.path.join(STAGE, "analysis", "out", "fold_partition_v5.json"))
+
+    os.makedirs(os.path.join(STAGE, "scripts"), exist_ok=True)
+    for sc in ("run_controlled_ablation.py", "statistical_validation.py"):
+        sc_src = os.path.join(ROOT, "scripts", sc)
+        if os.path.exists(sc_src):
+            shutil.copy2(sc_src, os.path.join(STAGE, "scripts", sc))
 
     # 4. metadata
     with open(os.path.join(STAGE, "requirements_kaggle.txt"), "w", encoding="utf-8") as f:

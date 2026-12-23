@@ -1,0 +1,3 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2018-12_R1,Engineer,Renewable,4,200.0,200.0,4.0
+C2018-12_R2,Operator,Renewable,3,150.0,150.0,3.0

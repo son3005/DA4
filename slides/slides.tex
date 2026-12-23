@@ -1,0 +1,300 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+% --- TIẾNG VIỆT & FONT CHỮ (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage[vietnamese]{babel}
+\setsansfont{Segoe UI}
+\setmainfont{Segoe UI}
+
+% --- CÁC GÓI HỖ TRỢ ---
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+
+\graphicspath{{../docs/baocao_v5/image/}}
+
+% --- GIAO DIỆN HỌC THUẬT (NAVY - TEAL) ---
+\usetheme{Madrid}
+\usecolortheme{default}
+
+\definecolor{NavyPrimary}{HTML}{1B365D}
+\definecolor{TealAccent}{HTML}{0F766E}
+\definecolor{LightBg}{HTML}{F4F6F9}
+\definecolor{TextDark}{HTML}{1F2937}
+
+\setbeamercolor{structure}{fg=NavyPrimary}
+\setbeamercolor{palette primary}{bg=NavyPrimary,fg=white}
+\setbeamercolor{palette secondary}{bg=TealAccent,fg=white}
+\setbeamercolor{palette tertiary}{bg=NavyPrimary!85!black,fg=white}
+\setbeamercolor{frametitle}{bg=NavyPrimary,fg=white}
+\setbeamercolor{title}{bg=NavyPrimary,fg=white}
+\setbeamercolor{block title}{bg=NavyPrimary,fg=white}
+\setbeamercolor{block body}{bg=LightBg,fg=TextDark}
+\setbeamercolor{block title example}{bg=TealAccent,fg=white}
+\setbeamercolor{block body example}{bg=TealAccent!6!white,fg=TextDark}
+\setbeamercolor{normal text}{fg=TextDark}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{enumerate items}[default]
+\setbeamersize{text margin left=0.5cm, text margin right=0.5cm}
+
+% --- THÔNG TIN ĐỀ TÀI ---
+\title[Khái quát hóa HGT \& Tối ưu Pareto]{ĐÁNH GIÁ VÀ CẢI THIỆN KHẢ NĂNG KHÁI QUÁT HÓA CỦA MÔ HÌNH HỌC ĐỒ THỊ TRONG DỰ BÁO RỦI RO TIẾN ĐỘ DỰ ÁN}
+\subtitle{Báo cáo Kết quả \& So sánh Kiến trúc Đồ án 4 so với Đồ án 3}
+\author[Nguyễn Ngọc Sơn (CNTT2311095)]{Sinh viên thực hiện: \textbf{Nguyễn Ngọc Sơn} -- MSSV: \texttt{CNTT2311095}\texorpdfstring{\\}{, }Giảng viên hướng dẫn: \textbf{ThS. Lê Anh Nhã Uyên}}
+\institute[]{Khoa Công nghệ Thông tin}
+\date{Tháng 11 năm 2026}
+
+\begin{document}
+
+% ==============================================================================
+% SLIDE 1: TRANG BÌA
+% ==============================================================================
+\begin{frame}[plain]
+    \vspace{0.2cm}
+    \begin{center}
+        \includegraphics[height=1.5cm]{logo.png}\\[0.25cm]
+        {\small\bfseries\color{NavyPrimary} BÁO CÁO HỌC PHẦN ĐỒ ÁN 4}\\[0.35cm]
+        \begin{beamercolorbox}[sep=10pt,center,rounded=true,shadow=true]{title}
+            \usebeamerfont{title}\large\bfseries
+            ĐÁNH GIÁ VÀ CẢI THIỆN KHẢ NĂNG KHÁI QUÁT HÓA CỦA MÔ HÌNH HỌC ĐỒ THỊ TRONG DỰ BÁO RỦI RO TIẾN ĐỘ DỰ ÁN
+        \end{beamercolorbox}
+        \vspace{0.5cm}
+        \begin{tabular}{rl}
+            \textbf{Sinh viên thực hiện:} & Nguyễn Ngọc Sơn (\texttt{CNTT2311095}) \\[0.15cm]
+            \textbf{Giảng viên hướng dẫn:} & ThS. Lê Anh Nhã Uyên \\[0.15cm]
+            \textbf{Thời gian báo cáo:} & Tháng 11/2026
+        \end{tabular}
+    \end{center}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 2: SO SÁNH KIẾN TRÚC TỔNG THỂ: ĐỒ ÁN 3 vs ĐỒ ÁN 4
+% ==============================================================================
+\begin{frame}{1. Chuyển dịch kiến trúc từ Đồ án 3 sang Đồ án 4}
+    \begin{table}
+        \centering
+        \scriptsize
+        \setlength{\tabcolsep}{4pt}
+        \begin{tabular}{p{2.7cm}p{5.4cm}p{5.6cm}}
+            \toprule
+            \textbf{Thành phần} & \textbf{Kiến trúc Đồ án 3 (Nguyên mẫu)} & \textbf{Kiến trúc Đồ án 4 (Nâng cấp)} \\
+            \midrule
+            \textbf{Dữ liệu \& Đánh giá} & 5 dự án mẫu (622 công việc); đánh giá đơn lẻ theo từng dự án ($R^2$). & \textbf{87 dự án sạch} (4.612 công việc, 4 cỡ S--XL); kiểm thử \textbf{10-Fold LOPO CV} không rò rỉ. \\
+            \textbf{Đồ thị dị thể} & 3 loại nút, \textbf{3 loại cạnh một chiều}; nút \texttt{Task} 41 chiều (38 biến chi phí dễ gây quá khớp). & 3 loại nút, \textbf{5 loại cạnh hai chiều} (bổ sung \texttt{rev\_uses}, \texttt{rev\_constrained\_by}); \textbf{21 đặc trưng} tinh gọn. \\
+            \textbf{Chuẩn hóa \& Học} & Chuẩn hóa cục bộ ngay khi dựng đồ thị; chưa cân bằng kích thước dự án. & Chuẩn hóa theo thống kê \textbf{tập Train từng Fold}; \textbf{GraphMAE} độc lập theo Fold; trọng số $1/\sqrt{n_p}$. \\
+            \textbf{Đầu ra \& Đối chứng} & Đầu ra hồi quy trực tiếp; chưa có hệ mốc đối chứng thống kê chuẩn hóa. & \textbf{Hurdle} + z-score có dấu + kẹp chặn vật lý; đối chứng 4 mốc thống kê \& Oracle. \\
+            \bottomrule
+        \end{tabular}
+    \end{table}
+    \vspace{0.08cm}
+    \begin{exampleblock}{\small Trọng tâm thay đổi của Đồ án 4}
+        \footnotesize
+        Giải quyết bài toán \textbf{khái quát hóa xuyên dự án}: chuyển từ mô hình thử nghiệm trên 5 dự án quen thuộc sang kiến trúc chống rò rỉ dữ liệu, truyền tin hai chiều và ổn định trên 87 dự án thực địa đa quy mô.
+    \end{exampleblock}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 3: CHI TIẾT NÂNG CẤP KIẾN TRÚC MÔ HÌNH HGT
+% ==============================================================================
+\begin{frame}{2. Nâng cấp cốt lõi trong kiến trúc đồ thị và mô hình HGT}
+    \begin{columns}[T,onlytextwidth]
+        \begin{column}{0.49\textwidth}
+            \begin{block}{\small Đồ thị dị thể hai chiều \& 21 đặc trưng}
+                \scriptsize
+                \begin{itemize}
+                    \item \textbf{Khắc phục nghẽn truyền tin của Đồ án 3:} Bổ sung cạnh nghịch đảo (\texttt{rev\_uses}, \texttt{rev\_constrained\_by}) giúp nút \texttt{Task} nhận được phản hồi trực tiếp về xung đột tài nguyên và ca làm việc qua \texttt{HGTConv}.
+                    \item \textbf{Tinh gọn 41 $\rightarrow$ 21 đặc trưng:} Loại bỏ 38 chiều chi phí thô dễ gây quá khớp; giữ 18 đặc trưng cấu trúc -- tiến độ và bổ sung \textbf{3 đặc trưng bối cảnh quy mô dự án}.
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.49\textwidth}
+            \begin{exampleblock}{\small Huấn luyện không rò rỉ \& Đầu ra vật lý}
+                \scriptsize
+                \begin{itemize}
+                    \item \textbf{Không rò rỉ dữ liệu:} Tách chuẩn hóa khỏi \texttt{HeteroGraphBuilder}; chỉ tính \texttt{mean/std} trên tập Train của từng Fold trước khi tiền huấn luyện \textbf{GraphMAE}.
+                    \item \textbf{Đầu ra quy nạp:} Mô hình \textbf{Hurdle} cho độ trễ kỳ vọng, z-score có dấu cho độ bất định $\sigma$ (loại bỏ Softplus) và kẹp chặn dưới vật lý cho hệ số thời lượng.
+                    \item \textbf{Cân bằng quy mô:} Trọng số $1/\sqrt{n_p}$ tránh dự án lớn lấn át dự án nhỏ.
+                \end{itemize}
+            \end{exampleblock}
+        \end{column}
+    \end{columns}
+    \vspace{0.06cm}
+    \begin{block}{\small Đường ống tích hợp giữ nguyên tính kế thừa từ Đồ án 3}
+        \scriptsize
+        Ba đầu ra của HGT tiếp tục truyền nối tiếp qua \textbf{Monte Carlo CPM} (200 vòng, tính chỉ số găng $CI_i$) và bộ giải \textbf{CP-SAT} (5 chế độ thực hiện) để sinh tập phương án đánh đổi Thời gian -- Chi phí Pareto.
+    \end{block}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 4: KẾT QUẢ AI (1) — ĐỐI CHỨNG BENCHMARK TRÊN 87 DỰ ÁN
+% ==============================================================================
+\begin{frame}{3. Kết quả AI (1): Đối chứng Benchmark trên 87 dự án (4.612 công việc)}
+    \begin{columns}[T,onlytextwidth]
+        \begin{column}{0.49\textwidth}
+            \begin{table}
+                \centering
+                \scriptsize
+                \setlength{\tabcolsep}{2pt}
+                \begin{tabular}{lrrrrr}
+                    \toprule
+                    \textbf{Mô hình / Mốc} & \textbf{MAE} & \textbf{MedAE} & \textbf{p50} & \textbf{p90} & \textbf{$\rho$} \\
+                    \midrule
+                    Trung bình train & 13,88 & 9,13 & 6,94 & 7,18 & -- \\
+                    Dự báo 0 giờ & 11,95 & 3,17 & 5,98 & 10,76 & -- \\
+                    Trung vị log & 10,81 & 2,43 & 5,41 & 9,08 & -- \\
+                    \textbf{HGT (đề xuất)} & \textbf{8,77} & \textbf{1,82} & \textbf{4,38} & \textbf{6,62} & \textbf{0,7009} \\
+                    \midrule
+                    Oracle (trần) & 7,32 & 1,80 & 3,66 & 3,66 & 1,0000 \\
+                    \bottomrule
+                \end{tabular}
+            \end{table}
+            \vspace{0.02cm}
+            \begin{block}{\small Kết quả đạt được}
+                \scriptsize
+                \begin{itemize}
+                    \item Pooled MAE đạt \textbf{8,77h} (giảm 18,9\%--36,8\% so với 3 mốc thống kê), tiệm cận Oracle (7,32h).
+                    \item Giảm mạnh \textbf{Pinball p90} từ 10,76h xuống \textbf{6,62h} và xếp hạng tốt ($\rho = \mathbf{0{,}7009}$).
+                    \item \textit{Hạn chế:} Hệ số thời lượng đạt 0,0965, chưa vượt mốc 1,0 (0,0939).
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.48\textwidth}
+            \centering
+            \includegraphics[width=\textwidth,height=0.68\textheight,keepaspectratio]{fig_ch3_1_benchmark.pdf}
+            \vspace{0.03cm}
+            {\scriptsize\textit{Hình 1: So sánh sai số dự báo độ trễ trên toàn bộ 87 dự án.}}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 5: KẾT QUẢ AI (2) — PHÂN TÍCH NGOẠI LỆ LORENZ & THEO QUY MÔ
+% ==============================================================================
+\begin{frame}{4. Kết quả AI (2): Tập trung sai số (Lorenz) và Hiệu năng theo quy mô}
+    \begin{columns}[T,onlytextwidth]
+        \begin{column}{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth,height=0.56\textheight,keepaspectratio]{fig_ch3_3_cumulative_error.pdf}
+        \end{column}
+        \begin{column}{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth,height=0.56\textheight,keepaspectratio]{fig_ch3_5_bucket_mae.pdf}
+        \end{column}
+    \end{columns}
+    \vspace{0.05cm}
+    \begin{block}{\small Nhận định quy nạp về năng lực khái quát hóa}
+        \scriptsize
+        \begin{itemize}
+            \item \textbf{Tập trung sai số (Lorenz):} Trên $n = 4.612$ công việc, chỉ \textbf{10\%} công việc sai số cao nhất chiếm tới \textbf{74,7\%} tổng sai số (\textbf{Top 1\%} chiếm \textbf{34,0\%}); 90\% công việc còn lại chỉ chiếm 25,3\% sai số (trung vị theo dự án \textbf{2,24h}).
+            \item \textbf{Theo quy mô:} Nhóm \textbf{S+M+L} (82 dự án) đạt MAE \textbf{9,86h}, Trung vị \textbf{1,75h}, $\rho = 0{,}6973$; nhóm \textbf{XL} (5 dự án, 1.004 việc) đạt MAE \textbf{4,84h} và $\rho = \mathbf{0{,}7592}$.
+        \end{itemize}
+    \end{block}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 6: KẾT QUẢ TỐI ƯU — BIÊN PARETO 4 CỠ & QUY LUẬT 3 PHA
+% ==============================================================================
+\begin{frame}{5. Kết quả tối ưu hóa CP-SAT Pareto trên bốn cỡ dự án S, M, L, XL}
+    \begin{columns}[T,onlytextwidth]
+        \begin{column}{0.58\textwidth}
+            \centering
+            \includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{fig_ch3_4_pareto.pdf}
+        \end{column}
+        \begin{column}{0.40\textwidth}
+            \begin{block}{\small 4 dự án đại diện (15 phương án)}
+                \scriptsize
+                \begin{itemize}
+                    \item \texttt{C2018-06} (S): $168 \rightarrow 111$h | $37{,}98 \rightarrow 44{,}31$k USD (AddRes).
+                    \item \texttt{C2011-07} (M): $3.112 \rightarrow 2.988$h | $180{,}76 \rightarrow 195{,}84$k USD (OT + Hybrid).
+                    \item \texttt{C2025-10} (L): $896 \rightarrow 356$h | $381{,}68 \rightarrow 425{,}08$k USD (5 trạng thái).
+                    \item \texttt{C2012-14} (XL): $7.577 \rightarrow 5.812$h | $528{,}57 \rightarrow 540{,}28$M USD (Hybrid).
+                \end{itemize}
+            \end{block}
+            \vspace{0.05cm}
+            \begin{exampleblock}{\small Quy luật vận hành 3 pha}
+                \scriptsize
+                \begin{enumerate}
+                    \item \textbf{Pha 1:} Giữ lịch gốc, chi phí tăng chậm.
+                    \item \textbf{Pha 2:} Dịch lịch miễn phí tận dụng Slack.
+                    \item \textbf{Pha 3:} Kích hoạt AddRes/OT/Hybrid.
+                \end{enumerate}
+            \end{exampleblock}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 7: VÙNG KHUỶU KINH TẾ 10-25% & SẢN PHẨM WEB 4 TẦNG
+% ==============================================================================
+\begin{frame}{6. Vùng khuỷu kinh tế 10--25\% và Sản phẩm Web 4 tầng}
+    \begin{columns}[T,onlytextwidth]
+        \begin{column}{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth,height=0.52\textheight,keepaspectratio]{fig_ch3_8_pareto_normalized.pdf}
+            \vspace{0.04cm}
+            \begin{block}{\small Quy luật kinh tế tiến độ}
+                \scriptsize
+                \begin{itemize}
+                    \item Cấu hình \textbf{15 phương án} cân bằng tốt độ mịn biên Pareto và thời gian giải.
+                    \item \textbf{Vùng khuỷu 10\%--25\%} rút ngắn tiến độ giữ hiệu quả kinh tế tối ưu.
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.49\textwidth}
+            \centering
+            \includegraphics[width=\textwidth,height=0.52\textheight,keepaspectratio]{fig_ui_dashboard.png}
+            \vspace{0.04cm}
+            \begin{exampleblock}{\small Ứng dụng Web 4 tầng trực quan hóa}
+                \scriptsize
+                \begin{itemize}
+                    \item Tích hợp Dashboard 87 dự án, Monte Carlo, S-Curve, mạng DAG, Gantt 5 chế độ và bảng chọn Pareto.
+                \end{itemize}
+            \end{exampleblock}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 8: TỔNG KẾT, HẠN CHẾ & LỘ TRÌNH ĐỒ ÁN TỐT NGHIỆP
+% ==============================================================================
+\begin{frame}{7. Tổng kết hạn chế khách quan và Hướng phát triển lên ĐATN}
+    \begin{columns}[T,onlytextwidth]
+        \begin{column}{0.51\textwidth}
+            \centering
+            \includegraphics[width=\textwidth,height=0.63\textheight,keepaspectratio]{fig_ch4_2_roadmap.pdf}
+            \vspace{0.03cm}
+            {\scriptsize\textit{Hình 2: Lộ trình 3 hướng nâng cấp lên Đồ án tốt nghiệp.}}
+        \end{column}
+        \begin{column}{0.46\textwidth}
+            \begin{block}{\small Bốn hạn chế khách quan của Đồ án 4}
+                \scriptsize
+                \begin{enumerate}
+                    \item Chưa có \textit{Ablation Study} tách đóng góp từng thành phần hay đối chứng GCN/GAT.
+                    \item Còn nhạy cảm với 10\% dự án ngoại lệ và hệ số co giãn thời lượng.
+                    \item Monte Carlo CPM chưa xét giới hạn tài nguyên đồng thời như CP-SAT.
+                    \item Mới giải lập lịch tĩnh một lần tại thời điểm khởi công.
+                \end{enumerate}
+            \end{block}
+            \vspace{0.04cm}
+            \begin{exampleblock}{\small Ba hướng nâng cấp lên ĐATN}
+                \scriptsize
+                \begin{enumerate}
+                    \item \textbf{Rolling-Horizon + Warm-Start CP-SAT} tái lập lịch động.
+                    \item \textbf{RC-MC-CPM + $\text{CVaR}_{80}$} đồng nhất thang đo.
+                    \item \textbf{LNS + CP-SAT} (>500 việc) kèm \textit{Ablation Study}.
+                \end{enumerate}
+            \end{exampleblock}
+        \end{column}
+    \end{columns}
+    \vspace{0.04cm}
+    \centering
+    {\small\bfseries\color{NavyPrimary} Em xin trân trọng cảm ơn Cô đã lắng nghe và rất mong nhận được ý kiến góp ý của Cô!}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,381 @@
+\documentclass[12pt,twoside]{article}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{color}
+\usepackage{parskip}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage{titlesec}
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+
+\usepackage[
+  paperwidth=19cm,
+  paperheight=27cm,
+  left=2cm,
+  right=2cm,
+  top=1.5cm,
+  bottom=1.5cm,
+  includehead,
+  includefoot]{geometry}
+
+\usepackage{xurl}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks,
+    citecolor=black,
+    filecolor=black,
+    linkcolor=black,
+    urlcolor=black
+}
+
+\numberwithin{equation}{section}
+\renewcommand{\headrulewidth}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[CO]{\scriptsize DALAT UNIVERSITY JOURNAL OF SCIENCE \quad Volume --, Issue --, 202- \quad Article ID}
+\fancyhead[CE]{\scriptsize DALAT UNIVERSITY JOURNAL OF SCIENCE [NATURAL SCIENCES AND TECHNOLOGY]}
+\fancyfoot[CE,CO]{\scriptsize\thepage}
+
+\usepackage[backend=biber,style=apa,sorting=nyt]{biblatex}
+\addbibresource{../baocao_v5/tailieu.bib}
+
+\titleformat{\section}
+{\normalfont\bfseries\uppercase}
+{\thesection.}{2em}{}
+\titleformat{\subsection}
+{\normalfont\bfseries}
+{\thesubsection.}{1.3em}{}
+
+\setlength{\parindent}{1.2cm}
+\setlength{\parskip}{0.001em}
+
+\begin{document}
+\headsep=15pt
+\thispagestyle{fancy}
+\setcounter{page}{1}
+
+\begin{center}
+  \textbf{{\fontsize{14pt}{16pt}\selectfont UNCERTAINTY-AWARE PROJECT SCHEDULE RISK PREDICTION AND DYNAMIC ROBUST OPTIMIZATION VIA SELF-SUPERVISED HETEROGENEOUS GRAPH TRANSFORMERS AND HYBRID CP-SAT}}
+
+  \vspace{0.5cm}
+  {\footnotesize\textbf{Article history}\\
+  \begin{spacing}{1}
+    {Received: --}\\
+    {Received in revised form: -- $\mid$ Accepted: --}\\
+    {Available online: --}\\
+  \end{spacing}}
+  \vspace{0.01cm}
+\end{center}
+
+{\footnotesize
+\begingroup
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{1.3}
+\begin{center}
+\begin{tabular}{p{13.5cm}}
+\hline
+\vspace{0.3cm}
+\textbf{\normalsize Abstract}\\
+\vspace{0.05cm}
+\textit{Real-world project schedules must balance makespan, cost, and disruption risk while adapting to limited resources and calendar shifts. In practice, scheduling teams still rely on static baseline plans, unconstrained Monte Carlo checks, and manual rescheduling once delays occur. Fixing these limits individually falls short: standard graph predictors degrade on projects of unseen scale, unconstrained simulations misestimate completion times under tight resource caps, and cold-start re-solving destabilizes ongoing work and slows down above 500 tasks. I address this as uncertainty-aware prediction and dynamic robust scheduling and propose HGT--RC-MC--CP-SAT. A Heterogeneous Graph Transformer (HGT) trained with fold-wise GraphMAE on a three-tier Task--Resource--Shift graph predicts task delay risk, which a Resource-Constrained Monte Carlo CPM (RC-MC-CPM) engine converts into 20 stratified scenarios for $\text{CVaR}_{80}$ optimization in CP-SAT. During execution, an Event-Driven Rolling-Horizon (ED-RH) solver locks completed work and warm-starts remaining tasks across disruptions, while an AI-guided Large Neighborhood Search (LNS + CP-SAT) iteratively destroys and repairs 20\% bottleneck tasks on large multi-project pools. Under 10-fold Leave-One-Project-Out Cross-Validation on 87 OR\&S DSLIB projects (4,612 tasks), HGT achieves a pooled delay MAE of $8.77\text{ h}$ (median $1.82\text{ h}$), Pinball p90 of $6.62\text{ h}$, and the highest within-project Spearman correlation ($\rho = 0.6636$ across folds; $0.7009$ pooled; $0.7592$ on XL), significantly beating seven of eight tabular and GNN baselines (Wilcoxon $p < 0.05$). Upgrading from a task-only graph to the full tripartite graph raises $\rho$ from $0.5574$ to $0.6982$ and cuts delay MAE from $9.43\text{ h}$ to $8.69\text{ h}$. Over three sequential disruptions, ED-RH reduces final tardiness by $19.6\%$--$80.0\%$ and cumulative schedule deviation by $21.4\%$--$46.1\%$ versus Right-Shift Repair ($98.4\%$--$99.9\%$ versus Cold-Start). On a 684-task shared-resource pool, LNS + CP-SAT completes five iterations $44.2\times$ faster than monolithic CP-SAT ($1.34\text{ s}$ vs.\ $58.99\text{ s}$).}
+\\
+\vspace{0.1cm}
+\textbf{Keywords}: $\text{CVaR}_{80}$; Heterogeneous Graph Transformer; Large Neighborhood Search; Monte Carlo Simulation; Resource-Constrained Project Scheduling; Rolling-Horizon Optimization.\\[0.01cm]
+\hline
+\end{tabular}
+\end{center}
+\endgroup}
+
+\vfill
+\noindent
+\hspace*{0.65cm}
+\begin{minipage}{\dimexpr\textwidth-1.1cm\relax}
+{\footnotesize
+\begingroup
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{p{8cm}}
+\hline \\
+\vspace{0.01cm}
+DOI: \href{https://doi.org/10.37569/DalatUniversity.aa.aa.aa(202a)}{https://doi.org/10.37569/DalatUniversity.aa.aa.aa(202a)}
+\end{tabular}
+\\
+\begin{tabular}{p{12cm}}
+\vspace{0.0005cm}
+Article type: (peer-reviewed) Full-length research article\\
+\vspace{0.0005cm}
+Copyright \copyright\ 202- The author(s)\\
+\vspace{0.0005cm}
+Licensing: This article is published under a \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0} license.
+\end{tabular}
+\endgroup}
+\end{minipage}
+
+\newpage
+
+% ==============================================================================
+% 1. INTRODUCTION
+% ==============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Cost underestimates in public works and schedule uncertainty remain major problems on real projects \parencite{flyvbjerg2002cost,herroelen2005uncertainty}. Early methods such as CPM and Monte Carlo PERT \parencite{kelley1961cpm,vanslyke1963montecarlo} treat task durations as fixed or independent. That simplification hides what actually breaks a schedule: teams compete for the same limited resources, and one late task pushes back the rest. Over the past five decades, work on the Resource-Constrained Project Scheduling Problem (RCPSP) and its multi-mode time--cost form (MRCPSP) has built much richer models \parencite{de1995dtctp,hartmann2010survey,artigues2025rcpsp}. Even so, recent surveys and learning-based studies \parencite{batselier2015database,vandenhouten2025aaai,infantes2025wheatley,mirjalili2025rbm,artigues2025rcpsp} still leave four practical problems open.
+
+First, most Graph Neural Network (GNN) schedulers are tested on synthetic benchmarks like PSPLIB \parencite{kolisch1997psplib} or simplified software graphs \parencite{infantes2025wheatley,mirjalili2025rbm}, even though empirical testing on real datasets such as OR\&S DSLIB---the only freely available real-life set, recently grown beyond 183 projects---remains underexplored \parencite{batselier2015database,artigues2025rcpsp}. Recent GNN formulations \parencite{infantes2025wheatley,mirjalili2025rbm} also omit working-calendar (\textit{Shift}) nodes. On top of that, few studies pair Heterogeneous Graph Transformers \parencite{hu2020hgt} and self-supervised GraphMAE pre-training \parencite{hou2022graphmae} with strict cross-project splits on real project databases \parencite{batselier2015database}. Second, standard Monte Carlo CPM \parencite{vanslyke1963montecarlo} runs without resource limits, where classical slack and criticality are ill-defined \parencite{artigues2025rcpsp}. Its delay estimates do not match capacity-limited Constraint Programming (CP) plans, and it does not directly control tail risk such as $\text{CVaR}_{80}$ \parencite{rockafellar2000cvar}. Third, exact CP solvers \parencite{schutt2013lcg,laborie2018cpoptimizer,lan2025pyjobshop} usually compute one static plan before work starts. When durations slip or resources drop mid-project, that plan breaks unless it is paired with warm-started rescheduling \parencite{vanhoucke2012dynamic,rollinghorizon2021carrier,vandenhouten2025aaai}. Fourth, OR-Tools CP-SAT matches commercial solvers across project scheduling benchmarks up to 1,488 tasks \parencite{lan2025pyjobshop}, yet monolithic CP-SAT slows down once a shared portfolio passes 500 tasks under tight online budgets. At that scale, it needs guided Large Neighborhood Search (LNS) \parencite{pisinger2019lns,lan2025pyjobshop}.
+
+To address these four gaps in one pipeline, this paper proposes \textbf{HGT--RC-MC--CP-SAT}. My contributions map one-to-one to the gaps above:
+\begin{itemize}
+  \setlength{\itemsep}{2pt}
+  \setlength{\parskip}{0pt}
+  \item \textbf{Tripartite Graph + Self-Supervised HGT (Gap 1):} A \textit{Task--Resource--Shift} graph with 21 scale-context features, DAG predecessor residuals, and fold-wise GraphMAE pre-training, benchmarked under strict 10-fold Leave-One-Project-Out Cross-Validation (LOPO CV) against eight tabular and GNN baselines plus a controlled ablation on 87 OR\&S DSLIB projects.
+  \item \textbf{RC-MC-CPM and $\text{CVaR}_{80}$ Tail Control (Gap 2):} A Resource-Constrained Monte Carlo CPM engine that enforces cumulative capacity limits and embeds 20 stratified scenarios into CP-SAT via Rockafellar--Uryasev $\text{CVaR}_{80}$ linearization.
+  \item \textbf{ED-RH Warm-Start Rescheduling (Gap 3):} A closed-loop Event-Driven Rolling-Horizon CP-SAT solver that locks completed work, absorbs realized shocks on active tasks, and minimizes schedule deviation across sequential disruptions.
+  \item \textbf{AI-Guided LNS + CP-SAT (Gap 4):} A destroy--repair matheuristic using HGT criticality scores and resource contention to unlock 20\% bottleneck tasks and accelerate $>500$-task multi-project shared-resource pools.
+\end{itemize}
+
+% ==============================================================================
+% 2. LITERATURE REVIEW
+% ==============================================================================
+\section{Literature Review}
+\label{sec:related}
+
+\textbf{Graph Neural Networks for Project Scheduling under Uncertainty.} Early deep graph architectures such as GCN \parencite{kipf2017gcn} and Graph Transformers \parencite{ying2021graphormer} established strong representation learning on homogeneous graphs, while Heterogeneous Graph Transformers (HGT) \parencite{hu2020hgt} introduced type-dependent multi-head attention for multi-relational networks and GraphMAE \parencite{hou2022graphmae} demonstrated that masked feature reconstruction stabilizes transfer learning under limited labeled graphs. In project scheduling, two recent streams advance GNNs under uncertainty: \textcite{mirjalili2025rbm} built an Activity--Resource GraphSAGE/TGN framework (with precedence, assignment, and resource-collaboration edges) for duration and cost forecasting with heteroscedastic Gaussian uncertainty, confirming that 3-layer depth, residual connections, and synthetic-to-benchmark transfer pre-training substantially improve sample efficiency; and \textcite{infantes2025wheatley} introduced \textit{Wheatley}, an 8-layer GATv2 + PPO agent over rewired AON-flow graphs (including resource and virtual pool nodes) for proactive stochastic RCPSP on PSPLIB. As noted by \textcite{artigues2025rcpsp}, machine learning for RCPSP remains in its infancy and mostly stops at forecasting or priority-rule selection rather than integrated risk-aware scheduling. Prior GNN schedulers omit explicit working-calendar (\textit{Shift}) nodes, rely heavily on synthetic graphs or stop at offline forecasting/policy outputs, and rarely compare directly against strong tabular baselines. My framework instead uses a tripartite \textit{Task--Resource--Shift} graph with fold-wise GraphMAE pre-training under strict zero-leakage 10-fold LOPO CV on 87 empirical OR\&S DSLIB networks \parencite{batselier2015database}, benchmarked head-to-head against Random Forest, HistGradientBoosting, MLP, GCN, GAT, GraphSAGE, and R-GCN.
+
+\textbf{Constraint Programming, Proactive--Reactive Scheduling, and Tail Risk.} Constraint programming with lazy clause generation \parencite{schutt2013lcg}, IBM CP Optimizer \parencite{laborie2018cpoptimizer}, and open-source Python CP frameworks such as PyJobShop \parencite{lan2025pyjobshop} achieve state-of-the-art exact performance on project scheduling. Notably, \textcite{lan2025pyjobshop} benchmarked over 9,000 instances (including 5,854 RCPSP, MMRCPSP, and RCMPSP instances) and showed that open-source OR-Tools CP-SAT matches commercial CP Optimizer in solution quality while achieving tighter lower bounds (average project optimality gap $6.44\%$ vs.\ $26.09\%$), explicitly recommending custom LNS destroy operators atop CP-SAT to scale further. Under operational uncertainty, proactive--reactive frameworks \parencite{herroelen2005uncertainty,vandevonder2006proactive,vanhoucke2012dynamic,artigues2025rcpsp} combine baseline buffering with reactive repair. Recently, \textcite{vandenhouten2025aaai} demonstrated via Wilcoxon pairwise tests that warm-started reactive CP (with a $2\text{ s}$ per-reschedule time limit) outperforms proactive SAA and quantile CP on stochastic RCPSP/max---with their STNU-based partial order schedule achieving the best makespan overall---and \textcite{rollinghorizon2021carrier} applied rolling-horizon dynamic rescheduling to uncertain carrier aircraft support operations. Prior reactive CP studies rely on commercial solvers and omit GNN risk forecasting, schedule-stability penalties, and $\text{CVaR}_\alpha$ tail-risk terms \parencite{rockafellar2000cvar}. My framework instead couples HGT risk prediction, RC-MC-CPM + $\text{CVaR}_{80}$, closed-loop ED-RH Warm-Start CP-SAT, and AI-guided LNS + CP-SAT \parencite{pisinger2019lns} inside one open-source pipeline.
+
+% ==============================================================================
+% 3. DATA AND METHODS
+% ==============================================================================
+\section{Data and Methods}
+\label{sec:method}
+
+\subsection{Data Curation Protocol and Multi-Mode RCPSP Formulation}
+\textbf{Dataset Construction.} Starting from 231 raw empirical spreadsheets in the OR\&S DSLIB repository \parencite{batselier2015database,vanhoucke2012dynamic}, my deterministic extraction pipeline enforces a strict calendar--resource--activity ingestion order, filters summary WBS rows by cell fill to retain only executable leaf tasks, excludes projects with missing baseline start timestamps or incomplete resource and cost definitions, and yields \textbf{87 clean projects} (\textbf{4,612 tasks}) stratified into Small (S: 42), Medium (M: 30), Large (L: 10), and Extra-Large (XL: 5) buckets. Because empirical field databases record only a single realized execution per project rather than full task-level delay distributions, stochastic risk targets are generated deterministically (random seed 42) via a \textit{hybrid Monte Carlo CPM target generation protocol} on each project's real DAG and Beta-PERT parameters: expected delay ($\delta_i$) and delay uncertainty ($\sigma_i$) are computed as the mean and standard deviation over $K=200$ CPM propagation runs, whereas the duration scaling factor ($\alpha_i$) is sampled as a single-draw Beta-PERT variate. Figure~\ref{fig:arch} illustrates the complete end-to-end architecture, which passes data across stages through the explicit input--output tuple chain:
+\begin{equation}
+\mathcal{G}_p \;\longrightarrow\; (\hat{\alpha}_i, \hat{\delta}_i, \hat{\sigma}_i) \;\longrightarrow\; \{CI_i,\; S=20\text{ scenarios}\} \;\longrightarrow\; (S_i^*, m_i^*),
+\end{equation}
+where each project graph $\mathcal{G}_p$ produces task-level risk predictions, the simulation engine emits task criticality indices and 20 stratified scenarios, and CP-SAT outputs feasible start times and execution modes.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.95\textwidth]{fig1_architecture_v5_crop.jpg}
+\caption{End-to-end HGT--RC-MC--CP-SAT architecture integrating tripartite heterogeneous graph representation, fold-wise GraphMAE pre-training, multi-task HGT uncertainty prediction, resource-constrained Monte Carlo simulation (RC-MC-CPM), and hybrid CP-SAT optimization (Proactive $\text{CVaR}_{80}$, Event-Driven Rolling-Horizon, and AI-Guided LNS).}
+\label{fig:arch}
+\end{figure}
+
+\textbf{Multi-Mode RCPSP Formulation.} For a project with task set $\mathcal{V}$, generalized precedence relations $\mathcal{E}$ (\texttt{FS}, \texttt{SS}, \texttt{FF}, \texttt{SF} with lag $L_{ij}$), and renewable resources $\mathcal{R}$ of capacity $C_r$, each task $i \in \mathcal{V}$ chooses start time $S_i \in \mathbb{Z}_{\ge 0}$, finish time $E_i$, and one execution mode $m \in \mathcal{M}_i$ ($b_{i,m} \in \{0,1\}$, $\sum_{m \in \mathcal{M}_i} b_{i,m} = 1$) among five options: \textit{Normal}, \textit{Free-Shift} (zero extra cost), \textit{AddRes} ($\eta = 0.7$), \textit{Overtime}, and \textit{Hybrid}. The CP-SAT baseline minimizes total economic cost, tardiness/earliness relative to deadline $D$, and risk exposure:
+\begin{equation}
+\begin{split}
+\min \; J &= \sum_{i \in \mathcal{V}} \sum_{m \in \mathcal{M}_i} c_{i,m} b_{i,m} + P \cdot \max(0, M - D) \\
+&\quad - B \cdot \max(0, D - M) + \sum_{i \in \mathcal{V}} \sum_{m \in \mathcal{M}_i} \kappa P \cdot CI_i d_{i,m} b_{i,m},
+\end{split}
+\end{equation}
+subject to $E_i = S_i + \sum_m d_{i,m} b_{i,m}$, makespan $M \ge E_i$, generalized precedence constraints (e.g., $S_j \ge E_i + L_{ij}$ for \texttt{FS}), and cumulative resource limits $\sum_{i : S_i \le \tau < E_i} q_{i,r} \le C_r$ ($\forall r \in \mathcal{R}, \tau$).
+
+\subsection{Tripartite Heterogeneous Graph and GraphMAE-Pretrained HGT}
+This stage addresses Gap 1 by capturing working-calendar context and stabilizing cross-project generalization under limited labeled graphs. Each project $p$ is modeled as a tripartite heterogeneous graph $\mathcal{G}_p = (\mathcal{V}_p, \mathcal{E}_p)$ with three entity types (\textit{Task}, \textit{Resource}, and \textit{Shift}) connected by five bidirectional relation types capturing task-to-task precedence, task-to-resource assignment, and resource-to-shift calendar availability. Each task node carries 21 features: 18 base PERT, cost, topology, and resource-scarcity features plus 3 project-scale context features ($\log C_{\text{total}}$, $\log n_p$, $\log \bar{d}_p$). All features are standardized strictly using inner-train fold statistics to prevent cross-fold leakage. Fold-wise GraphMAE pre-training masks 25\% of task features and drops 15\% of non-DAG edges before fine-tuning a 3-layer multi-task HGT with a DAG predecessor residual branch and asymmetric delay loss ($\text{weight}=2.0$) to predict $(\hat{\alpha}_i, \hat{\delta}_i, \hat{\sigma}_i)$.
+
+\subsection{Event-Driven Rolling-Horizon + Warm-Start CP-SAT}
+This stage addresses Gap 3 by replacing static one-shot plans with closed-loop schedule repair across mid-execution disruptions. Over $[0, T]$, I run an \textbf{Event-Driven Rolling-Horizon (ED-RH)} loop across sequential disruption epochs $t_1 < t_2 < \dots < t_K$. At each epoch $t_{\text{now}} = t_k$, completed tasks ($\text{end}_i^{\text{prev}} \le t_{\text{now}}$) are locked to realized start, end, and mode; in-progress tasks ($\text{start}_i^{\text{prev}} < t_{\text{now}} < \text{end}_i^{\text{prev}}$) retain start and mode while absorbing realized duration shocks; and remaining tasks ($\text{start}_i^{\text{prev}} \ge t_{\text{now}}$) satisfy $S_i \ge t_{\text{now}}$, receive warm-start hints from the prior solution, and minimize total cost, tardiness, and linearized schedule deviation $\lambda_{\text{dev}} \sum_{i \in \mathcal{V}_{\text{rem}}} |S_i - S_i^{\text{prev}}|$.
+
+\subsection{RC-MC-CPM, \texorpdfstring{$\text{CVaR}_{80}$}{CVaR80} Tail-Risk Optimization, and AI-Guided LNS + CP-SAT}
+This stage addresses Gap 2 by enforcing resource capacities inside risk simulation and optimizing tail risk, and Gap 4 by decomposing $>500$-task multi-project pools into tractable CP-SAT subproblems.
+
+\textbf{RC-MC-CPM \& $\text{CVaR}_{80}$.} Resource-Constrained Monte Carlo CPM runs a Serial Schedule Generation Scheme (Serial SGS) per Beta-PERT scenario under generalized precedence and cumulative resource limits. From $N$ scenarios, $S=20$ stratified representative scenarios are embedded into CP-SAT via Rockafellar--Uryasev linearization:
+\begin{equation}
+\text{CVaR}_{80} = \eta + \frac{1}{(1 - 0.80) S} \sum_{s=1}^{S} z_s, \quad z_s \ge M_s - \eta, \quad z_s \ge 0.
+\end{equation}
+
+\textbf{AI-Guided LNS + CP-SAT.} For $>500$-task multi-project pools, the proposed LNS + CP-SAT solver initializes via a fast interval-jump Serial SGS and iterates destroy--repair cycles: each iteration unlocks $20\%$ bottleneck tasks scored by HGT Criticality Index $CI_i$, expected delay $\hat{\delta}_i$, and resource contention (with periodic resource-cluster diversification), freezes the remaining $80\%$ as fixed-interval constraints, and repairs the subproblem with warm-started CP-SAT.
+
+% ==============================================================================
+% 4. RESULTS AND DISCUSSION
+% ==============================================================================
+\section{Results and Discussion}
+\label{sec:experiments}
+
+\subsection{10-Fold LOPO CV Predictive Benchmarks and Controlled Ablation}
+All predictive models are evaluated on the exact same 10-fold balanced LOPO CV partition (random seed 42, 87 projects, 4,612 tasks) with train-fold-only feature standardization. Proposed HGT (GraphMAE) achieves a pooled delay MAE of $8.77\text{ h}$ (median $1.82\text{ h}$), Pinball p90 of $6.62\text{ h}$, and pooled Spearman $\rho = 0.7009$ ($\rho = 0.7592$ and MAE $4.84\text{ h}$ on XL), outperforming statistical baselines (Fold Median $10.81\text{ h}$, Zero $11.95\text{ h}$, Train-Fold Mean $13.88\text{ h}$). Figure~\ref{fig:pred} and Table~\ref{tab:baselines} compare Proposed HGT against eight tabular and GNN baselines.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{fig2_predictive_results.pdf}
+\caption{Predictive evaluation under 10-fold balanced LOPO CV on 87 OR\&S DSLIB projects: (a) within-project Spearman $\rho$ across tabular and GNN baselines with paired Wilcoxon significance ($* p < 0.05$, $** p < 0.01$); (b) controlled 60-epoch ablation of graph tiers and architectural components showing monotonic Spearman $\rho$ gains and Delay MAE reduction.}
+\label{fig:pred}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{10-Fold Balanced LOPO CV Predictive Comparison on the 87-Project OR\&S DSLIB Benchmark (Mean $\pm$ SD across 10 Folds).}
+\label{tab:baselines}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Model} & \textbf{Duration MAE} & \textbf{Delay MAE (h)} & \textbf{Median AE (h)} & \textbf{Delay Acc@5h (\%)} & \textbf{Spearman $\rho$} \\
+\midrule
+Train-Mean Constant & 0.0970 $\pm$ 0.0538 & 10.91 $\pm$ 7.06 & 2.97 $\pm$ 0.34 & 76.11 $\pm$ 7.10 & 0.0000 $\pm$ 0.0000 \\
+Random Forest & 0.1017 $\pm$ 0.0510 & 9.21 $\pm$ 6.90 & 1.82 $\pm$ 0.93 & 74.47 $\pm$ 8.57 & 0.6127 $\pm$ 0.0871 \\
+HistGradientBoosting & 0.1037 $\pm$ 0.0481 & 8.79 $\pm$ 7.10 & 1.84 $\pm$ 1.10 & 74.44 $\pm$ 9.43 & 0.6225 $\pm$ 0.0797 \\
+Task MLP & 0.0961 $\pm$ 0.0537 & 8.97 $\pm$ 7.27 & 1.75 $\pm$ 0.74 & 76.09 $\pm$ 5.65 & 0.5935 $\pm$ 0.0729 \\
+Homogeneous GCN & 0.1001 $\pm$ 0.0524 & 10.97 $\pm$ 7.38 & 2.03 $\pm$ 0.72 & 73.34 $\pm$ 5.56 & 0.5325 $\pm$ 0.1425 \\
+Homogeneous GAT & \textbf{0.0951 $\pm$ 0.0546} & \textbf{8.48 $\pm$ 7.34} & \textbf{1.48 $\pm$ 0.75} & \textbf{78.77 $\pm$ 5.55} & 0.5947 $\pm$ 0.1309 \\
+Homogeneous GraphSAGE & 0.0987 $\pm$ 0.0532 & 9.31 $\pm$ 7.08 & 1.85 $\pm$ 0.89 & 74.60 $\pm$ 8.22 & 0.5524 $\pm$ 0.1365 \\
+Relational GCN (R-GCN) & 0.1004 $\pm$ 0.0521 & 9.20 $\pm$ 6.58 & 1.79 $\pm$ 0.77 & 73.73 $\pm$ 6.94 & 0.5389 $\pm$ 0.1266 \\
+\midrule
+\textbf{Proposed HGT (GraphMAE)} & 0.0967 $\pm$ 0.0560 & 8.88 $\pm$ 7.81 & 1.84 $\pm$ 0.65 & 76.37 $\pm$ 4.91 & \textbf{0.6636 $\pm$ 0.1018} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\textbf{Statistical Significance and Trade-Off Analysis.} Following the paired Wilcoxon signed-rank protocol (Pratt zero-handling, continuity correction) of \textcite{vandenhouten2025aaai} across all 87 projects, Proposed HGT ($\rho = 0.7044$ project mean) statistically significantly outperforms seven of eight baselines on within-project Spearman $\rho$: Train-Mean Constant ($p = 9.67\times 10^{-16}$, $97.7\%$ wins), Task MLP ($p = 0.0014$, $71.3\%$ wins), GraphSAGE ($p = 0.0027$, $60.9\%$ wins), GCN ($p = 0.0028$, $60.9\%$ wins), R-GCN ($p = 0.0243$), GAT ($p = 0.0365$, $57.5\%$ wins), and Random Forest ($p = 0.0426$, $56.3\%$ wins), while showing a favorable non-significant gain over HistGradientBoosting ($\Delta\rho = +0.0350$, $p = 0.108$). Two empirical trade-offs in Table~\ref{tab:baselines} require explicit accounting of win, trade-off, and reason:
+\begin{itemize}
+  \setlength{\itemsep}{2pt}
+  \setlength{\parskip}{0pt}
+  \item \textbf{Duration factor ($\alpha_i$):} \textit{Win:} Expected delay ($\delta_i$) and uncertainty ($\sigma_i$) average over $K=200$ DAG propagation runs and carry strong structural signal (by contrast, $R^2 = 0.91$--$0.92$ in \textcite{mirjalili2025rbm} is reported on synthetic networks with additive Gaussian noise over log-normal resource demands, while their real-benchmark tables report RMSE only). \textit{Trade-off:} No model beats the constant baseline $\alpha = 1.0$ (MAE $0.0939$, $R^2 \le 0$). \textit{Reason:} The hybrid target protocol draws $\alpha_i$ as an independent single-draw Beta-PERT variate ($\text{mean}=1.0235$, $\text{median}=1.0003$), so its variance around $1.0$ is irreducible aleatoric noise.
+  \item \textbf{GAT MAE vs.\ HGT tail-risk ranking:} \textit{Win:} Proposed HGT achieves the highest within-project risk ranking ($\rho = 0.6636$ fold mean; $+0.0689$ over GAT) and conservative tail error (Pinball p90 $= 6.62\text{ h}$). \textit{Trade-off:} Homogeneous GAT attains a lower symmetric Delay MAE ($8.48\text{ h}$ vs.\ $8.88\text{ h}$, Wilcoxon $p = 0.025$). \textit{Reason:} GAT optimizes symmetric SmoothL1 error, whereas HGT applies an asymmetric underestimation penalty ($\text{weight}=2.0$) to avoid under-buffering critical bottlenecks fed into CP-SAT.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Controlled Ablation Study under Locked 10-Fold Balanced LOPO CV (60 Epochs/Fold, Mean $\pm$ SD).}
+\label{tab:ablation}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Variant} & \textbf{Duration Acc@10\%} & \textbf{Delay MAE (h)} & \textbf{Median AE (h)} & \textbf{Delay Acc@5h (\%)} & \textbf{Spearman $\rho$} \\
+\midrule
+HGT (Scratch, w/o DAG) & 73.20 $\pm$ 6.27 & 9.36 $\pm$ 7.25 & 2.19 $\pm$ 0.88 & 75.92 $\pm$ 6.42 & 0.5747 $\pm$ 0.1662 \\
+HGT (Scratch, w/ DAG) & 73.11 $\pm$ 6.60 & 8.83 $\pm$ 7.45 & 1.75 $\pm$ 0.62 & 77.23 $\pm$ 5.11 & 0.6599 $\pm$ 0.1568 \\
+HGT (SSL Pretrain, w/o DAG) & 73.39 $\pm$ 6.63 & 9.22 $\pm$ 7.30 & 1.76 $\pm$ 0.76 & 74.52 $\pm$ 5.11 & 0.6241 $\pm$ 0.0895 \\
+HGT (18 Features, w/o Scale Context) & 73.22 $\pm$ 6.89 & 9.07 $\pm$ 6.97 & \textbf{1.49 $\pm$ 0.61} & 75.53 $\pm$ 6.64 & 0.6767 $\pm$ 0.0960 \\
+\midrule
+Task-Only Graph (Homogeneous DAG) & 72.88 $\pm$ 6.84 & 9.43 $\pm$ 7.07 & 2.05 $\pm$ 0.95 & 75.82 $\pm$ 8.52 & 0.5574 $\pm$ 0.1117 \\
+Task + Resource Graph (Bipartite) & 73.08 $\pm$ 6.66 & 9.21 $\pm$ 7.28 & 2.04 $\pm$ 0.71 & 74.53 $\pm$ 5.47 & 0.6195 $\pm$ 0.1442 \\
+\textbf{Full Tripartite HGT (Proposed Arch., sym. loss)} & \textbf{73.88 $\pm$ 7.02} & \textbf{8.69 $\pm$ 7.05} & 1.59 $\pm$ 0.65 & \textbf{77.52 $\pm$ 4.85} & \textbf{0.6982 $\pm$ 0.0690} \\
+Deployed HGT + GraphMAE (LP-FT, asym. tail loss)$^{\dagger}$ & 73.22 $\pm$ 6.48 & 9.16 $\pm$ 7.30 & 1.72 $\pm$ 0.66 & 75.52 $\pm$ 4.23 & 0.6757 $\pm$ 0.0942 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:ablation} isolates each architectural component under an identical 60-epoch symmetric SmoothL1 protocol: (i) upgrading from \textit{Task-Only} ($\rho = 0.5574$, MAE $9.43\text{ h}$) to \textit{Bipartite} ($\rho = 0.6195$, $9.21\text{ h}$) and the \textit{Full Tripartite HGT} ($\rho = 0.6982 \pm 0.0690$, $8.69\text{ h}$, Acc@5h $77.52\%$, Dur Acc@10\% $73.88\%$) wins all four headline metrics, raising rank correlation by $+0.1408$ and lowering Delay MAE by $0.74\text{ h}$; (ii) adding the DAG residual lifts $\rho$ by $+0.0852$ ($0.5747 \to 0.6599$), while GraphMAE halves cross-fold Spearman standard deviation ($0.1662 \to 0.0895$ without DAG; $0.1568 \to 0.0942$ with DAG); and (iii) adding the 3 scale-context features (18 $\to$ 21) cuts Delay MAE from $9.07\text{ h}$ to $8.69\text{ h}$. Note that the bottom row ($^{\dagger}$) reports the deployed main-pipeline model trained with LP-FT and an asymmetric underestimation penalty ($\text{weight}=2.0$): it intentionally trades $0.47\text{ h}$ of symmetric MAE relative to the symmetric-loss tripartite model in exchange for conservative tail-risk protection ($\text{Pinball p90} = 6.62\text{ h}$) and lower cross-fold variance.
+
+\subsection{RC-MC-CPM, \texorpdfstring{$\text{CVaR}_{80}$}{CVaR80}, Dynamic Scheduling, and Large-Scale LNS}
+Figure~\ref{fig:opt} summarizes the quantitative gains across all four optimization extensions. Table~\ref{tab:rcmc} shows that on the resource-dense L project (\texttt{C2025-10}, $n=114$), unconstrained MC-CPM underestimates P80 ($259.0\text{ h}$ vs.\ CP-SAT baseline $896.0\text{ h}$), whereas RC-MC-CPM lifts P80 to $446.7\text{ h}$ ($+72.5\%$, $\text{CVaR}_{80} = 449.7\text{ h}$). Activating $\text{CVaR}_{80}$ inside CP-SAT compresses makespan below baseline across all four buckets: S ($168 \to 152\text{ h}$), M ($3112 \to 3019\text{ h}$), L ($896 \to 799\text{ h}$), and XL ($7577 \to 7052\text{ h}$).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{fig2_optimization_results.pdf}
+\caption{Optimization benchmarks across project scales: (a) RC-MC-CPM P80 alignment and $\text{CVaR}_{80}$ makespan compression relative to CP-SAT baseline; (b--c) closed-loop 3-disruption dynamic scheduling final tardiness and cumulative schedule deviation (log scale); (d) solve-time speedup of AI-Guided LNS + CP-SAT on a 684-task multi-project shared-resource pool.}
+\label{fig:opt}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{RC-MC-CPM vs.\ Unconstrained MC-CPM and $\text{CVaR}_{80}$ Optimization (S/M/L/XL).}
+\label{tab:rcmc}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Size} & \textbf{Project} & \textbf{CP-SAT Base (h)} & \textbf{MC P80 (h)} & \textbf{RC-MC P80 (h)} & \textbf{RC-CVaR$_{80}$ (h)} & \textbf{CVaR$_{80}$-Opt Mk (h)} \\
+\midrule
+S & C2018-06 ($n=16$) & 168.0 & 189.3 & 189.3 & 191.2 & 152 \\
+M & C2011-07 ($n=49$) & 3112.0 & 3254.5 & 3267.1 & 3285.1 & 3019 \\
+L & C2025-10 ($n=114$) & 896.0 & 259.0 & 446.7 & 449.7 & 799 \\
+XL & C2012-14 ($n=49$) & 7577.0 & 8578.8 & 8578.8 & 8632.7 & 7052 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:rh} evaluates single-epoch rescheduling at $t_{\text{now}} = 0.35 \times \text{makespan}_{\text{base}}$, where Warm-Start Rolling-Horizon slashes schedule deviation by $99.76\%$--$99.99\%$ and accelerates solve time by $4.83\times$ on M and $1.95\times$ on XL. Table~\ref{tab:dyn3ev} evaluates closed-loop \textbf{Event-Driven Rolling-Horizon (ED-RH)} across three sequential disruptions ($25\%, 50\%, 70\%$ progress): ED-RH simultaneously lowers final tardiness by $19.6\%$--$80.0\%$ and cumulative deviation by $21.4\%$--$46.1\%$ relative to Right-Shift Repair, while cutting cumulative deviation by $98.4\%$--$99.9\%$ relative to Cold-Start ($3.49\times$ faster on XL).
+
+\begin{table}[htbp]
+\centering
+\caption{Single-Epoch Rolling-Horizon Warm-Start CP-SAT vs.\ Cold-Start Re-solve ($t_{\text{now}} = 35\%$).}
+\label{tab:rh}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+\textbf{Size} & \textbf{Project} & \textbf{Cold Mk (h)} & \textbf{Warm Mk (h)} & \textbf{Cold Dev (h)} & \textbf{Warm Dev (h)} & \textbf{Cold Time (s)} & \textbf{Warm Time (s)} \\
+\midrule
+S & C2018-06 & 158 & 168 & 4,090 & \textbf{10} & 0.043 & 0.048 \\
+M & C2011-07 & 3,062 & 3,106 & 127,403 & \textbf{12} & 6.050 & \textbf{1.253} \\
+L & C2025-10 & 766 & 872 & 222,246 & \textbf{133} & 6.093 & 6.088 \\
+XL & C2012-14 & 5,675 & 7,577 & 683,395 & \textbf{187} & 0.307 & \textbf{0.157} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Closed-Loop Event-Driven Dynamic Scheduling over 3 Sequential Disruptions (25\%, 50\%, 70\%).}
+\label{tab:dyn3ev}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Size} & \textbf{Project (Base)} & \textbf{RS Mk (h)} & \textbf{RS Tard (h)} & \textbf{ED-RH Mk (h)} & \textbf{ED-RH Tard (h)} & \textbf{RS Dev (h)} & \textbf{Cold Dev (h)} & \textbf{ED-RH Dev (h)} \\
+\midrule
+S & C2018-06 (168h) & 200 & 32.0 & \textbf{180} & \textbf{12.0} & 224 & 7,676 & \textbf{124} \\
+M & C2011-07 (3,112h) & 3,127 & 15.0 & \textbf{3,115} & \textbf{3.0} & 345 & 155,465 & \textbf{186} \\
+L & C2025-10 (896h) & 951 & 55.0 & \textbf{917} & \textbf{21.0} & 3,486 & 237,844 & \textbf{2,739} \\
+XL & C2012-14 (7,577h) & 7,934 & 357.0 & \textbf{7,864} & \textbf{287.0} & 8,545 & 738,382 & \textbf{6,301} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Finally, on a 684-task, 747-edge multi-project shared-resource pool (Table~\ref{tab:lns}), interval-jump AI-Guided LNS + CP-SAT completes 5 destroy--repair iterations in $1.34\text{ s}$ ($44.2\times$ faster than Monolithic CP-SAT at $58.99\text{ s}$ and $24.7\times$ faster than hour-stepping Serial SGS at $32.99\text{ s}$). This reflects the third explicit win/trade-off/reason design point: \textit{Win:} $44.2\times$ runtime speedup at virtually identical total cost (1,587.51M vs.\ 1,587.51M; exact values in Table~\ref{tab:lns}). \textit{Trade-off:} $+6.8\%$ makespan gap ($8{,}938\text{ h}$ vs.\ $8{,}368\text{ h}$). \textit{Reason:} Freezing $80\%$ of tasks per subproblem caps the search neighborhood at 5 iterations so the solver returns a feasible pool schedule within $1.4\text{ s}$ rather than stalling on exact global optimization.
+
+\begin{table}[htbp]
+\centering
+\caption{Large-Scale Multi-Project Shared-Resource Benchmark (684 Tasks, 747 Edges).}
+\label{tab:lns}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Solver} & \textbf{Makespan (h)} & \textbf{Total Cost} & \textbf{Iterations} & \textbf{Time (s)} \\
+\midrule
+Serial SGS (MSLK) & 8,393.0 & 1,587,508,913.46 & -- & 32.99 \\
+Monolithic CP-SAT & 8,368.0 & 1,587,508,911.00 & -- & 58.99 \\
+LNS + CP-SAT (Random 20\%) & 8,938.0 & 1,587,508,913.46 & 5 & \textbf{1.33} \\
+\textbf{LNS + CP-SAT (AI-Guided 20\%)} & 8,938.0 & 1,587,508,913.46 & 5 & \textbf{1.34} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\textbf{End-to-End Case Study (\texttt{C2025-10}, L, $n=114$).} Tracing one resource-dense project across the pipeline illustrates how each stage feeds the next. Its deterministic CP-SAT baseline finishes in $896.0\text{ h}$. Unconstrained MC-CPM drops the P80 estimate to $259.0\text{ h}$ because it ignores simultaneous capacity limits. Enforcing those limits via RC-MC-CPM lifts P80 to $446.7\text{ h}$ ($+72.5\%$, $\text{CVaR}_{80} = 449.7\text{ h}$). Feeding 20 stratified scenarios into $\text{CVaR}_{80}$-Opt compresses the robust baseline makespan to $799\text{ h}$ ($-10.8\%$ vs.\ baseline). Mid-execution at $t_{\text{now}}=314\text{ h}$, Cold-Start re-solving yields $766\text{ h}$ in $6.093\text{ s}$ but displaces tasks by $222{,}246\text{ h}$, whereas Warm-Start Rolling-Horizon holds deviation to $133\text{ h}$ ($-99.9\%$, $872\text{ h}$ makespan, $6.088\text{ s}$). Across three sequential disruptions ($25\%, 50\%, 70\%$), Right-Shift Repair finishes at $951\text{ h}$ ($55.0\text{ h}$ tardiness, $3{,}486\text{ h}$ deviation), whereas ED-RH finishes at $917\text{ h}$, cutting tardiness to $21.0\text{ h}$ ($-61.8\%$) and cumulative deviation to $2{,}739\text{ h}$ ($-21.4\%$, and $-98.8\%$ versus Cold-Start's $237{,}844\text{ h}$).
+
+\textbf{Limitations.} Three limitations frame the scope of these findings: (i) because empirical OR\&S DSLIB files record a single realized execution per project, predictive risk targets ($\delta_i, \sigma_i, \alpha_i$) are derived from deterministic Monte Carlo CPM simulations rather than multi-realization field delay logs; (ii) on the 684-task shared-resource pool, the 5-iteration AI-guided LNS trades a $6.8\%$ makespan gap ($8{,}938\text{ h}$ vs.\ $8{,}368\text{ h}$) for its $44.2\times$ runtime speedup; and (iii) the multi-project LNS solver assumes a static project portfolio rather than online project arrivals.
+
+% ==============================================================================
+% 5. CONCLUSION
+% ==============================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+This paper presented \textbf{HGT--RC-MC--CP-SAT}, an end-to-end uncertainty-aware learning and dynamic optimization framework uniting four components: a zero-leakage 10-fold balanced LOPO CV predictive benchmark and controlled ablation study, resource-constrained Monte Carlo simulation (RC-MC-CPM) with Rockafellar--Uryasev $\text{CVaR}_{80}$ tail-risk control, closed-loop Event-Driven Rolling-Horizon Warm-Start CP-SAT rescheduling, and AI-guided LNS + CP-SAT for $>500$-task multi-project resource pools. Future work will validate the predictive models directly against real-world field tracking logs (72 tracked DSLIB projects), explore differentiable soft critical-path consistency losses \parencite{mirjalili2025rbm}, and extend multi-project LNS to dynamic online project arrivals.
+
+\section*{ACKNOWLEDGEMENT}
+The author thanks the Faculty of Information Technology, Can Tho University of Technology, for academic guidance and support.
+
+\section*{ETHICAL STATEMENT}
+This study uses publicly available anonymized project scheduling datasets (OR\&S DSLIB) and involves no human participants, human material, or personal data.
+
+\section*{DECLARATION OF AI USE}
+In accordance with the Dalat University Journal of Science Policy on the Use of Artificial Intelligence in Research and Publication, the author affirms that AI-assisted tools---specifically Google Gemini (Gemini 4 Hydrogen via Google Antigravity)---were used strictly as auxiliary aids for English language polishing, grammar checking, Vietnamese--English translation, and LaTeX formatting under direct human supervision. No AI tool was used to generate, fabricate, or alter experimental datasets, model training runs, statistical tests, or benchmark results. All scientific designs, code implementations, and interpretations were verified by the author, who assumes full responsibility for the integrity and originality of the manuscript.
+
+\printbibliography[title={REFERENCES}]
+
+\end{document}

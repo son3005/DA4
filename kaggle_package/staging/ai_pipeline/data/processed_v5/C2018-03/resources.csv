@@ -1,0 +1,9 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2018-03_R1,Labour,Renewable,10 persons,0.0,15.54,10.0
+C2018-03_R2,Scissor lift,Renewable,1 lift,0.0,0.0,1.0
+C2018-03_R3,Telehandler,Renewable,1 telehandler,0.0,0.0,1.0
+C2018-03_R4,Pole machine,Renewable,1 polemachine,0.0,0.0,1.0
+C2018-03_R5,X-crane,Renewable,1 X-crane,0.0,0.0,1.0
+C2018-03_R6,Assembly crane,Renewable,1 assembly crane,0.0,0.0,1.0
+C2018-03_R7,Concrete pump and mixer,Renewable,1 pump and mixer,0.0,0.0,1.0
+C2018-03_R8,Other labour,Renewable,8 Persons,0.0,0.0,8.0

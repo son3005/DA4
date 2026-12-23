@@ -1,0 +1,21 @@
+task_id,resource_name,quantity,resource_id
+C2015-25_1.1.1,HR,1.0,C2015-25_R4
+C2015-25_1.1.1,Project Manager,1.0,C2015-25_R2
+C2015-25_1.1.2,HR,1.0,C2015-25_R4
+C2015-25_1.1.2,Project Manager,1.0,C2015-25_R2
+C2015-25_1.2.1,Project Manager,1.0,C2015-25_R2
+C2015-25_1.2.2,Project Manager,1.0,C2015-25_R2
+C2015-25_1.3.1,Animator,1.0,C2015-25_R3
+C2015-25_1.3.2,Animator,1.0,C2015-25_R3
+C2015-25_1.3.3,Animator,1.0,C2015-25_R3
+C2015-25_1.4.1,Animator,1.0,C2015-25_R3
+C2015-25_1.4.2,Animator,1.0,C2015-25_R3
+C2015-25_1.4.3,Animator,1.0,C2015-25_R3
+C2015-25_1.6.1,Project Manager,1.0,C2015-25_R2
+C2015-25_1.6.2,Project Manager,1.0,C2015-25_R2
+C2015-25_1.7.1,Animator,1.0,C2015-25_R3
+C2015-25_1.7.2,Animator,1.0,C2015-25_R3
+C2015-25_1.7.3,Animator,1.0,C2015-25_R3
+C2015-25_1.8.1,Animator,1.0,C2015-25_R3
+C2015-25_1.8.2,Animator,1.0,C2015-25_R3
+C2015-25_1.8.3,Animator,1.0,C2015-25_R3

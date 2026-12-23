@@ -1,0 +1,99 @@
+{
+  "Static PERT": {
+    "paradigm": "Classical Statistical Estimator",
+    "graph_structure": "None (Implicit CPM topological sort)",
+    "entity_types": [
+      "Task"
+    ],
+    "relational_edges": "None",
+    "representation": "Parametric formula (a + 4m + b)/6; deterministic zero delay"
+  },
+  "Random Forest": {
+    "paradigm": "Tabular Machine Learning",
+    "graph_structure": "None (Flat tabular 21-dim features)",
+    "entity_types": [
+      "Task"
+    ],
+    "relational_edges": "None",
+    "representation": "Ensemble of 100 decision trees on task feature vectors"
+  },
+  "HistGradientBoosting": {
+    "paradigm": "Tabular Gradient Boosting",
+    "graph_structure": "None (Flat tabular 21-dim features)",
+    "entity_types": [
+      "Task"
+    ],
+    "relational_edges": "None",
+    "representation": "Histogram-based Gradient Boosted Trees (sklearn, strong tabular baseline)"
+  },
+  "Task MLP": {
+    "paradigm": "Tabular Deep Learning",
+    "graph_structure": "None (Flat tabular 18-dim features)",
+    "entity_types": [
+      "Task"
+    ],
+    "relational_edges": "None",
+    "representation": "3-layer Feedforward Neural Network with GELU & LayerNorm"
+  },
+  "Homogeneous GCN": {
+    "paradigm": "Homogeneous Graph Deep Learning",
+    "graph_structure": "Monopartite DAG (AON network)",
+    "entity_types": [
+      "Task"
+    ],
+    "relational_edges": [
+      "precedes"
+    ],
+    "representation": "Spectral Graph Convolution (Kipf & Welling) over task topology"
+  },
+  "Homogeneous GAT": {
+    "paradigm": "Homogeneous Attention Graph Deep Learning",
+    "graph_structure": "Monopartite DAG (AON network)",
+    "entity_types": [
+      "Task"
+    ],
+    "relational_edges": [
+      "precedes"
+    ],
+    "representation": "4-head Graph Attention Network (Velickovic et al.) over task topology"
+  },
+  "Homogeneous GraphSAGE": {
+    "paradigm": "Homogeneous Inductive Graph Deep Learning",
+    "graph_structure": "Monopartite DAG (AON network)",
+    "entity_types": [
+      "Task"
+    ],
+    "relational_edges": [
+      "precedes"
+    ],
+    "representation": "Inductive neighborhood aggregation (Hamilton et al.) over task topology"
+  },
+  "Relational GCN (R-GCN)": {
+    "paradigm": "Relational Graph Deep Learning",
+    "graph_structure": "Heterogeneous Multi-relational Graph",
+    "entity_types": [
+      "Task",
+      "Resource",
+      "Shift"
+    ],
+    "relational_edges": [
+      "precedes",
+      "requires",
+      "required_by",
+      "available_during",
+      "applies_to"
+    ],
+    "representation": "Relation-specific parameter transformations (Schlichtkrull et al.)"
+  },
+  "HGT (From Scratch)": {
+    "paradigm": "Heterogeneous Attention Deep Learning (No SSL)",
+    "graph_structure": "Tripartite Heterogeneous Graph",
+    "entity_types": [
+      "Task",
+      "Resource",
+      "Shift"
+    ],
+    "relational_edges": "All 5 meta-relations with type-dependent Multi-Head Attention",
+    "representation": "Heterogeneous Graph Transformer randomly initialized without GraphMAE"
+  }
+}

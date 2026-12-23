@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Ablation Study: Factorial $2 \times 2$ decomposition (SSL pre-training $\times$ DAG residual) and heterogeneous entity hierarchy under locked 5-fold cross-validation (Mean $\pm$ SD).}
+\label{tab:ablation}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Variant} & \textbf{SSL} & \textbf{DAG} & \textbf{Duration} & \textbf{Duration} & \textbf{Delay MAE} & \textbf{Delay Acc@5h} \\
+ & \textbf{Pretrain} & \textbf{Resid.} & \textbf{Acc@10\% (\%)} & \textbf{MAE} & \textbf{(h)} & \textbf{(\%)} \\
+\midrule
+\multicolumn{7}{l}{\textit{\textbf{Part A: Factorial $2 \times 2$ Decomposition}}} \\
+HGT (Scratch, w/o DAG) & \xmark & \xmark & 73.20 $\pm$ 6.27 & 0.0962 $\pm$ 0.0544 & 9.36 $\pm$ 7.25 & 75.92 $\pm$ 6.42 \\
+HGT (Scratch, w/ DAG) & \xmark & \cmark & 73.11 $\pm$ 6.60 & 0.0952 $\pm$ 0.0538 & 8.83 $\pm$ 7.45 & 77.23 $\pm$ 5.11 \\
+HGT (SSL Pretrain, w/o DAG) & \cmark & \xmark & 73.39 $\pm$ 6.63 & 0.0955 $\pm$ 0.0544 & 9.22 $\pm$ 7.30 & 74.52 $\pm$ 5.11 \\
+\textbf{Proposed HGT (SSL Pretrain, w/ DAG)} & \cmark & \cmark & 73.22 $\pm$ 6.48 & 0.0952 $\pm$ 0.0544 & 9.16 $\pm$ 7.30 & 75.52 $\pm$ 4.23 \\
+\midrule
+\multicolumn{7}{l}{\textit{\textbf{Part B: Heterogeneous Entity Hierarchy Ablation}}} \\
+Task-Only Graph (Homogeneous DAG) & \multicolumn{2}{c}{Task only} & 72.88 $\pm$ 6.84 & 0.0959 $\pm$ 0.0543 & 9.43 $\pm$ 7.07 & 75.82 $\pm$ 8.52 \\
+Task + Resource Graph (Bipartite) & \multicolumn{2}{c}{Task + Res} & 73.08 $\pm$ 6.66 & 0.0955 $\pm$ 0.0543 & 9.21 $\pm$ 7.28 & 74.53 $\pm$ 5.47 \\
+Task + Resource + Shift (Full Tripartite) & \multicolumn{2}{c}{Task+Res+Shift} & 73.88 $\pm$ 7.02 & 0.0944 $\pm$ 0.0543 & 8.69 $\pm$ 7.05 & 77.52 $\pm$ 4.85 \\
+\bottomrule
+\end{tabular}
+\end{table*}

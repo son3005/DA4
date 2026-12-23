@@ -59,8 +59,9 @@ def compute_ai_critical_path(
     for pred, succ, attr in dependencies:
         p_id, s_id = str(pred), str(succ)
         if p_id in G and s_id in G:
-            lag = float((attr or {}).get('lag_hours', 0.0))
-            G.add_edge(p_id, s_id, lag=lag)
+            lag = float((attr or {}).get('lag_hours', (attr or {}).get('lag', 0.0)) or 0.0)
+            dep_type = str((attr or {}).get('type', (attr or {}).get('dependency_type', 'FS')) or 'FS').upper()
+            G.add_edge(p_id, s_id, lag=lag, dep_type=dep_type)
 
     try:
         topo_order = list(nx.topological_sort(G))
@@ -69,33 +70,59 @@ def compute_ai_critical_path(
         topo_order = [str(t.get('id', t.get('task_id', ''))) for t in tasks]
 
     # =========================================================================
-    # BƯỚC 2: FORWARD PASS (TÍNH ES, EF)
+    # BƯỚC 2: FORWARD PASS (TÍNH ES, EF) HỖ TRỢ ĐỦ FS / SS / FF / SF
     # =========================================================================
 
     es = {node: 0.0 for node in G.nodes()}
     ef = {node: G.nodes[node]['duration'] for node in G.nodes()}
 
     for node in topo_order:
-        start_time = es[node]
-        ef[node] = start_time + G.nodes[node]['duration']
+        dur_u = G.nodes[node]['duration']
+        ef[node] = es[node] + dur_u
         for succ in G.successors(node):
-            lag = G.edges[node, succ].get('lag', 0.0)
-            es[succ] = max(es[succ], ef[node] + lag)
+            edge_data = G.edges[node, succ]
+            lag = edge_data.get('lag', 0.0)
+            dep_type = edge_data.get('dep_type', 'FS')
+            dur_v = G.nodes[succ]['duration']
+            if dep_type == 'SS':
+                es[succ] = max(es[succ], es[node] + lag)
+            elif dep_type == 'FF':
+                es[succ] = max(es[succ], ef[node] + lag - dur_v)
+            elif dep_type == 'SF':
+                es[succ] = max(es[succ], es[node] + lag - dur_v)
+            else:  # FS
+                es[succ] = max(es[succ], ef[node] + lag)
+            ef[succ] = es[succ] + dur_v
 
     max_makespan = max(ef.values()) if ef else 0.0
 
     # =========================================================================
-    # BƯỚC 3: BACKWARD PASS (TÍNH LS, LF)
+    # BƯỚC 3: BACKWARD PASS (TÍNH LS, LF) HỖ TRỢ ĐỦ FS / SS / FF / SF
     # =========================================================================
 
     lf = {node: max_makespan for node in G.nodes()}
     ls = {node: max_makespan - G.nodes[node]['duration'] for node in G.nodes()}
 
     for node in reversed(topo_order):
+        dur_v = G.nodes[node]['duration']
+        ls[node] = lf[node] - dur_v
         for pred in G.predecessors(node):
-            lag = G.edges[pred, node].get('lag', 0.0)
-            lf[pred] = min(lf[pred], ls[node] - lag)
-            ls[pred] = lf[pred] - G.nodes[pred]['duration']
+            edge_data = G.edges[pred, node]
+            lag = edge_data.get('lag', 0.0)
+            dep_type = edge_data.get('dep_type', 'FS')
+            dur_u = G.nodes[pred]['duration']
+            if dep_type == 'SS':
+                ls[pred] = min(ls[pred], ls[node] - lag)
+                lf[pred] = ls[pred] + dur_u
+            elif dep_type == 'FF':
+                lf[pred] = min(lf[pred], lf[node] - lag)
+                ls[pred] = lf[pred] - dur_u
+            elif dep_type == 'SF':
+                ls[pred] = min(ls[pred], lf[node] - lag)
+                lf[pred] = ls[pred] + dur_u
+            else:  # FS
+                lf[pred] = min(lf[pred], ls[node] - lag)
+                ls[pred] = lf[pred] - dur_u
 
     # =========================================================================
     # BƯỚC 4: TÍNH ĐỘ TRỄ CHO PHÉP (SLACK) VÀ TRÍCH XUẤT ĐƯỜNG GĂNG

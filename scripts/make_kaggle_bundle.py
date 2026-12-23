@@ -92,7 +92,7 @@ root = None
 
 if zip_path:
     print("ZIP:", zip_path)
-    for sub in ("ai_pipeline", "analysis"):
+    for sub in ("ai_pipeline", "analysis", "scripts"):
         old = os.path.join(WORK, sub)
         if os.path.isdir(old):
             shutil.rmtree(old)
@@ -103,11 +103,14 @@ else:
     extracted = find_extracted_root()
     if extracted:
         print("Khong co zip, dung thu muc da giai nen:", extracted)
-        for sub in ("ai_pipeline", "analysis"):
+        for sub in ("ai_pipeline", "analysis", "scripts"):
+            src_sub = os.path.join(extracted, sub)
+            if not os.path.isdir(src_sub):
+                continue
             dst = os.path.join(WORK, sub)
             if os.path.isdir(dst):
                 shutil.rmtree(dst)
-            shutil.copytree(os.path.join(extracted, sub), dst)
+            shutil.copytree(src_sub, dst)
         root = WORK
     else:
         for d in glob.glob("/kaggle/input/*"):
@@ -225,6 +228,31 @@ if os.path.exists(png):
     display(Image(filename=png, width=900))
 """)
 
+    md("""## Đối chứng Baselines (GCN, GAT, GraphSAGE, R-GCN, MLP, RF, HGT-Scratch) — 10-Fold LOPO CV
+""")
+
+    code("""cmd_base = (
+    f"PYTHONPATH={WORK} python -m ai_pipeline.models.baselines.predictive_baselines "
+    f"--data_dir {DATA} --output_dir {OUT_DIR}/baselines --n_splits {FOLDS}"
+)
+print(cmd_base)
+!cd /kaggle/working && $cmd_base
+""")
+
+    md("""## Thí nghiệm cắt bỏ (Controlled Ablation Study) — 10-Fold LOPO CV
+""")
+
+    code("""cmd_abl = (
+    f"PYTHONPATH={WORK} python scripts/run_controlled_ablation.py "
+    f"--data_dir {DATA} --output_dir {OUT_DIR}/ablation "
+    f"--pretrained_path {OUT_DIR}/checkpoints "
+    f"--hidden_dim {HIDDEN_DIM} --num_heads {NUM_HEADS} --num_layers {NUM_LAYERS} "
+    f"--n_splits {FOLDS} --graph_batch_size 8 --ablation_epochs 60"
+)
+print(cmd_abl)
+!cd /kaggle/working && $cmd_abl
+""")
+
     code("""RUN_ZIP = f"{WORK}/glpo_run_v5"
 shutil.make_archive(RUN_ZIP, "zip", OUT_DIR)
 size = os.path.getsize(RUN_ZIP + ".zip") / (1024 * 1024)
@@ -255,7 +283,7 @@ print("Tải về từ tab Output của Kaggle.")
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--slug", default="glpo-v5-87-projects",
+    ap.add_argument("--slug", default="glpo-v5-87proj",
                     help="Slug dataset trên Kaggle (title → slug)")
     ap.add_argument("--zip-name", default=ZIP_NAME)
     args = ap.parse_args()

@@ -1,0 +1,263 @@
+\documentclass[12pt,twoside]{article}
+%\documentclass[fleqn, 12pt,twoside]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{color}
+\usepackage{parskip}
+\usepackage{setspace}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage{titlesec}
+
+%%%%%%%%%% Start TeXmacs macros
+\usepackage{parskip}
+\usepackage{setspace}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{mathtools}
+\usepackage[thinc]{esdiff}
+\usepackage{titlesec}
+
+
+\usepackage[
+  paperwidth=19cm,
+  paperheight=27cm,
+  left=2cm,      
+  right=2cm,      
+  top=1.5cm,     
+  bottom=1.5cm,   
+ includehead,
+ includefoot]{geometry}
+ 
+ \usepackage{hyperref}
+\hypersetup{
+    colorlinks,
+    citecolor=black,
+    filecolor=black,
+    linkcolor=black,
+    urlcolor=black
+}
+
+
+%\renewcommand{\baselinestretch}{1.4} 
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{remark}{Remark}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem*{definition*}{Definition}
+\newtheorem*{ack}{Acknowledgements}
+
+\numberwithin{equation}{section}
+
+\theoremstyle{plain}%default
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{ass}[thm]{Assertion}
+\newtheorem{conj}{Conjecture}
+\newtheorem{theorem*}{Theorem}[]
+
+\theoremstyle{definition}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{conv}[thm]{Convention}
+\newtheorem{notation}{Notation}
+\newtheorem{example}[thm]{Example}
+\newtheorem{prob}{Problem}
+\newtheorem{ques}{Question}
+
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\newcommand{\cm}{{\it Proof}. }
+\newcommand{\cmx}{\hfill $\Box$}
+\newtheorem{Prop}{Proposition}
+\newtheorem{Th}{Theorem}
+\newtheorem{Lemma}{Lemma}
+\newtheorem{Corol}{Corollary}
+%\newtheorem{remark}{Remark}
+
+
+\newcommand{\ds}{\displaystyle}
+\newcommand{\R}{{\mathbb R}}
+\newcommand{\C}{{\mathbb C}}
+\newcommand{\Z}{{\mathbb Z}}
+\newcommand{\N}{{\mathbb N}}
+\newcommand{\Q}{{\mathbb Q}}
+\newcommand{\G}{{\mathbb G}}
+\newcommand{\rank}{{\rm rank\,}}
+\newcommand{\de}{{\partial\,}}
+\newcommand{\Bi}{{\rm Bi\,}}
+\newcommand{\bd}{\textrm{bd\,}}
+
+\newcommand{\vol}{{\rm Vol\,}}
+\newcommand{\interior}{{\rm int\,}}
+\newcommand{\card}{{\rm card\,}}
+\newcommand{\diam}{{\rm diam}}
+\newcommand{\ord}{{\rm ord}}
+\newcommand{\1}{{1\!\!1}}
+\newcommand{\cone}{{\rm cone\,}}
+%\renewcommand{\baselinestretch}{1.1}
+\renewcommand{\headrulewidth}{0pt}
+
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[CO]{ \scriptsize DALAT UNIVERSITY JOURNAL OF SCIENCE \quad Volume --, Issue --, 202- \quad Article ID}
+\fancyhead[CE]{ \scriptsize DALAT UNIVERSITY JOURNAL OF SCIENCE [NATURAL SCIENCES AND TECHNOLOGY]}
+\fancyfoot[CE,CO]{\scriptsize\thepage}
+
+\usepackage[backend=biber,style=apa,sorting=nyt]{biblatex}
+
+
+\titleformat{\section}
+{\normalfont\bfseries\uppercase}
+{\thesection.}{2em}{}
+\titleformat{\subsection}
+{\normalfont\bfseries}
+{\thesubsection.}{1.3em}{}
+
+%\begin{titlepage}
+\thispagestyle{fancy} 
+\setcounter{page}{1}
+
+\setlength{\parindent}{1.2cm}
+\setlength{\parskip}{0.001em}
+
+\begin{document}
+\headsep=15pt
+
+\begin{center}
+
+%Tittle of the paper, in bold
+\textbf{{\fontsize{14pt}{12pt}\selectfont THE TITLE OF THE ARTICLE}}
+       
+
+       \vspace{0.5cm}
+       {\footnotesize\textbf{
+       Article history
+       }\\
+       \begin{spacing}{1}
+       {Received: }\\
+      {Received in revised form: $\mid$ Accepted: }\\{
+      Available online: \\
+       
+      \end{spacing}
+       }
+       \vspace{0.01cm}
+\end{center}       
+       {\footnotesize
+       \begingroup
+        \setlength{\tabcolsep}{10pt}
+        \renewcommand{\arraystretch}{1.3}
+       \begin{center}
+       \begin{tabular}{p{13cm}}
+       \vspace{0.01mm}
+       \hline
+       \vspace{0.4cm}
+       \textbf{\normalsize Abstract}\\
+       \vspace{0.05cm}
+       \textit{An abstract is a brief, comprehensive summary of the contents of the article, including its purpose (mandatory), design/method/approach (mandatory), findings (mandatory), research limitations/implications (if applicable), practical implications (if applicable), social implications (if applicable), and originality/value (mandatory) of the study. The abstract should not be more than 300 words. 
+       }
+       \\
+       
+       \vspace{0.1cm}
+       \textbf{Keywords}: Type 3 to 6 keywords separated by semicolons and arranged in alphabetical order.      \\
+        \vspace{0.01cm}
+       \hline
+       \end{tabular}
+       \end{center}
+       \endgroup}
+       
+       
+
+
+
+       
+
+\vfill
+        \noindent 
+\hspace*{0.65cm}
+\begin{minipage}{\dimexpr\textwidth-1.1cm\relax} 
+        {\footnotesize
+        \begingroup
+        \setlength{\tabcolsep}{10pt}
+        \renewcommand{\arraystretch}{1.1}
+        \begin{tabular}{p{6cm}}
+          \vspace{0.01mm}
+          \hline \\
+         \vspace{0.01cm}
+        DOI: \href{https://doi.org/10.37569/DalatUniversity.aa.aa.aa(202a)}{https://doi.org/10.37569/DalatUniversity.aa.aa.aa(202a)} 
+      \end{tabular}
+    \\
+    \begin{tabular}{p{10cm}}
+          \vspace{0.0005cm}
+         Article type: (peer-reviewed) Full-length research article/review article \\
+        \vspace{0.0005cm}
+         Copyright \copyright 202- The author(s)\\
+        \vspace{0.0005cm}
+         Licensing: This article is published under a \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0} license.
+    \end{tabular}
+         
+      \endgroup
+      }    
+    \end{minipage}      
+ 
+ \begin{newpage}
+     
+ \end{newpage}  
+ \section{Introduction}	
+ \hspace{1.2cm}In this section, the authors should discuss the aims of this study. 
+ \subsection{Subheading}
+
+ \vspace{0.05cm}
+ 
+ \section{LITERATURE REVIEW}
+ 
+ \section{DATA AND METHODS}
+ \hspace{1.2cm}In this section, the authors should describe the materials, methods, survey questionnaires, etc., used in the study.\\
+
+ For research involving human participants, human material, or human data, the “Data and Methods” section should clearly detail the ethical considerations and approvals obtained for your research. See our \href{https://tckh.dlu.edu.vn/uploads/2021/03/Ethics_Approval_and_Informed_Consent.pdf}{\textcolor{blue}{Policy on Ethics Approval and Informed Consent for Research Involving Human Participants, Human Material, or Human Data}} for further information.\\
+ 
+Authors who use AI tools in writing a manuscript must be transparent in disclosing such use in their manuscript. This disclosure should detail which AI tools and specific model were used (e.g., ChatGPT 4.0, Google Gemini 2.5 Flash) and for what purpose (e.g., “AI was used to generate an initial draft of the Introduction section,” or “AI was used for grammar and spelling checks,” or “AI-powered software was used for statistical analysis, as described below”). This disclosure should typically be included in the “Data and Methods” section. In addition, a dedicated “Declaration of AI Use” must be added at the end of the manuscript. See our \href{https://tckh.dlu.edu.vn/uploads/2021/03/Policy_on_the_use_AI_in_research.pdf}{\textcolor{blue}{Policy on the Use of Artificial Intelligence (AI) in Research and Publication}} for further information.
+
+\section{RESULTS AND DISCUSSION}
+ \hspace{1.2cm}In the results section, the authors should present what they found, measured, calculated, discovered, observed, among others. In the discussion section, the authors should provide a logical and scientific analysis of the findings of the study. The discussion can be a separate section.
+\enlargethispage{\baselineskip} 
+ 
+\section{CONCLUSION}
+ \hspace{1.2cm}The authors should summarize the main findings of the study.
+
+\section*{ACKNOWLEDGEMENT}
+   \hspace{1.2cm} Any financial or nonfinancial support for the study should be acknowledged.
+   
+\section*{ETHICAL STATEMENT}
+\hspace{1.2cm}The authors confirm that this research study adheres to all applicable ethical standards and guidelines for studies involving human participants, material, or data. This study was approved by the [Name of REC (e.g., Dalat University Research Ethics Committee)] on [Date of Approval (e.g., June 15, 2025)] under approval number [Approval Number (e.g., REC-2025-0123)].\\
+
+The research was conducted following the ethical principles outlined in the latest version of the World Medical Association’s Declaration of Helsinki. Informed consent was obtained from all participants (or their legal representatives, especially for vulnerable populations). All procedures involving human data and materials were conducted with strict adherence to [mention any specific international, national, or institutional guidelines on privacy and confidentiality followed], ensuring the autonomy, confidentiality, and anonymity of all human subjects throughout the study.\\
+
+See our \href{https://tckh.dlu.edu.vn/uploads/2021/03/Ethics_Approval_and_Informed_Consent.pdf}{\textcolor{blue}{Policy on Ethics Approval and Informed Consent for Research Involving Human Participants, Human Material, or Human Data}} for further information.
+
+\section*{DECLARATION OF AI USE}
+The authors affirm that AI and AI-assisted technologies were used in the preparation of this manuscript. Specifically, [Name of AI tool(s) and version, (e.g., ChatGPT 4.0, Google Gemini 2.5 Flash)] was/were used for [describe the specific general purpose, (e.g., language refinement, grammar and spelling checks, initial text generation for non-methodological sections such as the introduction, discussion framework, or summary of existing literature)].\\
+
+The authors have carefully reviewed and edited all AI-generated content, ensuring its accuracy, originality, and adherence to ethical guidelines. The authors take full responsibility for the content of the manuscript and affirm that the use of AI tools has not compromised the scientific integrity, originality, or ethical conduct of the research. AI tools were not used to generate, fabricate, or falsify research data or results. The use of AI did not introduce confidential or proprietary information into public AI models.\\
+
+See our \href{https://tckh.dlu.edu.vn/uploads/2021/03/Policy_on_the_use_AI_in_research.pdf}{\textcolor{blue}{Policy on the Use of Artificial Intelligence (AI) in Research and Publication}} for further information.
+
+
+\section*{REFERENCES}
+    \hspace{1.2cm}The authors must ensure that all sources are appropriately cited and listed in the reference section. The authors are required to follow the American Psychological Association (APA) 7th edition format for all citations and references. Additionally, authors must provide the complete DOI and URL for all references wherever available.
+   
+\section*{APPENDIX (IF ANY)}
+\subsection*{Appendix A} (If more than one appendix is given, they should be distinguished by letter.)
+
+\end{document}

@@ -61,6 +61,15 @@ def sample_beta_pert(a: float, m: float, b: float) -> float:
 from ai_pipeline.models.utils.calendar_engine import WorkingCalendarEngine, calculate_task_total_hours
 
 
+def compute_cvar(samples: np.ndarray, alpha: float = 0.80) -> float:
+    """Compute Conditional Value-at-Risk (CVaR_alpha) = E[X | X >= VaR_alpha]."""
+    if len(samples) == 0:
+        return 0.0
+    var_val = float(np.percentile(samples, alpha * 100.0))
+    tail = samples[samples >= var_val]
+    return float(np.mean(tail)) if len(tail) > 0 else var_val
+
+
 class MonteCarloCPMEngine:
     """
     Bộ mô phỏng Monte Carlo kết hợp CPM (Critical Path Method) cho dự án.
@@ -147,6 +156,38 @@ class MonteCarloCPMEngine:
 
         self.topo_order = list(nx.topological_sort(order_graph))
 
+    def _sample_task_durations(
+        self,
+        ai_preds: Optional[Dict[str, Dict[str, float]]] = None,
+    ) -> Dict[str, float]:
+        """Sample Beta-PERT task durations using AI predictions (shared by CPM and RC-MC-CPM)."""
+        sampled_durations: Dict[str, float] = {}
+        for t_id in self.graph.nodes():
+            node_data = self.graph.nodes[t_id]
+            base_dur = self.calendar_engine.calculate_task_total_hours(node_data)
+
+            if ai_preds and t_id in ai_preds:
+                pred = ai_preds[t_id]
+                factor = pred.get('duration_factor', 1.0)
+                delay = pred.get('expected_delay', 0.0)
+                sigma = pred.get('uncertainty_sigma', 0.1)
+            else:
+                factor, delay, sigma = 1.0, 0.0, 0.1 * base_dur
+
+            m = base_dur * factor + delay
+            if self.sigma_is_hours:
+                sigma_h = max(0.0, float(sigma))
+                a = max(0.5, m - 2.0 * sigma_h)
+                b = m + 3.0 * sigma_h
+            else:
+                a = max(0.5, m * (1.0 - 2.0 * sigma))
+                b = m * (1.0 + 3.0 * sigma)
+
+            if b <= a:
+                b = a + max(1e-3, 0.1 * a)
+            sampled_durations[t_id] = sample_beta_pert(a, m, b)
+        return sampled_durations
+
     def run_simulation(
         self,
         num_iterations: int = 10000,
@@ -180,38 +221,7 @@ class MonteCarloCPMEngine:
         # =========================================================================
         for i in range(num_iterations):
             # 1. Lấy mẫu thời lượng cho từng task
-            sampled_durations = {}
-            for t_id in task_ids:
-                node_data = self.graph.nodes[t_id]
-                base_dur = self.calendar_engine.calculate_task_total_hours(node_data)
-                
-                # Áp dụng dự báo AI nếu có
-                if ai_preds and t_id in ai_preds:
-                    pred = ai_preds[t_id]
-                    factor = pred.get('duration_factor', 1.0)
-                    delay = pred.get('expected_delay', 0.0)
-                    sigma = pred.get('uncertainty_sigma', 0.1)
-                else:
-                    # Không có dự báo AI: giả định độ bất định 10% thời lượng.
-                    factor, delay, sigma = 1.0, 0.0, 0.1 * base_dur
-
-                m = base_dur * factor + delay
-
-                # SỬA LỖI A-7: dựng ba điểm Beta-PERT ĐÚNG ĐƠN VỊ.
-                if self.sigma_is_hours:
-                    # sigma là độ lệch chuẩn của độ trễ, tính bằng GIỜ.
-                    sigma_h = max(0.0, float(sigma))
-                    a = max(0.5, m - 2.0 * sigma_h)
-                    b = m + 3.0 * sigma_h
-                else:
-                    # Hành vi CŨ: sigma là tỷ lệ không thứ nguyên của m.
-                    a = max(0.5, m * (1.0 - 2.0 * sigma))
-                    b = m * (1.0 + 3.0 * sigma)
-
-                # Bảo đảm a <= m <= b để Beta-PERT hợp lệ.
-                if b <= a:
-                    b = a + max(1e-3, 0.1 * a)
-                sampled_durations[t_id] = sample_beta_pert(a, m, b)
+            sampled_durations = self._sample_task_durations(ai_preds)
                 
             # 2. Tính Forward Pass (Early Start/Finish)
             # =========================================================================
@@ -288,6 +298,148 @@ class MonteCarloCPMEngine:
             'p50': float(np.percentile(makespan_samples, 50)),
             'p80': float(np.percentile(makespan_samples, 80)),
             'p95': float(np.percentile(makespan_samples, 95)),
+            'cvar_80': compute_cvar(makespan_samples, 0.80),
+            'cvar_90': compute_cvar(makespan_samples, 0.90),
             'criticality_index': criticality_index,
             'samples': makespan_samples
+        }
+
+    def run_resource_constrained_simulation(
+        self,
+        num_iterations: int = 500,
+        ai_preds: Optional[Dict[str, Dict[str, float]]] = None,
+        resource_capacities: Optional[Dict[str, float]] = None,
+        task_resource_requirements: Optional[Dict[Tuple[str, str], float]] = None,
+        seed: Optional[int] = 42,
+        n_representative_scenarios: int = 20,
+    ) -> Dict[str, Any]:
+        """
+        Resource-Constrained Monte Carlo CPM (RC-MC-CPM) using Serial SGS per scenario.
+        Aligns Monte Carlo risk quantiles with CP-SAT's resource-constrained makespan scale
+        and computes CVaR_80 plus stratified representative scenarios for robust optimization.
+        """
+        if seed is not None:
+            np.random.seed(seed)
+
+        num_iterations = max(50, int(num_iterations))
+        res_caps = {str(r): float(c) for r, c in (resource_capacities or {}).items() if float(c) > 0}
+        reqs = task_resource_requirements or {}
+
+        # Pre-index task resource demands
+        task_reqs: Dict[str, List[Tuple[str, float]]] = {t_id: [] for t_id in self.topo_order}
+        for (tid, rid), qty in reqs.items():
+            t_s, r_s = str(tid), str(rid)
+            q_val = float(qty)
+            if t_s in task_reqs and r_s in res_caps and q_val > 0:
+                task_reqs[t_s].append((r_s, min(q_val, res_caps[r_s])))
+
+        makespan_samples = np.zeros(num_iterations, dtype=float)
+        critical_counts = {t_id: 0 for t_id in self.topo_order}
+        scenario_records: List[Tuple[float, Dict[str, float]]] = []
+
+        for i in range(num_iterations):
+            sampled_durations = self._sample_task_durations(ai_preds)
+            start_t: Dict[str, float] = {}
+            end_t: Dict[str, float] = {}
+            # Active intervals per resource: list of (start, end, qty)
+            res_intervals: Dict[str, List[Tuple[float, float, float]]] = {r: [] for r in res_caps}
+            candidate_times: List[float] = [0.0]
+
+            for t_id in self.topo_order:
+                dur = sampled_durations[t_id]
+                # 1. Earliest precedence start
+                es_prec = 0.0
+                for p in self.graph.predecessors(t_id):
+                    if p not in end_t:
+                        continue
+                    ed = self.graph.get_edge_data(p, t_id) or {}
+                    lag = float(ed.get('lag_hours', 0.0))
+                    dep = str(ed.get('dependency_type', 'FS')).upper()
+                    if dep == 'SS':
+                        v = start_t[p] + lag
+                    elif dep == 'FF':
+                        v = end_t[p] + lag - dur
+                    elif dep == 'SF':
+                        v = start_t[p] + lag - dur
+                    else:
+                        v = end_t[p] + lag
+                    if v > es_prec:
+                        es_prec = v
+
+                t_req = task_reqs.get(t_id, [])
+                if not t_req or dur <= 1e-9:
+                    chosen_start = es_prec
+                else:
+                    # Check candidate start times >= es_prec in sorted order
+                    cands = sorted({t for t in candidate_times if t >= es_prec - 1e-9})
+                    if not cands or cands[0] > es_prec + 1e-9:
+                        cands.insert(0, es_prec)
+                    chosen_start = es_prec
+                    for t0 in cands:
+                        t1 = t0 + dur
+                        feasible = True
+                        for r_id, q in t_req:
+                            cap = res_caps[r_id]
+                            # Check usage at every interval start overlapping [t0, t1)
+                            check_pts = [t0]
+                            for iv_s, iv_e, _ in res_intervals[r_id]:
+                                if t0 < iv_s < t1:
+                                    check_pts.append(iv_s)
+                            for pt in check_pts:
+                                used = sum(
+                                    iv_q for iv_s, iv_e, iv_q in res_intervals[r_id]
+                                    if iv_s <= pt + 1e-9 and iv_e > pt + 1e-9
+                                )
+                                if used + q > cap + 1e-7:
+                                    feasible = False
+                                    break
+                            if not feasible:
+                                break
+                        if feasible:
+                            chosen_start = t0
+                            break
+
+                chosen_end = chosen_start + dur
+                start_t[t_id] = chosen_start
+                end_t[t_id] = chosen_end
+                candidate_times.append(chosen_end)
+                for r_id, q in t_req:
+                    res_intervals[r_id].append((chosen_start, chosen_end, q))
+
+            mk = max(end_t.values()) if end_t else 0.0
+            makespan_samples[i] = mk
+            scenario_records.append((mk, sampled_durations))
+
+            # Approximate resource-constrained criticality: tasks finishing on makespan or zero-slack chain
+            for t_id in self.topo_order:
+                if end_t[t_id] >= mk - 1e-3:
+                    critical_counts[t_id] += 1
+                else:
+                    succs = [s for s in self.graph.successors(t_id) if s in start_t]
+                    if succs and min(start_t[s] - end_t[t_id] for s in succs) <= 1e-3:
+                        critical_counts[t_id] += 1
+
+        # Select stratified representative scenarios (covering full distribution + CVaR_80 tail)
+        scenario_records.sort(key=lambda x: x[0])
+        k = min(max(1, n_representative_scenarios), len(scenario_records))
+        idxs = np.linspace(0, len(scenario_records) - 1, k, dtype=int)
+        rep_scenarios = [scenario_records[j][1] for j in idxs]
+
+        criticality_index = {
+            t_id: round(cnt / num_iterations * 100.0, 2)
+            for t_id, cnt in critical_counts.items()
+        }
+
+        return {
+            'num_iterations': num_iterations,
+            'makespan_mean': float(np.mean(makespan_samples)),
+            'makespan_std': float(np.std(makespan_samples)),
+            'p50': float(np.percentile(makespan_samples, 50)),
+            'p80': float(np.percentile(makespan_samples, 80)),
+            'p95': float(np.percentile(makespan_samples, 95)),
+            'cvar_80': compute_cvar(makespan_samples, 0.80),
+            'cvar_90': compute_cvar(makespan_samples, 0.90),
+            'criticality_index': criticality_index,
+            'samples': makespan_samples,
+            'representative_scenarios': rep_scenarios,
         }

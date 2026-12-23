@@ -1,0 +1,6 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2011-07_R1,Project Coordinator,Renewable,1 #persons,0.0,31.28,1.0
+C2011-07_R2,Headnurses,Renewable,65 #persons,0.0,31.28,65.0
+C2011-07_R3,ICT committee,Renewable,5 #persons,0.0,27.62,5.0
+C2011-07_R4,Board of directors,Renewable,7 #persons,0.0,62.1,7.0
+C2011-07_R5,Stretcher-bearer/logisticians,Renewable,24 #persons,0.0,22.31,24.0

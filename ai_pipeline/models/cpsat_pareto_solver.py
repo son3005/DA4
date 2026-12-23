@@ -61,7 +61,9 @@ class CPSATParetoSolver:
         weekly_schedule: Optional[Dict[Any, float]] = None,
         holidays_list: Optional[list] = None,
         ai_attention_scores: Optional[Dict[str, Dict[str, float]]] = None,
-        config: Optional[SolverConfig] = None
+        config: Optional[SolverConfig] = None,
+        mc_scenario_durations: Optional[List[Dict[str, float]]] = None,
+        cvar_alpha: float = 0.80,
     ):
         self.config = config or SolverConfig()
         self.tasks = tasks
@@ -74,6 +76,8 @@ class CPSATParetoSolver:
         self.task_labor_rates = task_labor_rates or {}
         self.ai_attention_scores = ai_attention_scores or {}
         self.mc_samples = mc_samples
+        self.mc_scenario_durations = mc_scenario_durations or []
+        self.cvar_alpha = float(cvar_alpha)
         self.mc_iterations = max(100, int(mc_iterations if mc_iterations is not None else self.config.mc_simulations))
         self.target_deadline = target_deadline
         # R4.1: Tham số kinh tế hàm mục tiêu (USD / Cent):
@@ -234,7 +238,10 @@ class CPSATParetoSolver:
             return []
 
         all_task_ids = [str(t.get('id', t.get('task_id', ''))) for t in self.tasks]
-        candidate_tasks = self.critical_tasks if self.critical_tasks else all_task_ids
+        if n_tasks <= 200 or not self.critical_tasks:
+            candidate_tasks = all_task_ids
+        else:
+            candidate_tasks = self.critical_tasks
         ranked_crit_tasks = sorted(
             candidate_tasks,
             key=lambda tid: (
@@ -362,34 +369,6 @@ class CPSATParetoSolver:
             crashed = sum(1 for t in res['tasks_schedule'].values() if t.get('crashing_strategy') != 'Normal')
             print(f"  [DEBUG] Sol {i+1}: makespan={res['makespan_hours']}h, cost={res['total_cost']}, crashed_tasks={crashed}")
 
-        min_makespan = min(r['makespan_hours'] for r in pareto_front)
-        max_makespan = max(r['makespan_hours'] for r in pareto_front)
-        makespan_range = max(1.0, max_makespan - min_makespan)
-
-        contingency_deadline = max_makespan * 1.05
-        if self.mc_samples is not None and len(self.mc_samples) > 0:
-            samples_arr = np.array(self.mc_samples)
-        else:
-            samples_arr = None
-
-        for idx, res in enumerate(pareto_front, start=1):
-            res['option_name'] = f"Option {idx}"
-            mk = res['makespan_hours']
-            
-            if samples_arr is not None and len(samples_arr) > 0:
-                compression = max_makespan - mk
-                simulated_crashed = samples_arr - compression
-                # Risk = xác suất vượt DEADLINE của dự án (không phải 1.05*max)
-                _risk_deadline = float(getattr(self, 'default_deadline_hours', 0.0) or 0.0)
-                if _risk_deadline <= 0:
-                    _risk_deadline = contingency_deadline
-                mc_delay_prob = round(float(np.mean(simulated_crashed > _risk_deadline)) * 100.0, 1)
-            else:
-                rel_ratio = (mk - min_makespan) / makespan_range
-                mc_delay_prob = round(rel_ratio * 100.0, 1)
-
-            res['risk_pct'] = mc_delay_prob
-
         # Chọn bộ ĐA DẠNG: khử trùng theo makespan rồi lấy đều trên toàn dải
         # (không chỉ giữ non-dominated, vì cost có thể tăng nhẹ ở cuối làm baseline
         #  "dominant" và xoá mất các phương án trung gian).
@@ -401,8 +380,31 @@ class CPSATParetoSolver:
             idx = np.linspace(0, len(diverse) - 1, num=pareto_count).round().astype(int)
             diverse = [diverse[i] for i in idx]
         pareto_front = diverse[:pareto_count]
+
+        min_makespan = min(r['makespan_hours'] for r in pareto_front)
+        max_makespan = max(r['makespan_hours'] for r in pareto_front)
+        makespan_range = max(1.0, max_makespan - min_makespan)
+
+        contingency_deadline = max_makespan * 1.05
+        if self.mc_samples is not None and len(self.mc_samples) > 0:
+            samples_arr = np.array(self.mc_samples)
+        else:
+            samples_arr = None
+
         for i, opt in enumerate(pareto_front, start=1):
             opt['option_name'] = f"Option {i}"
+            mk = opt['makespan_hours']
+            if samples_arr is not None and len(samples_arr) > 0:
+                compression = max_makespan - mk
+                simulated_crashed = samples_arr - compression
+                _risk_deadline = float(getattr(self, 'default_deadline_hours', 0.0) or 0.0)
+                if _risk_deadline <= 0:
+                    _risk_deadline = contingency_deadline
+                mc_delay_prob = round(float(np.mean(simulated_crashed > _risk_deadline)) * 100.0, 1)
+            else:
+                rel_ratio = (mk - min_makespan) / makespan_range
+                mc_delay_prob = round(rel_ratio * 100.0, 1)
+            opt['risk_pct'] = mc_delay_prob
         return pareto_front
 
     def _run_ai_guided_scenario(self, cfg: Dict[str, Any], time_limit_sec: float = 5.0) -> Optional[Dict[str, Any]]:
@@ -648,13 +650,67 @@ class CPSATParetoSolver:
                 model.Add(makespan >= int(round(cfg['target_min_makespan'])))
 
         # Dựng biến mục tiêu J:
-        # J = total_cost + P*tardiness - B*earliness + risk + overhead*makespan
-        ub_J = max_cost_ub + P_ch * horizon + max_risk_cents_ub
+        # J = total_cost + P*tardiness - B*earliness + risk + cvar_80_term
+        cvar_weight = float(cfg.get('cvar_weight', 0.0) or 0.0)
+        cvar_term = model.NewIntVar(0, horizon * max(1, P_ch) * 2, "cvar_80_cost")
+        if cvar_weight > 0.0 and self.mc_scenario_durations:
+            # Rockafellar-Uryasev CVaR_alpha linear formulation over RC-MC-CPM scenarios
+            S = len(self.mc_scenario_durations)
+            tail_denom = max(1, int(round((1.0 - self.cvar_alpha) * S)))
+            eta_var = model.NewIntVar(0, horizon * 2, "cvar_eta")
+            z_vars = []
+            # Focus on bottleneck tasks (top CI or all tasks if small)
+            crit_set = set(self.critical_tasks) if self.critical_tasks else set(task_vars.keys())
+            for s_idx, scen_durs in enumerate(self.mc_scenario_durations):
+                # Scenario excess delay weighted by task criticality CI_i when kept in normal mode (mode 0)
+                shock_terms = []
+                for t_id in crit_set:
+                    if t_id not in task_vars:
+                        continue
+                    base_d = float(task_vars[t_id]['modes'][0]['dur'])
+                    mc_d = float(scen_durs.get(t_id, base_d))
+                    delta_d = max(0, int(round((mc_d - base_d) * max(0.1, float(self.criticality_index.get(t_id, 50.0)) / 100.0))))
+                    if delta_d > 0:
+                        shock_terms.append(task_vars[t_id]['presence_vars'][0] * delta_d)
+                scen_mk = model.NewIntVar(0, horizon * 2, f"scen_mk_{s_idx}")
+                if shock_terms:
+                    model.Add(scen_mk == makespan + sum(shock_terms))
+                else:
+                    model.Add(scen_mk == makespan)
+                z_s = model.NewIntVar(0, horizon * 2, f"cvar_z_{s_idx}")
+                model.Add(z_s >= scen_mk - eta_var)
+                z_vars.append(z_s)
+            # cvar_excess = max(0, (eta + sum(z_s)/tail_denom) - D_h_int)
+            cvar_mk_var = model.NewIntVar(0, horizon * 2, "cvar_mk_var")
+            model.Add(cvar_mk_var * tail_denom >= eta_var * tail_denom + sum(z_vars))
+            cvar_tard = model.NewIntVar(0, horizon * 2, "cvar_tard")
+            model.AddMaxEquality(cvar_tard, [cvar_mk_var - D_h_int, model.NewConstant(0)])
+            p_cvar = int(round(cvar_weight * max(1, P_ch)))
+            model.Add(cvar_term == cvar_tard * p_cvar)
+        else:
+            model.Add(cvar_term == 0)
+
+        ub_J = max_cost_ub + P_ch * horizon + max_risk_cents_ub + horizon * max(1, P_ch) * 2
         lb_J = -horizon * max(1, B_ch)
         J_var = model.NewIntVar(lb_J, ub_J, "objective_J_cents")
         model.Add(J_var == total_cost + P_ch * tardiness_h - B_ch * earliness_h
-                  + total_risk_cents)
+                  + total_risk_cents + cvar_term)
         model.Minimize(J_var)
+
+        # Warm-start hints if provided
+        warm_sched = cfg.get('warm_start_schedule')
+        if warm_sched:
+            for t_id, t_var in task_vars.items():
+                if t_id in warm_sched:
+                    ws = warm_sched[t_id]
+                    if 'start' in ws:
+                        model.AddHint(t_var['start'], int(round(ws['start'])))
+                    if 'end' in ws:
+                        model.AddHint(t_var['end'], int(round(ws['end'])))
+                    if 'mode' in ws:
+                        m_idx = int(ws['mode'])
+                        for idx_b, b_var in enumerate(t_var['presence_vars']):
+                            model.AddHint(b_var, 1 if idx_b == m_idx else 0)
 
         # =========================================================================
         # BƯỚC 5: GỌI BỘ GIẢI VÀ TRÍCH XUẤT KẾT QUẢ
@@ -695,8 +751,8 @@ class CPSATParetoSolver:
                 dependencies=self.dependencies,
                 critical_tasks=self.critical_tasks,
                 target_deadline=self.target_deadline,
-                penalty_per_day=P_val,
-                bonus_per_day=B_val,
+                penalty_per_day=self.penalty_per_day,
+                bonus_per_day=self.bonus_per_day,
                 objective_var=J_var,
                 cost_unit=self.cost_unit
             )

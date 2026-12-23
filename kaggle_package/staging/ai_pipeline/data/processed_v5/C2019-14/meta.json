@@ -1,0 +1,19 @@
+{
+  "project_id": "C2019-14",
+  "n_tasks": 24,
+  "n_resources": 1,
+  "n_logic": 31,
+  "n_task_resources": 22,
+  "total_cost": 2450.0,
+  "s_p": 369.99999999999994,
+  "median_duration": 24.0,
+  "bucket": "S",
+  "hours_per_day": 8.0,
+  "removed_self_loops": 0,
+  "removed_duplicate_edges": 0,
+  "removed_orphan_edges": 0,
+  "removed_cycle_edges": 0,
+  "unmapped_task_resources": 0,
+  "orphan_task_resources": 0,
+  "tasks_missing_label": 0
+}

@@ -67,24 +67,28 @@ const GanttChartVisualizer: React.FC<GanttChartVisualizerProps> = ({ ganttData, 
       <div className="overflow-x-auto relative w-full border border-ink/10 rounded-field bg-canvas/40 p-4">
         <div className="min-w-[800px] relative" style={getGanttHeightStyle(ganttData.length)}>
           {/* Time scale */}
-          <div className="absolute top-0 left-0 right-0 h-6 border-b border-ink/10 flex text-[10px] text-ink/40 mono">
-            {[...Array(11)].map((_, i) => (
-              <div key={i} className="flex-1 border-l border-ink/10 pl-1">
-                {Math.round((maxEndHour / 10) * i)}h
-              </div>
-            ))}
+          <div className="absolute top-0 left-0 right-0 h-6 border-b border-ink/10 flex items-center text-[10px] text-ink/40 mono">
+            <div className="w-36 shrink-0 pr-2 font-sans font-semibold text-ink/50">Công việc</div>
+            <div className="flex-1 flex h-full">
+              {[...Array(11)].map((_, i) => (
+                <div key={i} className="flex-1 border-l border-ink/10 pl-1 flex items-center">
+                  {Math.round((maxEndHour / 10) * i)}h
+                </div>
+              ))}
+            </div>
           </div>
           {/* Render Bars */}
           <div className="mt-8">
             {ganttData.map((task: GanttItem) => {
-              const leftPercent = maxEndHour ? (task.start / maxEndHour) * 100 : 0;
-              const widthPercent = maxEndHour ? (task.duration / maxEndHour) * 100 : 0;
+              const leftPercent = maxEndHour ? Math.min(100, Math.max(0, (task.start / maxEndHour) * 100)) : 0;
+              const rawWidth = maxEndHour ? (task.duration / maxEndHour) * 100 : 0;
+              const widthPercent = Math.min(100 - leftPercent, Math.max(0, rawWidth));
               return (
                 <div key={task.id} className={`relative h-8 mb-2 flex items-center group ${STRATEGY_STYLE[strategyOf(task)]?.row || ''}`}>
                   <div className={`w-36 shrink-0 text-xs truncate pr-2 font-medium ${STRATEGY_STYLE[strategyOf(task)]?.label || 'text-ink/80'}`} title={task.name}>
                     {strategyOf(task) !== 'Normal' && <span className="mr-0.5">⚡</span>}{task.name}
                   </div>
-                  <div className="flex-1 relative h-full bg-ink/5 rounded-field">
+                  <div className="flex-1 relative h-full bg-ink/5 rounded-field overflow-hidden">
                     <div
                       className={`absolute top-1 bottom-1 rounded-field shadow-sm flex items-center justify-center text-[10px] font-bold overflow-hidden cursor-pointer transition-all hover:brightness-105 ${STRATEGY_STYLE[strategyOf(task)]?.bar || 'bg-teal text-white'}`}
                       style={getBarPositionStyle(leftPercent, widthPercent)}

@@ -1,0 +1,384 @@
+\documentclass[12pt,twoside]{article}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{color}
+\usepackage{parskip}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+
+\usepackage[
+  paperwidth=19cm,
+  paperheight=27cm,
+  left=2cm,
+  right=2cm,
+  top=1.5cm,
+  bottom=1.5cm,
+  includehead,
+  includefoot]{geometry}
+
+\usepackage{xurl}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks,
+    citecolor=black,
+    filecolor=black,
+    linkcolor=black,
+    urlcolor=black
+}
+
+\numberwithin{equation}{section}
+\renewcommand{\headrulewidth}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[CO]{\scriptsize TẠP CHÍ KHOA HỌC ĐẠI HỌC ĐÀ LẠT \quad Tập --, Số --, 202- \quad Mã bài báo}
+\fancyhead[CE]{\scriptsize TẠP CHÍ KHOA HỌC ĐẠI HỌC ĐÀ LẠT [KHOA HỌC TỰ NHIÊN VÀ CÔNG NGHỆ]}
+\fancyfoot[CE,CO]{\scriptsize\thepage}
+
+\usepackage[backend=biber,style=apa,sorting=nyt]{biblatex}
+\addbibresource{../baocao_v5/tailieu.bib}
+
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+
+\titleformat{\section}
+{\normalfont\bfseries\uppercase}
+{\thesection.}{2em}{}
+\titleformat{\subsection}
+{\normalfont\bfseries}
+{\thesubsection.}{1.3em}{}
+
+\setlength{\parindent}{1.2cm}
+\setlength{\parskip}{0.001em}
+
+\begin{document}
+\headsep=15pt
+\thispagestyle{fancy}
+\setcounter{page}{1}
+
+\begin{center}
+  \textbf{{\fontsize{14pt}{16pt}\selectfont DỰ BÁO RỦI RO TIẾN ĐỘ DỰ ÁN NHẬN THỨC BẤT ĐỊNH VÀ TỐI ƯU HÓA VỮNG CHẮC ĐỘNG BẰNG MẠNG TRANSFORMER ĐỒ THỊ DỊ THỂ TỰ GIÁM SÁT VÀ CP-SAT LAI}}
+
+  \vspace{0.5cm}
+  {\footnotesize\textbf{Lịch sử bài báo}\\
+  \begin{spacing}{1}
+    {Nhận ngày: --}\\
+    {Chỉnh sửa ngày: -- $\mid$ Chấp nhận đăng ngày: --}\\
+    {Đăng trực tuyến ngày: --}\\
+  \end{spacing}}
+  \vspace{0.01cm}
+\end{center}
+
+{\footnotesize
+\begingroup
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{1.3}
+\begin{center}
+\begin{tabular}{p{13.5cm}}
+\hline
+\vspace{0.3cm}
+\textbf{\normalsize Tóm tắt}\\
+\vspace{0.05cm}
+\textit{Lịch trình dự án thực tế phải cân bằng thời gian hoàn thành, chi phí và rủi ro gián đoạn trong giới hạn tài nguyên và ca làm việc. Tuy nhiên, thực tế vẫn phụ thuộc vào lịch tĩnh, mô phỏng Monte Carlo bỏ qua tài nguyên và sửa lịch thủ công khi trễ hạn. Giải từng phần riêng lẻ đều thiếu sót: mô hình đồ thị thông thường giảm độ chính xác trên dự án khác quy mô, mô phỏng không ràng buộc sai lệch dưới tải tài nguyên cao, còn giải lại từ đầu làm xáo trộn công việc đang chạy và chậm khi vượt 500 công việc. Nghiên cứu đề xuất khung thống nhất HGT--RC-MC--CP-SAT: mô hình HGT tiền huấn luyện GraphMAE trên đồ thị ba tầng (Công việc--Tài nguyên--Ca làm việc) dự báo rủi ro trễ; RC-MC-CPM sinh 20 kịch bản phân tầng cho tối ưu $\text{CVaR}_{80}$ trong CP-SAT; ED-RH khóa việc đã xong và khởi tạo ấm qua các sự cố; còn LNS + CP-SAT dẫn đường AI phá--sửa 20\% nút thắt trên danh mục lớn. Kiểm định 10-Fold LOPO CV trên 87 dự án OR\&S DSLIB (4.612 công việc), HGT đạt MAE trễ gộp $8{,}77\text{ h}$ (trung vị $1{,}82\text{ h}$), Pinball p90 là $6{,}62\text{ h}$, Spearman $\rho = 0{,}6636$ (gộp $0{,}7009$; XL $0{,}7592$), vượt 7/8 baseline (Wilcoxon $p < 0{,}05$). Đồ thị ba tầng tăng $\rho$ từ $0{,}5574$ lên $0{,}6982$ và giảm MAE trễ xuống $8{,}69\text{ h}$. Qua ba cú sốc liên tiếp, ED-RH giảm trễ cuối $19{,}6\%$--$80{,}0\%$ và độ lệch lịch $21{,}4\%$--$46{,}1\%$ so với Right-Shift ($98{,}4\%$--$99{,}9\%$ so với Cold-Start). Trên 684 công việc, LNS + CP-SAT nhanh hơn $44{,}2\times$ so với CP-SAT nguyên khối ($1{,}34\text{ s}$ so với $58{,}99\text{ s}$).}
+\\
+\vspace{0.1cm}
+\textbf{Từ khóa}: $\text{CVaR}_{80}$; Heterogeneous Graph Transformer; Large Neighborhood Search; Lập lịch dự án ràng buộc tài nguyên; Mô phỏng Monte Carlo; Tối ưu hóa Rolling-Horizon.\\[0.01cm]
+\hline
+\end{tabular}
+\end{center}
+\endgroup}
+
+\vfill
+\noindent
+\hspace*{0.65cm}
+\begin{minipage}{\dimexpr\textwidth-1.1cm\relax}
+{\footnotesize
+\begingroup
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{p{8cm}}
+\hline \\
+\vspace{0.01cm}
+DOI: \href{https://doi.org/10.37569/DalatUniversity.aa.aa.aa(202a)}{https://doi.org/10.37569/DalatUniversity.aa.aa.aa(202a)}
+\end{tabular}
+\\
+\begin{tabular}{p{12cm}}
+\vspace{0.0005cm}
+Loại bài báo: Bài báo nghiên cứu khoa học toàn văn (có phản biện)\\
+\vspace{0.0005cm}
+Bản quyền \copyright\ 202- Tác giả\\
+\vspace{0.0005cm}
+Giấy phép: Bài báo được xuất bản theo giấy phép \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0}.
+\end{tabular}
+\endgroup}
+\end{minipage}
+
+\newpage
+
+% ==============================================================================
+% 1. GIỚI THIỆU
+% ==============================================================================
+\section{Giới thiệu}
+\label{sec:intro}
+
+Ước lượng thiếu chi phí trong các dự án công và tính bất định tiến độ vẫn xảy ra thường xuyên ở thực tế \parencite{flyvbjerg2002cost,herroelen2005uncertainty}. Các phương pháp đời đầu như CPM và Monte Carlo PERT \parencite{kelley1961cpm,vanslyke1963montecarlo} xem thời lượng công việc là cố định hoặc độc lập nhau. Cách đơn giản hóa này che khuất nguyên nhân thật làm vỡ lịch: các nhóm tranh chấp cùng một nguồn tài nguyên hữu hạn, còn một việc trễ sẽ kéo theo các việc sau. Suốt năm thập kỷ qua, hướng nghiên cứu Bài toán Lập lịch Dự án Ràng buộc Tài nguyên (RCPSP) và dạng đa chế độ thời gian--chi phí (MRCPSP) đã xây dựng được nhiều mô hình đầy đủ hơn \parencite{de1995dtctp,hartmann2010survey,artigues2025rcpsp}. Dù vậy, các bài tổng quan và nghiên cứu học máy gần đây \parencite{batselier2015database,vandenhouten2025aaai,infantes2025wheatley,mirjalili2025rbm,artigues2025rcpsp} vẫn để ngỏ bốn vấn đề thực tiễn.
+
+Thứ nhất, phần lớn bộ lập lịch dùng Mạng Nơ-ron Đồ thị (GNN) được thử nghiệm trên bộ dữ liệu tổng hợp như PSPLIB \parencite{kolisch1997psplib} hoặc đồ thị phần mềm giả lập \parencite{infantes2025wheatley,mirjalili2025rbm}, dù kiểm định trên dữ liệu thực như OR\&S DSLIB---bộ dữ liệu thực tế mở duy nhất hiện nay, đã mở rộng lên hơn 183 dự án---vẫn còn rất hạn chế \parencite{batselier2015database,artigues2025rcpsp}. Các kiến trúc GNN gần đây \parencite{infantes2025wheatley,mirjalili2025rbm} cũng bỏ qua nút lịch ca làm việc (\textit{Ca làm việc}). Ngoài ra, ít nghiên cứu kết hợp Heterogeneous Graph Transformer \parencite{hu2020hgt} và tiền huấn luyện tự giám sát GraphMAE \parencite{hou2022graphmae} với phép chia kiểm định xuyên dự án nghiêm ngặt trên cơ sở dữ liệu thực tế \parencite{batselier2015database}. Thứ hai, mô phỏng Monte Carlo CPM chuẩn \parencite{vanslyke1963montecarlo} chạy mà không xét giới hạn tài nguyên, trong khi độ trễ dự phòng và tính găng cổ điển không còn xác định rõ dưới ràng buộc tài nguyên \parencite{artigues2025rcpsp}. Ước lượng độ trễ của nó không khớp với lịch Lập trình Ràng buộc (CP) bị giới hạn công suất, và nó không trực tiếp kiểm soát rủi ro đuôi như $\text{CVaR}_{80}$ \parencite{rockafellar2000cvar}. Thứ ba, các bộ giải CP chính xác \parencite{schutt2013lcg,laborie2018cpoptimizer,lan2025pyjobshop} thường tính một lịch tĩnh duy nhất trước khi khởi công. Khi thời lượng trượt hoặc tài nguyên giảm giữa chừng, lịch này gãy ngay nếu không có tái lập lịch khởi tạo ấm \parencite{vanhoucke2012dynamic,rollinghorizon2021carrier,vandenhouten2025aaai}. Thứ tư, OR-Tools CP-SAT đạt chất lượng ngang bộ giải thương mại trên các bộ kiểm chuẩn lập lịch dự án đến 1.488 công việc \parencite{lan2025pyjobshop}, nhưng CP-SAT nguyên khối chạy chậm hẳn khi danh mục dùng chung vượt 500 công việc dưới ngân sách thời gian trực tuyến chặt. Ở quy mô đó, cần đến Tìm kiếm Lân cận Lớn (LNS) có dẫn đường \parencite{pisinger2019lns,lan2025pyjobshop}.
+
+Để giải quyết đồng bộ cả bốn khoảng trống trong một đường ống duy nhất, bài báo đề xuất \textbf{HGT--RC-MC--CP-SAT} với bốn đóng góp ánh xạ 1--1 vào bốn khoảng trống trên:
+\begin{itemize}
+  \setlength{\itemsep}{2pt}
+  \setlength{\parskip}{0pt}
+  \item \textbf{Đồ thị ba tầng + HGT tự giám sát (Khoảng trống 1):} Đồ thị \textit{Công việc--Tài nguyên--Ca làm việc} với 21 đặc trưng bối cảnh quy mô, nhánh thặng dư tiền nhiệm DAG và tiền huấn luyện GraphMAE theo fold, kiểm định 10-Fold LOPO CV không rò rỉ trước tám mô hình bảng và GNN cùng thí nghiệm cắt bỏ trên 87 dự án OR\&S DSLIB.
+  \item \textbf{RC-MC-CPM và kiểm soát đuôi $\text{CVaR}_{80}$ (Khoảng trống 2):} Bộ mô phỏng Monte Carlo CPM áp đặt giới hạn công suất tích lũy và nhúng 20 kịch bản phân tầng vào CP-SAT theo tuyến tính hóa Rockafellar--Uryasev $\text{CVaR}_{80}$.
+  \item \textbf{Tái lập lịch vòng kín ED-RH khởi tạo ấm (Khoảng trống 3):} Vòng lặp Event-Driven Rolling-Horizon CP-SAT khóa chặt việc đã xong, hấp thụ sốc thực tế ở việc đang chạy và tối thiểu hóa độ lệch lịch qua các sự cố liên tiếp.
+  \item \textbf{LNS + CP-SAT dẫn đường AI (Khoảng trống 4):} Phương pháp phá--sửa dùng điểm găng HGT và mức tranh chấp tài nguyên để mở khóa 20\% công việc nút thắt, tăng tốc các danh mục đa dự án dùng chung tài nguyên quy mô $>500$ công việc.
+\end{itemize}
+
+% ==============================================================================
+% 2. TỔNG QUAN NGHIÊN CỨU
+% ==============================================================================
+\section{Tổng quan nghiên cứu}
+\label{sec:related}
+
+\textbf{Mạng Nơ-ron Đồ thị cho lập lịch dự án trong điều kiện bất định.} Các kiến trúc đồ thị sâu nền tảng như GCN \parencite{kipf2017gcn} và Graphormer \parencite{ying2021graphormer} đã chứng minh năng lực học biểu diễn mạnh trên đồ thị đồng nhất, trong khi Heterogeneous Graph Transformer (HGT) \parencite{hu2020hgt} đưa vào cơ chế chú ý đa đầu phụ thuộc kiểu thực thể cho mạng đa quan hệ và GraphMAE \parencite{hou2022graphmae} cho thấy tái tạo đặc trưng bị che giúp ổn định học chuyển giao khi số lượng đồ thị có nhãn còn hạn chế. Trong lập lịch dự án, hai hướng nghiên cứu mới nhất đã thúc đẩy GNN dưới bất định: \textcite{mirjalili2025rbm} xây dựng khung GraphSAGE/TGN Công việc--Tài nguyên (kèm các cạnh thứ tự, phân bổ và cộng tác tài nguyên) để dự báo thời lượng và chi phí kèm bất định Gaussian heteroscedastic, xác nhận độ sâu 3 lớp, kết nối thặng dư và tiền huấn luyện chuyển giao từ dữ liệu tổng hợp sang kiểm chuẩn cải thiện đáng kể hiệu quả mẫu; và \textcite{infantes2025wheatley} đề xuất \textit{Wheatley} (8 lớp GATv2 + PPO trên đồ thị luồng AON có nút tài nguyên và nút gom ảo) cho RCPSP bất định trên PSPLIB. Như \textcite{artigues2025rcpsp} nhận định, học máy cho RCPSP vẫn đang ở giai đoạn sơ khai và chủ yếu dừng ở dự báo hoặc chọn quy tắc ưu tiên thay vì lập lịch tích hợp rủi ro. Các công trình GNN trước đây bỏ qua nút lịch ca làm việc (\textit{Ca làm việc}), phụ thuộc nhiều vào đồ thị tổng hợp hoặc dừng ở dự báo/chính sách ngoại tuyến, và hiếm khi đối chứng trực tiếp với các mô hình bảng mạnh. Ngược lại, khung của tôi sử dụng đồ thị ba tầng \textit{Công việc--Tài nguyên--Ca làm việc} tiền huấn luyện GraphMAE theo fold dưới kiểm định 10-Fold LOPO CV không rò rỉ trên 87 dự án OR\&S DSLIB \parencite{batselier2015database}, đối chứng trực tiếp với Random Forest, HistGradientBoosting, MLP, GCN, GAT, GraphSAGE và R-GCN.
+
+\textbf{Lập trình Ràng buộc, lập lịch chủ động--phản ứng và rủi ro đuôi.} Lập trình ràng buộc với sinh mệnh đề lười \parencite{schutt2013lcg}, IBM CP Optimizer \parencite{laborie2018cpoptimizer} và khung CP mã nguồn mở trên Python như PyJobShop \parencite{lan2025pyjobshop} đạt hiệu năng giải chính xác hàng đầu cho bài toán lập lịch dự án. Đáng chú ý, \textcite{lan2025pyjobshop} đã kiểm chuẩn trên hơn 9.000 bài toán (gồm 5.854 bài RCPSP, MMRCPSP và RCMPSP) và chứng minh OR-Tools CP-SAT mã nguồn mở ngang ngửa CP Optimizer thương mại về chất lượng nghiệm trong khi đạt cận dưới chặt hơn hẳn (khoảng cách tối ưu trung bình $6{,}44\%$ so với $26{,}09\%$), đồng thời khuyến nghị thiết kế toán tử phá hủy LNS chuyên biệt trên nền CP-SAT để mở rộng quy mô. Dưới bất định vận hành, các khung chủ động--phản ứng \parencite{herroelen2005uncertainty,vandevonder2006proactive,vanhoucke2012dynamic,artigues2025rcpsp} kết hợp dự phòng nền với sửa lịch phản ứng. Gần đây, \textcite{vandenhouten2025aaai} đã chứng minh qua kiểm định Wilcoxon từng cặp rằng CP phản ứng có khởi tạo ấm (với giới hạn thời gian $2\text{ s}$ cho mỗi lần tái lập lịch) vượt trội CP chủ động SAA và CP phân vị trên SRCPSP/max---trong đó phương pháp lịch thứ tự bán phần dựa trên STNU đạt chất lượng makespan tốt nhất---còn \textcite{rollinghorizon2021carrier} ứng dụng tái lập lịch rolling-horizon cho bài toán hỗ trợ tàu sân bay dưới bất định. Các nghiên cứu CP phản ứng trước đây phụ thuộc bộ giải thương mại và thiếu dự báo rủi ro GNN, phạt độ lệch lịch cũng như rủi ro đuôi $\text{CVaR}_\alpha$ \parencite{rockafellar2000cvar}. Ngược lại, khung của tôi hợp nhất dự báo HGT, RC-MC-CPM + $\text{CVaR}_{80}$, ED-RH Warm-Start CP-SAT và LNS + CP-SAT dẫn đường AI \parencite{pisinger2019lns} trong một đường ống mã nguồn mở duy nhất.
+
+% ==============================================================================
+% 3. DỮ LIỆU VÀ PHƯƠNG PHÁP
+% ==============================================================================
+\section{Dữ liệu và phương pháp}
+\label{sec:method}
+
+\subsection{Giao thức chuẩn hóa dữ liệu và mô hình hóa MRCPSP}
+\textbf{Xây dựng bộ dữ liệu.} Khởi đầu từ 231 bảng tính thực địa thô trong kho OR\&S DSLIB \parencite{batselier2015database,vanhoucke2012dynamic}, đường ống trích xuất tất định của tôi thực thi nghiêm ngặt thứ tự nạp lịch làm việc--tài nguyên--công việc, lọc bỏ các dòng tóm tắt WBS theo màu nền ô để giữ đúng các công việc lá thực thi, loại bỏ các dự án thiếu mốc khởi công nền hoặc thiếu định nghĩa tài nguyên và chi phí, thu được \textbf{87 dự án sạch} (\textbf{4.612 công việc}) phân tầng theo quy mô: Nhỏ (S: 42), Trung bình (M: 30), Lớn (L: 10) và Rất lớn (XL: 5). Do cơ sở dữ liệu thực địa chỉ ghi nhận một lần thực thi đơn lẻ cho mỗi dự án thay vì toàn bộ phân phối độ trễ cấp công việc, các nhãn rủi ro ngẫu nhiên được sinh tất định (hạt giống ngẫu nhiên 42) thông qua \textit{giao thức sinh nhãn Monte Carlo CPM lai} trên mạng DAG thực và tham số Beta-PERT của từng dự án: độ trễ kỳ vọng ($\delta_i$) và độ bất định trễ ($\sigma_i$) được tính là trung bình và độ lệch chuẩn qua $K=200$ lượt lan truyền CPM, trong khi hệ số co giãn thời lượng ($\alpha_i$) được lấy mẫu như một biến ngẫu nhiên Beta-PERT đơn lẻ. Hình~\ref{fig:arch} minh họa kiến trúc tổng thể khép kín, truyền dữ liệu xuyên suốt qua chuỗi bộ đầu vào--đầu ra tường minh:
+\begin{equation}
+\mathcal{G}_p \;\longrightarrow\; (\hat{\alpha}_i, \hat{\delta}_i, \hat{\sigma}_i) \;\longrightarrow\; \{CI_i,\; S=20\text{ kịch bản}\} \;\longrightarrow\; (S_i^*, m_i^*),
+\end{equation}
+trong đó đồ thị dự án $\mathcal{G}_p$ sinh dự báo rủi ro cấp công việc, bộ mô phỏng xuất chỉ số găng và 20 kịch bản phân tầng, còn CP-SAT trả về thời điểm bắt đầu và chế độ thực thi khả thi.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.95\textwidth]{fig1_architecture_v5_crop.jpg}
+\caption{Kiến trúc khép kín HGT--RC-MC--CP-SAT tích hợp biểu diễn đồ thị dị thể ba tầng, tiền huấn luyện GraphMAE theo fold, dự báo bất định đa nhiệm HGT, mô phỏng Monte Carlo có ràng buộc tài nguyên (RC-MC-CPM) và tối ưu hóa CP-SAT lai ($\text{CVaR}_{80}$ chủ động, Event-Driven Rolling-Horizon và LNS dẫn đường AI).}
+\label{fig:arch}
+\end{figure}
+
+\textbf{Mô hình hóa MRCPSP.} Xét dự án gồm tập công việc $\mathcal{V}$, tập quan hệ thứ tự tổng quát $\mathcal{E}$ (kết thúc--bắt đầu FS, bắt đầu--bắt đầu SS, kết thúc--kết thúc FF, bắt đầu--kết thúc SF với độ trễ $L_{ij}$) và tập tài nguyên tái tạo $\mathcal{R}$ có công suất $C_r$. Mỗi công việc $i \in \mathcal{V}$ chọn thời điểm bắt đầu $S_i \in \mathbb{Z}_{\ge 0}$, kết thúc $E_i$ và một chế độ thực thi $m \in \mathcal{M}_i$ ($b_{i,m} \in \{0,1\}$, $\sum_{m \in \mathcal{M}_i} b_{i,m} = 1$) trong năm phương án: \textit{Bình thường}, \textit{Chuyển ca miễn phí}, \textit{Tăng cường tài nguyên} ($\eta = 0{,}7$), \textit{Tăng ca} và \textit{Kết hợp}. Nền CP-SAT tối thiểu hóa tổng chi phí kinh tế, phạt trễ hạn/thưởng sớm hạn so với hạn chót $D$ và rủi ro đường găng:
+\begin{equation}
+\begin{split}
+\min \; J &= \sum_{i \in \mathcal{V}} \sum_{m \in \mathcal{M}_i} c_{i,m} b_{i,m} + P \cdot \max(0, M - D) \\
+&\quad - B \cdot \max(0, D - M) + \sum_{i \in \mathcal{V}} \sum_{m \in \mathcal{M}_i} \kappa P \cdot CI_i d_{i,m} b_{i,m},
+\end{split}
+\end{equation}
+thỏa mãn $E_i = S_i + \sum_m d_{i,m} b_{i,m}$, tổng thời gian hoàn thành $M \ge E_i$, ràng buộc thứ tự tổng quát (ví dụ $S_j \ge E_i + L_{ij}$ cho FS) và giới hạn công suất tài nguyên tích lũy $\sum_{i : S_i \le \tau < E_i} q_{i,r} \le C_r$ ($\forall r \in \mathcal{R}, \tau$).
+
+\subsection{Đồ thị dị thể ba tầng và HGT tiền huấn luyện GraphMAE}
+Giai đoạn này giải quyết Khoảng trống 1 bằng cách mô hình hóa lịch ca làm việc và ổn định khả năng tổng quát hóa xuyên dự án khi số đồ thị có nhãn còn ít. Mỗi dự án $p$ được mô hình hóa thành đồ thị dị thể ba tầng $\mathcal{G}_p = (\mathcal{V}_p, \mathcal{E}_p)$ gồm ba loại thực thể (\textit{Công việc}, \textit{Tài nguyên} và \textit{Ca làm việc}) kết nối bởi năm quan hệ hai chiều biểu diễn thứ tự công việc, phân bổ tài nguyên cho công việc và lịch khả dụng của tài nguyên theo ca làm việc. Mỗi nút công việc mang 21 đặc trưng: 18 đặc trưng cơ sở về PERT, chi phí, cấu trúc đồ thị và độ khan hiếm tài nguyên, cộng 3 đặc trưng bối cảnh quy mô dự án ($\log C_{\text{total}}$, $\log n_p$, $\log \bar{d}_p$). Toàn bộ đặc trưng được chuẩn hóa tuyệt đối chỉ theo thống kê của tập huấn luyện nội bộ từng fold nhằm chống rò rỉ dữ liệu. Quá trình tiền huấn luyện GraphMAE theo fold che 25\% đặc trưng công việc và loại ngẫu nhiên 15\% cạnh phi-DAG trước khi tinh chỉnh mô hình HGT đa nhiệm 3 lớp có nhánh thặng dư tiền nhiệm DAG và hàm mất mát độ trễ bất đối xứng ($\text{trọng số} = 2{,}0$) để dự báo $(\hat{\alpha}_i, \hat{\delta}_i, \hat{\sigma}_i)$.
+
+\subsection{Tái lập lịch động Event-Driven Rolling-Horizon + Warm-Start CP-SAT}
+Giai đoạn này giải quyết Khoảng trống 3 bằng cách thay thế lịch tĩnh một lần bằng sửa lịch vòng kín qua các sự cố giữa dự án. Trên khoảng $[0, T]$, tôi triển khai vòng lặp \textbf{Event-Driven Rolling-Horizon (ED-RH)} qua chuỗi mốc sự cố liên tiếp $t_1 < t_2 < \dots < t_K$. Tại mỗi mốc $t_{\text{now}} = t_k$, các công việc đã hoàn tất ($\text{end}_i^{\text{prev}} \le t_{\text{now}}$) bị khóa chặt theo thời điểm bắt đầu, kết thúc và chế độ thực tế; các công việc đang thực hiện ($\text{start}_i^{\text{prev}} < t_{\text{now}} < \text{end}_i^{\text{prev}}$) giữ nguyên thời điểm bắt đầu và chế độ nhưng hấp thụ sốc thời lượng thực tế; các công việc chưa bắt đầu ($\text{start}_i^{\text{prev}} \ge t_{\text{now}}$) thỏa mãn $S_i \ge t_{\text{now}}$, nhận gợi ý khởi tạo ấm từ nghiệm lịch trước đó và tối thiểu hóa tổng chi phí, độ trễ hạn cùng phạt độ lệch lịch tuyến tính hóa $\lambda_{\text{dev}} \sum_{i \in \mathcal{V}_{\text{rem}}} |S_i - S_i^{\text{prev}}|$.
+
+\subsection{RC-MC-CPM, Tối ưu rủi ro đuôi \texorpdfstring{$\text{CVaR}_{80}$}{CVaR80} và LNS + CP-SAT dẫn đường AI}
+Giai đoạn này giải quyết Khoảng trống 2 bằng cách áp đặt công suất tài nguyên trong mô phỏng rủi ro và tối ưu đuôi nặng, đồng thời giải quyết Khoảng trống 4 bằng cách phân rã danh mục đa dự án $>500$ công việc thành các bài toán con CP-SAT vừa tầm.
+
+\textbf{RC-MC-CPM \& $\text{CVaR}_{80}$.} Bộ mô phỏng Monte Carlo CPM có ràng buộc tài nguyên chạy lược đồ sinh lịch tuần tự (Serial SGS) trên từng kịch bản Beta-PERT dưới các ràng buộc thứ tự tổng quát và công suất tài nguyên tích lũy. Từ $N$ kịch bản, $S=20$ kịch bản đại diện phân tầng được nhúng vào CP-SAT theo tuyến tính hóa Rockafellar--Uryasev:
+\begin{equation}
+\text{CVaR}_{80} = \eta + \frac{1}{(1 - 0{,}80) S} \sum_{s=1}^{S} z_s, \quad z_s \ge M_s - \eta, \quad z_s \ge 0.
+\end{equation}
+
+\textbf{LNS + CP-SAT dẫn đường AI.} Đối với kho tài nguyên dùng chung đa dự án quy mô $>500$ công việc, bộ giải LNS + CP-SAT đề xuất khởi tạo nghiệm nhanh bằng Serial SGS nhảy khoảng thời gian và lặp các chu kỳ phá--sửa: mỗi vòng mở khóa $20\%$ công việc nút thắt được chấm điểm dựa trên chỉ số găng HGT $CI_i$, độ trễ dự báo $\hat{\delta}_i$ và mức tranh chấp tài nguyên (kèm đa dạng hóa định kỳ theo cụm tài nguyên), khóa cứng $80\%$ còn lại bằng ràng buộc khoảng cố định, rồi sửa cục bộ bằng CP-SAT có khởi tạo ấm.
+
+% ==============================================================================
+% 4. KẾT QUẢ VÀ THẢO LUẬN
+% ==============================================================================
+\section{Kết quả và thảo luận}
+\label{sec:experiments}
+
+\subsection{Đối chứng dự báo 10-Fold LOPO CV, Kiểm định Wilcoxon và Cắt bỏ}
+Tất cả các mô hình dự báo được đánh giá trên cùng một phân hoạch 10-Fold LOPO CV cân bằng (hạt giống ngẫu nhiên 42, 87 dự án, 4.612 công việc) với chuẩn hóa đặc trưng chỉ trên tập huấn luyện từng fold. HGT đề xuất (GraphMAE) đạt MAE độ trễ gộp $8{,}77\text{ h}$ (trung vị $1{,}82\text{ h}$), Pinball p90 là $6{,}62\text{ h}$ và Spearman $\rho$ gộp là $0{,}7009$ (riêng nhóm XL đạt $\rho = 0{,}7592$ và MAE $4{,}84\text{ h}$), vượt xa các baseline thống kê (Trung vị fold $10{,}81\text{ h}$, Hằng số $0\text{ h}$ là $11{,}95\text{ h}$, Trung bình tập train $13{,}88\text{ h}$). Hình~\ref{fig:pred} và Bảng~\ref{tab:baselines} đối chiếu HGT đề xuất với tám mô hình bảng và GNN.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{fig2_predictive_results_vi.pdf}
+\caption{Đánh giá dự báo theo 10-Fold LOPO CV cân bằng trên 87 dự án OR\&S DSLIB: (a) tương quan Spearman $\rho$ nội dự án giữa HGT và các baseline kèm mức ý nghĩa Wilcoxon ($* p < 0{,}05$, $** p < 0{,}01$); (b) thí nghiệm cắt bỏ 60-epoch bóc tách phân cấp đồ thị và thành phần kiến trúc.}
+\label{fig:pred}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Đối chứng dự báo 10-Fold LOPO CV cân bằng trên bộ 87 dự án OR\&S DSLIB (Trung bình $\pm$ Độ lệch chuẩn qua 10 Fold).}
+\label{tab:baselines}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Mô hình} & \textbf{MAE Hệ số TL} & \textbf{MAE Trễ (h)} & \textbf{Trung vị AE (h)} & \textbf{Acc@5h (\%)} & \textbf{Spearman $\rho$} \\
+\midrule
+Train-Mean Constant & 0.0970 $\pm$ 0.0538 & 10.91 $\pm$ 7.06 & 2.97 $\pm$ 0.34 & 76.11 $\pm$ 7.10 & 0.0000 $\pm$ 0.0000 \\
+Random Forest & 0.1017 $\pm$ 0.0510 & 9.21 $\pm$ 6.90 & 1.82 $\pm$ 0.93 & 74.47 $\pm$ 8.57 & 0.6127 $\pm$ 0.0871 \\
+HistGradientBoosting & 0.1037 $\pm$ 0.0481 & 8.79 $\pm$ 7.10 & 1.84 $\pm$ 1.10 & 74.44 $\pm$ 9.43 & 0.6225 $\pm$ 0.0797 \\
+Task MLP & 0.0961 $\pm$ 0.0537 & 8.97 $\pm$ 7.27 & 1.75 $\pm$ 0.74 & 76.09 $\pm$ 5.65 & 0.5935 $\pm$ 0.0729 \\
+Homogeneous GCN & 0.1001 $\pm$ 0.0524 & 10.97 $\pm$ 7.38 & 2.03 $\pm$ 0.72 & 73.34 $\pm$ 5.56 & 0.5325 $\pm$ 0.1425 \\
+Homogeneous GAT & \textbf{0.0951 $\pm$ 0.0546} & \textbf{8.48 $\pm$ 7.34} & \textbf{1.48 $\pm$ 0.75} & \textbf{78.77 $\pm$ 5.55} & 0.5947 $\pm$ 0.1309 \\
+Homogeneous GraphSAGE & 0.0987 $\pm$ 0.0532 & 9.31 $\pm$ 7.08 & 1.85 $\pm$ 0.89 & 74.60 $\pm$ 8.22 & 0.5524 $\pm$ 0.1365 \\
+Relational GCN (R-GCN) & 0.1004 $\pm$ 0.0521 & 9.20 $\pm$ 6.58 & 1.79 $\pm$ 0.77 & 73.73 $\pm$ 6.94 & 0.5389 $\pm$ 0.1266 \\
+\midrule
+\textbf{HGT đề xuất (GraphMAE)} & 0.0967 $\pm$ 0.0560 & 8.88 $\pm$ 7.81 & 1.84 $\pm$ 0.65 & 76.37 $\pm$ 4.91 & \textbf{0.6636 $\pm$ 0.1018} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\textbf{Ý nghĩa thống kê và phân tích đánh đổi.} Theo giao thức kiểm định dấu-hạng Wilcoxon từng cặp (xử lý giá trị 0 theo Pratt và hiệu chỉnh liên tục) của \textcite{vandenhouten2025aaai} trên toàn bộ 87 dự án, HGT đề xuất ($\rho = 0{,}7044$ trung bình dự án) vượt trội có ý nghĩa thống kê ($p < 0{,}05$) bảy trên tám mô hình đối chứng về Spearman $\rho$ nội dự án: Train-Mean Constant ($p = 9{,}67\times 10^{-16}$, thắng $97{,}7\%$), Task MLP ($p = 0{,}0014$, thắng $71{,}3\%$), GraphSAGE ($p = 0{,}0027$, thắng $60{,}9\%$), GCN ($p = 0{,}0028$, thắng $60{,}9\%$), R-GCN ($p = 0{,}0243$), GAT ($p = 0{,}0365$, thắng $57{,}5\%$) và Random Forest ($p = 0{,}0426$, thắng $56{,}3\%$), đồng thời cải thiện tích cực (chưa đạt ngưỡng $0{,}05$) trước HistGradientBoosting ($\Delta\rho = +0{,}0350$, $p = 0{,}108$). Hai đánh đổi thực nghiệm trong Bảng~\ref{tab:baselines} được nêu tường minh theo ba ý (điểm thắng / đánh đổi / nguyên nhân):
+\begin{itemize}
+  \setlength{\itemsep}{2pt}
+  \setlength{\parskip}{0pt}
+  \item \textbf{Hệ số thời lượng ($\alpha_i$):} \textit{Điểm thắng:} Độ trễ kỳ vọng ($\delta_i$) và độ bất định ($\sigma_i$) lấy trung bình qua $K=200$ lượt lan truyền DAG nên mang tín hiệu cấu trúc thực sự (ngược lại, mức $R^2 = 0{,}91$--$0{,}92$ trong \textcite{mirjalili2025rbm} được báo cáo trên mạng tổng hợp có nhiễu Gaussian cộng tính với biến tài nguyên log-normal, còn các bảng dữ liệu thực chỉ báo RMSE). \textit{Đánh đổi:} Không mô hình nào vượt hằng số $\alpha = 1{,}0$ (MAE $0{,}0939$, $R^2 \le 0$). \textit{Nguyên nhân:} Giao thức nhãn lai lấy mẫu $\alpha_i$ như một biến Beta-PERT đơn lẻ độc lập ($\text{trung bình}=1{,}0235$, $\text{trung vị}=1{,}0003$), khiến phương sai quanh $1{,}0$ là nhiễu ngẫu nhiên bất khả quy.
+  \item \textbf{MAE của GAT so với xếp hạng rủi ro đuôi của HGT:} \textit{Điểm thắng:} HGT đề xuất dẫn đầu xếp hạng rủi ro nội dự án ($\rho = 0{,}6636$ trung bình fold; $+0{,}0689$ so với GAT) và giữ sai số đuôi thấp (Pinball p90 $= 6{,}62\text{ h}$). \textit{Đánh đổi:} GAT đồng nhất có MAE trễ đối xứng thấp hơn ($8{,}48\text{ h}$ so với $8{,}88\text{ h}$, Wilcoxon $p = 0{,}025$). \textit{Nguyên nhân:} GAT tối ưu SmoothL1 đối xứng, còn HGT phạt đánh giá thấp bất đối xứng ($\text{trọng số}=2{,}0$) để tránh thiếu dự phòng cho các nút thắt đưa vào CP-SAT.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Thí nghiệm cắt bỏ có kiểm soát trên cùng phân hoạch 10-Fold LOPO CV cân bằng (60 Epoch/Fold, Trung bình $\pm$ ĐLC).}
+\label{tab:ablation}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Biến thể} & \textbf{Dur Acc@10\%} & \textbf{MAE Trễ (h)} & \textbf{Trung vị AE (h)} & \textbf{Acc@5h (\%)} & \textbf{Spearman $\rho$} \\
+\midrule
+HGT (Từ đầu, không DAG) & 73.20 $\pm$ 6.27 & 9.36 $\pm$ 7.25 & 2.19 $\pm$ 0.88 & 75.92 $\pm$ 6.42 & 0.5747 $\pm$ 0.1662 \\
+HGT (Từ đầu, có DAG) & 73.11 $\pm$ 6.60 & 8.83 $\pm$ 7.45 & 1.75 $\pm$ 0.62 & 77.23 $\pm$ 5.11 & 0.6599 $\pm$ 0.1568 \\
+HGT (GraphMAE, không DAG) & 73.39 $\pm$ 6.63 & 9.22 $\pm$ 7.30 & 1.76 $\pm$ 0.76 & 74.52 $\pm$ 5.11 & 0.6241 $\pm$ 0.0895 \\
+HGT (18 đặc trưng, không quy mô) & 73.22 $\pm$ 6.89 & 9.07 $\pm$ 6.97 & \textbf{1.49 $\pm$ 0.61} & 75.53 $\pm$ 6.64 & 0.6767 $\pm$ 0.0960 \\
+\midrule
+Đồ thị chỉ Công việc (DAG đồng nhất) & 72.88 $\pm$ 6.84 & 9.43 $\pm$ 7.07 & 2.05 $\pm$ 0.95 & 75.82 $\pm$ 8.52 & 0.5574 $\pm$ 0.1117 \\
+Đồ thị Công việc + Tài nguyên (2 tầng) & 73.08 $\pm$ 6.66 & 9.21 $\pm$ 7.28 & 2.04 $\pm$ 0.71 & 74.53 $\pm$ 5.47 & 0.6195 $\pm$ 0.1442 \\
+\textbf{HGT 3 tầng đầy đủ (Kiến trúc đề xuất, loss đối xứng)} & \textbf{73.88 $\pm$ 7.02} & \textbf{8.69 $\pm$ 7.05} & 1.59 $\pm$ 0.65 & \textbf{77.52 $\pm$ 4.85} & \textbf{0.6982 $\pm$ 0.0690} \\
+HGT triển khai + GraphMAE (LP-FT, loss đuôi bất đối xứng)$^{\dagger}$ & 73.22 $\pm$ 6.48 & 9.16 $\pm$ 7.30 & 1.72 $\pm$ 0.66 & 75.52 $\pm$ 4.23 & 0.6757 $\pm$ 0.0942 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Bảng~\ref{tab:ablation} bóc tách đóng góp từng thành phần kiến trúc trên cùng giao thức 60-epoch với hàm mất mát SmoothL1 đối xứng: (i) nâng cấp từ đồ thị \textit{Chỉ Công việc} ($\rho = 0{,}5574$, MAE $9{,}43\text{ h}$) lên \textit{2 tầng} ($\rho = 0{,}6195$, $9{,}21\text{ h}$) và \textit{HGT 3 tầng đầy đủ} ($\rho = 0{,}6982 \pm 0{,}0690$, $8{,}69\text{ h}$, Acc@5h $77{,}52\%$, Dur Acc@10\% $73{,}88\%$) thắng tuyệt đối trên cả bốn chỉ số chính, tăng tương quan xếp hạng thêm $+0{,}1408$ và giảm MAE độ trễ $0{,}74\text{ h}$; (ii) nhánh thặng dư DAG tăng $\rho$ thêm $+0{,}0852$ ($0{,}5747 \to 0{,}6599$), còn GraphMAE giảm một nửa độ lệch chuẩn Spearman giữa các fold ($0{,}1662 \to 0{,}0895$ khi không DAG; $0{,}1568 \to 0{,}0942$ khi có DAG); và (iii) bổ sung 3 đặc trưng bối cảnh quy mô (18 $\to$ 21) giảm MAE từ $9{,}07\text{ h}$ xuống $8{,}69\text{ h}$. Dòng cuối ($^{\dagger}$) là cấu hình triển khai chính có GraphMAE LP-FT và phạt đánh giá thấp bất đối xứng ($\text{trọng số}=2{,}0$): mô hình chủ động đánh đổi $0{,}47\text{ h}$ MAE đối xứng so với bản 3 tầng loss đối xứng để đổi lấy khả năng bảo vệ rủi ro đuôi thận trọng ($\text{Pinball p90} = 6{,}62\text{ h}$) và giảm phương sai giữa các fold.
+
+\subsection{RC-MC-CPM, \texorpdfstring{$\text{CVaR}_{80}$}{CVaR80}, Lập lịch động và LNS quy mô lớn}
+Hình~\ref{fig:opt} tổng hợp trực quan mức cải thiện của bốn mở rộng tối ưu hóa. Bảng~\ref{tab:rcmc} cho thấy trên dự án quy mô L dày đặc tài nguyên (C2025-10, $n=114$), MC-CPM không ràng buộc đánh giá thấp P80 ($259{,}0\text{ h}$ so với nền CP-SAT $896{,}0\text{ h}$), trong khi RC-MC-CPM kéo P80 lên $446{,}7\text{ h}$ ($+72{,}5\%$, $\text{CVaR}_{80} = 449{,}7\text{ h}$). Kích hoạt tối ưu $\text{CVaR}_{80}$ trong CP-SAT nén tổng thời gian hoàn thành thấp hơn nền trên cả bốn nhóm: S ($168 \to 152\text{ h}$), M ($3112 \to 3019\text{ h}$), L ($896 \to 799\text{ h}$) và XL ($7577 \to 7052\text{ h}$).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{fig2_optimization_results_vi.pdf}
+\caption{Biểu đồ tổng hợp thực nghiệm tối ưu hóa theo quy mô dự án: (a) hiệu chỉnh phân vị P80 của RC-MC-CPM và nén makespan bằng $\text{CVaR}_{80}$ so với nền CP-SAT; (b--c) độ trễ hạn cuối và tổng độ lệch lịch (thang log) trong lập lịch động vòng kín 3 cú sốc; (d) tốc độ giải của LNS + CP-SAT dẫn đường AI trên danh mục đa dự án 684 công việc.}
+\label{fig:opt}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{So sánh RC-MC-CPM với MC-CPM không ràng buộc và Tối ưu $\text{CVaR}_{80}$ (S/M/L/XL).}
+\label{tab:rcmc}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Cỡ} & \textbf{Dự án} & \textbf{Nền CP-SAT (h)} & \textbf{MC P80 (h)} & \textbf{RC-MC P80 (h)} & \textbf{RC-CVaR$_{80}$ (h)} & \textbf{Tối ưu CVaR$_{80}$ (h)} \\
+\midrule
+S & C2018-06 ($n=16$) & 168.0 & 189.3 & 189.3 & 191.2 & 152 \\
+M & C2011-07 ($n=49$) & 3112.0 & 3254.5 & 3267.1 & 3285.1 & 3019 \\
+L & C2025-10 ($n=114$) & 896.0 & 259.0 & 446.7 & 449.7 & 799 \\
+XL & C2012-14 ($n=49$) & 7577.0 & 8578.8 & 8578.8 & 8632.7 & 7052 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Bảng~\ref{tab:rh} đánh giá tái lập lịch tại một mốc sự cố $t_{\text{now}} = 0{,}35 \times \text{makespan}_{\text{base}}$, nơi Rolling-Horizon có khởi tạo ấm cắt giảm độ lệch lịch $99{,}76\%$--$99{,}99\%$ và tăng tốc giải $4{,}83\times$ trên M và $1{,}95\times$ trên XL. Bảng~\ref{tab:dyn3ev} đánh giá \textbf{Event-Driven Rolling-Horizon (ED-RH)} vòng kín qua ba sự cố liên tiếp ($25\%, 50\%, 70\%$ tiến độ): ED-RH đồng thời giảm độ trễ hạn cuối $19{,}6\%$--$80{,}0\%$ và tổng độ lệch lịch $21{,}4\%$--$46{,}1\%$ so với sửa lịch dịch phải (Right-Shift Repair), đồng thời giảm $98{,}4\%$--$99{,}9\%$ tổng độ lệch lịch so với giải lại từ đầu (nhanh hơn $3{,}49\times$ trên XL).
+
+\begin{table}[htbp]
+\centering
+\caption{Tái lập lịch 1 mốc Rolling-Horizon Warm-Start CP-SAT so với Giải lại từ đầu ($t_{\text{now}} = 35\%$).}
+\label{tab:rh}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccc}
+\toprule
+\textbf{Cỡ} & \textbf{Dự án} & \textbf{Cold Mk (h)} & \textbf{Warm Mk (h)} & \textbf{Cold Dev (h)} & \textbf{Warm Dev (h)} & \textbf{Cold Time (s)} & \textbf{Warm Time (s)} \\
+\midrule
+S & C2018-06 & 158 & 168 & 4,090 & \textbf{10} & 0.043 & 0.048 \\
+M & C2011-07 & 3,062 & 3,106 & 127,403 & \textbf{12} & 6.050 & \textbf{1.253} \\
+L & C2025-10 & 766 & 872 & 222,246 & \textbf{133} & 6.093 & 6.088 \\
+XL & C2012-14 & 5,675 & 7,577 & 683,395 & \textbf{187} & 0.307 & \textbf{0.157} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Lập lịch động vòng kín theo sự kiện qua 3 cú sốc liên tiếp (25\%, 50\%, 70\% tiến độ).}
+\label{tab:dyn3ev}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Cỡ} & \textbf{Dự án (Nền)} & \textbf{RS Mk (h)} & \textbf{RS Trễ (h)} & \textbf{ED-RH Mk (h)} & \textbf{ED-RH Trễ (h)} & \textbf{RS Dev (h)} & \textbf{Cold Dev (h)} & \textbf{ED-RH Dev (h)} \\
+\midrule
+S & C2018-06 (168h) & 200 & 32.0 & \textbf{180} & \textbf{12.0} & 224 & 7,676 & \textbf{124} \\
+M & C2011-07 (3,112h) & 3,127 & 15.0 & \textbf{3,115} & \textbf{3.0} & 345 & 155,465 & \textbf{186} \\
+L & C2025-10 (896h) & 951 & 55.0 & \textbf{917} & \textbf{21.0} & 3,486 & 237,844 & \textbf{2,739} \\
+XL & C2012-14 (7,577h) & 7,934 & 357.0 & \textbf{7,864} & \textbf{287.0} & 8,545 & 738,382 & \textbf{6,301} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Cuối cùng, trên danh mục đa dự án dùng chung tài nguyên gồm 684 công việc và 747 cạnh phụ thuộc (Bảng~\ref{tab:lns}), bộ giải LNS + CP-SAT dẫn đường AI với khởi tạo nhảy khoảng thời gian hoàn tất 5 vòng phá--sửa chỉ trong $1{,}34\text{ s}$ (nhanh hơn $44{,}2\times$ so với CP-SAT nguyên khối ở mức $58{,}99\text{ s}$ và nhanh hơn $24{,}7\times$ so với Serial SGS bước giờ ở mức $32{,}99\text{ s}$). Đây là điểm đánh đổi tường minh thứ ba: \textit{Điểm thắng:} tăng tốc $44{,}2\times$ với tổng chi phí gần như trùng khớp ($1.587.508.913{,}46$ so với $1.587.508.911{,}00$). \textit{Đánh đổi:} khoảng cách makespan $+6{,}8\%$ ($8.938\text{ h}$ so với $8.368\text{ h}$). \textit{Nguyên nhân:} khóa cứng $80\%$ công việc mỗi vòng giúp giới hạn bài toán con để trả về nghiệm khả thi dưới $1{,}4\text{ s}$ thay vì chờ tối ưu toàn cục.
+
+\begin{table}[htbp]
+\centering
+\caption{Kiểm chuẩn đa dự án quy mô lớn dùng chung tài nguyên (684 công việc, 747 cạnh).}
+\label{tab:lns}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Bộ giải} & \textbf{Makespan (h)} & \textbf{Tổng chi phí} & \textbf{Số vòng lặp} & \textbf{Thời gian (s)} \\
+\midrule
+Serial SGS (MSLK) & 8,393.0 & 1,587,508,913.46 & -- & 32.99 \\
+CP-SAT nguyên khối & 8,368.0 & 1,587,508,911.00 & -- & 58.99 \\
+LNS + CP-SAT (Ngẫu nhiên 20\%) & 8,938.0 & 1,587,508,913.46 & 5 & \textbf{1.33} \\
+\textbf{LNS + CP-SAT (Dẫn đường AI 20\%)} & 8,938.0 & 1,587,508,913.46 & 5 & \textbf{1.34} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\textbf{Nghiên cứu điển hình xuyên suốt (C2025-10, cỡ L, $n=114$).} Lần vết một dự án dày đặc tài nguyên qua toàn bộ đường ống cho thấy rõ cơ chế truyền thông tin giữa các tầng. Nền CP-SAT tất định hoàn thành sau $896{,}0\text{ h}$. Mô phỏng MC-CPM không ràng buộc hạ phân vị P80 xuống $259{,}0\text{ h}$ do bỏ qua giới hạn công suất đồng thời. Khi áp đặt công suất bằng RC-MC-CPM, P80 tăng lên $446{,}7\text{ h}$ ($+72{,}5\%$, $\text{CVaR}_{80} = 449{,}7\text{ h}$). Đưa 20 kịch bản phân tầng vào tối ưu $\text{CVaR}_{80}$ nén thời gian hoàn thành nền vững chắc xuống $799\text{ h}$ ($-10{,}8\%$). Tại mốc giữa dự án $t_{\text{now}}=314\text{ h}$, giải lại từ đầu đạt $766\text{ h}$ trong $6{,}093\text{ s}$ nhưng làm xáo trộn lịch tới $222.246\text{ h}$, trong khi khởi tạo ấm giữ độ lệch ở mức $133\text{ h}$ ($-99{,}9\%$, makespan $872\text{ h}$, $6{,}088\text{ s}$). Qua ba cú sốc liên tiếp ($25\%, 50\%, 70\%$), sửa lịch dịch phải kết thúc ở $951\text{ h}$ (trễ $55{,}0\text{ h}$, lệch $3.486\text{ h}$), còn ED-RH rút makespan về $917\text{ h}$, giảm độ trễ xuống $21{,}0\text{ h}$ ($-61{,}8\%$) và giảm tổng độ lệch lịch còn $2.739\text{ h}$ ($-21{,}4\%$, và $-98{,}8\%$ so với mức $237.844\text{ h}$ của giải lại từ đầu).
+
+\textbf{Hạn chế của nghiên cứu.} Ba giới hạn chính cần được ghi nhận khi diễn giải kết quả: (i) do dữ liệu thực địa OR\&S DSLIB chỉ ghi nhận một lần thực thi đơn lẻ cho mỗi dự án, các nhãn rủi ro ($\delta_i, \sigma_i, \alpha_i$) được sinh từ mô phỏng Monte Carlo CPM tất định thay vì nhật ký trễ lặp lại nhiều lần ngoài thực tế; (ii) trên danh mục 684 công việc dùng chung tài nguyên, cấu hình LNS 5 vòng lặp đánh đổi khoảng cách makespan $6{,}8\%$ ($8.938\text{ h}$ so với $8.368\text{ h}$) để đạt tốc độ nhanh hơn $44{,}2\times$; và (iii) bộ giải LNS đa dự án hiện giả định danh mục dự án tĩnh, chưa xét kịch bản dự án mới xuất hiện trực tuyến.
+
+% ==============================================================================
+% 5. KẾT LUẬN
+% ==============================================================================
+\section{Kết luận}
+\label{sec:conclusion}
+
+Bài báo đã trình bày khung \textbf{HGT--RC-MC--CP-SAT} kết nối toàn trình giữa dự báo rủi ro nhận thức bất định và tối ưu hóa lập lịch động thông qua bốn thành phần thống nhất: kiểm chuẩn dự báo 10-Fold LOPO CV cân bằng không rò rỉ kèm kiểm định Wilcoxon và thí nghiệm cắt bỏ có kiểm soát; mô phỏng Monte Carlo có ràng buộc tài nguyên (RC-MC-CPM) tích hợp kiểm soát rủi ro đuôi Rockafellar--Uryasev $\text{CVaR}_{80}$; tái lập lịch động vòng kín Event-Driven Rolling-Horizon Warm-Start CP-SAT; và bộ giải LNS + CP-SAT dẫn đường AI cho danh mục đa dự án quy mô $>500$ công việc. Nghiên cứu tiếp theo sẽ kiểm định trực tiếp mô hình dự báo trên nhật ký theo dõi thực địa (72 dự án DSLIB có dữ liệu theo dõi tiến độ thực), thử nghiệm hàm mất mát nhất quán đường găng khả vi \parencite{mirjalili2025rbm} và mở rộng LNS đa dự án cho kịch bản dự án mới đến trực tuyến.
+
+\section*{LỜI CẢM ƠN}
+Tác giả trân trọng cảm ơn Khoa Công nghệ Thông tin, Trường Đại học Kỹ thuật -- Công nghệ Cần Thơ, đã hỗ trợ và tạo điều kiện học thuật trong quá trình nghiên cứu.
+
+\section*{TUYÊN BỐ ĐẠO ĐỨC}
+Nghiên cứu này sử dụng bộ dữ liệu lập lịch dự án công khai đã ẩn danh (OR\&S DSLIB) và không liên quan đến đối tượng con người, mẫu vật sinh học hay dữ liệu cá nhân.
+
+\section*{TUYÊN BỐ SỬ DỤNG TRÍ TUỆ NHÂN TẠO}
+Tuân thủ Chính sách sử dụng Trí tuệ Nhân tạo trong Nghiên cứu và Xuất bản của Tạp chí Khoa học Đại học Đà Lạt, tác giả khẳng định chỉ sử dụng công cụ AI với vai trò hỗ trợ phụ trợ dưới sự giám sát trực tiếp của con người: cụ thể là Google Gemini (phiên bản Gemini 4 Hydrogen trên nền tảng Google Antigravity) để hiệu đính ngôn ngữ, kiểm tra ngữ pháp, dịch thuật Việt--Anh và định dạng LaTeX. Không có công cụ AI nào được sử dụng để tạo mới, giả lập hay chỉnh sửa dữ liệu thực nghiệm, kết quả huấn luyện, kiểm định thống kê hoặc số liệu kiểm chuẩn. Mọi thiết kế khoa học, cài đặt mã nguồn và diễn giải kết quả đều do tác giả trực tiếp kiểm chứng và chịu hoàn toàn trách nhiệm về tính trung thực và tính nguyên bản của bài báo.
+
+\printbibliography[title={TÀI LIỆU THAM KHẢO}]
+
+\end{document}

@@ -22,6 +22,7 @@ import os
 import sys
 import json
 import time
+import copy
 import random
 import numpy as np
 import pandas as pd
@@ -34,13 +35,13 @@ import torch.optim as optim
 
 # Fallback PyG imports
 try:
-    from torch_geometric.nn import GCNConv, RGCNConv
+    from torch_geometric.nn import GCNConv, RGCNConv, GATConv, SAGEConv
     HAS_PYG = True
 except ImportError:
     HAS_PYG = False
 
 try:
-    from sklearn.ensemble import RandomForestRegressor
+    from sklearn.ensemble import RandomForestRegressor, HistGradientBoostingRegressor
     HAS_SKLEARN = True
 except ImportError:
     HAS_SKLEARN = False
@@ -57,7 +58,7 @@ from ai_pipeline.models.hetero_graph_builder import HeteroGraphBuilder
 # A second copy of the same metric drifts -- that is what broke the ablation study.
 from ai_pipeline.models.scripts.train_universal_pipeline import within_project_spearman
 from ai_pipeline.models.domain_normalizers import BaseProjectNormalizer
-from ai_pipeline.models.utils.split_utils import get_stratified_folds, get_train_val_test, export_fold_partition
+from ai_pipeline.models.utils.split_utils import get_stratified_folds, get_stratified_folds_balanced, get_train_val_test, export_fold_partition
 
 
 def set_seed(seed: int = 42):
@@ -83,10 +84,17 @@ BASELINE_TAXONOMY = {
     },
     "Random Forest": {
         "paradigm": "Tabular Machine Learning",
-        "graph_structure": "None (Flat tabular 18-dim features)",
+        "graph_structure": "None (Flat tabular 21-dim features)",
         "entity_types": ["Task"],
         "relational_edges": "None",
         "representation": "Ensemble of 100 decision trees on task feature vectors"
+    },
+    "HistGradientBoosting": {
+        "paradigm": "Tabular Gradient Boosting",
+        "graph_structure": "None (Flat tabular 21-dim features)",
+        "entity_types": ["Task"],
+        "relational_edges": "None",
+        "representation": "Histogram-based Gradient Boosted Trees (sklearn, strong tabular baseline)"
     },
     "Task MLP": {
         "paradigm": "Tabular Deep Learning",
@@ -101,6 +109,20 @@ BASELINE_TAXONOMY = {
         "entity_types": ["Task"],
         "relational_edges": ["precedes"],
         "representation": "Spectral Graph Convolution (Kipf & Welling) over task topology"
+    },
+    "Homogeneous GAT": {
+        "paradigm": "Homogeneous Attention Graph Deep Learning",
+        "graph_structure": "Monopartite DAG (AON network)",
+        "entity_types": ["Task"],
+        "relational_edges": ["precedes"],
+        "representation": "4-head Graph Attention Network (Velickovic et al.) over task topology"
+    },
+    "Homogeneous GraphSAGE": {
+        "paradigm": "Homogeneous Inductive Graph Deep Learning",
+        "graph_structure": "Monopartite DAG (AON network)",
+        "entity_types": ["Task"],
+        "relational_edges": ["precedes"],
+        "representation": "Inductive neighborhood aggregation (Hamilton et al.) over task topology"
     },
     "Relational GCN (R-GCN)": {
         "paradigm": "Relational Graph Deep Learning",
@@ -267,6 +289,35 @@ class RandomForestBaseline:
         return results
 
 
+
+class HistGradientBoostingBaseline:
+    """Histogram-based Gradient Boosted Trees on 21 task features (strong tabular baseline)."""
+    def __init__(self, max_iter: int = 200, max_depth: int = 8):
+        self.name = "HistGradientBoosting"
+        self.m_dfac = HistGradientBoostingRegressor(max_iter=max_iter, max_depth=max_depth, random_state=42)
+        self.m_delay = HistGradientBoostingRegressor(max_iter=max_iter, max_depth=max_depth, random_state=42)
+
+    def fit(self, train_graphs: list, val_graphs: list = None):
+        X_tr = np.vstack([g['task'].x.cpu().numpy() for g in train_graphs if 'y' in g['task'] and g['task'].y.size(0) > 0])
+        y_df = np.concatenate([g['task'].y[:, 0].cpu().numpy() for g in train_graphs if 'y' in g['task'] and g['task'].y.size(0) > 0])
+        y_dl = np.concatenate([g['task'].y[:, 1].cpu().numpy() for g in train_graphs if 'y' in g['task'] and g['task'].y.size(0) > 0])
+        self.m_dfac.fit(X_tr, y_df)
+        self.m_delay.fit(X_tr, y_dl)
+
+    def predict_graphs(self, graphs: list) -> List[Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]]:
+        results = []
+        for g in graphs:
+            if 'y' not in g['task'] or g['task'].y.size(0) == 0:
+                continue
+            X = g['task'].x.cpu().numpy()
+            t_dfac = g['task'].y[:, 0].cpu().numpy()
+            t_del = g['task'].y[:, 1].cpu().numpy()
+            p_dfac = np.clip(self.m_dfac.predict(X), a_min=0.1, a_max=None)
+            p_del = np.maximum(0.0, self.m_delay.predict(X))
+            results.append((t_dfac, p_dfac, t_del, p_del))
+        return results
+
+
 # =============================================================================
 # BASELINE 3: TASK-LEVEL MLP (MẠNG NƠ-RON TRUYỀN THẲNG DẠNG BẢNG)
 # =============================================================================
@@ -303,7 +354,7 @@ class MLPBaseline:
 
     def fit(self, train_graphs: list, val_graphs: list = None):
         self.model = TaskMLP(in_dim=infer_in_channels(train_graphs)['task'],
-                             hidden_dim=64).to(self.device)
+                             hidden_dim=128).to(self.device)
         optimizer = optim.AdamW(self.model.parameters(), lr=self.lr, weight_decay=1e-3)
         scheduler = optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=self.epochs)
         
@@ -342,6 +393,7 @@ class MLPBaseline:
         return results
 
 
+
 # =============================================================================
 # BASELINE 4: HOMOGENEOUS GCN (ĐỒ THỊ ĐƠN HÌNH CHỈ GỒM QUAN HỆ CÔNG VIỆC)
 # =============================================================================
@@ -376,7 +428,7 @@ class HomogeneousGCNBaseline:
 
     def fit(self, train_graphs: list, val_graphs: list = None):
         self.model = HomogeneousGCN(in_dim=infer_in_channels(train_graphs)['task'],
-                                    hidden_dim=64).to(self.device)
+                                    hidden_dim=128).to(self.device)
         optimizer = optim.AdamW(self.model.parameters(), lr=self.lr, weight_decay=1e-3)
         scheduler = optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=self.epochs)
         
@@ -421,12 +473,152 @@ class HomogeneousGCNBaseline:
         return results
 
 
+
+# =============================================================================
+# BASELINE 4B: HOMOGENEOUS GAT & GRAPHSAGE (ĐỒ THỊ ĐƠN HÌNH)
+# =============================================================================
+
+class HomogeneousGAT(nn.Module):
+    def __init__(self, in_dim: int = 21, hidden_dim: int = 128, heads: int = 4):
+        super().__init__()
+        if not HAS_PYG:
+            raise ImportError("PyTorch Geometric is required for GAT baseline.")
+        self.conv1 = GATConv(in_dim, hidden_dim // heads, heads=heads, dropout=0.2)
+        self.conv2 = GATConv(hidden_dim, hidden_dim // 2, heads=1, concat=False, dropout=0.2)
+        self.head = nn.Linear(hidden_dim // 2, 2)
+
+    def forward(self, x, edge_index):
+        h = F.gelu(self.conv1(x, edge_index))
+        h = F.dropout(h, p=0.2, training=self.training)
+        h = F.gelu(self.conv2(h, edge_index))
+        return self.head(h)
+
+
+class HomogeneousGraphSAGE(nn.Module):
+    def __init__(self, in_dim: int = 21, hidden_dim: int = 128):
+        super().__init__()
+        if not HAS_PYG:
+            raise ImportError("PyTorch Geometric is required for GraphSAGE baseline.")
+        self.conv1 = SAGEConv(in_dim, hidden_dim)
+        self.conv2 = SAGEConv(hidden_dim, hidden_dim // 2)
+        self.head = nn.Linear(hidden_dim // 2, 2)
+
+    def forward(self, x, edge_index):
+        h = F.gelu(self.conv1(x, edge_index))
+        h = F.dropout(h, p=0.2, training=self.training)
+        h = F.gelu(self.conv2(h, edge_index))
+        return self.head(h)
+
+
+class _HomogeneousDAGBaselineBase:
+    """Shared train/eval loop with validation early stopping for homogeneous DAG GNNs."""
+    def __init__(self, name: str, model_cls, device: torch.device, epochs: int = 120,
+                 lr: float = 0.001, hidden_dim: int = 128, patience: int = 20):
+        self.name = name
+        self.model_cls = model_cls
+        self.device = device
+        self.epochs = epochs
+        self.lr = lr
+        self.hidden_dim = hidden_dim
+        self.patience = patience
+        self.model = None
+        self.mean_y = None
+        self.std_y = None
+
+    def fit(self, train_graphs: list, val_graphs: list = None):
+        self.model = self.model_cls(
+            in_dim=infer_in_channels(train_graphs)['task'], hidden_dim=self.hidden_dim
+        ).to(self.device)
+        optimizer = optim.AdamW(self.model.parameters(), lr=self.lr, weight_decay=1e-3)
+        scheduler = optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=self.epochs)
+
+        cat_y = torch.cat([g['task'].y[:, :2].cpu() for g in train_graphs if 'y' in g['task']]).to(self.device)
+        self.mean_y = cat_y.mean(dim=0, keepdim=True)
+        self.std_y = torch.clamp(cat_y.std(dim=0, keepdim=True), min=1e-4)
+
+        best_val = float('inf')
+        best_state = copy.deepcopy(self.model.state_dict())
+        no_imp = 0
+
+        for _ in range(self.epochs):
+            self.model.train()
+            for g in train_graphs:
+                if 'y' not in g['task'] or g['task'].y.size(0) == 0:
+                    continue
+                x = g['task'].x.to(self.device)
+                edge_index = g['task', 'precedes', 'task'].edge_index.to(self.device)
+                y = g['task'].y[:, :2].to(self.device)
+                norm_y = (y - self.mean_y) / self.std_y
+
+                optimizer.zero_grad()
+                out = self.model(x, edge_index)
+                loss = F.smooth_l1_loss(out, norm_y)
+                loss.backward()
+                optimizer.step()
+            scheduler.step()
+
+            if val_graphs:
+                self.model.eval()
+                v_losses = []
+                with torch.no_grad():
+                    for vg in val_graphs:
+                        if 'y' not in vg['task'] or vg['task'].y.size(0) == 0:
+                            continue
+                        vx = vg['task'].x.to(self.device)
+                        vei = vg['task', 'precedes', 'task'].edge_index.to(self.device)
+                        vy = (vg['task'].y[:, :2].to(self.device) - self.mean_y) / self.std_y
+                        v_losses.append(F.smooth_l1_loss(self.model(vx, vei), vy).item())
+                if v_losses:
+                    vl = float(np.mean(v_losses))
+                    if vl < best_val - 1e-5:
+                        best_val = vl
+                        best_state = copy.deepcopy(self.model.state_dict())
+                        no_imp = 0
+                    else:
+                        no_imp += 1
+                        if no_imp >= self.patience:
+                            break
+        if val_graphs:
+            self.model.load_state_dict(best_state)
+
+    def predict_graphs(self, graphs: list) -> List[Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]]:
+        self.model.eval()
+        results = []
+        with torch.no_grad():
+            for g in graphs:
+                if 'y' not in g['task'] or g['task'].y.size(0) == 0:
+                    continue
+                x = g['task'].x.to(self.device)
+                edge_index = g['task', 'precedes', 'task'].edge_index.to(self.device)
+                y_v = g['task'].y.cpu().numpy()
+                out_norm = self.model(x, edge_index)
+                out_raw = (out_norm * self.std_y + self.mean_y).cpu().numpy()
+                t_dfac = y_v[:, 0]
+                t_del = y_v[:, 1]
+                p_dfac = np.clip(out_raw[:, 0], a_min=0.1, a_max=None)
+                p_del = np.maximum(0.0, out_raw[:, 1])
+                results.append((t_dfac, p_dfac, t_del, p_del))
+        return results
+
+
+class HomogeneousGATBaseline(_HomogeneousDAGBaselineBase):
+    """4-head GAT trên mạng công việc AON."""
+    def __init__(self, device: torch.device, epochs: int = 120, lr: float = 0.001, hidden_dim: int = 128):
+        super().__init__("Homogeneous GAT", HomogeneousGAT, device=device, epochs=epochs, lr=lr, hidden_dim=hidden_dim)
+
+
+class HomogeneousGraphSAGEBaseline(_HomogeneousDAGBaselineBase):
+    """GraphSAGE trên mạng công việc AON."""
+    def __init__(self, device: torch.device, epochs: int = 120, lr: float = 0.001, hidden_dim: int = 128):
+        super().__init__("Homogeneous GraphSAGE", HomogeneousGraphSAGE, device=device, epochs=epochs, lr=lr, hidden_dim=hidden_dim)
+
+
 # =============================================================================
 # BASELINE 5: RELATIONAL GCN (R-GCN) TRÊN ĐỒ THỊ ĐA QUAN HỆ (A10)
 # =============================================================================
 
 class RGCNNet(nn.Module):
-    def __init__(self, hidden_dim: int = 64, num_relations: int = 5,
+    def __init__(self, hidden_dim: int = 128, num_relations: int = 5,
                  in_task: int = 18, in_res: int = 6, in_shift: int = 5):
         super().__init__()
         if not HAS_PYG:
@@ -561,6 +753,7 @@ class RGCNBaseline:
         return results
 
 
+
 # =============================================================================
 # BASELINE 6: HGT FROM SCRATCH (KHÔNG PRE-TRAINING)
 # =============================================================================
@@ -639,6 +832,7 @@ class HGTScratchBaseline:
                 t_del = y_v[:, 1]
                 results.append((t_dfac, p_dfac, t_del, p_del))
         return results
+
 
 
 # =============================================================================
@@ -781,16 +975,19 @@ def run_all_predictive_baselines(
 
     # 2. Phân tầng dùng split_utils chung
     task_counts = [g['task'].x.size(0) for g in hetero_graphs]
-    folds = get_stratified_folds(task_counts, n_splits=n_splits, seed=42)
+    mean_delays = [float(g['task'].y_physical[:, 1].mean()) if 'y_physical' in g['task'] else 0.0 for g in hetero_graphs]
+    folds = get_stratified_folds_balanced(task_counts, mean_delays, n_splits=n_splits, seed=42)
     
     # Danh sách khởi tạo các baseline class constructors
     baseline_constructors = {
         'Train-Mean Constant': lambda: TrainMeanConstantBaseline(),
         'Random Forest': (lambda: RandomForestBaseline()) if HAS_SKLEARN else None,
-        'Task MLP': lambda: MLPBaseline(device=device, epochs=60),
-        'Homogeneous GCN': (lambda: HomogeneousGCNBaseline(device=device, epochs=60)) if HAS_PYG else None,
-        'Relational GCN (R-GCN)': (lambda: RGCNBaseline(device=device, epochs=60)) if HAS_PYG else None,
-        'HGT (From Scratch)': lambda: HGTScratchBaseline(device=device, epochs=60),
+        'HistGradientBoosting': (lambda: HistGradientBoostingBaseline()) if HAS_SKLEARN else None,
+        'Task MLP': lambda: MLPBaseline(device=device, epochs=120),
+        'Homogeneous GCN': (lambda: HomogeneousGCNBaseline(device=device, epochs=120)) if HAS_PYG else None,
+        'Homogeneous GAT': (lambda: HomogeneousGATBaseline(device=device, epochs=120)) if HAS_PYG else None,
+        'Homogeneous GraphSAGE': (lambda: HomogeneousGraphSAGEBaseline(device=device, epochs=120)) if HAS_PYG else None,
+        'Relational GCN (R-GCN)': (lambda: RGCNBaseline(device=device, epochs=120)) if HAS_PYG else None,
     }
     
     active_constructors = {k: v for k, v in baseline_constructors.items() if v is not None}

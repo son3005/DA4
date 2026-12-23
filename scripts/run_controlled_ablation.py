@@ -46,7 +46,7 @@ from ai_pipeline.models.hgt_model import HGTTaskPredictor, infer_in_channels
 from ai_pipeline.models.hetero_graph_builder import HeteroGraphBuilder
 from ai_pipeline.models.domain_normalizers import BaseProjectNormalizer
 from ai_pipeline.models.baselines.predictive_baselines import HomogeneousGCN, compute_metrics
-from ai_pipeline.models.utils.split_utils import get_stratified_folds, get_train_val_test
+from ai_pipeline.models.utils.split_utils import get_stratified_folds, get_stratified_folds_balanced, get_train_val_test
 from torch_geometric.data import Batch, Data
 from ai_pipeline.models.config import PipelineConfig
 
@@ -74,6 +74,14 @@ def make_bipartite_graph(g):
 # WAVE 2H: số đồ thị mỗi lượt forward cho ablation. 1 = hành vi cũ.
 # PHẢI ở cấp module vì được dùng trong train_eval_variant, không phải trong main().
 ABLATION_BATCH_SIZE = 1
+
+
+def _slice_18_features(g):
+    """Clone graph and keep only the first 18 base task features (dropping 3 scale-context features)."""
+    fg = g.clone()
+    if 'task' in fg.node_types and fg['task'].x.size(1) > 18:
+        fg['task'].x = fg['task'].x[:, :18]
+    return fg
 
 
 def _ablation_forward(chunk, variant_name, device, model):
@@ -105,6 +113,12 @@ def _ablation_forward(chunk, variant_name, device, model):
         bv = None if not batched else m['task'].batch
         return model(m.x_dict, m.edge_index_dict, m.edge_attr_dict, bv), bv
 
+    if variant_name == "HGT (18 Features, w/o Scale Context)":
+        ms = [_slice_18_features(g) for g in chunk]
+        m = ms[0] if not batched else Batch.from_data_list(ms)
+        bv = None if not batched else m['task'].batch
+        return model(m.x_dict, m.edge_index_dict, m.edge_attr_dict, bv), bv
+
     m = chunk[0] if not batched else Batch.from_data_list(chunk)
     bv = None if not batched else m['task'].batch
     return model(m.x_dict, m.edge_index_dict, m.edge_attr_dict, bv), bv
@@ -120,7 +134,10 @@ def train_eval_variant(
     epochs: int = 60,
     lr: float = 0.0005,
     pretrained_path: Optional[str] = None,
-    config: Optional[PipelineConfig] = None
+    config: Optional[PipelineConfig] = None,
+    hidden_dim: int = 128,
+    num_heads: int = 8,
+    num_layers: int = 3,
 ) -> Tuple[List[Dict[str, float]], Dict[str, Any]]:
     """Huấn luyện và đánh giá một biến thể ablation trên 5 folds."""
     if config is None:
@@ -164,29 +181,44 @@ def train_eval_variant(
         # task là 18 + 12 = 30 chiều, và Linear(18, d) sẽ lỗi ngay ở forward.
         in_channels = infer_in_channels(train_graphs)
 
+        def _load_fold_ssl(m, f_idx):
+            cand = None
+            if pretrained_path:
+                if os.path.isdir(pretrained_path):
+                    p_fold = os.path.join(pretrained_path, f"hgt_pretrained_backbone_fold{f_idx + 1}.pt")
+                    if os.path.exists(p_fold):
+                        cand = p_fold
+                elif os.path.exists(pretrained_path):
+                    cand = pretrained_path
+            if cand:
+                try:
+                    sd = torch.load(cand, map_location=device, weights_only=True)
+                    res = m.load_state_dict(sd, strict=False)
+                    if f_idx == 0:
+                        print(f"    * [SSL] Loaded {os.path.basename(cand)} (missing={len(res.missing_keys)}, unexpected={len(res.unexpected_keys)})")
+                except Exception as _e:
+                    print(f"    * [SSL][WARN] Failed loading {cand}: {_e}")
+            elif f_idx == 0:
+                print(f"    * [SSL][WARN] No pretrained checkpoint found at {pretrained_path}")
+
         # Initialize model according to variant
         if variant_name == "HGT (Scratch, w/o DAG)":
-            model = HGTTaskPredictor(in_channels, hidden_dim=64, num_heads=4, num_layers=2, use_dag_residual=False).to(device)
+            model = HGTTaskPredictor(in_channels, hidden_dim=hidden_dim, num_heads=num_heads, num_layers=num_layers, use_dag_residual=False).to(device)
         elif variant_name == "HGT (Scratch, w/ DAG)":
-            model = HGTTaskPredictor(in_channels, hidden_dim=64, num_heads=4, num_layers=2, use_dag_residual=True).to(device)
+            model = HGTTaskPredictor(in_channels, hidden_dim=hidden_dim, num_heads=num_heads, num_layers=num_layers, use_dag_residual=True).to(device)
         elif variant_name == "HGT (SSL Pretrain, w/o DAG)":
-            model = HGTTaskPredictor(in_channels, hidden_dim=64, num_heads=4, num_layers=2, use_dag_residual=False).to(device)
-            if pretrained_path and os.path.exists(pretrained_path):
-                try:
-                    sd = torch.load(pretrained_path, map_location=device, weights_only=True)
-                    model.load_state_dict(sd, strict=False)
-                except Exception:
-                    pass
+            model = HGTTaskPredictor(in_channels, hidden_dim=hidden_dim, num_heads=num_heads, num_layers=num_layers, use_dag_residual=False).to(device)
+            _load_fold_ssl(model, fold_idx)
         elif variant_name in ["Proposed HGT (SSL Pretrain, w/ DAG)", "Task + Resource + Shift (Full Tripartite)"]:
-            model = HGTTaskPredictor(in_channels, hidden_dim=64, num_heads=4, num_layers=2, use_dag_residual=True).to(device)
-            if pretrained_path and os.path.exists(pretrained_path):
-                try:
-                    sd = torch.load(pretrained_path, map_location=device, weights_only=True)
-                    model.load_state_dict(sd, strict=False)
-                except Exception:
-                    pass
+            model = HGTTaskPredictor(in_channels, hidden_dim=hidden_dim, num_heads=num_heads, num_layers=num_layers, use_dag_residual=True).to(device)
+            if variant_name == "Proposed HGT (SSL Pretrain, w/ DAG)":
+                _load_fold_ssl(model, fold_idx)
+        elif variant_name == "HGT (18 Features, w/o Scale Context)":
+            ic_18 = dict(in_channels)
+            ic_18['task'] = min(18, int(in_channels['task']))
+            model = HGTTaskPredictor(ic_18, hidden_dim=hidden_dim, num_heads=num_heads, num_layers=num_layers, use_dag_residual=True).to(device)
         elif variant_name == "Task-Only Graph (Homogeneous DAG)":
-            model = HomogeneousGCN(in_dim=in_channels['task'], hidden_dim=64).to(device)
+            model = HomogeneousGCN(in_dim=in_channels['task'], hidden_dim=hidden_dim).to(device)
         elif variant_name == "Task + Resource Graph (Bipartite)":
             bipartite_meta = (
                 ['task', 'resource'],
@@ -194,7 +226,7 @@ def train_eval_variant(
             )
             model = HGTTaskPredictor(
                 {'task': in_channels['task'], 'resource': in_channels['resource']},
-                hidden_dim=64, num_heads=4, num_layers=2, use_dag_residual=True, metadata=bipartite_meta
+                hidden_dim=hidden_dim, num_heads=num_heads, num_layers=num_layers, use_dag_residual=True, metadata=bipartite_meta
             ).to(device)
         else:
             raise ValueError(f"Unknown variant: {variant_name}")
@@ -214,10 +246,12 @@ def train_eval_variant(
                          if 'y' in g['task'] and g['task'].y.size(0) > 0]
                 if not chunk:
                     continue
-                # Nhãn nối theo đúng thứ tự đồ thị trong lô (Batch cũng nối theo thứ tự đó).
+                # Nhãn chuẩn hóa z-score khớp với train_universal_pipeline.py và bước giải mã val
                 y_raw = torch.cat([g['task'].y for g in chunk], dim=0)
-                norm_df = y_raw[:, 0].to(device)
-                norm_dl = y_raw[:, 1].to(device)
+                raw_df = y_raw[:, 0].to(device)
+                raw_dl = y_raw[:, 1].to(device)
+                norm_df = (raw_df - mean_dfac) / std_dfac
+                norm_dl = (raw_dl - mean_delay) / std_delay
 
                 optimizer.zero_grad()
                 out, _bv = _ablation_forward(chunk, variant_name, device, model)
@@ -228,9 +262,9 @@ def train_eval_variant(
 
                 l_df = F.smooth_l1_loss(p_df, norm_df)
                 if isinstance(out, dict) and 'delay_prob_logits' in out:
-                    target_prob = (norm_dl > 0.0).float()
+                    target_prob = (raw_dl > 0.0).float()
                     loss_prob = F.binary_cross_entropy_with_logits(out['delay_prob_logits'], target_prob)
-                    delayed_mask = (norm_dl > 0.0)
+                    delayed_mask = (raw_dl > 0.0)
                     if delayed_mask.sum() > 0:
                         raw_l_dl_mag = F.smooth_l1_loss(out['expected_delay_mag'][delayed_mask], norm_dl[delayed_mask], reduction='none')
                         underest_mask = (out['expected_delay_mag'][delayed_mask] < norm_dl[delayed_mask]).float()
@@ -242,7 +276,7 @@ def train_eval_variant(
                 else:
                     raw_l_dl = F.smooth_l1_loss(p_dl, norm_dl, reduction='none')
                     asym_w = 1.0 + (config.loss.asymmetric_delay_weight - 1.0) * (p_dl < norm_dl).float()
-                    boost_w = 1.0 + (config.loss.delayed_task_boost - 1.0) * (norm_dl > 0.0).float()
+                    boost_w = 1.0 + (config.loss.delayed_task_boost - 1.0) * (raw_dl > 0.0).float()
                     l_dl = (raw_l_dl * asym_w * boost_w).mean()
 
                 loss = config.loss.lambda_dfac * l_df + config.loss.lambda_delay * l_dl
@@ -261,8 +295,10 @@ def train_eval_variant(
                         if 'y' not in vg['task'] or vg['task'].y.size(0) == 0:
                             continue
                         vy_raw = vg['task'].y
-                        v_norm_df = vy_raw[:, 0].to(device)
-                        v_norm_dl = vy_raw[:, 1].to(device)
+                        v_raw_df = vy_raw[:, 0].to(device)
+                        v_raw_dl = vy_raw[:, 1].to(device)
+                        v_norm_df = (v_raw_df - mean_dfac) / std_dfac
+                        v_norm_dl = (v_raw_dl - mean_delay) / std_delay
                         if variant_name == "Task-Only Graph (Homogeneous DAG)":
                             vx = vg['task'].x.to(device)
                             vei = vg['task', 'precedes', 'task'].edge_index.to(device)
@@ -271,14 +307,17 @@ def train_eval_variant(
                         elif variant_name == "Task + Resource Graph (Bipartite)":
                             vbg = make_bipartite_graph(vg).to(device)
                             vout = model(vbg.x_dict, vbg.edge_index_dict, vbg.edge_attr_dict)
+                        elif variant_name == "HGT (18 Features, w/o Scale Context)":
+                            vfg = _slice_18_features(vg).to(device)
+                            vout = model(vfg.x_dict, vfg.edge_index_dict, vfg.edge_attr_dict)
                         else:
                             vfg = vg.to(device)
                             vout = model(vfg.x_dict, vfg.edge_index_dict, vfg.edge_attr_dict)
                             
                         if isinstance(vout, dict) and 'delay_prob_logits' in vout:
-                            v_target_prob = (v_norm_dl > 0.0).float()
+                            v_target_prob = (v_raw_dl > 0.0).float()
                             v_loss_prob = F.binary_cross_entropy_with_logits(vout['delay_prob_logits'], v_target_prob)
-                            v_delayed_mask = (v_norm_dl > 0.0)
+                            v_delayed_mask = (v_raw_dl > 0.0)
                             if v_delayed_mask.sum() > 0:
                                 v_l_delay_mag = F.smooth_l1_loss(vout['expected_delay_mag'][v_delayed_mask], v_norm_dl[v_delayed_mask])
                             else:
@@ -328,6 +367,7 @@ def train_eval_variant(
         model.eval()
         t_df_list, p_df_list = [], []
         t_dl_list, p_dl_list = [], []
+        pid_list = []
 
         with torch.no_grad():
             for g_i, g in enumerate(test_graphs):
@@ -342,25 +382,32 @@ def train_eval_variant(
                     x = g['task'].x.to(device)
                     ei = g['task', 'precedes', 'task'].edge_index.to(device)
                     out = model(x, ei)
-                    p_df = np.clip(out[:, 0].cpu().numpy(), a_min=0.1, a_max=None)
-                    p_dl = np.clip(out[:, 1].cpu().numpy(), a_min=0.0, a_max=max_train_delay_log)
+                    p_df = np.clip(out[:, 0].cpu().numpy() * std_dfac + mean_dfac, a_min=0.1, a_max=None)
+                    p_dl = np.clip(out[:, 1].cpu().numpy() * std_delay + mean_delay, a_min=0.0, a_max=max_train_delay_log)
                 elif variant_name == "Task + Resource Graph (Bipartite)":
                     bg = make_bipartite_graph(g).to(device)
                     out = model(bg.x_dict, bg.edge_index_dict, bg.edge_attr_dict)
-                    p_df = np.clip(out['duration_factor'].cpu().numpy(), a_min=0.1, a_max=None)
+                    p_df = np.clip(out['duration_factor'].cpu().numpy() * std_dfac + mean_dfac, a_min=0.1, a_max=None)
                     hurdle_mask = (torch.sigmoid(out['delay_prob_logits']) > 0.5).float()
-                    p_dl = np.clip((hurdle_mask * out['expected_delay_mag']).cpu().numpy(), a_min=0.0, a_max=max_train_delay_log)
+                    p_dl = np.clip((hurdle_mask * (out['expected_delay_mag'] * std_delay + mean_delay)).cpu().numpy(), a_min=0.0, a_max=max_train_delay_log)
+                elif variant_name == "HGT (18 Features, w/o Scale Context)":
+                    fg = _slice_18_features(g).to(device)
+                    out = model(fg.x_dict, fg.edge_index_dict, fg.edge_attr_dict)
+                    p_df = np.clip(out['duration_factor'].cpu().numpy() * std_dfac + mean_dfac, a_min=0.1, a_max=None)
+                    hurdle_mask = (torch.sigmoid(out['delay_prob_logits']) > 0.5).float()
+                    p_dl = np.clip((hurdle_mask * (out['expected_delay_mag'] * std_delay + mean_delay)).cpu().numpy(), a_min=0.0, a_max=max_train_delay_log)
                 else:
                     fg = g.to(device)
                     out = model(fg.x_dict, fg.edge_index_dict, fg.edge_attr_dict)
-                    p_df = np.clip(out['duration_factor'].cpu().numpy(), a_min=0.1, a_max=None)
+                    p_df = np.clip(out['duration_factor'].cpu().numpy() * std_dfac + mean_dfac, a_min=0.1, a_max=None)
                     hurdle_mask = (torch.sigmoid(out['delay_prob_logits']) > 0.5).float()
-                    p_dl = np.clip((hurdle_mask * out['expected_delay_mag']).cpu().numpy(), a_min=0.0, a_max=max_train_delay_log)
+                    p_dl = np.clip((hurdle_mask * (out['expected_delay_mag'] * std_delay + mean_delay)).cpu().numpy(), a_min=0.0, a_max=max_train_delay_log)
 
                 t_df_list.append(t_df)
                 p_df_list.append(p_df)
                 t_dl_list.append(t_dl)
                 p_dl_list.append(p_dl)
+                pid_list.append(np.full(len(t_df), str(pid)))
 
                 mae_df_p = float(np.mean(np.abs(t_df - p_df)))
                 # Chuyển delay về giờ thực
@@ -384,7 +431,7 @@ def train_eval_variant(
         cat_t_dl = np.concatenate(t_dl_list)
         cat_p_dl = np.concatenate(p_dl_list)
 
-        m = compute_metrics(cat_t_df, cat_p_df, cat_t_dl, cat_p_dl)
+        m = compute_metrics(cat_t_df, cat_p_df, cat_t_dl, cat_p_dl, project_ids=np.concatenate(pid_list))
         m['fold'] = fold_idx + 1
         m['elapsed_sec'] = round(time.time() - t0, 2)
         fold_metrics.append(m)
@@ -463,7 +510,10 @@ def run_controlled_ablation(
     pretrained_path: Optional[str] = None,
     ablation_epochs: int = 60,
     proposed_summary_path: Optional[str] = None,
-    n_splits: int = 10
+    n_splits: int = 10,
+    hidden_dim: int = 128,
+    num_heads: int = 8,
+    num_layers: int = 3,
 ):
     set_seed(42)
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
@@ -484,6 +534,10 @@ def run_controlled_ablation(
     if output_dir is None:
         output_dir = os.path.join(project_root, "kaggle_run_artifacts", "ablation")
     os.makedirs(output_dir, exist_ok=True)
+    if pretrained_path is None:
+        auto_ckpt = os.path.join(output_dir, "..", "checkpoints")
+        if os.path.isdir(auto_ckpt):
+            pretrained_path = auto_ckpt
 
     print("=" * 80)
     print(f"CONTROLLED ABLATION STUDY: REAL {n_splits}-FOLD TRAINING (Device: {device})")
@@ -522,7 +576,8 @@ def run_controlled_ablation(
         print(f"    * Da chuyen {len(hetero_graphs)} do thi len {device} MOT LAN")
 
     task_counts = [g['task'].x.size(0) for g in hetero_graphs]
-    folds = get_stratified_folds(task_counts, n_splits=n_splits, seed=42)
+    mean_delays = [float(g['task'].y_physical[:, 1].mean()) if 'y_physical' in g['task'] else 0.0 for g in hetero_graphs]
+    folds = get_stratified_folds_balanced(task_counts, mean_delays, n_splits=n_splits, seed=42)
 
     # Check if proposed model results can be reused
     proposed_metrics = None
@@ -558,6 +613,7 @@ def run_controlled_ablation(
         "HGT (Scratch, w/o DAG)",
         "HGT (Scratch, w/ DAG)",
         "HGT (SSL Pretrain, w/o DAG)",
+        "HGT (18 Features, w/o Scale Context)",
         "Task-Only Graph (Homogeneous DAG)",
         "Task + Resource Graph (Bipartite)",
         "Task + Resource + Shift (Full Tripartite)",
@@ -575,7 +631,10 @@ def run_controlled_ablation(
             task_counts=task_counts,
             device=device,
             epochs=ablation_epochs,
-            pretrained_path=pretrained_path
+            pretrained_path=pretrained_path,
+            hidden_dim=hidden_dim,
+            num_heads=num_heads,
+            num_layers=num_layers,
         )
         all_results[var_name] = {'folds': fold_m}
         all_per_project[var_name] = per_proj
@@ -604,19 +663,26 @@ def run_controlled_ablation(
         task_counts=task_counts,
         device=device,
         epochs=ablation_epochs,
-        pretrained_path=pretrained_path
+        pretrained_path=pretrained_path,
+        hidden_dim=hidden_dim,
+        num_heads=num_heads,
+        num_layers=num_layers,
     )
     all_results["Proposed HGT (SSL Pretrain, w/ DAG)"] = {'folds': fold_m_prop}
     all_per_project["Proposed HGT (SSL Pretrain, w/ DAG)"] = per_proj_prop
 
     # Compute Mean +- SD for each variant
-    keys_to_agg = ['acc_10_dfac', 'mae_dfac', 'mape_dfac', 'wmape_dfac', 'mae_delay', 'acc_5h_delay', 'rmse_delay']
+    keys_to_agg = [
+        'acc_10_dfac', 'mae_dfac', 'mape_dfac', 'wmape_dfac',
+        'mae_delay', 'median_ae_delay', 'acc_5h_delay', 'rmse_delay',
+        'spearman_delay_within_project'
+    ]
     summary_rows = []
 
     for v_name, data in all_results.items():
         mean_d = {}
         for k in keys_to_agg:
-            vals = [f[k] for f in data['folds'] if k in f]
+            vals = [f[k] for f in data['folds'] if k in f and f[k] is not None]
             if vals:
                 mean_d[f"{k}_mean"] = round(float(np.mean(vals)), 4)
                 mean_d[f"{k}_std"] = round(float(np.std(vals)), 4)
@@ -629,9 +695,10 @@ def run_controlled_ablation(
             'Variant': v_name,
             'Duration Acc@10%': f"{mean_d['acc_10_dfac_mean']:.2f} ± {mean_d['acc_10_dfac_std']:.2f}",
             'Duration MAE': f"{mean_d['mae_dfac_mean']:.4f} ± {mean_d['mae_dfac_std']:.4f}",
-            'Duration MAPE (%)': f"{mean_d.get('mape_dfac_mean', 0):.2f}%",
             'Delay MAE (h)': f"{mean_d['mae_delay_mean']:.2f} ± {mean_d['mae_delay_std']:.2f}",
-            'Delay Acc@5h (%)': f"{mean_d['acc_5h_delay_mean']:.2f} ± {mean_d['acc_5h_delay_std']:.2f}"
+            'Median AE (h)': f"{mean_d['median_ae_delay_mean']:.2f} ± {mean_d['median_ae_delay_std']:.2f}",
+            'Delay Acc@5h (%)': f"{mean_d['acc_5h_delay_mean']:.2f} ± {mean_d['acc_5h_delay_std']:.2f}",
+            'Spearman rho': f"{mean_d['spearman_delay_within_project_mean']:.4f} ± {mean_d['spearman_delay_within_project_std']:.4f}",
         })
 
     df_summary = pd.DataFrame(summary_rows)
@@ -671,6 +738,9 @@ if __name__ == "__main__":
     parser.add_argument("--ablation_epochs", type=int, default=60, help="Epochs per fold for ablation")
     parser.add_argument("--proposed_summary_path", type=str, default=None, help="Path to benchmark_summary.json to reuse proposed model")
     parser.add_argument("--folds", "--n_splits", dest="n_splits", type=int, default=10, help="Number of folds (default: 10)")
+    parser.add_argument("--hidden_dim", type=int, default=128)
+    parser.add_argument("--num_heads", type=int, default=8)
+    parser.add_argument("--num_layers", type=int, default=3)
 
     args = parser.parse_args()
     # Cấp module rồi nên KHÔNG cần (và không được) dùng `global` ở đây.
@@ -684,5 +754,8 @@ if __name__ == "__main__":
         pretrained_path=args.pretrained_path,
         ablation_epochs=args.ablation_epochs,
         proposed_summary_path=args.proposed_summary_path,
-        n_splits=args.n_splits
+        n_splits=args.n_splits,
+        hidden_dim=args.hidden_dim,
+        num_heads=args.num_heads,
+        num_layers=args.num_layers,
     )

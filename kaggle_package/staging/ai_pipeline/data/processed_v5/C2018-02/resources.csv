@@ -1,0 +1,6 @@
+resource_id,resource_name,type,availability,cost_use,cost_unit,capacity
+C2018-02_R1,Founder,Renewable,2 Founders,0.0,15.0,2.0
+C2018-02_R2,Consultant,Renewable,2 Consultants,0.0,100.0,2.0
+C2018-02_R3,Software Engineer,Renewable,4 Software Engineers,0.0,50.0,4.0
+C2018-02_R4,Legal Counselor,Renewable,1 Legal Counselors,0.0,80.0,1.0
+C2018-02_R5,Technician,Renewable,2 Technicians,0.0,30.0,2.0
